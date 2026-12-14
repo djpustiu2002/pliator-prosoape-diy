@@ -1,5 +1,7 @@
 # Continuare și verificare independentă · R36
 
+**Audit independent nou pentru R37:** [AUDIT_R36_PENTRU_R37_2026-12-14.md](AUDIT_R36_PENTRU_R37_2026-12-14.md). Citește și compară variantele înainte de modificarea mecanicii; documentul conține priorități P0/P1 și probe de acceptare.
+
 Citește [auditul primit](AUDIT_R35_PENTRU_R36_2026-12-14.md), [răspunsul tehnic cu limite](proiect/docs/R36_Audit.md), [registrele](proiect/Atelier/) și [rezultatele controlului](proiect/docs/R36_Control.md). Revizia de comparație este 516c2b51. Folosește numai BOM_R36 pentru configurația curentă. R35 se păstrează pentru trasabilitate. X700 este centrul, +Y este direcția spre spate, Z vertical. SCAD și STEP sunt în mm, GLB în metri.
 
 ## Întrebări pentru următoarea revizie
