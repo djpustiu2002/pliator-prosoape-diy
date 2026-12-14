@@ -1,6 +1,6 @@
 {
   "Evacuare": {
-    "revizie": "R35",
+    "revizie": "R36",
     "setari": {
       "p": 49,
       "b": 16,
@@ -12,29 +12,31 @@
       "h22": 10
     },
     "numar_module": 6,
+    "circuit_F2": "J40, studiu 47 spre 49, ieșire directă",
     "actionare35": "R27 SC50",
-    "noduri_geometrie": 251,
+    "noduri_geometrie": 254,
     "interferente": {}
   },
   "Pliere": {
-    "revizie": "R35",
+    "revizie": "R36",
     "setari": {
       "p": 47,
       "b": 16,
-      "c31": 30,
-      "c32": 0,
+      "c31": 0,
+      "c32": 32,
       "swing": -10,
       "W": 1000,
       "h21": 5,
       "h22": 10
     },
     "numar_module": 6,
+    "circuit_F2": "J40, studiu 47 spre 49, ieșire directă",
     "actionare35": "R27 SC50",
-    "noduri_geometrie": 251,
+    "noduri_geometrie": 254,
     "interferente": {}
   },
   "Maini": {
-    "revizie": "R35",
+    "revizie": "R36",
     "setari": {
       "p": 49,
       "b": -12,
@@ -46,25 +48,27 @@
       "h22": 0
     },
     "numar_module": 6,
+    "circuit_F2": "J40, studiu 47 spre 49, ieșire directă",
     "actionare35": "R27 SC50",
-    "noduri_geometrie": 251,
+    "noduri_geometrie": 254,
     "interferente": {}
   },
   "Piscina": {
-    "revizie": "R35",
+    "revizie": "R36",
     "setari": {
-      "p": 47,
+      "p": 49,
       "b": 16,
-      "c31": 0,
-      "c32": 68,
+      "c31": 62,
+      "c32": 0,
       "swing": 10,
       "W": 1000,
       "h21": 5,
       "h22": 10
     },
     "numar_module": 6,
+    "circuit_F2": "J40, studiu 47 spre 49, ieșire directă",
     "actionare35": "R27 SC50",
-    "noduri_geometrie": 251,
+    "noduri_geometrie": 254,
     "interferente": {}
   }
 }

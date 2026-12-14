@@ -4,7 +4,7 @@ p=Path(__file__).resolve().parents[1]/"Atelier"
 a=json.loads((p/"Control_1la1.json").read_text('utf8'))
 assert len(list((p/"STEP").glob("*.step")))==len(a["placi"])+len(a["strunjire"])
 assert len(list((p/"DXF").glob("*.dxf")))==len(a["placi"])
-with (p/"BOM_R35.csv").open("w",encoding='utf-8-sig',newline="") as out:
+with (p/"BOM_R36.csv").open("w",encoding='utf-8-sig',newline="") as out:
     table=csv.writer(out,delimiter=";")
     table.writerow(["cod","familie","buc","material","T_mm","gabarit_mm","Dext_mm","Dint_mm","L_mm","desen","solid","stare","observații"])
     for fam,rows in [("tablă",a["placi"]),("prelucrare",a["strunjire"])]:

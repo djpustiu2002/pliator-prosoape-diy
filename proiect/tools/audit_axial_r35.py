@@ -1,4 +1,4 @@
-"""Măsoară pe X tamburii, lagărele, prinderile și benzile din exporturile CAD R35."""
+"""Măsoară pe X tamburii, lagărele, prinderile și benzile din exporturile CAD R36."""
 
 import argparse
 import csv
@@ -150,7 +150,7 @@ def measure(parts, name, drum, belts, plates, bolts, kind, *, free="", double=Fa
 
 def feed(parts):
     mo = [p for p in parts if p.node == "Masa operatorului"]
-    for letter, drum in zip("ABCD", series(mo, "7896a2 b9d1d8", 4), strict=True):
+    for letter, drum in zip("ABDC", series(mo, "7896a2 b9d1d8", 4), strict=True):
         yield from measure(mo, "MO-"+letter, drum, select(mo, "375663"), select(mo, "506d7b"),
                            select(mo, "9cabb0 879ba2"), "FYTB20 TF")
 
@@ -158,10 +158,10 @@ def feed(parts):
 def longitudinal(parts):
     lf = [p for p in parts if p.node in ("shell", "LF · shell")]
     frame = [p for p in parts if p.node in ("structure", "LF · structure")]
-    drums = series(lf, "a4b9bf", 4)
+    drums = series(lf, "a4b9bf", 8)
     main = sorted((p for p in drums if p.x0 < 700 < p.x1), key=lambda p:p.y0)
     ramps = sorted((p for p in drums if p not in main), key=lambda p:p.x0)
-    require(len(main) == len(ramps) == 2, "LF fără perechea de rampe în consolă")
+    require(len(main) == 2 and len(ramps) == 6, "LF fără perechea de rampe în consolă")
     belts = select(lf, "355464")
     incline = select(lf, "238e8e")
     require(len(belts) == len(incline) == 2, "Lipsesc benzi pe longitudinal")
@@ -169,13 +169,21 @@ def longitudinal(parts):
         yield from measure(lf, ["LF-intrare", "LF-ieșire"][i], drum,
                            belts if i else belts+incline, select(frame, "496773"),
                            select(lf, "9cabb0 879ba2"), "KFL004")
-    for side, drum in zip("SD", ramps, strict=True):
-        # Cele două console au aceeași axă geometrică, dar sunt arbori independenți.
-        local = [p for p in lf if (p.x1 < 700 if side == "S" else p.x0 > 700)]
-        yield from measure(local, "LF-rampă-"+side, drum, select(local, "238e8e"),
-                           select(frame, "65818b"), select(local, "b9c9cc"),
-                           "KFL004", free="D" if side == "S" else "S", double=True)
-
+    for side in "SD":
+        ordered=sorted((d for d in ramps if (d.x1<700)==(side=="S")),key=lambda d:d.center[0])
+        require(len(ordered)==3,"Trei role pe latură")
+        for number,drum in enumerate(ordered,1):
+            belt=next(q for q in incline if drum.x0<q.x0<q.x1<drum.x1)
+            seat=[q for q in select(frame, "65818b") if q.covers(drum) and (q.x1<700)==(side=="S")]
+            require(len(seat)==1,"Suport unic pentru fus")
+            for end,sign,face,edge in (("S",1,drum.x0,belt.x0),("D",-1,drum.x1,belt.x1)):
+                br=[q for q in select(lf,"879eac") if q.offset(drum)<EPS and abs(q.x0+q.x1-2*face)<10]
+                require(len(br)==1 and abs(br[0].x1-br[0].x0-5)<EPS,"Rulment intern la capăt")
+                gap=(face-seat[0].x1 if side=="S" else seat[0].x0-face) if side==end else ""
+                require(gap=="" or gap>=MIN_GAP,"Rola atinge placa")
+                yield dict(tambur=f"LF-rampă-{side}{number}",capat=end,X_tambur=face,L_tambur=drum.x1-drum.x0,
+                      benzi=1,X_margine_banda=edge,sprijin_banda=(edge-face)*sign,lagar="61802 intern",nr_lagare=1,
+                      joc_placa=gap)
 
 def first_fold(parts):
     f1 = [p for p in parts if p.node.startswith("F1 · ")]
@@ -239,7 +247,7 @@ def audit(folder, lf_scad):
     info = json.loads((folder/"Audit_interfete.json").read_text(encoding="utf-8"))
     reference = None
     for mode in ("Pliere", "Evacuare", "Maini", "Piscina"):
-        require(info[mode].get("revizie") == "R35", f"{folder} nu este R35")
+        require(info[mode].get("revizie") == "R36", f"{folder} nu este R36")
         parts = list(glb_parts(folder/f"Utilaj_{mode}.glb", ("Masa operatorului", "F1 · ", "34 · ")))
         measured = rounded([*feed(parts), *first_fold(parts), *conveyor(parts)])
         if reference is None:
@@ -255,9 +263,9 @@ def audit(folder, lf_scad):
             extremes.append(rounded(second_fold(list(glb_parts(path)), loop)))
         require(extremes[0] == extremes[1], f"Axa X variază pe cursa presorului {loop}")
         rows.extend(extremes[0])
-    require(len(rows) == len({(r["tambur"], r["capat"]) for r in rows}) == 78,
+    require(len(rows) == len({(r["tambur"], r["capat"]) for r in rows}) == 86,
             "Lipsesc capete de tambur")
-    require(sum(r["nr_lagare"] for r in rows) == 82, "Număr incorect de lagăre")
+    require(sum(r["nr_lagare"] for r in rows) == 90, "Număr incorect de lagăre")
     return rows
 
 
@@ -266,7 +274,7 @@ def fmt(value):
 
 
 def summary(rows, folder, lf_scad):
-    supported = [r for r in rows if r["nr_lagare"]]
+    supported = [r for r in rows if "joc_min" in r]
     minimum = min(r["joc_min"] for r in supported)
     bearing = min(r["joc_lagar"] for r in supported)
     margin = min(r["sprijin_banda"] for r in rows)
@@ -280,15 +288,15 @@ def summary(rows, folder, lf_scad):
     if lf_scad:
         command += " --lf-scad"
     lines = [
-        "# R35 · Jocuri axiale la tamburi",
+        "# R36 · Jocuri axiale la tamburi",
         "",
-        f"**39 de tamburi și 82 de lagăre pe {len(supported)} de capete.** "
-        "Cele două capete interioare ale rampelor sunt libere. "
+        f"**43 de tamburi. 78 lagăre cu flanșă la {len(supported)} capete și 12 rulmenți interni.** "
+        "Cele două lagăre ale pivotului 36 sunt suplimentare. "
         f"Jocul minim până la corpul lagărului sau guler este **{fmt(bearing)} mm**. "
         f"Cu plăcile și șuruburile incluse, minimul de **{fmt(minimum)} mm** {message} "
         f"pragul nominal de {MIN_GAP} mm.",
         "",
-        "[Măsurătorile pe fiecare capăt, în mm](Jocuri_R35.csv) includ pozițiile X, "
+        "[Măsurătorile pe fiecare capăt, în mm](Jocuri_R36.csv) includ pozițiile X, "
         "lungimile tuburilor și rezerva de sprijin a benzilor. S este capătul cu X mai mic, "
         "D cel cu X mai mare. Tabelul reține minimul pe fiecare grup de tamburi.",
         "",
@@ -296,9 +304,9 @@ def summary(rows, folder, lf_scad):
         "|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for title, names in [
-        ("MO A, B, C", ["MO-A","MO-B","MO-C"]), ("MO D", ["MO-D"]),
+        ("MO A, B, D", ["MO-A","MO-B","MO-D"]), ("MO C", ["MO-C"]),
         ("LF intrare", ["LF-intrare"]), ("LF ieșire", ["LF-ieșire"]),
-        ("LF rampe", ["LF-rampă-S","LF-rampă-D"]),
+        
         ("F1 19 și 20", [f"F1-{k}.{i}" for k in (19,20) for i in range(1,6)]),
         ("F1 21 și 22", ["F1-21.1","F1-21.2","F1-22.1","F1-22.2","F1-22.3"]),
         ("F2 31.1, 31.2, 32.2", ["F2-31.1","F2-31.2","F2-32.2"]),
@@ -325,9 +333,9 @@ def summary(rows, folder, lf_scad):
         f"- **Sprijinul benzii.** F1 19/20 și T34 au numai {fmt(margin)} mm între muchia benzii "
         "exterioare și capătul tubului. Măsoară abaterea laterală la mers și la inversare. "
         "La consumarea acestei margini, banda ajunge la muchia tamburului.",
-        "- **Rampe LF.** Cele două lagăre KFL004 ale fiecărui arbore în consolă sunt pe partea "
-        "exterioară. La capătul liber se măsoară doar marginea benzii. Câmpurile de joc rămân "
-        "goale în CSV. La intrarea LF sunt incluse ambele benzi de rampă și ambele benzi centrale.",
+        "- **Rampe LF.** Fiecare din cele șase role are două locașuri interne pentru 61802. "
+        "Jocul de 10 mm se măsoară între tub și placa de susținere. În CAD sunt 12 mm. "
+        "Câmpurile de flanșă nu se aplică reazemelor interne. Verifică separat garda discului axial de 0,2 mm.",
         "",
         "Aceste rezerve sunt limite geometrice nominale. Toleranțele reale cumulate și mersul "
         "lateral al benzilor se confirmă pe prototip.",
@@ -358,14 +366,14 @@ def summary(rows, folder, lf_scad):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ansamblu", type=Path,
-                        help="Directorul celor patru exporturi R35 și Audit_interfete.json")
+                        help="Directorul celor patru exporturi R36 și Audit_interfete.json")
     parser.add_argument("--lf-scad", action="store_true", help="Măsoară direct structura și rolele LF din SCAD")
     args = parser.parse_args()
     folder = args.ansamblu or ROOT/"Ansamblu"
     if not args.ansamblu:
         audit_path = folder/"Audit_interfete.json"
-        if not audit_path.exists() or json.loads(audit_path.read_text(encoding="utf-8"))["Pliere"].get("revizie") != "R35":
-            folder = ROOT/"build/R35_receptie"
+        if not audit_path.exists() or json.loads(audit_path.read_text(encoding="utf-8"))["Pliere"].get("revizie") != "R36":
+            folder = ROOT/"build/R36_receptie"
     folder = folder.resolve()
     if not args.lf_scad:
         model = MOD/"Longitudinal/LF_500_feed.glb"
@@ -374,9 +382,9 @@ def main():
             args.lf_scad = True
     rows = audit(folder, args.lf_scad)
     report = summary(rows, folder, args.lf_scad)
-    destination = ROOT / "docs" / "Jocuri_R35"
+    destination = ROOT / "docs" / "Jocuri_R36"
     with destination.with_suffix(".csv").open("w", encoding="utf-8-sig", newline="") as out:
-        writer = csv.DictWriter(out, fieldnames=rows[0].keys(), delimiter=";")
+        writer = csv.DictWriter(out, fieldnames=list(dict.fromkeys(k for row in rows for k in row)), delimiter=";")
         writer.writeheader()
         for row in rows:
             writer.writerow({key:fmt(value) for key,value in row.items()})

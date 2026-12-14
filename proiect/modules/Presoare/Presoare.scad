@@ -7,8 +7,8 @@ part="all";
 b=0;
 c31=0;
 c32=0;
-J39=true;
-J40=false;
+J39=false;
+J40=true;
 $fn=64;
 assert(b>=-12 && b<=16, "B outside current approved CAD range");
 assert(c31>=0 && c31<=presser_max_opening[0] && c32>=0 && c32<=presser_max_opening[1],
@@ -478,8 +478,8 @@ module air_manifold(k){
         color("#9b9ba0") pair(){
             section(421,6) nozzle2d(k);
             ring(od+6,od,410,11,q);
-            if(k==1) cyl(id,410,5,q);
-            if(k==0) for(p=nozzle_mounts(k)){
+            // End fittings and supply lines pending vendor selection.
+            for(p=nozzle_mounts(k)){
                 // M8x16 into the tapped F1 cheek, 2.5 mm spacer under head.
                 cyl(13,410.5,8,p);
                 ring(16,8.4,418.5,2.5,p);
@@ -488,7 +488,7 @@ module air_manifold(k){
             }
         }
         color("#bcb9a5") difference(){
-            ring(od,id,k==0?390:410,k==0?620:580,q);
+            ring(od,id,390,620,q);
             for(x=[502:22:898])
                 translate([x,q.x,q.y]) rotate([(k==0?-1:1)*(90+f2_jet_down_degrees[k]),0,0])
                     translate([0,0,id/2-1]) cylinder(d=1.2,h=5);

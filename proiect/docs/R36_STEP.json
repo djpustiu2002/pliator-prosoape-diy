@@ -1,0 +1,19 @@
+{
+  "fisier": "R36_Ansamblu_J40.step",
+  "sha256": "e54a014c6dd3ae952c098fe304c01a9594c799fb9d8c6324b6cfd2ebc63ca831",
+  "solide": 3012,
+  "fete": 1901676,
+  "volum_reconstruit_mm3": 130590343.0683346,
+  "volum_sursa_mm3": 130590349.32288113,
+  "setari": {
+    "p": 49,
+    "b": -12,
+    "c31": 6,
+    "c32": 0,
+    "swing": 10,
+    "W": 500,
+    "h21": -5,
+    "h22": 0
+  },
+  "metoda": "Recitire STEP fațetat, triunghiuri, muchii orientate în perechi, volum pozitiv, inventar și volum total. Fără verificarea completă a suprafețelor suport sau a ansamblului în OpenCascade."
+}

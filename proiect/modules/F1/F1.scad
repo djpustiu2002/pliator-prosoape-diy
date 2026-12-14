@@ -86,7 +86,8 @@ module side_profile(s) {
             for(p=lower_axes(s)) disk(p,98);
             pz_outline(s,upper_axes(s));
             corner(bracket_pattern(s),28);
-            corner(jet_holes(s),s==0?25:16);
+            corner(jet_holes(s),25);
+            if(s==1) disk(f2_jet_axes[1],28);
             if(s==0) corner(presser31_holes(),26);
             if(s==1) {
                 for(y=guide_centres) disk([y,716],70);
@@ -105,7 +106,7 @@ module side_profile(s) {
         pz_fixed_cut(s,upper_axes(s));
         corner(tf_mounts(s),6.6);
         corner(bracket_pattern(s),9);
-        corner(jet_holes(s),s==0?6.8:9);
+        corner(jet_holes(s),6.8);
         if(s==0) corner(presser31_holes(),9);
         if(s==1) {
             for(y=guide_centres) corner(guide_adapter_fixings(y),9);
@@ -123,7 +124,7 @@ module side_profile(s) {
         }
         if(s==1) {
             translate([2800,486]) square([57,650]);
-            disk(f2_jet_axes[1],21);
+            disk(f2_jet_axes[1],14);
         }
         head_wall_window(s);
     }

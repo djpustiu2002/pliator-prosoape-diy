@@ -42,10 +42,16 @@ module console() {
             for(z=[-20,20]) side_holes(yy-.05,z,4.2,6.1);
         }
     color("#9da4aa") for(q=m34_wall) {
-        rod(429,20,q,8);
-        across(424,5) translate(q) circle(d=15,$fn=6);
-        across(449,6) difference() {
-            translate(q) circle(d=15,$fn=6);
+        // R36 M8x25. X434..444 bracket + 444..449 cheek + washer + nut.
+        // Nominal thread envelope only. Clear the side rib with a socket head.
+        difference() {
+            rod(426,8,q,13);
+            across(425.9,4.1) translate(q) circle(d=6/cos(30),$fn=6);
+        }
+        rod(434,25,q,8);
+        hole_ring(449,1.6,q,16,8.4);
+        across(450.6,6.8) difference() {
+            translate(q) circle(d=13/cos(30),$fn=6);
             disk(q,8);
         }
     }

@@ -1,0 +1,16 @@
+﻿reper;buc;material;A_neta_mm2_total;kg_5;kg_3;economie_bruta_kg;decizie_R36;analiza
+IN-CHEEK2D;1;S235JR;71553.8;2.8085;1.6851;1.1234;T5 păstrat;Prim candidat după T34. Probează borduri pliate și dubluri de 2 la flanșele FYTB și legături.
+IN-CHEEK-RETURN2D;1;S235JR;68390.7;2.6843;1.6106;1.0737;T5 păstrat;Prim candidat după T34. Probează borduri pliate și dubluri de 2 la flanșele FYTB și legături.
+IN-R01;2;S235JR;15763.1;0.6187;0.3712;0.2475;T5 păstrat;Piesă scurtă de legătură sau reazem. Economie redusă, controlul sudurii, al șuruburilor și al rigidității precede reducerea.
+IN-R04;4;S235JR;40548.0;1.5915;0.9549;0.6366;T5 păstrat;Piesă scurtă de legătură sau reazem. Economie redusă, controlul sudurii, al șuruburilor și al rigidității precede reducerea.
+TR34-OBRAZ-M;1;S235JR;474694.3;18.6318;11.1791;7.4527;T5 păstrat;Studiu 3 mm cu două întoarceri de 25 pe direcția lungă, dubluri la lagăre și consola M34. Păstrează planurile de reazem.
+TR34-OBRAZ-L;1;S235JR;474948.8;18.6417;11.185;7.4567;T5 păstrat;Studiu 3 mm cu două întoarceri de 25 pe direcția lungă, dubluri la lagăre și consola M34. Păstrează planurile de reazem.
+LF-01;2;S355;19369.0;0.7602;0.4561;0.3041;T5 păstrat;Piesă scurtă de legătură sau reazem. Economie redusă, controlul sudurii, al șuruburilor și al rigidității precede reducerea.
+LF-02;2;S355;21187.7;0.8316;0.499;0.3326;T5 păstrat;Piesă scurtă de legătură sau reazem. Economie redusă, controlul sudurii, al șuruburilor și al rigidității precede reducerea.
+F2-P31-G1;2;S235JR;2319.0;0.091;0.0546;0.0364;T5 păstrat;Piesă scurtă de legătură sau reazem. Economie redusă, controlul sudurii, al șuruburilor și al rigidității precede reducerea.
+F2-P31-G2;2;S235JR;5211.8;0.2046;0.1227;0.0818;T5 păstrat;Piesă scurtă de legătură sau reazem. Economie redusă, controlul sudurii, al șuruburilor și al rigidității precede reducerea.
+F2-P32-G1;2;S235JR;4230.8;0.1661;0.0996;0.0664;T5 păstrat;Piesă scurtă de legătură sau reazem. Economie redusă, controlul sudurii, al șuruburilor și al rigidității precede reducerea.
+F2-P32-G2;2;S235JR;4764.5;0.187;0.1122;0.0748;T5 păstrat;Piesă scurtă de legătură sau reazem. Economie redusă, controlul sudurii, al șuruburilor și al rigidității precede reducerea.
+F2-P32-GHIDAJ-URECHE;2;Inox 304;1303.2;0.0515;0.0309;0.0206;T5 păstrat;Piesă scurtă de legătură sau reazem. Economie redusă, controlul sudurii, al șuruburilor și al rigidității precede reducerea.
+R35-P31-OBRAZ-T5;2;S235JR;198883.5;7.8062;4.6837;3.1225;T5 păstrat;Păstrează 5 la înecuri M8 și filetul M6. La 3 cere inserții și redesenarea tuturor reazemelor.
+R35-P32-OBRAZ-T5;2;S235JR;261542.8;10.2656;6.1593;4.1062;T5 păstrat;Păstrează 5 la înecuri M8 și filetul M6. La 3 cere inserții și redesenarea tuturor reazemelor.

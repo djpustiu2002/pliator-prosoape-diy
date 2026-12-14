@@ -15,7 +15,7 @@ from OCP.BRepBuilderAPI import (BRepBuilderAPI_MakeEdge, BRepBuilderAPI_MakeFace
                                BRepBuilderAPI_MakePolygon, BRepBuilderAPI_MakeWire)
 from OCP.BRepCheck import BRepCheck_Analyzer
 from OCP.BRepGProp import BRepGProp
-from OCP.BRepPrimAPI import (BRepPrimAPI_MakeBox, BRepPrimAPI_MakeCylinder,
+from OCP.BRepPrimAPI import (BRepPrimAPI_MakeBox, BRepPrimAPI_MakeCylinder, BRepPrimAPI_MakeCone,
                             BRepPrimAPI_MakePrism)
 from OCP.GProp import GProp_GProps
 from OCP.IFSelect import IFSelect_RetDone
@@ -244,9 +244,9 @@ def turned_presser_spacers(coaxial=False):
             ("F2-INTINZATOR-SAIBA", 19, 10.1, 1, 16, "POM-C", "F2"),
             ("F2-OPRITOR-BUCSA", 7, 6.06, 10.4, 4, "oțel de precizie", "F2"),
             ("F2-OPRITOR-MANSON", 8.35, 7.05, 10.2, 4, "POM-C", "F2"),
-            ("F2-JET39-INEL", 18, 12, 11, 2, "S235JR", "F2"),
+            ("F2-JET40-INEL", 18, 12, 11, 2, "S235JR", "F2"),
             ("LF-DIST-NMRV-L12", 18, 8.5, 12, 4, "C45", "LF"),
-            ("F2-JET39-DIST", 16, 8.4, 2.5, 4, "S235JR", "F2"),
+            ("F2-JET40-DIST", 16, 8.4, 2.5, 4, "S235JR", "F2"),
         )
     else:
         specs += (("F2-P32-DIST-BRAT", 12, 6.6, 10, 4, "C45", "F2"),)
@@ -385,14 +385,14 @@ def machined_transport_flanges():
     return parts
 
 
-def jet39():
+def jet40():
     source = ROOT / "modules/Presoare/F2_Jeturi.scad"
-    od = scad_array(source, "f2_jet_od")[0]
-    bore = scad_array(source, "f2_jet_id")[0]
-    angle = scad_array(source, "f2_jet_down_degrees")[0]
+    od = scad_array(source, "f2_jet_od")[1]
+    bore = scad_array(source, "f2_jet_id")[1]
+    angle = scad_array(source, "f2_jet_down_degrees")[1]
     theta = math.radians(angle)
     # STEP (x, y, z) corresponds to assembly (Y, Z, X - 390).
-    direction = gp_Dir(math.cos(theta), -math.sin(theta), 0)
+    direction = gp_Dir(-math.cos(theta), -math.sin(theta), 0)
     holes = list(range(502, 899, 22))
     tube = cut_cylinder(od, bore, 620)
     for x in holes:
@@ -400,14 +400,14 @@ def jet39():
         axis = gp_Ax2(gp_Pnt(0, 0, x-390), direction)
         tool = BRepPrimAPI_MakeCylinder(axis, .6, 10).Shape()
         tube = BRepAlgoAPI_Cut(tube, tool).Shape()
-    code = "F2-JET39-TUB-L620"
+    code = "F2-JET40-TUB-L620"
     return {
         "id": code, "modul": "F2", "D_ext": od, "D_int": bore, "L": 620, "cantitate": 1,
         "gauri": {"numar": len(holes), "diametru_mm": 1.2, "pas_mm": 22,
-                  "X_ansamblu_mm": holes, "unghi_sub_Y_pozitiv_grade": angle},
+                  "X_ansamblu_mm": holes, "unghi_sub_Y_negativ_grade": angle},
         "observatii": "Găurește un singur perete. Prima și ultima gaură sunt la 112 mm de capete.",
         "volum_mm3": verify_step(tube, DEST/"STEP"/f"{code}.step"),
-        "statut": "R35 prototip, material și racorduri de confirmat",
+        "statut": "R36 prototip, material și racorduri de confirmat",
     }
 
 
@@ -424,7 +424,6 @@ def turned_coaxial():
     for code,diameter,length,quantity,drive in (
             ("MO-AX-L1512",20,1512,3,False),("MO-AX-L1545",20,1545,1,True),
             ("LF-AX-L1088",20,1088,1,True),("LF-AX-L524",20,524,1,False),
-            ("LF-AX-RAMPA-L193",20,193,2,False),
             ("F2-FUS-R35",20,62,14,False),("F2-FUS-COMUN-R35",20,86,4,False),
             ("T34-FUS-FIX-R35",25,70,9,False),
             ("T34-FUS-ROLA35",25,96,2,False),("T34-FUS-ROLA37",25,111,2,False)):
@@ -434,7 +433,7 @@ def turned_coaxial():
         parts.append({"id":code,"material":"C45","D_ext":diameter,"L":length,"cantitate":quantity,
                       "volum_mm3":verify_step(shaft,DEST/"STEP"/f"{code}.step"),
                       "statut":status})
-    for family,diameter,quantity in (("MO",47,8),("LF",53,4),("LF",59,4)):
+    for family,diameter,quantity in (("MO",47,8),("LF",53,4),):
         code=f"{family}-DOP-{diameter}-T8"
         bore=20.04 if family=="LF" else 20
         cap=cut_cylinder(diameter,bore,8)
@@ -443,7 +442,7 @@ def turned_coaxial():
                       "statut":"R35 prototip, ajustează după alezajul țevii"})
     for family,diameter,wall,length,quantity in (
             ("MO",51,2,1370,3),("MO",51,2,1295,1),
-            ("LF",58,2.5,902,1),("LF",58,2.5,396,1),("LF",64,2.5,116,2),
+            ("LF",58,2.5,902,1),("LF",58,2.5,396,1),
             ("F1",58,3,458,8),("F1",55,3,458,2),("F1",58,3,444,2),("F1",55,3,444,3),
             ("F2",55,2,386,4),("F2",58,2,386,5)):
         code=f"{family}-TUB-{diameter}-L{length}"
@@ -452,7 +451,31 @@ def turned_coaxial():
         parts.append({"id":code,"material":"S235JR","D_ext":diameter,"D_int":inner,"L":length,
                       "cantitate":quantity,"volum_mm3":verify_step(tube,DEST/"STEP"/f"{code}.step"),
                       "statut":"prototip"})
-    parts.append(jet39())
+    # Six ramp idlers. Bearing seats aligned with LF_Rampe.scad.
+    barrel = cut_cylinder(30,22,128)
+    for z in (-1,121):
+        axis=gp_Ax2(gp_Pnt(0,0,z),gp_Dir(0,0,1))
+        barrel=BRepAlgoAPI_Cut(barrel,BRepPrimAPI_MakeCylinder(axis,12,8).Shape()).Shape()
+    ref="LF-ROLA-RAMPA-D30-L128"
+    v=verify_step(barrel,DEST/"STEP"/f"{ref}.step")
+    assert abs(v-math.pi/4*((30**2-22**2)*128-14*(24**2-22**2))) < .01
+    parts.append(dict(id=ref,material="S235JR",D_ext=30,D_int=22,L=128,cantitate=6,
+                      volum_mm3=v,statut="R36 prototip",observatii="2 alezaje Ø24 adânci de 7 pentru 61802. De confirmat ajustajul și reținerea."))
+    pin=turned_profile("LF-AX-RAMPA-L147p7",
+        [(358.5,368,15,6.8),(368,370,22,6.8),(370,379.5,17.5,6.8),
+         (379.5,382,17.5,0),(382,488.2,15,0),(488.2,506.2,15,5)],6,
+        status="R36 prototip")
+    pin.update(L=147.7,D_ext=22,observatii="M8 dinspre umăr, pilot Ø6,8×21. M6 din capătul liber, pilot Ø5×18. Verifică lungimea filetelor utile.")
+    parts.append(pin)
+    for ref,outer,bore in (("LF-BRIDA-D25",25,8.4),("LF-RETINERE-D17p5",17.5,6.6)):
+        shape=cut_cylinder(outer,bore,4)
+        if outer<20:
+            axis=gp_Ax2(gp_Pnt(0,0,.55),gp_Dir(0,0,1))
+            shape=BRepAlgoAPI_Cut(shape,BRepPrimAPI_MakeCone(axis,3.3,6.85,3.55).Shape()).Shape()
+        parts.append(dict(id=ref,D_ext=outer,D_int=bore,L=4,cantitate=6,material="C45",
+                          statut="R36 prototip",observatii="Înec Ø13,5 la 90°" if outer<20 else "Sub cap M8",
+                          volum_mm3=verify_step(shape,DEST/"STEP"/f"{ref}.step")))
+    parts.append(jet40())
     return parts
 
 
@@ -497,7 +520,7 @@ def sheet_specs(coaxial=True):
     if coaxial:
         retired={"F2-P31-CHEEK","F2-P32-CHEEK","F2-P31-ARM","F2-P32-ARM",
                  "F2-FLANGE6204","F2-FLANGE31-FLAT","T34-PORTLAGAR-MOBILE",
-                 "F2-JET40-SUP","TR35-PLACA-PNEU","TR35-BRAT","TR35-INDEX",
+                 "F2-JET39-SUP","TR35-PLACA-PNEU","TR35-BRAT","TR35-INDEX",
                  "PN32-CRANK","PN32-LUG","PN32-WALL"}
         specs=[item for item in specs if item["id"] not in retired]
         tie_flange=next(item for item in specs if item["id"]=="F2-TRAVERSA-FLANSA-T6")
@@ -512,7 +535,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--numai",nargs="+")
     parser.add_argument("--coaxial",action=argparse.BooleanOptionalAction,default=True,
-                        help="Folosește configurația coaxială R35, activă implicit.")
+                        help="Folosește configurația R36 cu pivoți coaxiali, activă implicit.")
     parser.add_argument("--destinatie",type=Path,default=WORKSHOP)
     args=parser.parse_args()
     DEST=args.destinatie.resolve()
@@ -533,7 +556,7 @@ def main():
         report.append(entry)
         print("Verificat",spec["id"],flush=True)
     if not args.numai:
-        payload={"revizie":"R35" if args.coaxial else "R34","placi":report,"strunjire":turned(args.coaxial)}
+        payload={"revizie":"R36" if args.coaxial else "R34","placi":report,"strunjire":turned(args.coaxial)}
         (DEST/"Control_1la1.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
 

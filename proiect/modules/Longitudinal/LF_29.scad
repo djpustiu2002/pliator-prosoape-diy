@@ -1,4 +1,4 @@
-// LF 29 · longitudinal station. Global units are millimetres.
+// R36 · LF 29 · longitudinal station. Global units are millimetres.
 // Research geometry: Jensen Tematic Pro, lateral fold section. See README.md.
 use <../Catalog/KFL.scad>
 part = "all";
@@ -6,6 +6,7 @@ W = 700;
 phase = "feed";
 progress = 1;
 takeup = 0;
+ramp_takeup = 0; // ±3 mm along local Y, both ramp bearings move together
 $fn = 54;
 
 function datum_a_y() = -545;
@@ -21,23 +22,26 @@ function lf_tube_x(front) = front ? 249 : 502;
 function lf_tube_width(front) = 1400-2*lf_tube_x(front);
 function lf_belt_starts() = [514,706];
 function lf_belt_width() = 180;
-function lf_wing_edge() = 500;
+function lf_wing_edge() = 512;
 function lf_wing_innerfold(W) = 700-W/6;
 function lf_knife_home() = 515;
 function lf_knife_ready(W) = lf_wing_innerfold(W)-32;
 function lf_knife_stroke(W) = 700+W/6-4-lf_knife_ready(W);
 function lf_knife_offset(W,active,k) =
-    lf_knife_ready(W)-lf_knife_home()+(active?lf_knife_stroke(W)*k:0);
+    // intrare: both knives outside the cloth line. Progress 0 = park, 1 = ready
+    // with towel stopped. Standard feed view is the ready-to-fold endpoint.
+    lf_knife_ready(W)-lf_knife_home()+(active?lf_knife_stroke(W)*k:0)
+    -(phase=="intrare"?max(0,lf_knife_ready(W)-535)*(1-k):0);
 function lf_knife_z() = 82;
 function local_y(y) = (y-datum_a_y())/cos(deck_angle());
 function lf_rail_y() = [local_y(-290),local_y(1835)];
 function floor_mounts_y() = [local_y(-460),local_y(2310)];
-function lf_wing_z() = 90.5;
+function lf_wing_z() = 123.3;
 function lf_wing_mounts() = [for(y=[-130,250,610,970,1330,1710]) local_y(y)];
 function lf_wing_exit() = local_y(2040);
 function lf_wing_entry() = local_y(-527);
-function lf_wing_bend_a() = local_y(-286);
-function lf_wing_bend_b() = local_y(1858);
+function lf_wing_bend_a() = local_y(-340);
+function lf_wing_bend_b() = local_y(1878);
 function lf_wing_fold_angle(run) = atan((lf_wing_z()-26.0)/run);
 function lf_wing_bend_deduction(a) = 2*7.5*tan(a/2)-(4.5+0.42*3)*a*PI/180;
 function lf_wing_blank_a() =
@@ -50,8 +54,8 @@ function lf_wing_blank_end() = lf_wing_blank_b()
     +norm([lf_wing_exit()-lf_wing_bend_b(),lf_wing_z()-26.0])
     -lf_wing_bend_deduction(lf_wing_fold_angle(lf_wing_exit()-lf_wing_bend_b()))/2;
 function wing_bottom(y) =
-    y<local_y(-286)?26.0+(lf_wing_z()-26.0)*(y-local_y(-527))/(local_y(-286)-local_y(-527)):
-    y<=local_y(1858)?lf_wing_z():lf_wing_z()+(26.0-lf_wing_z())*(y-local_y(1858))/(local_y(2040)-local_y(1858));
+    y<local_y(-340)?26.0+(lf_wing_z()-26.0)*(y-local_y(-527))/(local_y(-340)-local_y(-527)):
+    y<=local_y(1878)?lf_wing_z():lf_wing_z()+(26.0-lf_wing_z())*(y-local_y(1878))/(local_y(2040)-local_y(1878));
 
 module on_deck() {
     translate([0,datum_a_y(),datum_a_z()]) rotate([deck_angle(),0,0]) children();
@@ -101,9 +105,9 @@ module bearing(x,p) {
         color("#879ba2") bore_x(x-7,q.x,q.y,8,25);
     }
 }
-module lf_shell(take=0,component="all") {
+module lf_shell(take=0,component="all",ramp=0) {
     on_deck() {
-        ramp_pair(component);
+        ramp_pair(component,ramp);
         for(y=[0,deck_length()+take]) let(p=[y,0],front=y==0) {
             if(component=="all" || component=="tubes") {
                 color("#a4b9bf") tube_yz(lf_tube_x(front),lf_tube_width(front),p,58,53);
@@ -133,7 +137,8 @@ module lf_cheek_profile(is_takeup=false) {
     }
 }
 module transfer_in_tip() {
-    translate([108,-571]) square([1184,12]);
+    translate([108,-571]) square([1184,10]);
+    translate([344,-561]) square([712,2]);
 }
 module comb_seat_profile() {
     difference() {
@@ -157,8 +162,10 @@ module transfer_out_tip() {
     difference() {
         union() {
             translate([472,2475]) square([456,53]);
-            for(x=[477,700,923]) translate([x-3,2469.4]) square([6,5.6]);
-            for(x=[559,653,747,841]) translate([x-3,2528]) square([6,5.5]);
+            for(x=[477,700,923]) hull()
+                for(i=[-1,1],y=[2473.5,2474]) disk([x+i*1.9,y],2.2);
+            for(x=[559,653,747,841]) hull()
+                for(i=[-1,1],y=[2529,2529.4]) disk([x+i*1.9,y],2.2);
         }
         for(x=[489,911]) disk([x,2501],5.5);
     }
@@ -177,7 +184,8 @@ module wing_blank_profile() {
     difference() {
         square([lf_wing_edge()-108,lf_wing_blank_end()]);
         // Clearance for two ascending belts. Local coordinates in the developed blank.
-        translate([268,-1]) square([125,lf_wing_blank_a()+1]);
+        translate([236,-1]) square([169,lf_wing_blank_a()+31]);
+        translate([236,lf_wing_blank_b()-30]) square([169,lf_wing_blank_end()-lf_wing_blank_b()+31]);
         translate([-108,lf_wing_blank_a()-lf_wing_bend_a()])
             for(y=lf_wing_mounts()) wing_fastener_profile(y);
     }
@@ -185,12 +193,17 @@ module wing_blank_profile() {
 module lf_wings() {
     ramp_cap();
     lip22();
+    color("#80a6ae") on_deck() mirror_pair() {
+        translate([370,lf_wing_bend_a()+50,0]) profile_xy(91.2,2) ramp_slide();
+        box([370,lf_wing_bend_a()+50,93.2],[376,lf_wing_bend_b()-30,lf_wing_z()]);
+    }
     color("#a9bbbd") on_deck() mirror_pair() difference() {
         extrude_yz(108,lf_wing_edge()-108) polygon([
-            [local_y(-527),26.0],[local_y(-286),lf_wing_z()],[local_y(1858),lf_wing_z()],
-            [local_y(2040),26.0],[local_y(2040),29.0],[local_y(1858),lf_wing_z()+3],
-            [local_y(-286),lf_wing_z()+3],[local_y(-527),29.0]]);
-        box([376,local_y(-533),0],[501,local_y(-286),105]);
+            [local_y(-527),26.0],[local_y(-340),lf_wing_z()],[local_y(1878),lf_wing_z()],
+            [local_y(2040),26.0],[local_y(2040),29.0],[local_y(1878),lf_wing_z()+3],
+            [local_y(-340),lf_wing_z()+3],[local_y(-527),29.0]]);
+        box([344,local_y(-533),0],[lf_wing_edge()+1,lf_wing_bend_a()+30,lf_wing_z()+4]);
+        box([344,lf_wing_bend_b()-30,0],[lf_wing_edge()+1,lf_wing_exit()+1,lf_wing_z()+4]);
         profile_xy(lf_wing_z()-1,5) for(y=lf_wing_mounts()) wing_fastener_profile(y);
     }
 }
@@ -235,7 +248,8 @@ module lf_structure() {
                 rhs_y(208,54,-87,32,158,32,3);
                 rhs_x(240,54,-87,207,32,32,3);
             }
-            color("#65818b") translate([0,local_y(-375),37]) extrude_yz(334,10) ramp_seat();
+            color("#496773") rhs_x(112,local_y(1965),-87,335,32,32,3);
+            color("#65818b") for(back=[false,true]) extrude_yz(358,10) ramp_seat(back);
         }
 
         color("#78999a") mirror_pair() for(y=[local_y(-435),local_y(-130),local_y(250),local_y(610),
@@ -253,14 +267,13 @@ module lf_structure() {
                 box([509,y,-51],[514,y+22,16]);
             }
         }
-        color("#b9c9cc") box([508,local_y(-508),26.2],[892,local_y(2418),28.8]);
+        color("#b9c9cc") box([511,local_y(-508),26.2],[889,local_y(2418),28.8]);
     }
 }
 include <LF_Sabloane.scad>
 module knife_profile() {
     difference() {
-        polygon([[138,local_y(-252)],[508,local_y(-252)],[515,local_y(-244)],
-                 [515,local_y(1775)],[508,local_y(1783)],[138,local_y(1783)]]);
+        hull() for(x=[146,507],y=[local_y(-257),local_y(1798)]) disk([x,y],16);
         for(y=[local_y(-230):240:local_y(1710)]) disk([148,y],5.5);
     }
 }
@@ -406,14 +419,15 @@ module lf_transfers() {
 }
 
 assert(W>=500&&W<=1000);
-assert(phase=="feed"||phase=="left"||phase=="right");
+assert(phase=="intrare"||phase=="feed"||phase=="left"||phase=="right");
 assert(progress>=0&&progress<=1);
 assert(takeup>=-6&&takeup<=1);
+assert(ramp_takeup>=-3&&ramp_takeup<=3);
 if(part=="all"||part=="structure") lf_structure();
 if(part=="all"||part=="guide_fixed") guide_caps();
 if(part=="all"||part=="guide_moving") lf_slides(W,phase,progress);
 if(part=="all"||part=="cylinder_envelope") lf_cylinders(W,phase,progress);
-if(part=="all"||part=="shell") lf_shell(takeup);
+if(part=="all"||part=="shell") lf_shell(takeup,"all",ramp_takeup);
 if(part=="roll-tubes") lf_shell(takeup,"tubes");
 if(part=="roll-bearings") lf_shell(takeup,"bearings");
 if(part=="roll-belts") lf_shell(takeup,"belts");
@@ -424,10 +438,10 @@ if(part=="all"||part=="motor") lf_motor();
 if(part=="all"||part=="transfers") lf_transfers();
 if(part=="dxf-cheek-front") lf_cheek_profile();
 if(part=="dxf-cheek-back") lf_cheek_profile(true);
-if(part=="dxf-knife") translate([-138,-local_y(-252)]) knife_profile();
+if(part=="dxf-knife") translate([-138,8-local_y(-257)]) knife_profile();
 if(part=="dxf-motor") translate(-lf_motor_yz()) motor_plate_profile();
 if(part=="dxf-transfer-in") translate([0,571]) transfer_in_tip();
-if(part=="dxf-transfer-out") translate([-472,-2469.4]) transfer_out_tip();
+if(part=="dxf-transfer-out") translate([-472,-2472.4]) transfer_out_tip();
 if(part=="dxf-rail-plate") guide_base_profile();
 if(part=="dxf-feet") frame_foot_profile();
 if(part=="dxf-comb-web") comb_web_profile();
@@ -436,17 +450,19 @@ if(part=="dxf-former-foot") former_foot_profile();
 if(part=="dxf-former-moving") former_moving_profile();
 if(part=="dxf-former-nema") former_motor_profile();
 if(part=="dxf-former-motor-saddle") former_motor_saddle_profile();
-if(part=="dxf-former-gusset") translate([51,0]) former_gusset_profile();
+if(part=="dxf-former-gusset") translate([51,portal_lift()]) former_gusset_profile();
 if(part=="dxf-wing-blank") wing_blank_profile();
 if(part=="dxf-former-drive-bearing") former_bearing_profile();
 if(part=="dxf-former-idler") former_idler_profile();
 
-if(part=="dxf-ramp-cap") square([124,cap_length()]);
+if(part=="dxf-ramp-cap") square([156,cap_length()]);
 if(part=="dxf-leg-motor") translate([9,226]) leg_motor_profile();
-if(part=="dxf-ramp-seat") ramp_seat();
-if(part=="ramp-tubes"||part=="ramp-belts"||part=="ramp-bearings") on_deck() ramp_pair(part);
+if(part=="dxf-ramp-seat") translate([-local_y(-395),58]) ramp_seat();
+if(part=="dxf-ramp-rear") translate([-local_y(1878)+16,55]) ramp_seat(true);
+if(part=="dxf-ramp-slide") ramp_slide();
+if(part=="ramp-tubes"||part=="ramp-belts"||part=="ramp-bearings") on_deck() ramp_pair(part,ramp_takeup);
 if(part=="main-bearings") lf_shell(takeup,"bearings");
 
-if(part=="dxf-lip22") square([268,lip22_length()]);
+if(part=="dxf-lip22") square([236,lip22_length()]);
 
 if(part=="dxf-link23") translate([25,26]) plate23();

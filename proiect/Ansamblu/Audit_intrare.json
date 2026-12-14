@@ -1,0 +1,21 @@
+{
+  "Intrare": {
+    "revizie": "R36",
+    "setari": {
+      "p": 49,
+      "b": -12,
+      "c31": 0,
+      "c32": 0,
+      "swing": 10,
+      "W": 500,
+      "h21": -5,
+      "h22": 0,
+      "intrare": true
+    },
+    "numar_module": 6,
+    "circuit_F2": "J40, studiu 47 spre 49, ieșire directă",
+    "actionare35": "R27 SC50",
+    "noduri_geometrie": 254,
+    "interferente": {}
+  }
+}

@@ -1,3 +1,5 @@
+> **Referință istorică.** Verifică [modificările R36](R36_Audit.md) înainte de utilizare. Pentru F2 contează [sensurile și J40](R36_Control.md).
+
 # F1 · Transfer pe buze fixe și comandă
 
 [Referința executabilă F1](../control/F1_secventa.py) rulează local cu `python proiect/control/F1_secventa.py`. Verifică logica de proces în scenarii sintetice. Reglajele și confirmările fizice rămân de validat pe banc.

@@ -1,5 +1,6 @@
 // The templates are cantilevered from the feed side, per EP0505318B1 figure 3.
-// On-deck coordinates; sizes below are the R26 prototype, in millimetres.
+// R36. Lift the portal over the continuous ramps. Formers stay on the original datum.
+function portal_lift()=60;
 function former_span() = local_y(1798)-local_y(-358);
 function former_i() = (40*pow(25,3)-36*pow(21,3))/12;
 function former_e() = 69000;
@@ -32,7 +33,7 @@ module former_moving_profile() {
 module former_gusset_profile() {
     r=former_belt_radius();
     difference() {
-        polygon([[-36,0],[36,0],[51,24],[-51,24]]);
+        polygon([[-36,-portal_lift()],[36,-portal_lift()],[36,0],[51,24],[-51,24],[-36,0]]);
         for(j=[-1,1]) translate([j*r-7,5]) square([14,18]);
     }
 }
@@ -69,10 +70,10 @@ module former_idler_profile() {
 module former_crosshead() {
     yc=former_belt_y();
     color("#496773") mirror_pair() {
-        translate([60,yc-52,0]) profile_xy(-59,6) former_foot_profile();
+        translate([60,yc-52,0]) profile_xy(-59-portal_lift(),6) former_foot_profile();
         difference() {
-            box([66,yc-22,-53],[106,yc+22,142]);
-            box([69,yc-19,-54],[103,yc+19,143]);
+            box([66,yc-22,-53-portal_lift()],[106,yc+22,142]);
+            box([69,yc-19,-54-portal_lift()],[103,yc+19,143]);
         }
     }
     color("#496773") difference() {
@@ -179,7 +180,7 @@ module former_holder(x,branch) {
         xa=xc+(side<0?-27:21);
         extrude_yz(xa,6) translate([yc,81]) former_gusset_profile();
     }
-    color("#78999a") difference() {
+    color("#78999a") translate([0,0,-portal_lift()]) difference() {
         extrude_yz(xc-27,54) polygon([
             [yc-36,former_bottom(yc-36)+25],[yc+36,former_bottom(yc+36)+25],
             [yc+36,81],[yc-36,81]]);
@@ -197,11 +198,11 @@ module former_holder(x,branch) {
 }
 module template_proxy(w) {
     // Keep the historical export name. Includes both formers and their pinned frame interface.
-    on_deck() {
+    on_deck() translate([0,0,portal_lift()]) {
         former_crosshead();
         former_bearings_and_motor();
         x=lf_wing_innerfold(w);
-        mirror_pair() former_tube(x);
+        translate([0,0,-portal_lift()]) mirror_pair() former_tube(x);
         former_holder(x,-1);
         translate([1400,0,0]) mirror([1,0,0]) former_holder(x,1);
     }

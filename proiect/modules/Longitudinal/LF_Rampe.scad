@@ -1,61 +1,108 @@
-// R35 • două rampe. Reazeme duble pe placa de 10, ax in consola scurta.
-function ramp_end()=[local_y(-375),37];
-module ramp_seat() {
-    difference() {
-        hull() {
-            for(s=[-1,1]) translate([s*35.5,0]) circle(d=22);
-            translate([-20,-95]) square([35,1]);
+// R36. Continuous powered shoulder, on-deck Y/Z. Negative radius = backbend.
+function ramp_axes(t=0)=[[0,0],[local_y(-340),111.5],[local_y(1878)+t,111.5],[local_y(-320),78.3]];
+function ramp_radius(h)=[29+h,15+h,15+h,-15-(1.4-h)];
+function ramp_contour(t,h)=let(c=ramp_axes(t),r=ramp_radius(h),
+    p=[for(i=[0:3]) tangent_pair(c[i],c[(i+1)%4],r[i],r[(i+1)%4])])
+    [for(i=[0:3]) let(a=p[(i+3)%4][1]-c[i],b=p[i][0]-c[i],
+        u=atan2(a.y,a.x),v=atan2(b.y,b.x),s=i==3?wrap360(v-u):-wrap360(u-v))
+        for(k=[0:54]) c[i]+abs(r[i])*[cos(u+s*k/54),sin(u+s*k/54)]];
+
+// Fixed shoulder pin, clamped to LF19 or LF24. Hole diameters in assembly show
+// nominal threaded envelopes. Manufacturing blank contains the smaller tap drills.
+module ramp_pin(q) {
+    color("#6f939c") difference(){
+        union(){
+            bore_x(358.5,q.x,q.y,15,147.7);
+            bore_x(368,q.x,q.y,22,2);
+            bore_x(370,q.x,q.y,17.5,12);
         }
-        disk([0,0],30);
-        for(s=[-1,1]) disk([s*35.5,0],9);
+        bore_x(357.5,q.x,q.y,8,22);
+        bore_x(488.2,q.x,q.y,6,19);
+    }
+    color("#bbcece") {
+        tube_yz(354,4,q,25,8.4);
+        difference(){
+            tube_yz(506.2,4,q,17.5,6.6);
+            translate([506.75,q.x,q.y]) rotate([0,90,0]) cylinder(d1=6.6,d2=13.7,h=3.55);
+        }
+    }
+    color("#798c98"){
+        bore_x(354,q.x,q.y,8,20);
+        difference(){
+            bore_x(346,q.x,q.y,13,8);
+            extrude_yz(345.9,4.1) translate(q) circle(d=6/cos(30),$fn=6);
+        }
+        bore_x(494,q.x,q.y,6,12.45);
+        difference(){
+            translate([506.45,q.x,q.y]) rotate([0,90,0]) cylinder(d1=6,d2=13.1,h=3.55);
+            extrude_yz(507.8,2.4) translate(q) circle(d=4/cos(30),$fn=6);
+        }
     }
 }
-module ramp_pair(what) {
-    mirror_pair() let(q=ramp_end()) {
-        if(what=="all" || what=="ramp-bearings") {
-            kfl004(q,334,0,-1);
-            kfl004(q,344);
-            for(s=[-1,1]) let(h=q+[s*35.5,0]) color("#b9c9cc") {
-                bore_x(324.4,h.x,h.y,8,40);
-                for(u=[324.4,352]) tube_yz(u,1.6,h,16,8.5);
-                extrude_yz(319.1,5.3) translate(h) circle(d=15,$fn=6);
-                extrude_yz(353.6,6.5) difference(){
-                    translate(h) circle(d=15,$fn=6); disk(h,8.2);
-                }
+module ramp_seat(rear=false) {
+    c=ramp_axes();
+    difference(){
+        hull(){
+            if(rear) {
+                translate(c[2]) slot_y([0,0],26,6);
+                translate([local_y(1965),-55]) square([30,1]);
+            } else {
+                for(i=[1,3]) disk(c[i],26);
+                translate([local_y(-395),-58]) square([35,1]);
             }
         }
-        if(what=="all" || what=="ramp-tubes") {
-            color("#a4b9bf") tube_yz(380,116,q,64,59);
-            for(x=[380,488]) color("#98afb4") tube_yz(x,8,q,59,20.04);
+        if(rear) slot_y(c[2],15.1,6);
+        else for(i=[1,3]) disk(c[i],15.1);
+    }
+}
+module ramp_pair(what,t=0) {
+    $fn=64;
+    mirror_pair() {
+        for(i=[1:3]) let(q=ramp_axes(t)[i]) {
+            if(what=="all" || what=="ramp-bearings") {
+                for(x=[382,501]) color("#879eac") tube_yz(x,5,q,24,15);
+            }
+            if(what=="all" || what=="ramp-tubes") {
+                color("#a4b9bf") difference(){
+                    tube_yz(380,128,q,30,22);
+                    for(x=[379,501]) bore_x(x,q.x,q.y,24,8);
+                }
+            }
+        if(what=="all") ramp_pin(q);
         }
-        if(what=="all") color("#6f939c") bore_x(303,q.x,q.y,20,193);
         if(what=="all" || what=="ramp-belts")
-            color("#238e8e") extrude_yz(390,100) difference(){
-                hull(){disk([0,0],60.8); disk(q,66.8);}
-                hull(){disk([0,0],58.06); disk(q,64.06);}
+            color("#238e8e") extrude_yz(402,100) difference(){
+                polygon(ramp_contour(t,1.4));
+                polygon(ramp_contour(t,0));
             }
     }
 }
 
-// Tangent runout cap. 2 mm normal thickness, end welded flush at first fold line.
-function cap_run()=local_y(-286)-local_y(-352);
-function cap_angle()=atan2(93.5-64.75,cap_run());
-function cap_length()=norm([cap_run(),93.5-64.75]);
+// LF-20 closes the downstream notch in LF-18. Top continues the slope of LF-18.
+function cap_start()=local_y(1902);
+function cap_run()=lf_wing_exit()-cap_start();
+function cap_angle()=lf_wing_fold_angle(lf_wing_exit()-lf_wing_bend_b());
+function cap_length()=cap_run()/cos(cap_angle());
 module ramp_cap() {
     color("#b9c9cc") on_deck() mirror_pair()
-        extrude_yz(376,124) polygon([
-        [local_y(-352),64.75-2/cos(cap_angle())],[local_y(-286),93.5-2/cos(cap_angle())],
-        [local_y(-286),93.5],[local_y(-352),64.75]]);
+        extrude_yz(344,156) polygon([
+        [cap_start(),wing_bottom(cap_start())+3-2/cos(cap_angle())],[lf_wing_exit(),29-2/cos(cap_angle())],
+        [lf_wing_exit(),29],[cap_start(),wing_bottom(cap_start())+3]]);
 }
 
 // Outer shoulder sheet, flush welded to LF05 and LF18. Theoretical sharp bend lines.
-// In the deck frame the bottom of LF05 is z=28.851, top z=30.201 at Y=-559.
-function nose_pts()=[[local_y(-558.75),30.201],[local_y(-545),34.0],[local_y(-527),29]];
-function lip22_angle()=let(p=nose_pts()) atan((p[1].y-p[0].y)/13.75)+atan((p[1].y-p[2].y)/18);
+// Rotate LF-05 shoulder edges (global Y=-561) into local coordinates.
+function lf05_end(z) = let(a=deck_angle(),dy=-561-datum_a_y(),dz=z-datum_a_z())
+    [dy*cos(a)+dz*sin(a),dz*cos(a)-dy*sin(a)];
+function nose_pts()=[lf05_end(928.8),[0,36.75],[lf_wing_entry(),29]];
+function lip22_angle()=let(p=nose_pts()) atan2(p[1].y-p[0].y,-p[0].x)+atan2(p[1].y-p[2].y,p[2].x);
 function lip22_bd()=2*4.05*tan(lip22_angle()/2)-(2.7+.42*1.35)*lip22_angle()*PI/180;
 function lip22_length()=let(p=nose_pts()) norm(p[1]-p[0])+norm(p[2]-p[1])-lip22_bd();
 module lip22() {
     a=nose_pts();
     color("#b9c9cc") on_deck() mirror_pair()
-        extrude_yz(108,268) polygon(concat(a,[for(i=[2:-1:0]) a[i]-[0,1.35]]));
+        extrude_yz(108,236) polygon(concat(a,[a[2]-[0,1.35],a[1]-[0,1.35],lf05_end(927.45)]));
 }
+
+
+module ramp_slide() {square([142,lf_wing_bend_b()-lf_wing_bend_a()-80]);}

@@ -1,4 +1,5 @@
 {
+  "revizie": "R36",
   "scop": "Verificare rigidă a coroanelor, dinților și aperturilor; comportarea frotirului se testează.",
   "ax_alimentare_B_YZ_mm": [
     -625.0,
@@ -30,13 +31,13 @@
     "intrare_bandă_centru": 1.7533500391633652,
     "intrare_deget_pe_role": 3.340939801599461,
     "predare_F1_bandă": 1.1618694955564024,
-    "predare_F1_deget_pe_rolă": 0.5684227854718529,
+    "predare_F1_deget_pe_rolă": 1.5848542374938006,
     "ieșire_LF_bandă(-6)": 6.071098458933534,
-    "ieșire_LF_deget_pe_rolă(-6)": 3.683332975450867,
+    "ieșire_LF_deget_pe_rolă(-6)": 5.720534025469078,
     "ieșire_LF_bandă(0)": 1.80358352981591,
-    "ieșire_LF_deget_pe_rolă(0)": 0.9528838359145766,
+    "ieșire_LF_deget_pe_rolă(0)": 2.08964552523139,
     "ieșire_LF_bandă(1)": 1.2832150243824572,
-    "ieșire_LF_deget_pe_rolă(1)": 0.6476905909140669
+    "ieșire_LF_deget_pe_rolă(1)": 1.6602247044398837
   },
   "rețete": [
     {
@@ -58,8 +59,12 @@
         815.3333333333334
       ],
       "unghi_intrare_secțiune_transversală_grade": 50.988148375775516,
-      "reazem_lateral_nominal_mm": 50.0,
-      "gol_lip_până_la_pliu_mm": 116.66666666666663,
+      "reazem_lateral_nominal_mm": 62.0,
+      "rezerve_lamă_utilă_Y_min_față_spate_mm": [
+        577.6571926703757,
+        577.2947200610602
+      ],
+      "gol_lip_până_la_pliu_mm": 104.66666666666663,
       "acoperire_LF_x_mm": 154.66666666666674,
       "acoperire_F1_x_mm": 138.66666666666674,
       "pachet_final_mm": [
@@ -86,8 +91,12 @@
         848.6666666666666
       ],
       "unghi_intrare_secțiune_transversală_grade": 50.988148375775516,
-      "reazem_lateral_nominal_mm": 150.0,
-      "gol_lip_până_la_pliu_mm": 83.33333333333337,
+      "reazem_lateral_nominal_mm": 162.0,
+      "rezerve_lamă_utilă_Y_min_față_spate_mm": [
+        327.65719267037565,
+        327.29472006106016
+      ],
+      "gol_lip_până_la_pliu_mm": 71.33333333333337,
       "acoperire_LF_x_mm": 221.33333333333326,
       "acoperire_F1_x_mm": 205.33333333333326,
       "pachet_final_mm": [
@@ -114,8 +123,12 @@
         882.0
       ],
       "unghi_intrare_secțiune_transversală_grade": 50.988148375775516,
-      "reazem_lateral_nominal_mm": 250.0,
-      "gol_lip_până_la_pliu_mm": 50.0,
+      "reazem_lateral_nominal_mm": 262.0,
+      "rezerve_lamă_utilă_Y_min_față_spate_mm": [
+        127.65719267037566,
+        127.29472006106016
+      ],
+      "gol_lip_până_la_pliu_mm": 38.0,
       "acoperire_LF_x_mm": 288.0,
       "acoperire_F1_x_mm": 244.0,
       "pachet_final_mm": [
@@ -141,9 +154,13 @@
         501.33333333333337,
         898.6666666666666
       ],
-      "unghi_intrare_secțiune_transversală_grade": 50.988148375775516,
-      "reazem_lateral_nominal_mm": 300.0,
-      "gol_lip_până_la_pliu_mm": 33.33333333333337,
+      "unghi_intrare_secțiune_transversală_grade": 75.29691579636507,
+      "reazem_lateral_nominal_mm": 312.0,
+      "rezerve_lamă_utilă_Y_min_față_spate_mm": [
+        27.657192670375665,
+        27.29472006106016
+      ],
+      "gol_lip_până_la_pliu_mm": 21.33333333333337,
       "acoperire_LF_x_mm": 321.33333333333326,
       "acoperire_F1_x_mm": 277.33333333333326,
       "pachet_final_mm": [
@@ -160,6 +177,7 @@
     ],
     "moment_inerție_mm4": 24300.333333333332,
     "E_N_mm2": 69000,
+    "deplasare_laterală_vârf_la_2N_mm": 1.8736153836638016,
     "deschidere_mm": 2156.069246432027,
     "săgeată_sarcină_proprie_mm": 10.829402280731822,
     "unghi_corecție_grade": 0.2877801019689083,

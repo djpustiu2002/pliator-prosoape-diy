@@ -49,9 +49,12 @@ def sources(state, single_cylinder=False, coaxial=False):
         **{f"M34 · {part}":("T34","Transport34/M34_Actionare.scad",{"part":part})
            for part in ("console","motor","coupling","guard")},
         **{f"Presoare · {part}":("PF2","Presoare/Presoare.scad",
-                                {"part":part,**settings_pres,**({"J40":state["p"]==48} if part=="jeturi" else {})})
+                                {"part":part,**settings_pres,**({"J39":False,"J40":True} if part=="jeturi" else {})})
            for part in ("31R","32R","31G","32G","50","jeturi")},
     }
+    if state.get("intrare"):
+        for name in ("knives", "guide_moving", "cylinder_envelope"):
+            parts[f"LF · {name}"][2].update(phase="intrare",progress=0)
     if single_cylinder:
         for part in ("brat35", "suport35", "pneumatic35", "index35"):
             del parts[f"34 · {part}"]
@@ -70,16 +73,20 @@ def sources(state, single_cylinder=False, coaxial=False):
     return parts
 
 
-def main(out, coaxial=False):
+def main(out, coaxial=False, intrare=False):
     out.mkdir(parents=True,exist_ok=True)
     stages_dir=out/"Etape"
     stages_dir.mkdir(exist_ok=True)
     modes={
         "Evacuare":dict(p=49,b=16,c31=64,c32=0,swing=10,W=1000,h21=5,h22=10),
-        "Pliere":dict(p=47,b=16,c31=30,c32=0,swing=-10,W=1000,h21=5,h22=10),
+        "Pliere":dict(p=47,b=16,c31=0,c32=32,swing=-10,W=1000,h21=5,h22=10),
         "Maini":dict(p=49,b=-12,c31=6,c32=0,swing=10,W=500,h21=-5,h22=0),
-        "Piscina":dict(p=47,b=16,c31=0,c32=68 if coaxial else 66,swing=10,W=1000,h21=5,h22=10),
+        "Piscina":dict(p=49,b=16,c31=62,c32=0,swing=10,W=1000,h21=5,h22=10),
     }
+    if intrare:
+        if not coaxial:
+            raise ValueError("Intrarea R36 cere pivoți coaxiali")
+        modes={"Intrare":dict(modes["Maini"], c31=0, intrare=True)}
     results={}
     with tempfile.TemporaryDirectory(prefix="pliator-integrat-") as work:
         cache=Path(work)
@@ -107,8 +114,8 @@ def main(out, coaxial=False):
                 if clashes:
                     audit[f"{a} / {b}"]=clashes
             assembled=export_assembly(out/f"Utilaj_{mode}.glb",files,files)
-            results[mode]={"revizie":"R35" if coaxial else "R34","setari":state,"numar_module":len({v[0] for v in spec.values()}),
-                           "actionare35":"R27 SC50" if single_cylinder else "R26 referință 48",
+            results[mode]={"revizie":"R36" if coaxial else "R34","setari":state,"numar_module":len({v[0] for v in spec.values()}),
+                           "circuit_F2":"J40, studiu 47 spre 49, ieșire directă", "actionare35":"R27 SC50" if single_cylinder else "R26 referință 48",
                            "noduri_geometrie":assembled["noduri_geometrie"],"interferente":audit}
             print(mode, {key: len(events) for key,events in audit.items()},flush=True)
             if mode=="Maini":
@@ -128,6 +135,11 @@ def main(out, coaxial=False):
             for id,part in (("CB-TALPA","dx-base"),("CB-COLIER","dx-clamp"),
                             ("CB-A1","dx-a1"),("CB-A2","dx-a2"),("CB-A3","dx-a3"),("CB-B","dx-b")):
                 run(MOD/"Cadru/Cadru_comun.scad",MOD/"Cadru"/f"{id}.dxf",{"part":part})
+    if intrare:
+        (out/"Audit_intrare.json").write_text(json.dumps(results,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        if results["Intrare"]["interferente"]:
+            raise SystemExit(1)
+        return
     (out/"Audit_interfete.json").write_text(json.dumps(results,ensure_ascii=False,indent=2)+"\n",
                                              encoding="utf-8")
     (stages_dir/"Audit_etape.json").write_text(json.dumps(stage_results,ensure_ascii=False,indent=2)+"\n",
@@ -141,8 +153,9 @@ if __name__=="__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--destinatie", type=Path, default=OUT)
     parser.add_argument("--coaxial", action=argparse.BooleanOptionalAction, default=True,
-                        help="Folosește configurația coaxială R35, activă implicit.")
+                        help="Folosește configurația R36 cu pivoți coaxiali, activă implicit.")
+    parser.add_argument("--intrare", action="store_true",help="Poziția suplimentară de încărcare 500 mm cu lame retrase.")
     args=parser.parse_args()
     if not args.coaxial and args.destinatie.resolve()==OUT:
         parser.error("Pentru o variantă istorică specifică o destinație separată.")
-    main(args.destinatie.resolve(), args.coaxial)
+    main(args.destinatie.resolve(), args.coaxial, args.intrare)

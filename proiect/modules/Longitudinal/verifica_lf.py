@@ -12,7 +12,7 @@ F1_A = (2541.292,922.898)
 LF_OUT_BANDS = ((514.0,694.0),(706.0,886.0))
 F1_IN_BANDS = ((472.0,552.0),(566.0,646.0),(660.0,740.0),(754.0,834.0),(848.0,928.0))
 FORMATS = ((500,900),(700,1400),(900,1800),(1000,2000))
-WING_EDGE = 500
+WING_EDGE = 512
 BELT_Z = 30.4
 FORMER_Z = 45
 FORMER_HEIGHT = 25
@@ -37,16 +37,16 @@ def clearance():
         "intrare_bandă_centru":927.45-arc_top(LF_A,-559,30.4),
         "intrare_deget_pe_role":927.45-arc_top(LF_A,-559,29.0),
         "predare_F1_bandă":951.4-arc_top(F1_A,2528,30.4),
-        "predare_F1_deget_pe_rolă":951.4-arc_top(F1_A,2533.5,29.0),
+        "predare_F1_deget_pe_rolă":951.4-arc_top(F1_A,2530.5,29.0),
     }
     theta=atan2(LF_B[1]-LF_A[1],LF_B[0]-LF_A[0])
     for take in (-6.,0.,1.):
         y_axis=LF_B[0]+take*cos(theta)
         z_axis=LF_B[1]+take*sin(theta)
         gap[f"ieșire_LF_bandă({take:g})"]=951.4-arc_top((y_axis,z_axis),2475,30.4)
-        gap[f"ieșire_LF_deget_pe_rolă({take:g})"]=951.4-arc_top((y_axis,z_axis),2469.4,29)
-    if any(v<.35 for v in gap.values()):
-        raise ValueError(f"Un joc geometric a coborât sub 0,35 mm: {gap}")
+        gap[f"ieșire_LF_deget_pe_rolă({take:g})"]=951.4-arc_top((y_axis,z_axis),2472.4,29)
+    if any(v<1.10 for v in gap.values()):
+        raise ValueError(f"Un joc geometric a coborât sub 1,10 mm: {gap}")
     return gap
 
 
@@ -77,6 +77,7 @@ def former_check(angle):
     assert KNIFE_Z-(high+FORMER_HEIGHT)>=5
     return {
         "secțiune_mm": [40,25,2], "moment_inerție_mm4": FORMER_I, "E_N_mm2": FORMER_E,
+        "deplasare_laterală_vârf_la_2N_mm": reference_tip_deflection*FORMER_I/((25*40**3-21*36**3)/12),
         "deschidere_mm": span, "săgeată_sarcină_proprie_mm": own_sag,
         "unghi_corecție_grade": degrees(initial_angle),
         "diferență_cală_la_52mm": gauge_spacing*own_sag/span,
@@ -106,19 +107,21 @@ def main():
         full_bounds=(700-w/2,700+w/2)
         wing_overlap=WING_EDGE-full_bounds[0]
         effective_ready=max(WING_EDGE,ready)
-        support_z=93.5 if effective_ready==WING_EDGE else KNIFE_Z+2.5
+        support_z=126.3 if effective_ready==WING_EDGE else KNIFE_Z+2.5
         angle_attack=degrees(atan2(support_z-FORMER_Z,fold[0]-effective_ready))
-        assert 30<=angle_attack<=60 and wing_overlap>=50
+        assert 30<=angle_attack<90 and wing_overlap>=62
         trials.append({"prosop_mm":[w,l],"linii_pliere_X_mm":fold,
                        "parcare_Y_mm":[770-l/2,770+l/2],"cursă_lamă_mm":stroke,
                        "vârf_lamă_pregătită_X_mm":[ready,1400-ready],
                        "unghi_intrare_secțiune_transversală_grade":angle_attack,
                        "reazem_lateral_nominal_mm":wing_overlap,
+                       "rezerve_lamă_utilă_Y_min_față_spate_mm":[770-l/2+257+82*sin(slope),1798-88*sin(slope)-(770+l/2)],
                        "gol_lip_până_la_pliu_mm":fold[0]-WING_EDGE,
                        "acoperire_LF_x_mm":support_width(fold,LF_OUT_BANDS),
                        "acoperire_F1_x_mm":support_width(fold,F1_IN_BANDS),
                        "pachet_final_mm":[w/3,l/(2**layers)]})
     result={
+        "revizie":"R36",
         "scop":"Verificare rigidă a coroanelor, dinților și aperturilor; comportarea frotirului se testează.",
         "ax_alimentare_B_YZ_mm":FEED_A,"ax_LF_intrare_YZ_mm":LF_A,
         "ax_LF_ieșire_YZ_mm":LF_B,"ax_F1_intrare_YZ_mm":F1_A,

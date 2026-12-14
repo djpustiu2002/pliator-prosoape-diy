@@ -1,3 +1,5 @@
+> **Referință istorică.** Verifică [modificările R36](../../docs/R36_Audit.md) înainte de utilizare. Pentru F2 contează [sensurile și J40](../../docs/R36_Control.md).
+
 # Presoarele 31 și 32, jetul 39 și evacuarea 50
 
 [R35 · Pivoți pe axul posterior](../../docs/R35_Pivoti_coaxiali.md) · [CAD](R35_Pivot_coaxial.scad) · [Repere](Repere_R35.json) · [Atelier](../../Atelier/BOM_R35.csv)

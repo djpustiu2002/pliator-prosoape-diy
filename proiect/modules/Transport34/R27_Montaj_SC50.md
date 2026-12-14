@@ -13,14 +13,14 @@ Poziția **47** păstrează traseul documentat pentru F2, cu marginea la exterio
 | Articulație posterioară | X306 / Y2718,465 / Z111,373. Receptor sudabil pe planul X365 al lonjeronului, cu patru M8 la Y2690,465 / 2746,465 și Z87 / 129. Pilot Ø6,8 în receptor, trecere Ø9 în placă. |
 | Interax cilindru | Ansamblul retras are interax nominal **308 − e mm**, unde e este angajarea filetului în capul sferic. Pentru **e = 18 mm**, interaxul este **290 mm**. Între opritoare se cere **297,47…357,44 mm**, cu 7,47 mm rezervă la retragere și cel puțin 7,56 mm la avans. Confirmă e și contrapiulița pe piesa oferită. |
 | Opritoare 47 și 49 | Limbă T18 pe același capăt de arbore cu pârghia. Axele șuruburilor sunt tangente la raza 65 mm și aliniate cu fețele plane ale limbii. Două blocuri 24 × 26 × 23 prelucrate, pilot Ø10,2 pentru M12×1,75, cu șuruburi reglabile și contrapiulițe. Suportul fix este în afara anvelopei tijei. |
-| Receptor opritoare | X365, Y2946 / 3002 × Z84 / 128, patru M8. Talpă 107 × 84 × 10, două gusee T6, montant T8 cu degajare Ø34. |
+| Receptor opritoare | X1035, Y2946 / 3002 × Z84 / 128, patru M8. Talpă 107 × 84 × 10, două gusee T6, montant T8 cu degajare Ø34. |
 | Îmbinări la arbore | Canal de pană nominal de 6 mm în butuc, două pene distincte din semifabricat în zona axială activă. Distanțiere Ø29/20,1 de 11, 3 și 15 mm. Reținere în capăt prin șaibă și șurub M8, cu pilot axial pe modelul strunjit. Cotele ajustajelor și raza umerilor se confirmă după rulmenți și pene. |
 
 [Cote cilindru, p. 3](https://www.seimitsu.in/airtac-pdf/SC-Series-Cylinder.pdf#page=3) · [Furcă CB, p. 10](https://www.seimitsu.in/airtac-pdf/SC-Series-Cylinder.pdf#page=10) · [Cap sferic AirTAC](https://eu-fr.airtac.com/upload/F-Joint-202403131110049276.PDF#page=2) · [Model parametric](R27_SC50_35.scad) · [Lista reperelor](Repere.json)
 
 ## Ordinea de montaj și proba
 
-1. Prinde provizoriu receptorii pe lonjeron. Prezintă fixarea la X365 și verifică cele patru găuri pereche ale fiecărei plăci. Protejează suprafețele verificate la sudare și controlează deplasarea reperelor după răcire.
+1. Prinde provizoriu receptorii pe lonjeron. Prezintă cilindrul la X365 și opritoarele în oglindă la X1035 și verifică cele patru găuri pereche ale fiecărei plăci. Protejează suprafețele verificate la sudare și controlează deplasarea reperelor după răcire.
 2. Centrează arborele și cele două brațe ale rolei 35. Potrivește canalele de pană și distanțierele fără să preîncarci axial rulmenții. Controlează bătaia, jocul și diferența de poziție a capetelor rolei cu comparatorul.
 3. Montează cilindrul și capul sferic la interaxul măsurat. Reglează șuruburile de oprire cu cilindrul izolat și deplasarea comandată printr-o metodă controlată. La opritoare, tija are rezervă în ambele sensuri. Verifică contactul plat al fiecărui șurub cu limba.
 4. Verifică rotația de 74,35° cu benzile întinse. Controlează gabaritul racordurilor, cablurilor, apărătorilor și punctelor de prindere. Modelele CAD cuprind corpul și articulațiile, iar furtunurile și senzorii de confirmare se așază pe configurația cumpărată.

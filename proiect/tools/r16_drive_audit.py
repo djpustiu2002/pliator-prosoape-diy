@@ -18,8 +18,9 @@ def run(source, target, settings):
     for key, value in settings.items():
         command.extend(["-D", f"{key}={json.dumps(value)}"])
     process = subprocess.run([*command, str(source)], capture_output=True, text=True, check=True)
-    if "ERROR" in process.stderr or "WARNING" in process.stderr:
-        raise RuntimeError(process.stderr)
+    messages = process.stdout + process.stderr
+    if "ERROR" in messages or "WARNING" in messages:
+        raise RuntimeError(messages)
     if not target.is_file() or target.stat().st_size < 100:
         raise RuntimeError(f"Export incomplet: {source.name} {settings} → {target.name}")
 

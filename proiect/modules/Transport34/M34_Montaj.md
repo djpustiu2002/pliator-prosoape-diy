@@ -1,3 +1,5 @@
+> **Referință istorică.** Verifică [modificările R36](../../docs/R36_Audit.md) înainte de utilizare. Pentru F2 contează [sensurile și J40](../../docs/R36_Control.md).
+
 # Antrenarea M34 și prinderea pe perete
 
 Motorreductor candidat **Motovario NMRV040, i25, 0,25 kW, TH71A4**, ieșire tubulară Ø18 și pană 6. Catalogul indică aproximativ 56 rot/min și 32 Nm la configurația de referință. Pe tamburul de ø57,97 și banda de 1,4, viteza neutră calculată este aproximativ 0,174 m/s. Regimul reversibil trebuie ofertat la cuplul și numărul de porniri măsurate la utilaj. Cuplajul elastic este **KTR ROTEX 24**, varianta 18/25, Ø55 × 78, cu butuci de 30 mm și distanță nominală 18 între ei. Selecția de duritate și lungimile finale ale fusurilor se confirmă după sarcina de pornire. [Motovario, tabel NMRV](https://arve.ru/storage/files/kat/motovario/nmrv-ser.pdf#page=55) · [Desenul 040](https://www.qnisz.pl/pdf/pl/przekladnie-slimakowe-kat/NMRV040.pdf#page=1) · [KTR ROTEX](https://www.ktr.com/dam/jcr%3A22b8068d-4901-4097-9dc9-d0846782cc7a/Cross_Section_2023_EN_WEB.pdf#page=16)

@@ -53,7 +53,7 @@ class Step:
         stream.write(f"""ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION(('STEP faceted assembly'),'2;1');
-FILE_NAME('{name}','{datetime.now().astimezone().isoformat(timespec="seconds")}',(''),(''),'','Pliator R35','');
+FILE_NAME('{name}','{datetime.now().astimezone().isoformat(timespec="seconds")}',(''),(''),'','Pliator R36','');
 FILE_SCHEMA(('AUTOMOTIVE_DESIGN'));
 ENDSEC;
 DATA;
@@ -63,7 +63,7 @@ DATA;
 #4=PRODUCT_DEFINITION_SHAPE('','',#5);
 #5=PRODUCT_DEFINITION('design','',#6,#9);
 #6=PRODUCT_DEFINITION_FORMATION('','',#7);
-#7=PRODUCT('Pliator R35','Pliator R35','',(#8));
+#7=PRODUCT('Pliator R36','Pliator R36','',(#8));
 #8=PRODUCT_CONTEXT('',#2,'mechanical');
 #9=PRODUCT_DEFINITION_CONTEXT('part definition',#2,'design');
 #11=AXIS2_PLACEMENT_3D('',#13,#14,#15);
@@ -84,6 +84,10 @@ DATA;
 
     def solid(self, manifold, name):
         positions, triangles = triangles_of(manifold)
+        if not len(triangles):
+            if abs(manifold.volume()) > 1e-5:
+                raise ValueError(f"Simplificarea a eliminat volum în {name}")
+            return None
         vertices = {i:self.entity("CARTESIAN_POINT('',("+",".join(f"{p:.7f}" for p in positions[i])+"))")
                     for i in np.unique(triangles.ravel())}
         faces = []
@@ -112,7 +116,7 @@ DATA;
         return self.entity(f"DIRECTION('',({coords}))")
 
     def close(self, solids_ids):
-        self.stream.write(f"#10=FACETED_BREP_SHAPE_REPRESENTATION('Pliator R35',(#11,{refs(solids_ids)}),#12);\n")
+        self.stream.write(f"#10=FACETED_BREP_SHAPE_REPRESENTATION('Pliator R36',(#11,{refs(solids_ids)}),#12);\n")
         self.stream.write("ENDSEC;\nEND-ISO-10303-21;\n")
 
 
@@ -144,10 +148,14 @@ def export(output, state, reimport=True):
                 csg = Path(directory)/f"{index}.csg"
                 run(MOD/source,csg,spec)
                 parts = [piece for solid,_,_ in solids(csg) for piece in solid.decompose()]
+                before=len(ids)
                 for i,part in enumerate(parts,1):
-                    ids.append(writer.solid(part,f"{name} {i}"))
+                    ident=writer.solid(part,f"{name} {i}")
+                    if ident is None:
+                        continue
+                    ids.append(ident)
                     reference_volume += part.volume()
-                count_and_group[name] = len(parts)
+                count_and_group[name] = len(ids)-before
                 print(name,len(parts),flush=True)
         writer.close(ids)
     if reimport:
@@ -177,7 +185,7 @@ if __name__=="__main__":
     parser.add_argument("--fara-reimport",action="store_true",help="Numără corpurile fără a încărca ansamblul mare în memorie.")
     args = parser.parse_args()
     data = json.loads(args.audit.read_text(encoding="utf-8"))[args.pozitie]
-    if data.get("revizie")!="R35": raise ValueError("Este necesar un audit R35")
+    if data.get("revizie")!="R36": raise ValueError("Este necesar un audit R36")
     if data["interferente"]:
         raise SystemExit("Poziția de export are interferențe")
     export(args.destinatie.resolve(),data["setari"],not args.fara_reimport)

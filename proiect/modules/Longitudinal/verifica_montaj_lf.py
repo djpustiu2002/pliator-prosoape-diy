@@ -29,6 +29,8 @@ PAIRS = (
     ("motor", "shell"), ("wings", "structure"), ("shell", "guide_fixed"), ("transfers", "wings"), ("knives", "operator"),
 )
 PROFILES = {
+    "LF-25_Patina_retur_T2":"ramp-slide",
+    "LF-24_Suport_intinzator_rampa_T10":"ramp-rear",
     "LF-23_Sa_actionare_T4":"link23",
     "LF-22_Punte_exterioara_T1p35":"lip22",
     "LF-21_Picior_motor_T8":"leg-motor",
@@ -63,11 +65,14 @@ def main():
         "frame": (HERE.parent / "Cadru" / "Cadru_comun.scad", {"part": "all"}),
     }
     results = {}
+    checked = {}
     with tempfile.TemporaryDirectory(prefix="lf-probe-") as tmp:
         cache = Path(tmp)
         evaluated = {}
         for w in FORMATS:
             samples = [("feed", 1), *itertools.product(("left", "right"), PROGRESS)]
+            if w in (500,700):
+                samples[:0] = [("intrare", i/8) for i in range(8)]
             for phase, amount in samples:
                 bodies = {}
                 sources = {}
@@ -86,14 +91,30 @@ def main():
                         run(script, target, settings)
                         evaluated[key] = (target, solids(target))
                     sources[part], bodies[part] = evaluated[key]
-                collisions = [((a, b), checks(a, b, bodies)["intersectii"]) for a, b in PAIRS]
+                collisions = []
+                for a, b in PAIRS:
+                    key = (sources[a], sources[b])
+                    if key not in checked:
+                        checked[key] = checks(a, b, bodies)["intersectii"]
+                    collisions.append(((a, b), checked[key]))
                 results[f"{w}/{phase}/{amount}"] = {f"{a} / {b}": c for (a, b), c in collisions if c}
-                if (w, phase, amount) in ((500,"feed",1), (1000,"left",1)):
+                if (w, phase, amount) in ((500,"intrare",0), (500,"feed",1), (1000,"left",1)):
                     items = {name: path for name, path in sources.items() if name not in external}
                     slug = f"LF_{w}_{phase}"
                     export_assembly(HERE / f"{slug}.glb", items, items)
                 print(w, phase, amount, [pair for pair, events in collisions if events], flush=True)
 
+        extremes = {}
+        # The outlet and ramp idlers translate independently. Use the largest format
+        # and the right stroke endpoint against the stationary wings and supports.
+        for ramp in (-3,3):
+            for take in (-6,1):
+                target=cache / f"shell_{ramp}_{take}.csg"
+                run(source,target,{"part":"shell","ramp_takeup":ramp,"takeup":take})
+                bodies["shell"]=solids(target)
+                test=[(a,b) for a,b in PAIRS if "shell" in (a,b)]
+                hits={f"{a} / {b}":v for a,b in test if (v:=checks(a,b,bodies)["intersectii"])}
+                extremes[f"W1000/right/ramp={ramp}/LF={take}"]=hits
     drawings = {}
     for label, selection in PROFILES.items():
         target = HERE / "Debitare" / f"{label}.dxf"
@@ -101,10 +122,10 @@ def main():
         drawings[label] = dxf_segments(target)
     target = HERE / "LF_Audit_geometric.json"
     target.write_text(json.dumps({
-        "audit_cazuri": results, "desene": drawings,
+        "revizie":"R36","audit_cazuri": results, "extreme_întindere":extremes, "perechi":PAIRS, "desene": drawings,
         "domeniu": "Perechi rigide relevante în cursa LF, plus racord la cadru și masa de alimentare. Prag volum pozitiv 0,5 mm³.",
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    if any(results.values()):
+    if any(results.values()) or any(extremes.values()):
         raise SystemExit("Există interferențe CAD în LF_Audit_geometric.json")
 
 

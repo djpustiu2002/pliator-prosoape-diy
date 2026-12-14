@@ -23,7 +23,7 @@
       "MO",
       "LF"
     ],
-    "noduri_geometrie": 95,
+    "noduri_geometrie": 98,
     "interferente_intre_module": {}
   },
   "04_F1": {
@@ -34,7 +34,7 @@
       "LF",
       "F1"
     ],
-    "noduri_geometrie": 151,
+    "noduri_geometrie": 154,
     "interferente_intre_module": {}
   },
   "05_Bucla_34": {
@@ -46,7 +46,7 @@
       "F1",
       "T34"
     ],
-    "noduri_geometrie": 212,
+    "noduri_geometrie": 215,
     "interferente_intre_module": {}
   },
   "06_Presoare_si_iesire_50": {
@@ -59,7 +59,7 @@
       "T34",
       "PF2"
     ],
-    "noduri_geometrie": 251,
+    "noduri_geometrie": 254,
     "interferente_intre_module": {}
   }
 }

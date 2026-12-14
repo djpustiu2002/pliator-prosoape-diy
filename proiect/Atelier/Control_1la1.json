@@ -1,5 +1,5 @@
 {
-  "revizie": "R35",
+  "revizie": "R36",
   "placi": [
     {
       "id": "IN-CHEEK2D",
@@ -690,18 +690,18 @@
       "material": "S355",
       "cantitate": 2,
       "statut": "prototip",
-      "observatii": "Obraz mobil în oglindă, cu interfețe pentru traversa posterioară, presor 32 și jet 40. Îneacă prinderile KFL004 la 90°, Ø16,65 față de trecerea Ø9, iar la rola de întindere înecul urmărește întreaga fantă.",
-      "contururi": 63,
-      "cercuri": 45,
+      "observatii": "Obraz mobil în oglindă, cu interfețe pentru traversa posterioară, presor 32 și jet 40. La Y2885 și 2940 Z555 filetează M8 în piloții Ø6,8 ai suportului J40. Îneacă prinderile KFL004 la 90°, Ø16,65 față de trecerea Ø9, iar la rola de întindere înecul urmărește întreaga fantă.",
+      "contururi": 64,
+      "cercuri": 46,
       "origine_originala_xy_mm": [
         2857.0,
-        536.791
+        533.009
       ],
       "gabarit_xy_mm": [
         1065.52,
-        582.189
+        585.971
       ],
-      "volum_mm3": 3359231.3106,
+      "volum_mm3": 3394156.3259,
       "dxf": "F1-B-T8.dxf",
       "step": "F1-B-T8.step"
     },
@@ -1217,7 +1217,7 @@
       "t": 5,
       "material": "S355",
       "cantitate": 2,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Obraz fix de intrare. Ax Ø30, 2 × Ø9 la pas 71 pe orizontală pentru ASAHI KFL004, 4 × Ø9 la pas 46 × 20 spre suport. Degajare spre MO.",
       "contururi": 8,
       "cercuri": 7,
@@ -1239,7 +1239,7 @@
       "t": 5,
       "material": "S355",
       "cantitate": 2,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Obraz întinzător ASAHI KFL004. Pas 71, fante Ø9 și Ø30 cu 12 mm geometric. Domeniu verificat −6…+1 mm din cauza pieptenelui.",
       "contururi": 8,
       "cercuri": 4,
@@ -1261,19 +1261,19 @@
       "t": 2.5,
       "material": "Inox 304",
       "cantitate": 2,
-      "statut": "prototip",
-      "observatii": "Lamă inox, comună stânga/dreapta; debavurare și rotunjire la contactul cu textilul; RHS posterior 20×60×2 separat.",
+      "statut": "R36 prototip",
+      "observatii": "Capete R8. Lungime utilă 2055,07 între centrele rotunjirilor. Finisează toate canturile de contact.",
       "contururi": 10,
       "cercuri": 9,
       "origine_originala_xy_mm": [
         0.0,
-        -0.0
+        0.0135
       ],
       "gabarit_xy_mm": [
         377.0,
-        2035.07
+        2071.0365
       ],
-      "volum_mm3": 1917378.8927,
+      "volum_mm3": 1951279.9261,
       "dxf": "LF-03.dxf",
       "step": "LF-03.step"
     },
@@ -1283,7 +1283,7 @@
       "t": 10,
       "material": "S355",
       "cantitate": 1,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Placă 150 × 124. Gabarit de reductor NMRV040 cu axa motorului în jos. Confirmă pilotul Ø62, PCD75 și fețele de montaj pe produs înainte de prelucrare.",
       "contururi": 10,
       "cercuri": 9,
@@ -1305,8 +1305,8 @@
       "t": 1.35,
       "material": "Inox 304",
       "cantitate": 1,
-      "statut": "prototip",
-      "observatii": "Prelungire MO spre tamburul comun, 1184 × 12. Solidarizare coplanară cu pieptenele MO la Y−571 și rectificarea îmbinării. Verifică rigiditatea și jocul.",
+      "statut": "R36 prototip",
+      "observatii": "Lățime 1184. Adâncime 10 la exterior și 12 central. Sudură coplanară cu alimentarea și LF-22, de finisat fără treaptă.",
       "contururi": 1,
       "cercuri": 0,
       "origine_originala_xy_mm": [
@@ -1317,7 +1317,7 @@
         1184.0,
         12.0
       ],
-      "volum_mm3": 19180.8,
+      "volum_mm3": 17906.4,
       "dxf": "LF-05.dxf",
       "step": "LF-05.step"
     },
@@ -1327,19 +1327,19 @@
       "t": 1.4,
       "material": "Inox 304",
       "cantitate": 1,
-      "statut": "prototip",
-      "observatii": "Transfer LF spre F1 cu 2 găuri Ø5,5 la X489/911 pe Y2501. Confirmă fixarea înecată și degetele în spațiile dintre benzi.",
+      "statut": "R36 prototip",
+      "observatii": "Degete scurtate cu 3 mm, colțuri R1,1. Două Ø5,5 la X489/911 pe Y2501. Verifică înecarea și rostul la tiv.",
       "contururi": 3,
       "cercuri": 2,
       "origine_originala_xy_mm": [
         0.0,
-        -0.0
+        0.0019
       ],
       "gabarit_xy_mm": [
         456.0,
-        64.1
+        58.0962
       ],
-      "volum_mm3": 34094.5964,
+      "volum_mm3": 33909.429,
       "dxf": "LF-06.dxf",
       "step": "LF-06.step"
     },
@@ -1349,7 +1349,7 @@
       "t": 6,
       "material": "S355",
       "cantitate": 4,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "446×59; Ø3,3 este pilot pentru M4 după debitare. Cotele funcționale de planeitate și poziționare se prelucrează la mașină.",
       "contururi": 13,
       "cercuri": 12,
@@ -1371,7 +1371,7 @@
       "t": 8,
       "material": "S355",
       "cantitate": 4,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Talpă de sudat pe RHS, 116 × 68, 4 × Ø9 la 86 × 36. Plane de așezare ale cadrului la panta 0,4592°.",
       "contururi": 5,
       "cercuri": 4,
@@ -1393,7 +1393,7 @@
       "t": 3,
       "material": "S355",
       "cantitate": 2,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Nervură suport pieptene, H30,4 și lungime 46, în oglindă, sudată la interiorul obrazului LF-02, în fereastra Y2507,6–2510,6.",
       "contururi": 1,
       "cercuri": 0,
@@ -1415,7 +1415,7 @@
       "t": 4,
       "material": "S355",
       "cantitate": 2,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Ureche suport pieptene 16 × 16,7. Pilot Ø4,2 și filet M5. Sudură la cota Z947,4 a intradosului urechii și planul superior Z951,4.",
       "contururi": 2,
       "cercuri": 1,
@@ -1437,7 +1437,7 @@
       "t": 6,
       "material": "S355",
       "cantitate": 2,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Talpă de portal 52×104. Patru Ø9 la 26×86. Piulițe M8 captive sub lonjeronul LF, înainte de închidere.",
       "contururi": 5,
       "cercuri": 4,
@@ -1459,7 +1459,7 @@
       "t": 7,
       "material": "S355",
       "cantitate": 2,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "96×142. Două patine HGW20CC 53×40, pas între șine 70, 8 × Ø6,6; înecare la 90° pe intrados pentru cap de M6.",
       "contururi": 9,
       "cercuri": 8,
@@ -1481,7 +1481,7 @@
       "t": 6,
       "material": "S355",
       "cantitate": 1,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Placă 80×80 pentru motor cadru NEMA23. Pilot Ø38,5 și 4 × Ø5,5 pe pătrat 47,14. Confirmare după codul comandat.",
       "contururi": 10,
       "cercuri": 9,
@@ -1503,7 +1503,7 @@
       "t": 8,
       "material": "S355",
       "cantitate": 1,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Palier inferior ax Ø12. Gaură lagăr 6001-2RS nominal Ø28, lăsată cu adaos la debitare; se alezează după montarea plăcii.",
       "contururi": 6,
       "cercuri": 5,
@@ -1525,7 +1525,7 @@
       "t": 8,
       "material": "S355",
       "cantitate": 1,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "68×46, fantă Ø8,5 pe cursă de 12 mm. Întindere curea de format cu fulie liberă 20T și fus Ø8.",
       "contururi": 6,
       "cercuri": 4,
@@ -1547,7 +1547,7 @@
       "t": 8,
       "material": "S355",
       "cantitate": 1,
-      "statut": "prototip",
+      "statut": "R36 prototip",
       "observatii": "Palier superior ax Ø12 și prindere distanțiere. Locaș Ø28 se alezează coaxial cu LF-14; pregătire debitare cu adaos.",
       "contururi": 10,
       "cercuri": 9,
@@ -1569,8 +1569,8 @@
       "t": 6,
       "material": "S355",
       "cantitate": 4,
-      "statut": "prototip",
-      "observatii": "Gușeu suport superior de șablon, sudat între placa LF-12 și șaua de 54 mm. Ferestre separate pentru ramurile curelei HTD.",
+      "statut": "R36 prototip",
+      "observatii": "Suport portal înălțat cu 60. Ferestre separate pentru ramurile HTD. Șabloanele rămân la cota de lucru.",
       "contururi": 3,
       "cercuri": 0,
       "origine_originala_xy_mm": [
@@ -1579,9 +1579,9 @@
       ],
       "gabarit_xy_mm": [
         102.0,
-        24.0
+        84.0
       ],
-      "volum_mm3": 9504.0,
+      "volum_mm3": 35424.0,
       "dxf": "LF-17.dxf",
       "step": "LF-17.step"
     },
@@ -1591,8 +1591,8 @@
       "t": 3,
       "material": "Inox 304",
       "cantitate": 2,
-      "statut": "prototip",
-      "observatii": "Aripă T3 în oglindă. Fereastra de 124 mm se termină la prima îndoire. Verifică degajarea îndoirii cu un cupon și ajustează LF-20 pe poziție. R4,5 și K0,42 de probă.",
+      "statut": "R36 prototip",
+      "observatii": "Aripă 404, două ferestre de 168. Cale de glisare sub tur. R4,5 și K0,42 de probă. Finisează racordurile în oglindă.",
       "contururi": 7,
       "cercuri": 1,
       "origine_originala_xy_mm": [
@@ -1600,10 +1600,10 @@
         0.0
       ],
       "gabarit_xy_mm": [
-        392.0,
-        2585.57
+        404.0,
+        2615.91
       ],
-      "volum_mm3": 2947054.8186,
+      "volum_mm3": 2938389.388,
       "dxf": "LF-18.dxf",
       "step": "LF-18.step"
     },
@@ -1613,19 +1613,19 @@
       "t": 10,
       "material": "S355",
       "cantitate": 2,
-      "statut": "R35 prototip",
-      "observatii": "Două lagăre KFL004 pe aceeași placă. Ø30 pentru ax și 2 × Ø9 la pas 71. Așează baza normală pe traversă și sudează în dispozitiv. Controlează după răcire.",
+      "statut": "R36 prototip",
+      "observatii": "Suport frontal T10 de sudat pe traversă. Două alezaje de probă Ø15,1 pentru axe fixe. Bridare M8×20 prin Ø25×4. Verifică ajustajul și accesul.",
       "contururi": 3,
       "cercuri": 2,
       "origine_originala_xy_mm": [
-        -46.5,
-        -95.0
+        -0.0,
+        0.0
       ],
       "gabarit_xy_mm": [
-        93.0,
-        105.9814
+        88.0024,
+        182.478
       ],
-      "volum_mm3": 63205.8893,
+      "volum_mm3": 75104.5348,
       "dxf": "LF-19.dxf",
       "step": "LF-19.step"
     },
@@ -1635,8 +1635,8 @@
       "t": 2,
       "material": "Inox 304",
       "cantitate": 2,
-      "statut": "R35 prototip",
-      "observatii": "Limbă de preluare T2 cu muchie frontală șlefuită, coborâtă față de coroană. Ajustează teșirea la capete și sudează continuu cu LF-18 la Y−286.",
+      "statut": "R36 prototip",
+      "observatii": "Ieșire după rola întinzătoare. Sudează la nivel de LF-18 lateral, finisează rotunjit la intrare. Probe la ±3.",
       "contururi": 1,
       "cercuri": 0,
       "origine_originala_xy_mm": [
@@ -1644,10 +1644,10 @@
         0.0
       ],
       "gabarit_xy_mm": [
-        124.0,
-        71.992
+        156.0,
+        160.982
       ],
-      "volum_mm3": 17854.016,
+      "volum_mm3": 50226.384,
       "dxf": "LF-20.dxf",
       "step": "LF-20.step"
     },
@@ -1657,7 +1657,7 @@
       "t": 8,
       "material": "S355",
       "cantitate": 2,
-      "statut": "R35 prototip",
+      "statut": "R36 prototip",
       "observatii": "Tălpi la Y local 70 și 200. Câte două Ø9. Distanțiere Ø18/8,5 L12. Confirmă întinderea transmisiei și gabaritul reductorului selectat.",
       "contururi": 3,
       "cercuri": 2,
@@ -1679,8 +1679,8 @@
       "t": 1.35,
       "material": "Inox 304",
       "cantitate": 2,
-      "statut": "R35 prototip",
-      "observatii": "La exterior de benzile rampelor, profil în două pante. R2,7 și K0,42 de probă. Sudează la nivelul LF-05 și LF-18, apoi finisează îmbinările.",
+      "statut": "R36 prototip",
+      "observatii": "Punte de 236 în două pante. R2,7 și K0,42 de probă. Suduri la nivel cu LF-05 și LF-18.",
       "contururi": 1,
       "cercuri": 0,
       "origine_originala_xy_mm": [
@@ -1688,10 +1688,10 @@
         0.0
       ],
       "gabarit_xy_mm": [
-        268.0,
-        32.4696
+        236.0,
+        35.8471
       ],
-      "volum_mm3": 11747.5013,
+      "volum_mm3": 11420.8861,
       "dxf": "LF-22.dxf",
       "step": "LF-22.step"
     },
@@ -1701,7 +1701,7 @@
       "t": 4,
       "material": "S355",
       "cantitate": 2,
-      "statut": "R35 prototip",
+      "statut": "R36 prototip",
       "observatii": "Șa monobloc cu prelungire spre masa mobilă. 4 × Ø5,5 pe 30 × 38. Cuplajul final, prinderea înecată și rigiditatea se confirmă pe patina selectată.",
       "contururi": 5,
       "cercuri": 4,
@@ -1716,6 +1716,50 @@
       "volum_mm3": 15283.8657,
       "dxf": "LF-23.dxf",
       "step": "LF-23.step"
+    },
+    {
+      "id": "LF-24",
+      "source": "modules/Longitudinal/Debitare/LF-24_Suport_intinzator_rampa_T10.dxf",
+      "t": 10,
+      "material": "S355",
+      "cantitate": 2,
+      "statut": "R36 prototip",
+      "observatii": "Suport posterior pe traversa de 335. Fantă Ø15,1 pe cursă 6. Bridare M8×20 prin Ø25×4. De verificat menținerea sub tensiune.",
+      "contururi": 2,
+      "cercuri": 0,
+      "origine_originala_xy_mm": [
+        -0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        133.003,
+        179.478
+      ],
+      "volum_mm3": 56593.0462,
+      "dxf": "LF-24.dxf",
+      "step": "LF-24.step"
+    },
+    {
+      "id": "LF-25",
+      "source": "modules/Longitudinal/Debitare/LF-25_Patina_retur_T2.dxf",
+      "t": 2,
+      "material": "Inox 304",
+      "cantitate": 2,
+      "statut": "R36 prototip",
+      "observatii": "Sub retur. Susținere la exterior prin platbandă 6 × 30,1. Rotunjește și lustruiește muchiile. Verifică săgeata pe lățime.",
+      "contururi": 1,
+      "cercuri": 0,
+      "origine_originala_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        142.0,
+        2138.07
+      ],
+      "volum_mm3": 607211.88,
+      "dxf": "LF-25.dxf",
+      "step": "LF-25.step"
     },
     {
       "id": "F2-P31-G1",
@@ -1894,26 +1938,26 @@
       "step": "F2-OUT-50.step"
     },
     {
-      "id": "F2-JET39-SUP",
-      "source": "modules/Presoare/Presor_39_bara.dxf",
+      "id": "F2-JET40-SUP",
+      "source": "modules/Presoare/Presor_40_bara.dxf",
       "t": 6,
       "material": "S235JR",
       "cantitate": 2,
       "statut": "prototip",
-      "observatii": "Axa inelului Ø12,1 la Y2825,5/Z541,5. Găuri Ø9 la Y2799/Z568 și Y2799/Z546. Rampă +Y, 36° în jos.",
-      "contururi": 4,
-      "cercuri": 3,
+      "observatii": "Suport R36 Ø12,1 la Y2955 Z547, două Ø9 la Y2885 și 2940 Z555. Repere la B=0. Verifică racordurile la ambele capete.",
+      "contururi": 5,
+      "cercuri": 4,
       "origine_originala_xy_mm": [
-        2789.0,
-        532.5
+        2875.0,
+        538.0
       ],
       "gabarit_xy_mm": [
-        45.5,
-        45.5
+        89.0,
+        27.0
       ],
-      "volum_mm3": 7021.8718,
-      "dxf": "F2-JET39-SUP.dxf",
-      "step": "F2-JET39-SUP.step"
+      "volum_mm3": 8953.7906,
+      "dxf": "F2-JET40-SUP.dxf",
+      "step": "F2-JET40-SUP.step"
     },
     {
       "id": "F2-CAP51",
@@ -2844,7 +2888,7 @@
       "volum_mm3": 160.3814
     },
     {
-      "id": "F2-JET39-INEL",
+      "id": "F2-JET40-INEL",
       "D_ext": 18,
       "D_int": 12,
       "L": 11,
@@ -2866,7 +2910,7 @@
       "volum_mm3": 2372.6879
     },
     {
-      "id": "F2-JET39-DIST",
+      "id": "F2-JET40-DIST",
       "D_ext": 16,
       "D_int": 8.4,
       "L": 2.5,
@@ -2998,15 +3042,6 @@
       "statut": "R35 prototip, finisare ajustaj după fișa portlagărului"
     },
     {
-      "id": "LF-AX-RAMPA-L193",
-      "material": "C45",
-      "D_ext": 20,
-      "L": 193,
-      "cantitate": 2,
-      "volum_mm3": 60632.7382,
-      "statut": "R35 prototip, finisare ajustaj după fișa portlagărului"
-    },
-    {
       "id": "F2-FUS-R35",
       "material": "C45",
       "D_ext": 20,
@@ -3072,16 +3107,6 @@
       "statut": "R35 prototip, ajustează după alezajul țevii"
     },
     {
-      "id": "LF-DOP-59-T8",
-      "material": "S235JR",
-      "D_ext": 59,
-      "D_int": 20.04,
-      "L": 8,
-      "cantitate": 4,
-      "volum_mm3": 19348.4308,
-      "statut": "R35 prototip, ajustează după alezajul țevii"
-    },
-    {
       "id": "MO-TUB-51-L1370",
       "material": "S235JR",
       "D_ext": 51,
@@ -3119,16 +3144,6 @@
       "L": 396,
       "cantitate": 1,
       "volum_mm3": 172614.8084,
-      "statut": "prototip"
-    },
-    {
-      "id": "LF-TUB-64-L116",
-      "material": "S235JR",
-      "D_ext": 64,
-      "D_int": 59.0,
-      "L": 116,
-      "cantitate": 2,
-      "volum_mm3": 56030.305,
       "statut": "prototip"
     },
     {
@@ -3192,7 +3207,89 @@
       "statut": "prototip"
     },
     {
-      "id": "F2-JET39-TUB-L620",
+      "id": "LF-ROLA-RAMPA-D30-L128",
+      "material": "S235JR",
+      "D_ext": 30,
+      "D_int": 22,
+      "L": 128,
+      "cantitate": 6,
+      "volum_mm3": 40809.2886,
+      "statut": "R36 prototip",
+      "observatii": "2 alezaje Ø24 adânci de 7 pentru 61802. De confirmat ajustajul și reținerea."
+    },
+    {
+      "id": "LF-AX-RAMPA-L147p7",
+      "material": "C45",
+      "cantitate": 6,
+      "profil_X_mm_start_sfarsit_D_ext_D_int": [
+        [
+          358.5,
+          368,
+          15,
+          6.8
+        ],
+        [
+          368,
+          370,
+          22,
+          6.8
+        ],
+        [
+          370,
+          379.5,
+          17.5,
+          6.8
+        ],
+        [
+          379.5,
+          382,
+          17.5,
+          0
+        ],
+        [
+          382,
+          488.2,
+          15,
+          0
+        ],
+        [
+          488.2,
+          506.2,
+          15,
+          5
+        ]
+      ],
+      "muchiile_plane_la_17_2_mm": [],
+      "volum_mm3": 26157.2617,
+      "statut": "R36 prototip",
+      "L": 147.7,
+      "D_ext": 22,
+      "observatii": "M8 dinspre umăr, pilot Ø6,8×21. M6 din capătul liber, pilot Ø5×18. Verifică lungimea filetelor utile."
+    },
+    {
+      "id": "LF-BRIDA-D25",
+      "D_ext": 25,
+      "D_int": 8.4,
+      "L": 4,
+      "cantitate": 6,
+      "material": "C45",
+      "statut": "R36 prototip",
+      "observatii": "Sub cap M8",
+      "volum_mm3": 1741.8246
+    },
+    {
+      "id": "LF-RETINERE-D17p5",
+      "D_ext": 17.5,
+      "D_int": 6.6,
+      "L": 4,
+      "cantitate": 6,
+      "material": "C45",
+      "statut": "R36 prototip",
+      "observatii": "Înec Ø13,5 la 90°",
+      "volum_mm3": 658.867
+    },
+    {
+      "id": "F2-JET40-TUB-L620",
       "modul": "F2",
       "D_ext": 12,
       "D_int": 10,
@@ -3223,11 +3320,11 @@
           876,
           898
         ],
-        "unghi_sub_Y_pozitiv_grade": 36
+        "unghi_sub_Y_negativ_grade": 43
       },
       "observatii": "Găurește un singur perete. Prima și ultima gaură sunt la 112 mm de capete.",
-      "volum_mm3": 21404.0287,
-      "statut": "R35 prototip, material și racorduri de confirmat"
+      "volum_mm3": 21404.0598,
+      "statut": "R36 prototip, material și racorduri de confirmat"
     },
     {
       "id": "T35-AX-R27",

@@ -1,3 +1,5 @@
+> **Referință istorică.** Verifică [modificările R36](R36_Audit.md) înainte de utilizare. Pentru F2 contează [sensurile și J40](R36_Control.md).
+
 # Execuție și montaj pe datum comun
 
 > **R35.** Acest document păstrează și soluții din etapele anterioare. Pentru piesele active, prinderi și dimensiuni au prioritate [starea actuală](../../STATUS.md), [registrul de atelier](../Atelier/BOM_R35.csv), [rampele](../modules/Longitudinal/README.md) și [pivotarea 31/32](R35_Pivoti_coaxiali.md).

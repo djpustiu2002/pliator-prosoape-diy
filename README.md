@@ -1,20 +1,19 @@
-# Pliator de prosoape DIY · R35
+# Pliator de prosoape DIY · R36
 
-[Stare și limite](STATUS.md) · [Dosar tehnic](proiect/README.md) · [Context pentru continuare](CONTINUARE_AI.md)
+**14 decembrie 2026 · Prototip digital în verificare. Debitarea de serie și probele motorizate sunt blocate.**
 
-| Poziția utilajului | Model montat | Detaliu |
+[Audit tehnic și decizii](proiect/docs/R36_Audit.md) · [Stare](STATUS.md) · [Ghid pentru analiza independentă](CONTINUARE_AI.md) · [Auditul primit](AUDIT_R35_PENTRU_R36_2026-12-14.md)
+
+| Poziția utilajului | Ansamblu GLB | Detaliu |
 |---|---|---|
-| Prosop 50 × 90 cm | [Un pliu transversal](proiect/Ansamblu/Utilaj_Maini.glb) | [Tambur comun și rampe](proiect/modules/Longitudinal/LF_500_feed.glb) |
-| Pliere | [Utilaj](proiect/Ansamblu/Utilaj_Pliere.glb) | [Lama F1](proiect/modules/F1/Audit_lama_transfer_R35.md) |
-| Prosop de piscină | [12 straturi](proiect/Ansamblu/Utilaj_Piscina.glb) | [Braț 32 la limita cursei](proiect/modules/Presoare/R35_Coaxial_32_70.glb) |
-| Evacuare comună | [Utilaj](proiect/Ansamblu/Utilaj_Evacuare.glb) | [Braț 31 la limita cursei](proiect/modules/Presoare/R35_Coaxial_31_66.glb) |
+| Alimentare cu lame retrase | [Intrare](proiect/Ansamblu/Utilaj_Intrare.glb) | [Poziția șabloanelor](proiect/modules/Longitudinal/LF_500_intrare.glb) |
+| 50 × 90 cm, un pliu transversal | [Mâini](proiect/Ansamblu/Utilaj_Maini.glb) | [Rampe și bandă centrală](proiect/modules/Longitudinal/LF_500_feed.glb) |
+| Recepție +Y după F1 | [Preluare la 32](proiect/Ansamblu/Utilaj_Pliere.glb) | [Lama din stânga](proiect/modules/Longitudinal/LF_1000_left.glb) |
+| Piscină, pachet gros, după inversare | [Presor 31](proiect/Ansamblu/Utilaj_Piscina.glb) | [Secțiune prin F2](proiect/docs/R36_F2_piscina.svg) |
+| Evacuarea comună 50 | [Evacuare](proiect/Ansamblu/Utilaj_Evacuare.glb) | [Vederi de montaj](proiect/Ansamblu/Etape/) |
 
-Modelele arată pozițiile mecanismelor. [Lista de atelier](proiect/Atelier/BOM_R35.csv) identifică reperele pentru [DXF](proiect/Atelier/DXF/) și [STEP](proiect/Atelier/STEP/). [Fișa de control dimensional](proiect/docs/Jocuri_R35.csv) acoperă capetele tuturor tamburilor.
+**STEP complet** în poziția 50 × 90. Descarcă [volumul 001](proiect/Ansamblu/R36_Ansamblu_J40.7z.001) și [volumul 002](proiect/Ansamblu/R36_Ansamblu_J40.7z.002) în același director, deschide 001 cu 7-Zip. [Control volumetric](proiect/docs/R36_STEP.json). Ansamblul este fațetat, în mm.
 
-**Prototip în verificare.** Pentru pregătirea probelor se folosesc raportul de stare și documentele de modul la revizia activă.
+[Lista activă de atelier](proiect/Atelier/BOM_R36.csv) · [117 DXF](proiect/Atelier/DXF/) · [184 STEP de reper](proiect/Atelier/STEP/) · [Componente](proiect/Atelier/R36_Comercial.csv) · [Fixări](proiect/Atelier/R36_Imbinari.csv) · [Audit 5 versus 3 mm](proiect/docs/R36_Tabla.csv) · [Dosar și regenerare](proiect/README.md)
 
-## Vizualizare și descărcare
-
-- [Detaliu decupat la intrarea pe rampe](proiect/Ansamblu/R35_Intrare_rampe.glb). Cele două benzi de 100 mm sunt turcoaz.
-- Presoarele 31 și 32 montate pentru [prosop mic](proiect/modules/Presoare/Presoare_1.glb), [evacuare](proiect/modules/Presoare/Presoare_4.glb) și [piscină](proiect/modules/Presoare/Presoare_5.glb).
-- Ansamblul STEP pentru prosopul mic se află în două volume. Descarcă [001](proiect/Ansamblu/R35_Ansamblu_Maini.7z.001) și [002](proiect/Ansamblu/R35_Ansamblu_Maini.7z.002) în același director și extrage din primul cu 7-Zip. Fișierul fațetat de 791 MB conține 2.978 de solide declarate. Arhiva a trecut testul de integritate. Validarea prin reimport STEP se aplică celor 181 de piese individuale. Pentru ansamblul mare s-au numărat solidele și s-a verificat închiderea fișierului.
+La prosoapele mari, 34 preia spre spate, inversează o singură dată cu jetul 40 și continuă spre 50. Următoarea verificare critică este controlul materialului la coborârea rolei 35. Datele R35 și mai vechi sunt referințe istorice dacă diferă de R36.

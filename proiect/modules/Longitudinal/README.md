@@ -1,3 +1,5 @@
+> **Referință istorică.** Verifică [modificările R36](../../docs/R36_Audit.md) înainte de utilizare. Pentru F2 contează [sensurile și J40](../../docs/R36_Control.md).
+
 # LF 29 · Stația de pliere longitudinală
 
 Tematic Pro confirmă suporturile laterale ridicate, platoul central cu benzi, șabloanele reglabile și lamele care se deplasează orizontal de sub aripi. În această construcție, benzile se opresc la parcare. Lama stângă pliază și revine, apoi lama dreaptă pliază și revine. În manualul de service sunt individualizate șabloanele de intrare și ieșire. Desenele publice permit preluarea principiului, iar dimensiunile de mai jos provin din proiect și din racordarea la F1. [US5540647A, fig. 1 și descriere](https://patents.google.com/patent/US5540647A/en#description) · [Jenfold Tematic Pro, p. 3](https://www.tullislaundry.co.za/wp-content/uploads/2020/05/Jenfold_Tematic_Pro_A4_EN.pdf#page=3) · [Manual M6D0459, p. 256–257 și 420–421](https://www.scribd.com/document/680000315/6D0459-FOX-MANUAL)
