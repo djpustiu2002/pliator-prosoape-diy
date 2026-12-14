@@ -1,0 +1,202 @@
+{
+  "model": "Sarcina modelată R25, aceeași poziție a pivotului. Prinderea din spate este nominală R25 sau deplasată în varianta oblică. Verificare cinematică și statică.",
+  "pivot_YZ_mm": [
+    2880.964541679895,
+    392.831223562696
+  ],
+  "ax_spate_YZ_mm": [
+    2880.964541679895,
+    112.83122356269598
+  ],
+  "unghiuri_deg": {
+    "49": 2.589874826,
+    "47": 76.935777251,
+    "48": 112.591512749
+  },
+  "coeficient_forta": 0.75,
+  "cuplul_modelat_max_Nm": 20.573696489676426,
+  "variante": {
+    "R26_SC40_dublu": {
+      "pozitii": [
+        49,
+        47,
+        48
+      ],
+      "numar_esantioane": 362,
+      "diametru_piston_tija_cursa_mm": [
+        40,
+        16,
+        50
+      ],
+      "cilindri": 2,
+      "raza_parghie_mm": 28,
+      "faza_parghie_deg": 78.589874826,
+      "cota_prinderii_spate_YZ_mm": [
+        2880.964541679895,
+        112.83122356269598
+      ],
+      "directie_plan_parghie_deg": 0,
+      "interax_min_max_mm": [
+        252.92244465842168,
+        296.56789498532856
+      ],
+      "cursa_utila_mm": 43.64545032690688,
+      "brat_efectiv_min_mm": 7.4990088920850555,
+      "forta_necesara_max_N": 853.4005284457651,
+      "unghi_forta_max_deg": 38.645967256316666,
+      "interval_interax_retras_cu_rezerva_3mm": [
+        249.56789498532856,
+        249.92244465842168
+      ],
+      "forta_retragere_N": {
+        "5": 791.6813487046279,
+        "6": 950.0176184455536
+      }
+    },
+    "SC40_unic_brat55_47_49": {
+      "pozitii": [
+        49,
+        47
+      ],
+      "numar_esantioane": 245,
+      "diametru_piston_tija_cursa_mm": [
+        40,
+        16,
+        75
+      ],
+      "cilindri": 1,
+      "raza_parghie_mm": 55,
+      "faza_parghie_deg": 39.7628260385,
+      "cota_prinderii_spate_YZ_mm": [
+        2880.964541679895,
+        112.83122356269598
+      ],
+      "directie_plan_parghie_deg": 0,
+      "interax_min_max_mm": [
+        250.6290709156667,
+        316.2832098166922
+      ],
+      "cursa_utila_mm": 65.6541389010255,
+      "brat_efectiv_min_mm": 38.797364328479404,
+      "forta_necesara_max_N": 398.61276103643684,
+      "unghi_forta_max_deg": 51.78505178600833,
+      "interval_interax_retras_cu_rezerva_3mm": [
+        244.2832098166922,
+        247.6290709156667
+      ],
+      "forta_retragere_N": {
+        "5": 395.84067435231395,
+        "6": 475.0088092227768
+      }
+    },
+    "SC50_unic_brat50_47_49": {
+      "pozitii": [
+        49,
+        47
+      ],
+      "numar_esantioane": 245,
+      "diametru_piston_tija_cursa_mm": [
+        50,
+        20,
+        75
+      ],
+      "cilindri": 1,
+      "raza_parghie_mm": 50,
+      "faza_parghie_deg": 39.7628260385,
+      "cota_prinderii_spate_YZ_mm": [
+        2880.964541679895,
+        112.83122356269598
+      ],
+      "directie_plan_parghie_deg": 0,
+      "interax_min_max_mm": [
+        252.9461516321216,
+        312.75908360030047
+      ],
+      "cursa_utila_mm": 59.81293196817887,
+      "brat_efectiv_min_mm": 35.66775243506051,
+      "forta_necesara_max_N": 435.6993109442296,
+      "unghi_forta_max_deg": 51.78505178600833,
+      "interval_interax_retras_cu_rezerva_3mm": [
+        240.75908360030047,
+        249.9461516321216
+      ],
+      "forta_retragere_N": {
+        "5": 618.5010536754905,
+        "6": 742.2012644105887
+      }
+    },
+    "SC50_unic_oblic_47_49": {
+      "pozitii": [
+        49,
+        47
+      ],
+      "numar_esantioane": 245,
+      "diametru_piston_tija_cursa_mm": [
+        50,
+        20,
+        75
+      ],
+      "cilindri": 1,
+      "raza_parghie_mm": 50,
+      "faza_parghie_deg": 39.7628260385,
+      "cota_prinderii_spate_YZ_mm": [
+        2718.464541679895,
+        111.37296733275338
+      ],
+      "directie_plan_parghie_deg": -30,
+      "interax_min_max_mm": [
+        297.4689094095596,
+        357.4384533520242
+      ],
+      "cursa_utila_mm": 59.96954394246461,
+      "brat_efectiv_min_mm": 36.225111672509975,
+      "forta_necesara_max_N": 432.07794959731706,
+      "unghi_forta_max_deg": 51.47949168066666,
+      "interval_interax_retras_cu_rezerva_3mm": [
+        285.4384533520242,
+        294.4689094095596
+      ],
+      "forta_retragere_N": {
+        "5": 618.5010536754905,
+        "6": 742.2012644105887
+      }
+    },
+    "SC63_unic_brat50_47_48_49": {
+      "pozitii": [
+        49,
+        47,
+        48
+      ],
+      "numar_esantioane": 362,
+      "diametru_piston_tija_cursa_mm": [
+        63,
+        20,
+        100
+      ],
+      "cilindri": 1,
+      "raza_parghie_mm": 50,
+      "faza_parghie_deg": 57.5906937875,
+      "cota_prinderii_spate_YZ_mm": [
+        2880.964541679895,
+        112.83122356269598
+      ],
+      "directie_plan_parghie_deg": 0,
+      "interax_min_max_mm": [
+        240.75612807452814,
+        322.23669374321946
+      ],
+      "cursa_utila_mm": 81.48056566869133,
+      "brat_efectiv_min_mm": 24.919279347934637,
+      "forta_necesara_max_N": 662.8585136518701,
+      "unghi_forta_max_deg": 112.591512749,
+      "interval_interax_retras_cu_rezerva_3mm": [
+        225.23669374321946,
+        237.75612807452814
+      ],
+      "forta_retragere_N": {
+        "5": 1051.1572669370598,
+        "6": 1261.388720324472
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+[
+  {
+    "presor": 31,
+    "role_pastrate": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pivot_YZ_mm": [
+      2251.444,
+      646.44
+    ],
+    "rotatie_grade": 10.7,
+    "ridicare_tambur_mm": 66.154,
+    "prima_intersectie_cu_F1_ridicare_mm_arie_mm2": [
+      12.036,
+      0.936
+    ],
+    "suprafata_maxima_intersectie_cu_F1_mm2": 93.088,
+    "traseu_piscina": [
+      {
+        "faza": "Primul pliu F1 · 6 straturi, −Y",
+        "marja_mm": 31.718,
+        "primele_puncte_blocate_mm": []
+      },
+      {
+        "faza": "Evacuare comună · 12 straturi, −Y",
+        "marja_mm": 4.528,
+        "primele_puncte_blocate_mm": []
+      }
+    ]
+  },
+  {
+    "presor": 32,
+    "role_pastrate": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pivot_YZ_mm": [
+      3274.276,
+      568.231
+    ],
+    "rotatie_grade": -17.4,
+    "ridicare_tambur_mm": 70.33,
+    "prima_intersectie_cu_F1_ridicare_mm_arie_mm2": null,
+    "suprafata_maxima_intersectie_cu_F1_mm2": 0.0,
+    "traseu_piscina": [
+      {
+        "faza": "Al doilea pliu · 12 straturi, +Y",
+        "marja_mm": 2.305,
+        "primele_puncte_blocate_mm": []
+      },
+      {
+        "faza": "Evacuare comună · 12 straturi, −Y",
+        "marja_mm": 42.048,
+        "primele_puncte_blocate_mm": []
+      }
+    ]
+  },
+  {
+    "presor": 32,
+    "role_pastrate": [
+      1,
+      4
+    ],
+    "pivot_YZ_mm": [
+      3274.276,
+      568.231
+    ],
+    "rotatie_grade": -17.4,
+    "ridicare_tambur_mm": 70.33,
+    "prima_intersectie_cu_F1_ridicare_mm_arie_mm2": null,
+    "suprafata_maxima_intersectie_cu_F1_mm2": 0.0,
+    "traseu_piscina": [
+      {
+        "faza": "Al doilea pliu · 12 straturi, +Y",
+        "marja_mm": 2.305,
+        "primele_puncte_blocate_mm": []
+      },
+      {
+        "faza": "Evacuare comună · 12 straturi, −Y",
+        "marja_mm": 42.036,
+        "primele_puncte_blocate_mm": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "interferente_corpuri_rigide_mm3": {},
+  "interferente_culoar_optic_peste_Z920_mm3": {},
+  "prag_interferenta_mm3": 0.5,
+  "geometrii_reimportate": 50,
+  "sageata_grinda_estimare_mm": 0.267,
+  "cota_nominala_plan_masurare_Y_mm": -760,
+  "nota": "Săgeată statică grindă simplu rezemată, greutate proprie, senzor și carcasă plus 4 kg accesorii. Eliberarea necesită verificarea ancorării, vibrațiilor și vizibilității reale prin geamurile optice."
+}

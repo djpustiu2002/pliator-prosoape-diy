@@ -1,0 +1,704 @@
+{
+  "sectiuni": [
+    {
+      "B_mm": -12,
+      "gol_orizontal_buze_mm": 24.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 10.25068662913202
+    },
+    {
+      "B_mm": -11,
+      "gol_orizontal_buze_mm": 25.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 10.177600505444957
+    },
+    {
+      "B_mm": -10,
+      "gol_orizontal_buze_mm": 26.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 10.104514381757895
+    },
+    {
+      "B_mm": -9,
+      "gol_orizontal_buze_mm": 27.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 10.031428258070946
+    },
+    {
+      "B_mm": -8,
+      "gol_orizontal_buze_mm": 28.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.958342134383884
+    },
+    {
+      "B_mm": -7,
+      "gol_orizontal_buze_mm": 29.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.885256010696935
+    },
+    {
+      "B_mm": -6,
+      "gol_orizontal_buze_mm": 30.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.812169887009873
+    },
+    {
+      "B_mm": -5,
+      "gol_orizontal_buze_mm": 31.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.73908376332281
+    },
+    {
+      "B_mm": -4,
+      "gol_orizontal_buze_mm": 32.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.665997639635862
+    },
+    {
+      "B_mm": -3,
+      "gol_orizontal_buze_mm": 33.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.5929115159488
+    },
+    {
+      "B_mm": -2,
+      "gol_orizontal_buze_mm": 34.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.519825392261737
+    },
+    {
+      "B_mm": -1,
+      "gol_orizontal_buze_mm": 35.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.446739268574788
+    },
+    {
+      "B_mm": 0,
+      "gol_orizontal_buze_mm": 36.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.373653144887726
+    },
+    {
+      "B_mm": 1,
+      "gol_orizontal_buze_mm": 37.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.300567021200663
+    },
+    {
+      "B_mm": 2,
+      "gol_orizontal_buze_mm": 38.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.227480897513715
+    },
+    {
+      "B_mm": 3,
+      "gol_orizontal_buze_mm": 39.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.154394773826652
+    },
+    {
+      "B_mm": 4,
+      "gol_orizontal_buze_mm": 40.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.081308650139704
+    },
+    {
+      "B_mm": 5,
+      "gol_orizontal_buze_mm": 41.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 9.008222526452641
+    },
+    {
+      "B_mm": 6,
+      "gol_orizontal_buze_mm": 42.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.935136402765579
+    },
+    {
+      "B_mm": 7,
+      "gol_orizontal_buze_mm": 43.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.86205027907863
+    },
+    {
+      "B_mm": 8,
+      "gol_orizontal_buze_mm": 44.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.788964155391568
+    },
+    {
+      "B_mm": 9,
+      "gol_orizontal_buze_mm": 45.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.715878031704506
+    },
+    {
+      "B_mm": 10,
+      "gol_orizontal_buze_mm": 46.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.642791908017557
+    },
+    {
+      "B_mm": 11,
+      "gol_orizontal_buze_mm": 47.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.569705784330495
+    },
+    {
+      "B_mm": 12,
+      "gol_orizontal_buze_mm": 48.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.496619660643432
+    },
+    {
+      "B_mm": 13,
+      "gol_orizontal_buze_mm": 49.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.423533536956484
+    },
+    {
+      "B_mm": 14,
+      "gol_orizontal_buze_mm": 50.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.350447413269421
+    },
+    {
+      "B_mm": 15,
+      "gol_orizontal_buze_mm": 51.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.277361289582473
+    },
+    {
+      "B_mm": 16,
+      "gol_orizontal_buze_mm": 52.0,
+      "joc_benzi_min_mm": 1.2248240858317305,
+      "marja_minima_intrare_A_spre_profil_B_mm": 8.20427516589541
+    }
+  ],
+  "buza_A_YZ_intrare_mm": [
+    2807,
+    927.2999999970198
+  ],
+  "buza_A_YZ_iesire_din_fata_plana_mm": [
+    2815.359999999404,
+    926.6890000030398
+  ],
+  "buza_B_YZ_intrare_invers_mm": [
+    2868,
+    913.3999999985099
+  ],
+  "buza_A_intrare_sub_tangenta_prelungita_mm": 1.6946261750041458,
+  "buza_A_marja_minima_profil_inainte_mm": 1.5363010156646624,
+  "buza_B_muchia_langa_banda_sub_tangenta_prelungita_mm": 2.46592776112675,
+  "buza_B_marja_minima_profil_invers_mm": 1.5542785068787452,
+  "buza_B_ridicare_de_la_infasurarea_pe_tambur_mm": 2.632842774557048,
+  "buza_B_joc_minim_banda_proprie_mm": 1.6878890145142615,
+  "tolerante_pozitie": {
+    "A": {
+      "abatere_fiecare_axa_Y_si_Z_mm": 0.15,
+      "joc_minim_banda_proprie_mm": 1.0169865231834836,
+      "marja_minima_sub_tangenta_mm": 1.3724973346830893
+    },
+    "B": {
+      "abatere_fiecare_axa_Y_si_Z_mm": 0.15,
+      "joc_minim_banda_proprie_mm": 1.4797737689075163,
+      "marja_minima_sub_tangenta_mm": 1.3970023874758226
+    }
+  },
+  "pozitii_CAD": [
+    {
+      "B_mm": -12,
+      "lama_grade": -10,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": -10,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": -10,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": -10,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": -5,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": -5,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": -5,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": -5,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 0,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 0,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 0,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 0,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 5,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 5,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 5,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 5,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 10,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 10,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 10,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": -12,
+      "lama_grade": 10,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": -10,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": -10,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": -10,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": -10,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": -5,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": -5,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": -5,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": -5,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 0,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 0,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 0,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 0,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 5,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 5,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 5,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 5,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 10,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 10,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 10,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 0,
+      "lama_grade": 10,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": -10,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": -10,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": -10,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": -10,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": -5,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": -5,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": -5,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": -5,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 0,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 0,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 0,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 0,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 5,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 5,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 5,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 5,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 10,
+      "H21_mm": 0,
+      "H22_mm": 0,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 10,
+      "H21_mm": 0,
+      "H22_mm": 2,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 10,
+      "H21_mm": 9,
+      "H22_mm": 14,
+      "coliziuni": {}
+    },
+    {
+      "B_mm": 16,
+      "lama_grade": 10,
+      "H21_mm": 10,
+      "H22_mm": 16,
+      "coliziuni": {}
+    }
+  ],
+  "profile_DXF": {
+    "F1-Transfer-SuportA-T8": {
+      "linii": 150,
+      "contururi": 3,
+      "limite": [
+        [
+          2714.0,
+          904.0,
+          2820.0,
+          927.3
+        ],
+        [
+          2747.5,
+          914.5,
+          2752.5,
+          919.5
+        ],
+        [
+          2719.5,
+          909.5,
+          2724.5,
+          914.5
+        ]
+      ]
+    },
+    "F1-Transfer-SuportB-T8": {
+      "linii": 146,
+      "contururi": 3,
+      "limite": [
+        [
+          2856.0,
+          899.0,
+          2961.0,
+          916.0
+        ],
+        [
+          2950.5,
+          905.5,
+          2955.5,
+          910.5
+        ],
+        [
+          2922.5,
+          904.5,
+          2927.5,
+          909.5
+        ]
+      ]
+    },
+    "F1-Transfer-BuzaA-T2": {
+      "linii": 4,
+      "contururi": 1,
+      "limite": [
+        [
+          0.0,
+          0.0,
+          462.0,
+          20.1905
+        ]
+      ]
+    },
+    "F1-Transfer-BuzaB-T2": {
+      "linii": 4,
+      "contururi": 1,
+      "limite": [
+        [
+          0.0,
+          0.0,
+          462.0,
+          18.9247
+        ]
+      ]
+    }
+  }
+}

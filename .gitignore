@@ -1,0 +1,8 @@
+/outputs/
+/work/
+/proiect/build/
+__pycache__/
+*.pyc
+.venv/
+*.bak
+*.tmp

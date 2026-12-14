@@ -1,0 +1,1563 @@
+{
+  "prag_mm3": 0.5,
+  "calibru_8_axe": {
+    "fata_mobila": {
+      "perechi_candidate": 8,
+      "intersectii": []
+    },
+    "receptor": {
+      "perechi_candidate": 16,
+      "intersectii": []
+    }
+  },
+  "montaj": {
+    "0": {
+      "mount": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 16,
+        "intersectii": [],
+        "intentionate_filet_M8": [
+          {
+            "corpuri": [
+              2,
+              31
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -107.0,
+              -570.0,
+              823.01,
+              -99.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              2,
+              34
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -107.0,
+              -570.0,
+              906.01,
+              -99.0,
+              -562.0,
+              913.99
+            ]
+          },
+          {
+            "corpuri": [
+              2,
+              37
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -71.0,
+              -570.0,
+              823.01,
+              -63.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              2,
+              40
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -71.0,
+              -570.0,
+              906.01,
+              -63.0,
+              -562.0,
+              913.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              43
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1499.0,
+              -570.0,
+              823.01,
+              1507.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              46
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1499.0,
+              -570.0,
+              906.01,
+              1507.0,
+              -562.0,
+              913.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              49
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1463.0,
+              -570.0,
+              823.01,
+              1471.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              52
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1463.0,
+              -570.0,
+              906.01,
+              1471.0,
+              -562.0,
+              913.99
+            ]
+          }
+        ]
+      },
+      "drive": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "optica_lungime": {
+        "belts": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "rolls": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "structure": {
+          "perechi_candidate": 1,
+          "intersectii": []
+        },
+        "transfer": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "guards": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      }
+    },
+    "-6": {
+      "mount": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 16,
+        "intersectii": [],
+        "intentionate_filet_M8": [
+          {
+            "corpuri": [
+              2,
+              31
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -107.0,
+              -570.0,
+              823.01,
+              -99.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              2,
+              34
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -107.0,
+              -570.0,
+              906.01,
+              -99.0,
+              -562.0,
+              913.99
+            ]
+          },
+          {
+            "corpuri": [
+              2,
+              37
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -71.0,
+              -570.0,
+              823.01,
+              -63.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              2,
+              40
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -71.0,
+              -570.0,
+              906.01,
+              -63.0,
+              -562.0,
+              913.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              43
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1499.0,
+              -570.0,
+              823.01,
+              1507.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              46
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1499.0,
+              -570.0,
+              906.01,
+              1507.0,
+              -562.0,
+              913.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              49
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1463.0,
+              -570.0,
+              823.01,
+              1471.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              52
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1463.0,
+              -570.0,
+              906.01,
+              1471.0,
+              -562.0,
+              913.99
+            ]
+          }
+        ]
+      },
+      "drive": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "optica_lungime": {
+        "belts": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "rolls": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "structure": {
+          "perechi_candidate": 1,
+          "intersectii": []
+        },
+        "transfer": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "guards": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      }
+    },
+    "6": {
+      "mount": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 16,
+        "intersectii": [],
+        "intentionate_filet_M8": [
+          {
+            "corpuri": [
+              2,
+              31
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -107.0,
+              -570.0,
+              823.01,
+              -99.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              2,
+              34
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -107.0,
+              -570.0,
+              906.01,
+              -99.0,
+              -562.0,
+              913.99
+            ]
+          },
+          {
+            "corpuri": [
+              2,
+              37
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -71.0,
+              -570.0,
+              823.01,
+              -63.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              2,
+              40
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              -71.0,
+              -570.0,
+              906.01,
+              -63.0,
+              -562.0,
+              913.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              43
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1499.0,
+              -570.0,
+              823.01,
+              1507.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              46
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1499.0,
+              -570.0,
+              906.01,
+              1507.0,
+              -562.0,
+              913.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              49
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1463.0,
+              -570.0,
+              823.01,
+              1471.0,
+              -562.0,
+              830.99
+            ]
+          },
+          {
+            "corpuri": [
+              7,
+              52
+            ],
+            "culori": [
+              [
+                0.47451,
+                0.576471,
+                0.619608,
+                1
+              ],
+              [
+                0.682353,
+                0.713726,
+                0.729412,
+                1
+              ]
+            ],
+            "mm3": 111.51,
+            "intersectie_XYZ_min_max_mm": [
+              1463.0,
+              -570.0,
+              906.01,
+              1471.0,
+              -562.0,
+              913.99
+            ]
+          }
+        ]
+      },
+      "drive": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "optica_lungime": {
+        "belts": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "rolls": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "structure": {
+          "perechi_candidate": 1,
+          "intersectii": []
+        },
+        "transfer": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "guards": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      }
+    }
+  },
+  "traseu_rigid": {
+    "panta_500_-10": {
+      "belts": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 1,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 9,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "prag_500_-10": {
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "panta_500_0": {
+      "belts": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 1,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 9,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "prag_500_0": {
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "panta_500_10": {
+      "belts": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 1,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 9,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "prag_500_10": {
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "panta_700_-10": {
+      "belts": {
+        "perechi_candidate": 7,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 1,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "prag_700_-10": {
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "panta_700_0": {
+      "belts": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 1,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 11,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "prag_700_0": {
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "panta_700_10": {
+      "belts": {
+        "perechi_candidate": 7,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 1,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "prag_700_10": {
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "panta_1000_-10": {
+      "belts": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 1,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 13,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "prag_1000_-10": {
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "panta_1000_0": {
+      "belts": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 1,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 13,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "prag_1000_0": {
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "panta_1000_10": {
+      "belts": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 1,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 13,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "prag_1000_10": {
+      "belts": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "structure": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "guards": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    }
+  },
+  "continuare_R16": {
+    "500": {
+      "B1": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "punte_referinta": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "predare_textil_-10": {
+        "predare": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "B1": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "punte_referinta": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      },
+      "predare_textil_0": {
+        "predare": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "B1": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "punte_referinta": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      },
+      "predare_textil_10": {
+        "predare": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "B1": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "punte_referinta": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      }
+    },
+    "700": {
+      "B1": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "punte_referinta": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "predare_textil_-10": {
+        "predare": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "B1": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "punte_referinta": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      },
+      "predare_textil_0": {
+        "predare": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "B1": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "punte_referinta": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      },
+      "predare_textil_10": {
+        "predare": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "B1": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "punte_referinta": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      }
+    },
+    "1000": {
+      "B1": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "punte_referinta": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "predare_textil_-10": {
+        "predare": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "B1": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "punte_referinta": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      },
+      "predare_textil_0": {
+        "predare": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "B1": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "punte_referinta": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      },
+      "predare_textil_10": {
+        "predare": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "B1": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        },
+        "punte_referinta": {
+          "perechi_candidate": 0,
+          "intersectii": []
+        }
+      }
+    }
+  },
+  "reimport": {
+    "noduri_geometrie": 37,
+    "componente": {
+      "Cadrul receptor": {
+        "corpuri_mesh": 10,
+        "limite_XYZ_min_max_mm": [
+          [
+            -115.0,
+            -575.0,
+            750.0
+          ],
+          [
+            1515.0,
+            -475.0,
+            932.0
+          ]
+        ]
+      },
+      "Pl\u0103ci ancorare": {
+        "corpuri_mesh": 2,
+        "limite_XYZ_min_max_mm": [
+          [
+            -125.0,
+            -550.0,
+            738.0
+          ],
+          [
+            1525.0,
+            -475.0,
+            750.0
+          ]
+        ]
+      },
+      "Alimentare": {
+        "corpuri_mesh": 222,
+        "limite_XYZ_min_max_mm": [
+          [
+            -114.0,
+            -1050.0,
+            591.0
+          ],
+          [
+            1514.0,
+            -558.0,
+            1008.0
+          ]
+        ]
+      }
+    }
+  }
+}

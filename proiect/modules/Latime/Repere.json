@@ -1,0 +1,29 @@
+[
+  {
+    "id": "LAT-01",
+    "source": "modules/Latime/LAT-01_Talpa.dxf",
+    "t": 10,
+    "material": "S355JR",
+    "cantitate": 2,
+    "statut": "prototip ancorat",
+    "observatii": "130 × 320 cu 4×Ø13 la pas 90 × 270. Găurește ancorele după calibrarea poziției portalului."
+  },
+  {
+    "id": "LAT-02",
+    "source": "modules/Latime/LAT-02_Guseu.dxf",
+    "t": 6,
+    "material": "S355JR",
+    "cantitate": 4,
+    "statut": "prototip ancorat",
+    "observatii": "Triunghi 122 × 185 pentru legătura montant-talpa, câte două în Y."
+  },
+  {
+    "id": "LAT-03",
+    "source": "modules/Latime/LAT-03_Adaptor.dxf",
+    "t": 8,
+    "material": "S355JR",
+    "cantitate": 1,
+    "statut": "prototip, verifică reperul comercial",
+    "observatii": "Placă 218 × 418. 4×Ø9,5 la pas 165,1 × 368,3 pentru interfața APG LL-FH Rev B."
+  }
+]

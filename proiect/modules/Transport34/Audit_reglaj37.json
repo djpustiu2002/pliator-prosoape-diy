@@ -1,0 +1,194 @@
+{
+  "cursa_ax_Z37_mm": [
+    325,
+    371
+  ],
+  "cursa_utila_mm": 46,
+  "cursa_functionala_Z37_mm": [
+    345.8747375261446,
+    351.21271966196946
+  ],
+  "rezerva_sub_deasupra_cursei_functionale_mm": [
+    20.875,
+    19.787
+  ],
+  "joc_bucsa_fata_de_talpa_in_pozitia_inferioara_mm": 4,
+  "puncte_traseu_verificate": 423,
+  "joc_minim_tambur_37_fata_de_celelalte_role_mm": 11.4,
+  "joc_minim_fus_25_fata_de_fereastra_obrajilor_mm": 4.5,
+  "joc_minim_traversa_mobila_fata_de_fereastra_obrajilor_mm": 4.891,
+  "joc_minim_traversa_mobila_fata_de_banda_mm": 5.946,
+  "lungimea_neutra_a_conturului_la_capete_mm": {
+    "47": {
+      "325": 3677.031,
+      "371": 3590.106
+    },
+    "48": {
+      "325": 3675.833,
+      "371": 3588.908
+    },
+    "49": {
+      "325": 3667.604,
+      "371": 3580.679
+    },
+    "101": {
+      "325": 3667.859,
+      "371": 3580.934
+    },
+    "102": {
+      "325": 3670.02,
+      "371": 3583.095
+    },
+    "103": {
+      "325": 3673.523,
+      "371": 3586.598
+    },
+    "104": {
+      "325": 3676.31,
+      "371": 3589.384
+    },
+    "105": {
+      "325": 3677.723,
+      "371": 3590.798
+    },
+    "106": {
+      "325": 3677.014,
+      "371": 3590.089
+    }
+  },
+  "pozitii_CAD_la_opritor_fara_intersectii": 6,
+  "jocuri_axiale_fata_de_portlagare_si_suruburi": {
+    "47": {
+      "34.1": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.2": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.3": {
+        "joc_minim_stanga_dreapta_mm": [
+          51.0,
+          51.0
+        ]
+      },
+      "34.4": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.5": {
+        "joc_minim_stanga_dreapta_mm": [
+          37.0,
+          37.0
+        ]
+      },
+      "34.6": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.7": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      }
+    },
+    "48": {
+      "34.1": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.2": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.3": {
+        "joc_minim_stanga_dreapta_mm": [
+          51.0,
+          51.0
+        ]
+      },
+      "34.4": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.5": {
+        "joc_minim_stanga_dreapta_mm": [
+          37.0,
+          37.0
+        ]
+      },
+      "34.6": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.7": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      }
+    },
+    "49": {
+      "34.1": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.2": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.3": {
+        "joc_minim_stanga_dreapta_mm": [
+          51.0,
+          51.0
+        ]
+      },
+      "34.4": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.5": {
+        "joc_minim_stanga_dreapta_mm": [
+          37.0,
+          37.0
+        ]
+      },
+      "34.6": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      },
+      "34.7": {
+        "joc_minim_stanga_dreapta_mm": [
+          11.6,
+          11.6
+        ]
+      }
+    }
+  }
+}

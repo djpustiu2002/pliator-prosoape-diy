@@ -1,0 +1,101 @@
+{
+  "49": {
+    "parametri": {
+      "b": -12,
+      "W": 500,
+      "c31": 20,
+      "c32": 0,
+      "swing": -10
+    },
+    "interferente": {},
+    "reazeme": {
+      "Receptor cilindru pe exteriorul lonjeronului": {
+        "arie_CAD_mm2": 3498.5,
+        "minim_proiect_mm2": 3000
+      },
+      "Placa cilindrului pe receptor": {
+        "arie_CAD_mm2": 7216.3,
+        "minim_proiect_mm2": 6800
+      },
+      "Receptor opritoare pe exteriorul lonjeronului": {
+        "arie_CAD_mm2": 3258.5,
+        "minim_proiect_mm2": 2800
+      },
+      "Placa opritoarelor pe receptor": {
+        "arie_CAD_mm2": 7390.3,
+        "minim_proiect_mm2": 7000
+      },
+      "Montant opritoare pe talpă": {
+        "arie_CAD_mm2": 672.0,
+        "minim_proiect_mm2": 660
+      },
+      "Bloc filet 49 pe montant": {
+        "arie_CAD_mm2": 598.0,
+        "minim_proiect_mm2": 540
+      },
+      "Bloc filet 47 pe montant": {
+        "arie_CAD_mm2": 598.0,
+        "minim_proiect_mm2": 540
+      }
+    },
+    "vedere": "R27_SC50_Utilaj_49.glb",
+    "noduri": 230
+  },
+  "101": {
+    "parametri": {
+      "b": 0,
+      "W": 700,
+      "c31": 35,
+      "c32": 20,
+      "swing": -5
+    },
+    "interferente": {},
+    "reazeme": {}
+  },
+  "102": {
+    "parametri": {
+      "b": 0,
+      "W": 700,
+      "c31": 20,
+      "c32": 20,
+      "swing": 0
+    },
+    "interferente": {},
+    "reazeme": {}
+  },
+  "103": {
+    "parametri": {
+      "b": 16,
+      "W": 1000,
+      "c31": 35,
+      "c32": 40,
+      "swing": 5
+    },
+    "interferente": {},
+    "reazeme": {}
+  },
+  "104": {
+    "parametri": {
+      "b": 16,
+      "W": 1000,
+      "c31": 35,
+      "c32": 40,
+      "swing": 10
+    },
+    "interferente": {},
+    "reazeme": {}
+  },
+  "47": {
+    "parametri": {
+      "b": 16,
+      "W": 1000,
+      "c31": 0,
+      "c32": 20,
+      "swing": 10
+    },
+    "interferente": {},
+    "reazeme": {},
+    "vedere": "R27_SC50_Utilaj_47.glb",
+    "noduri": 230
+  }
+}

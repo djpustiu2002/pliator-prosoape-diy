@@ -1,0 +1,943 @@
+{
+  "prag_mm3": 0.5,
+  "gabarite_prinderi": {
+    "urechi": {
+      "perechi_candidate": 4,
+      "intersectii": []
+    },
+    "obraz": {
+      "perechi_candidate": 4,
+      "intersectii": []
+    }
+  },
+  "transmisie": {
+    "-6": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 9,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "0": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 9,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "6": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 9,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    }
+  },
+  "cursa_usa": {
+    "0": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "masa_montata": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "5": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "10": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "15": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "masa_montata": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "20": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "25": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "30": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "35": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "40": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "45": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "masa_montata": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "50": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "55": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "60": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "65": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "70": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "75": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 12,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "masa_montata": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "80": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "85": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "90": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "95": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "100": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "105": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "masa_montata": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "110": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    },
+    "115": {
+      "panouri": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "urechi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "balamale_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "obraz": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "receptor": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "talpi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "masa_montata": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      }
+    }
+  },
+  "dxf": {
+    "usa": {
+      "linii": 274,
+      "contururi": 6,
+      "limite": [
+        [
+          -916.0,
+          617.0,
+          -572.0,
+          898.0
+        ],
+        [
+          -884.75,
+          886.255,
+          -879.25,
+          891.745
+        ],
+        [
+          -864.75,
+          886.255,
+          -859.25,
+          891.745
+        ],
+        [
+          -627.75,
+          886.255,
+          -622.25,
+          891.745
+        ],
+        [
+          -607.75,
+          886.255,
+          -602.25,
+          891.745
+        ],
+        [
+          -602.75,
+          637.255,
+          -597.25,
+          642.745
+        ]
+      ]
+    },
+    "sus": {
+      "linii": 220,
+      "contururi": 5,
+      "limite": [
+        [
+          -116.0,
+          -918.0,
+          -18.0,
+          -570.0
+        ],
+        [
+          -110.75,
+          -607.745,
+          -105.25,
+          -602.255
+        ],
+        [
+          -110.75,
+          -627.745,
+          -105.25,
+          -622.255
+        ],
+        [
+          -110.75,
+          -864.745,
+          -105.25,
+          -859.255
+        ],
+        [
+          -110.75,
+          -884.745,
+          -105.25,
+          -879.255
+        ]
+      ]
+    },
+    "jos": {
+      "linii": 4,
+      "contururi": 1,
+      "limite": [
+        [
+          -116.0,
+          -918.0,
+          -18.0,
+          -570.0
+        ]
+      ]
+    },
+    "capete": {
+      "linii": 4,
+      "contururi": 1,
+      "limite": [
+        [
+          0.0,
+          0.0,
+          98.0,
+          281.0
+        ]
+      ]
+    }
+  },
+  "modele": {
+    "inchisa": {
+      "noduri_geometrie": 40,
+      "componente": {
+        "Masa": {
+          "corpuri_mesh": 222,
+          "limite_XYZ_min_max_mm": [
+            [
+              -114.0,
+              -1050.0,
+              591.0
+            ],
+            [
+              1514.0,
+              -558.0,
+              1008.0
+            ]
+          ]
+        },
+        "Receptoare": {
+          "corpuri_mesh": 10,
+          "limite_XYZ_min_max_mm": [
+            [
+              -115.0,
+              -575.0,
+              750.0
+            ],
+            [
+              1515.0,
+              -475.0,
+              932.0
+            ]
+          ]
+        },
+        "Plăci ancorare": {
+          "corpuri_mesh": 2,
+          "limite_XYZ_min_max_mm": [
+            [
+              -125.0,
+              -550.0,
+              738.0
+            ],
+            [
+              1525.0,
+              -475.0,
+              750.0
+            ]
+          ]
+        },
+        "Caseta transmisie": {
+          "corpuri_mesh": 26,
+          "limite_XYZ_min_max_mm": [
+            [
+              -126.5,
+              -918.5,
+              614.5042296051979
+            ],
+            [
+              -15.0,
+              -569.5,
+              907.4923867122207
+            ]
+          ]
+        }
+      }
+    },
+    "deschisa": {
+      "noduri_geometrie": 40,
+      "componente": {
+        "Masa": {
+          "corpuri_mesh": 222,
+          "limite_XYZ_min_max_mm": [
+            [
+              -114.0,
+              -1050.0,
+              591.0
+            ],
+            [
+              1514.0,
+              -558.0,
+              1008.0
+            ]
+          ]
+        },
+        "Receptoare": {
+          "corpuri_mesh": 10,
+          "limite_XYZ_min_max_mm": [
+            [
+              -115.0,
+              -575.0,
+              750.0
+            ],
+            [
+              1515.0,
+              -475.0,
+              932.0
+            ]
+          ]
+        },
+        "Plăci ancorare": {
+          "corpuri_mesh": 2,
+          "limite_XYZ_min_max_mm": [
+            [
+              -125.0,
+              -550.0,
+              738.0
+            ],
+            [
+              1525.0,
+              -475.0,
+              750.0
+            ]
+          ]
+        },
+        "Caseta transmisie": {
+          "corpuri_mesh": 26,
+          "limite_XYZ_min_max_mm": [
+            [
+              -399.54893100000015,
+              -918.5,
+              614.5042296051979
+            ],
+            [
+              -15.0,
+              -569.5,
+              974.124456
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "T34-BRAT-ROLA35",
+    "source": "modules/Transport34/T34_Brat_rola35_T21.dxf",
+    "t": 21, "material": "S355JR", "cantitate": 2, "statut": "prototip prelucrat",
+    "observatii": "Brațul rolei mobile 35, DXF orientat la poziția 47. Două Ø6,8 la pas 75 sunt piloți M8 pentru ASAHI KFL005. Alezaj Ø25 de finisat și îmbinare la axul comun conform montajului."
+  },
+  {
+    "id": "T34-OBRAZ-ROLA37",
+    "source": "modules/Transport34/T34_Obraz_rola37_T22.dxf",
+    "t": 22, "material": "S355JR", "cantitate": 2, "statut": "prototip prelucrat",
+    "observatii": "Obraz mobil al întinzătorului. Două Ø6,8 la pas 75 sunt piloți M8 pentru ASAHI KFL005. Originea DXF este axul tamburului."
+  },
+  {
+    "id": "T34-MONTANT-PIVOT36",
+    "source": "modules/Transport34/T34_Montant_pivot36_T15.dxf",
+    "t": 15, "material": "S355JR", "cantitate": 2, "statut": "prototip prelucrat",
+    "observatii": "Montantul axului comun 36 cu trecere Ø45. Două Ø6,8 la pas 75 sunt piloți M8 pentru ASAHI KFL005. DXF raportat la axul pivotului. Fixare la suportul structural al cadrului."
+  },
+  {
+    "id": "T34-FLANSA-TRAVERSA",
+    "source": "modules/Transport34/T34_Flansa_traversa_T6.dxf",
+    "t": 6, "material": "S235JR", "cantitate": 4, "statut": "prototip",
+    "observatii": "84 × 84, R5, 4 × Ø9 pe pătrat 60 × 60. Câte două flanșe sudate pe RHS 45 × 40 × 3, L490; lungime 502 cu flanșe. Montează cu 4 × M8 × 25 pe fiecare flanșă."
+  },
+  {
+    "id": "T35-CAM50",
+    "source": "modules/Transport34/R27_Debitare/crank.dxf",
+    "t": 8, "material": "S355JR", "cantitate": 2, "statut": "R27 prototip",
+    "observatii": "Braț dublu. Ochii la 50 mm. Finisează trecerea Ø16,2 și butucul după sudarea în dispozitiv."
+  },
+  {
+    "id": "T35-BRIDA",
+    "source": "modules/Transport34/R27_Debitare/cheek.dxf",
+    "t": 8, "material": "S355JR", "cantitate": 1, "statut": "R27 prototip"
+  },
+  {
+    "id": "T35-RECEPTOR",
+    "source": "modules/Transport34/R27_Debitare/receptor.dxf",
+    "t": 8, "material": "S355JR", "cantitate": 1, "statut": "R27 prototip",
+    "observatii": "4× Ø6,8 pilot pentru filet M8. Se sudează de lonjeron pe fața X365."
+  },
+  {
+    "id": "T35-URECHE-CB",
+    "source": "modules/Transport34/R27_Debitare/rear-lug.dxf",
+    "t": 20, "material": "S355JR", "cantitate": 1, "statut": "R27 prototip",
+    "observatii": "Gaură de finisat la Ø14,1 pentru pivotul OEM. Controlează grosimea utilă în furca CB."
+  },
+  {
+    "id": "T35-LIMBA",
+    "source": "modules/Transport34/R27_Debitare/dog.dxf",
+    "t": 18, "material": "S355JR", "cantitate": 1, "statut": "R27 prototip",
+    "observatii": "Muchii portante paralele în zona radială 52–77 mm. Finisează fețele de contact plan."
+  },
+  {
+    "id": "T35-MONTANT",
+    "source": "modules/Transport34/R27_Debitare/stop-web.dxf",
+    "t": 8, "material": "S355JR", "cantitate": 1, "statut": "R27 prototip",
+    "observatii": "Degajare Ø34 pentru capătul axului și distanțier. Se sudează pe talpa de 107×84."
+  },
+  {
+    "id": "T35-RECEPTOR-STOP",
+    "source": "modules/Transport34/R27_Debitare/stop-receiver.dxf",
+    "t": 8, "material": "S355JR", "cantitate": 1, "statut": "R27 prototip",
+    "observatii": "4× Ø6,8 pilot pentru M8. Se sudează pe fața lonjeronului."
+  },
+  {
+    "id": "T35-BRIDA-STOP",
+    "source": "modules/Transport34/R27_Debitare/stop-cheek.dxf",
+    "t": 8, "material": "S355JR", "cantitate": 1, "statut": "R27 prototip"
+  },
+  {
+    "id": "T35-TALPA-STOP",
+    "source": "modules/Transport34/R27_Debitare/stop-base.dxf",
+    "t": 10, "material": "S355JR", "cantitate": 1, "statut": "R27 prototip"
+  },
+  {
+    "id": "T35-GUSEU-STOP",
+    "source": "modules/Transport34/R27_Debitare/stop-gusset.dxf",
+    "t": 6, "material": "S355JR", "cantitate": 2, "statut": "R27 prototip"
+  },
+  {
+    "id": "T35-TALPA-CB",
+    "source": "modules/Transport34/R27_Debitare/saddle-base.dxf",
+    "t": 8, "material": "S355JR", "cantitate": 1, "statut": "R27 prototip"
+  },
+  {
+    "id": "T35-GUSEU-CB",
+    "source": "modules/Transport34/R27_Debitare/saddle-rib.dxf",
+    "t": 6, "material": "S355JR", "cantitate": 2, "statut": "R27 prototip"
+  },
+  {
+    "id": "T35-BLOC-STOP",
+    "source": "modules/Transport34/R27_Debitare/stop-block.dxf",
+    "t": 23, "material": "C45", "cantitate": 2, "statut": "R27 prototip",
+    "observatii": "Frezat din semifabricat. Ø10,2 indică pilotul pentru M12×1,75. Așază blocul după direcția șurubului în ansamblu."
+  }
+]

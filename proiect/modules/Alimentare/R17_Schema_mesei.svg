@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="500" viewBox="0 0 1080 500" role="img" aria-labelledby="tit">
+<title id="tit">R17 — masa de alimentare, traseul benzilor și transmisia laterală</title>
+<rect width="1080" height="500" fill="#f3f6f7"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8z" fill="#34677a"/></marker></defs>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="34" y="46" font-size="27" font-weight="700" fill="#183745">Masa de alimentare R17</text>
+<text x="35" y="74" font-size="15" fill="#4a616c">Operator în stânga · vedere laterală schematică · pliator Girbau FT MAXI ca referință</text>
+<rect x="34" y="97" width="1010" height="345" rx="8" fill="#fff"/>
+<rect x="418" y="170" width="374" height="223" rx="5" fill="#eff3f4" stroke="#69808d" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M150 154L690 99" stroke="#34677a" fill="none" stroke-width="8" marker-end="url(#arrow)"/>
+<path d="M685 142L300 186L475 247L152 187" stroke="#628493" fill="none" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M470 201L643 281Q667 288 660 310Q653 325 633 321L451 291Q411 282 419 242Q424 213 470 201z" fill="#f5dbc2" fill-opacity=".72" stroke="#ac6936" stroke-width="2"/>
+<g stroke="#324b5a" stroke-width="2">
+<circle cx="142" cy="172" r="20" fill="#d2dee2"/><circle cx="698" cy="122" r="20" fill="#d2dee2"/>
+<circle cx="280" cy="186" r="20" fill="#dae4e7"/><circle cx="470" cy="249" r="31" fill="#a8bdc6"/>
+<circle cx="646" cy="302" r="17" fill="#efd5bb"/>
+</g>
+<g font-size="16" font-weight="700" fill="#183745"><text x="137" y="178">A</text><text x="693" y="127">B</text><text x="274" y="192">C</text><text x="464" y="254">D</text></g>
+<g font-size="14" fill="#254552">
+<text x="80" y="230">Nas · A</text><text x="229" y="233">Cromată · C</text><text x="455" y="326">Tambur D</text>
+<text x="608" y="343">Motor propriu</text><text x="470" y="374">Casetă laterală cu ușă</text>
+<text x="824" y="137">Predare Z929</text><text x="824" y="158">Flanșe Y−575</text>
+<text x="57" y="419">Retur B → C → D → A. Corpul motorului se află sub masă, cu fulia accesibilă în casetă.</text>
+</g>
+<path d="M720 112H915" stroke="#34677a" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="34" y="474" font-size="14" fill="#4a616c">Cote și găuri în modelele CAD și fișele de atelier R17.</text>
+</g>
+</svg>

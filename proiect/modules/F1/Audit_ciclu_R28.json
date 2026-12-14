@@ -1,0 +1,2763 @@
+{
+  "model": "R28: section CAD, kinematic cloth and quasi-static contact proxy",
+  "viteza_mm_s": 180.0,
+  "test_tiv_lasat_mm": 1.0,
+  "preincarcare_echivalenta_N": 0.2,
+  "rigiditate_B_echivalenta_N_mm": 0.1,
+  "rigiditate_textil_echivalenta_N_mm": 2.0,
+  "formate": [
+    {
+      "id": "maini",
+      "W_mm": 500,
+      "L_mm": 900,
+      "B_initial_mm": -12,
+      "rezerva_B_mm": 4,
+      "grosime_semipliu_ipoteza_mm": 7.5,
+      "rost_buze_alimentare_mm": 26.0,
+      "rost_buze_la_coborare_mm": 28.4840087890625,
+      "intrare_A": {
+        "muchie": [
+          2807,
+          928.7999999970198
+        ],
+        "desprindere": [
+          2792.7342271532025,
+          930.3074273542445
+        ],
+        "joc_tiv_tangent_mm": 0.1946261750041458,
+        "joc_tiv_lasat_1mm_mm": -0.8053738249958542,
+        "ridicare_daca_urmeaza_rola_mm": 3.595772597927521,
+        "z_banda_la_muchie_mm": 925.2042273990922
+      },
+      "revenire_B": {
+        "muchie": [
+          2856,
+          915.5499999970198
+        ],
+        "desprindere": [
+          2872.5795167310375,
+          916.6701580488287
+        ],
+        "joc_tiv_tangent_mm": 0.31592776261686595,
+        "joc_tiv_lasat_1mm_mm": -0.684072237383134,
+        "ridicare_daca_urmeaza_rola_mm": 4.782842773066932,
+        "z_banda_la_muchie_mm": 910.7671572239528
+      },
+      "intrare_B_joc_tangent_A_mm": 8.72684615816081,
+      "cursa_limba": [
+        {
+          "unghi_grade": 10.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 94.75177848930106,
+          "joc_B_mm": 108.89901675345753,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 9.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 93.00760081581011,
+          "joc_B_mm": 107.23674137591196,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 9.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 91.26369171914642,
+          "joc_B_mm": 105.57477876890671,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 9.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 89.5201010670483,
+          "joc_B_mm": 103.91317633994429,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 9.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 87.77688202057794,
+          "joc_B_mm": 102.25198405328153,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 8.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 86.03396075566037,
+          "joc_B_mm": 100.59125463854768,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 8.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 84.2895915466854,
+          "joc_B_mm": 98.93104381995641,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 8.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 82.54323681421805,
+          "joc_B_mm": 97.27141056849435,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 8.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 80.79550030587602,
+          "joc_B_mm": 95.612417379785,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 7.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 79.0481639142178,
+          "joc_B_mm": 93.95413058070267,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 7.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 77.30141592923383,
+          "joc_B_mm": 92.29662066821649,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 7.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 75.5553315692302,
+          "joc_B_mm": 90.6399626844431,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 7.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 73.80999235354786,
+          "joc_B_mm": 88.98330476518908,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 6.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 72.06548685723156,
+          "joc_B_mm": 87.3267920920885,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 6.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 70.32191157595659,
+          "joc_B_mm": 85.67134287788487,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 6.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 68.57937192030717,
+          "joc_B_mm": 84.017052433396,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 6.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 66.83798336232911,
+          "joc_B_mm": 82.36402302443925,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 5.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 65.09787276199714,
+          "joc_B_mm": 80.71236456858044,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 5.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 63.359179907062085,
+          "joc_B_mm": 79.06219541606609,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 5.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 61.6220593069528,
+          "joc_B_mm": 77.41364322684213,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 5.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 59.886682290415756,
+          "joc_B_mm": 75.7668459574827,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 4.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 58.153239467830645,
+          "joc_B_mm": 74.12120202162374,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 4.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 56.421943633323686,
+          "joc_B_mm": 72.47603389082883,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 4.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 54.693031502963976,
+          "joc_B_mm": 70.83302950245768,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 4.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 52.965945551644204,
+          "joc_B_mm": 69.19237538742746,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 3.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 51.24088712105811,
+          "joc_B_mm": 67.55427515790957,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 3.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 49.51895878991465,
+          "joc_B_mm": 65.91895155636622,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 3.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 47.80053414167941,
+          "joc_B_mm": 64.2865806198666,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 3.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 46.08603965049823,
+          "joc_B_mm": 62.65496949764655,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 2.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 44.37596538159498,
+          "joc_B_mm": 61.02649512737758,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 2.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 42.67087728271595,
+          "joc_B_mm": 59.401801720262476,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 2.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 40.971432364547226,
+          "joc_B_mm": 57.78124045105009,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 2.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 39.278094433146336,
+          "joc_B_mm": 56.16520118671289,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 1.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 37.5889449272342,
+          "joc_B_mm": 54.554117922076195,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 1.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 35.90745185047203,
+          "joc_B_mm": 52.945734259784835,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 1.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 34.235128267836636,
+          "joc_B_mm": 51.34215102515721,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 1.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 32.573420780601985,
+          "joc_B_mm": 49.74495018633317,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 0.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 30.923622257239877,
+          "joc_B_mm": 48.15479873965947,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 0.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 29.28282803014813,
+          "joc_B_mm": 46.57245045388572,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 0.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 27.6580048597895,
+          "joc_B_mm": 44.99486393982498,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 0.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 26.052011993683422,
+          "joc_B_mm": 43.425706166952466,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -0.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 24.461060099943964,
+          "joc_B_mm": 41.86691586122772,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -0.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 22.896406538630078,
+          "joc_B_mm": 40.31464328387039,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -0.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 21.355976774142466,
+          "joc_B_mm": 38.77434828847462,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -1.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 19.850617237542153,
+          "joc_B_mm": 37.248319334887995,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -1.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.381104403917664,
+          "joc_B_mm": 35.738365674104266,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -1.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 16.95995519975724,
+          "joc_B_mm": 34.240005495320496,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -1.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 15.594776538071446,
+          "joc_B_mm": 32.761086964817416,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -2.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 14.295245731265895,
+          "joc_B_mm": 31.30143186866182,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -2.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 13.074548273394681,
+          "joc_B_mm": 29.862362212903196,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -2.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 11.897416904539323,
+          "joc_B_mm": 28.443180874494807,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -2.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 10.787932028419633,
+          "joc_B_mm": 27.056763382478596,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -3.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 9.806653597235158,
+          "joc_B_mm": 25.700761070419382,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -3.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.98422819259812,
+          "joc_B_mm": 24.38186134226407,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -3.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.351779328327344,
+          "joc_B_mm": 23.087845241258584,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -3.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 7.9363743428738305,
+          "joc_B_mm": 21.808530242311452,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -4.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 7.757391678496973,
+          "joc_B_mm": 20.57942935589773,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -4.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 7.796874063417919,
+          "joc_B_mm": 19.40400178470123,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -4.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 7.873132459446667,
+          "joc_B_mm": 18.289806374133885,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -4.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 7.9415969811313465,
+          "joc_B_mm": 17.254167938947617,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -5.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.002266325007405,
+          "joc_B_mm": 16.29898666405693,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -5.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.05513933601741,
+          "joc_B_mm": 15.44528619589797,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -5.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.100215007535384,
+          "joc_B_mm": 14.703693288518963,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -5.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.136583802827992,
+          "joc_B_mm": 14.080617259770811,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -6.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.164716467289814,
+          "joc_B_mm": 13.590796559504263,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -6.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.185049706068297,
+          "joc_B_mm": 13.252093471921398,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -6.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.197583132049472,
+          "joc_B_mm": 12.976203104152773,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -6.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.202316506613633,
+          "joc_B_mm": 12.692815805093232,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -7.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.19924973964454,
+          "joc_B_mm": 12.412941417086278,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -7.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.188382889529729,
+          "joc_B_mm": 12.289184229863965,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -7.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.169716163157707,
+          "joc_B_mm": 12.07961433854891,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -7.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.143249915916,
+          "joc_B_mm": 11.217602310114811,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -8.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.108984651683654,
+          "joc_B_mm": 10.404898577611826,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -8.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.066921022822402,
+          "joc_B_mm": 9.644915323414926,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -8.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 8.017059830162946,
+          "joc_B_mm": 8.940642170060228,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -8.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 7.959402022990541,
+          "joc_B_mm": 8.292078349630472,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -9.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 7.893948699026515,
+          "joc_B_mm": 7.708997079410687,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -9.25,
+          "cedare_mm": 0.3856201171875,
+          "joc_A_mm": 8.011003931676303,
+          "joc_B_mm": 7.3807694754684405,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.11923052453155947,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -9.5,
+          "cedare_mm": 1.2117919921875,
+          "joc_A_mm": 8.336386943327561,
+          "joc_B_mm": 7.339350067487165,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.16064993251283521,
+          "reactie_opritor_echivalenta_N": 0.0001206658069204114
+        },
+        {
+          "unghi_grade": -9.75,
+          "cedare_mm": 1.9134521484375,
+          "joc_A_mm": 8.591531567573933,
+          "joc_B_mm": 7.304333136372469,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.19566686362753138,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -10.0,
+          "cedare_mm": 2.4840087890625,
+          "joc_A_mm": 8.773794287162994,
+          "joc_B_mm": 7.275820402693987,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.224179597306013,
+          "reactie_opritor_echivalenta_N": 0
+        }
+      ],
+      "compresie_B_fara_cedare_mm": 1.4644200484270327,
+      "rost_minim_benzi_la_coborare_mm": 23.317263472708834,
+      "rezerva_rost_doua_semipliuri_mm": 8.317263472708834,
+      "presor_A": {
+        "joc_vertical_mm": 11.799163438054052,
+        "Y_min_mm": 2734.5,
+        "Z_banda_mm": 935.6664053131282,
+        "Z_presor_mm": 947.4655687511822,
+        "compresie_sau_ridicare_necesara_mm": 0
+      },
+      "presor_B": {
+        "joc_vertical_mm": 6.818756377458726,
+        "Y_min_mm": 3145.5,
+        "Z_banda_mm": 929.9088382073978,
+        "Z_presor_mm": 936.7275945848565,
+        "compresie_sau_ridicare_necesara_mm": 0.6812436225412739
+      },
+      "Y_linie_pliu_mm": 2826.8,
+      "lungime_sustinuta_pana_la_tangenta_din_spate_mm": 865.7989216257319,
+      "depasire_tiv_din_fata_mm": 0,
+      "unghi_atingere_traiectorie_grade_la_pas_025": -4.25,
+      "rezerva_in_spate_la_prelungire_170_mm": 585.798921625732,
+      "tiv_B_rev_sec_dupa_miscarea_efectiva": 2.3302779502639197,
+      "traseu": [
+        [
+          2500,
+          953.18
+        ],
+        [
+          2544.0770504034995,
+          953.1899896318246
+        ],
+        [
+          2792.7342271532025,
+          930.3074273542445
+        ],
+        [
+          2807,
+          928.7999999970198
+        ],
+        [
+          2815.46,
+          928.0190000013342
+        ],
+        [
+          2856,
+          915.5499999970198
+        ],
+        [
+          2872.5795167310375,
+          916.6701580488287
+        ],
+        [
+          3690.2497421165654,
+          956.3332659966342
+        ]
+      ],
+      "s_mijloc_mm": 328.4903239541603,
+      "canal": [
+        [
+          2834.029190114965,
+          885
+        ],
+        [
+          2834.4742716611436,
+          880
+        ],
+        [
+          2834.9378465719346,
+          875
+        ],
+        [
+          2835.401421482725,
+          870
+        ],
+        [
+          2835.8649963935154,
+          865
+        ],
+        [
+          2836.328571304306,
+          860
+        ],
+        [
+          2836.7921462150966,
+          855
+        ],
+        [
+          2837.2557211258872,
+          850
+        ],
+        [
+          2837.719296036678,
+          845
+        ],
+        [
+          2838.1828709474685,
+          840
+        ],
+        [
+          2838.646445858259,
+          835
+        ],
+        [
+          2839.1100207690497,
+          830
+        ],
+        [
+          2839.57359567984,
+          825
+        ],
+        [
+          2840.037170590631,
+          820
+        ],
+        [
+          2840.500745501421,
+          815
+        ],
+        [
+          2840.964320412212,
+          810
+        ],
+        [
+          2841.4278953230023,
+          805
+        ],
+        [
+          2841.891470233793,
+          800
+        ],
+        [
+          2842.3550451445835,
+          795
+        ],
+        [
+          2842.8186200553737,
+          790
+        ],
+        [
+          2843.2821949661648,
+          785
+        ],
+        [
+          2843.745769876955,
+          780
+        ],
+        [
+          2844.209344787746,
+          775
+        ],
+        [
+          2844.672919698536,
+          770
+        ],
+        [
+          2845.136494609327,
+          765
+        ],
+        [
+          2845.6000695201174,
+          760
+        ],
+        [
+          2846.063644430908,
+          755
+        ],
+        [
+          2846.5272193416986,
+          750
+        ],
+        [
+          2846.990794252489,
+          745
+        ],
+        [
+          2847.45436916328,
+          740
+        ],
+        [
+          2847.9179440740704,
+          735
+        ],
+        [
+          2848.381518984861,
+          730
+        ],
+        [
+          2848.8450938956516,
+          725
+        ],
+        [
+          2849.3086688064423,
+          720
+        ],
+        [
+          2849.7722437172324,
+          715
+        ],
+        [
+          2850.235818628023,
+          710
+        ],
+        [
+          2850.6993935388136,
+          705
+        ],
+        [
+          2851.1629684496043,
+          700
+        ],
+        [
+          2851.626543360395,
+          695
+        ],
+        [
+          2852.0901182711855,
+          690
+        ],
+        [
+          2852.553693181976,
+          685
+        ],
+        [
+          2853.0172680927662,
+          680
+        ],
+        [
+          2853.4808430035573,
+          675
+        ],
+        [
+          2853.9444179143475,
+          670
+        ],
+        [
+          2854.4079928251385,
+          665
+        ],
+        [
+          2854.8715677359287,
+          660
+        ],
+        [
+          2855.3351426467198,
+          655
+        ],
+        [
+          2855.79871755751,
+          650
+        ],
+        [
+          2856.2622924683005,
+          645
+        ],
+        [
+          2856.725867379091,
+          640
+        ],
+        [
+          2857.1894422898818,
+          635
+        ],
+        [
+          2857.6530172006724,
+          630
+        ],
+        [
+          2858.116592111463,
+          625
+        ],
+        [
+          2858.5801670222536,
+          620
+        ],
+        [
+          2859.043741933044,
+          615
+        ],
+        [
+          2859.5073168438344,
+          610
+        ],
+        [
+          2859.970891754625,
+          605
+        ],
+        [
+          2860.4344666654156,
+          600
+        ],
+        [
+          2860.898041576206,
+          595
+        ],
+        [
+          2861.1744768675135,
+          590
+        ],
+        [
+          2861.0426982275203,
+          585
+        ],
+        [
+          2860.5350377009963,
+          580
+        ],
+        [
+          2859.895806469406,
+          575
+        ],
+        [
+          2859.0279803437597,
+          570
+        ]
+      ],
+      "Z_banda_34_mm": 443.54708617959653,
+      "pozitie_34": 49,
+      "preluare_34": [
+        [
+          2859.0279803437597,
+          443.54708617959653
+        ],
+        [
+          2854.0279803437597,
+          443.7870861795965
+        ],
+        [
+          2849.0279803437597,
+          444.0270861795965
+        ],
+        [
+          2844.0279803437597,
+          444.2670861795965
+        ],
+        [
+          2839.0279803437597,
+          444.5070861795965
+        ],
+        [
+          2834.0279803437597,
+          444.7470861795965
+        ],
+        [
+          2829.0279803437597,
+          444.98708617959653
+        ],
+        [
+          2824.0279803437597,
+          445.2270861795965
+        ],
+        [
+          2819.0279803437597,
+          445.4670861795965
+        ],
+        [
+          2814.0279803437597,
+          445.7070861795965
+        ],
+        [
+          2809.0279803437597,
+          445.9470861795965
+        ],
+        [
+          2804.0279803437597,
+          446.1870861795965
+        ],
+        [
+          2799.0279803437597,
+          446.42708617959653
+        ],
+        [
+          2794.0279803437597,
+          446.6670861795965
+        ],
+        [
+          2789.0279803437597,
+          446.9070861795965
+        ],
+        [
+          2784.0279803437597,
+          447.1470861795965
+        ],
+        [
+          2779.0279803437597,
+          447.3870861795965
+        ],
+        [
+          2774.0279803437597,
+          447.6270861795965
+        ],
+        [
+          2769.0279803437597,
+          447.8670861795965
+        ],
+        [
+          2764.0279803437597,
+          448.1070861795965
+        ],
+        [
+          2759.0279803437597,
+          448.3470861795965
+        ],
+        [
+          2754.0279803437597,
+          448.5870861795965
+        ],
+        [
+          2749.0279803437597,
+          448.8270861795965
+        ],
+        [
+          2744.0279803437597,
+          449.0670861795965
+        ],
+        [
+          2739.0279803437597,
+          449.3070861795965
+        ],
+        [
+          2734.0279803437597,
+          449.54708617959653
+        ],
+        [
+          2729.0279803437597,
+          449.7870861795965
+        ],
+        [
+          2724.0279803437597,
+          450.0270861795965
+        ],
+        [
+          2719.0279803437597,
+          450.2670861795965
+        ],
+        [
+          2714.0279803437597,
+          450.5070861795965
+        ],
+        [
+          2709.0279803437597,
+          450.7470861795965
+        ],
+        [
+          2704.0279803437597,
+          450.98708617959653
+        ],
+        [
+          2699.0279803437597,
+          451.2270861795965
+        ],
+        [
+          2694.0279803437597,
+          451.4670861795965
+        ],
+        [
+          2689.0279803437597,
+          451.7070861795965
+        ],
+        [
+          2684.0279803437597,
+          451.9470861795965
+        ],
+        [
+          2679.0279803437597,
+          452.1870861795965
+        ],
+        [
+          2674.0279803437597,
+          452.42708617959653
+        ],
+        [
+          2669.0279803437597,
+          452.6670861795965
+        ],
+        [
+          2664.0279803437597,
+          452.9070861795965
+        ],
+        [
+          2659.0279803437597,
+          453.1470861795965
+        ],
+        [
+          2654.0279803437597,
+          453.3870861795965
+        ],
+        [
+          2649.0279803437597,
+          453.6270861795965
+        ],
+        [
+          2644.0279803437597,
+          453.8670861795965
+        ],
+        [
+          2639.0279803437597,
+          454.1070861795965
+        ],
+        [
+          2634.0279803437597,
+          454.3470861795965
+        ],
+        [
+          2629.0279803437597,
+          454.5870861795965
+        ],
+        [
+          2624.0279803437597,
+          454.8270861795965
+        ],
+        [
+          2619.0279803437597,
+          455.0670861795965
+        ],
+        [
+          2614.0279803437597,
+          455.3070861795965
+        ],
+        [
+          2609.0279803437597,
+          455.5470861795965
+        ],
+        [
+          2604.0279803437597,
+          455.7870861795965
+        ],
+        [
+          2599.0279803437597,
+          456.0270861795965
+        ],
+        [
+          2594.0279803437597,
+          456.2670861795965
+        ],
+        [
+          2589.0279803437597,
+          456.5070861795965
+        ],
+        [
+          2584.0279803437597,
+          456.7470861795965
+        ],
+        [
+          2579.0279803437597,
+          456.9870861795965
+        ],
+        [
+          2574.0279803437597,
+          457.2270861795965
+        ],
+        [
+          2569.0279803437597,
+          457.4670861795965
+        ],
+        [
+          2564.0279803437597,
+          457.34861936398687
+        ],
+        [
+          2559.0279803437597,
+          456.38977340675706
+        ],
+        [
+          2554.0279803437597,
+          454.5014161223353
+        ],
+        [
+          2549.0279803437597,
+          451.46794924240214
+        ],
+        [
+          2544.0279803437597,
+          446.76596486861825
+        ],
+        [
+          2539.0279803437597,
+          438.4861694114528
+        ],
+        [
+          2534.0279803437597,
+          317.9780060333047
+        ],
+        [
+          2529.0279803437597,
+          445.3843932408715
+        ],
+        [
+          2524.0279803437597,
+          454.4939855894652
+        ],
+        [
+          2519.0279803437597,
+          459.31559523438057
+        ],
+        [
+          2514.0279803437597,
+          462.34693831034957
+        ],
+        [
+          2509.0279803437597,
+          464.1835592617543
+        ]
+      ]
+    },
+    {
+      "id": "piscina",
+      "W_mm": 1000,
+      "L_mm": 2000,
+      "B_initial_mm": 8,
+      "rezerva_B_mm": 8,
+      "grosime_semipliu_ipoteza_mm": 18.0,
+      "rost_buze_alimentare_mm": 46.0,
+      "rost_buze_la_coborare_mm": 49.420166015625,
+      "intrare_A": {
+        "muchie": [
+          2807,
+          928.7999999970198
+        ],
+        "desprindere": [
+          2792.7342271532025,
+          930.3074273542445
+        ],
+        "joc_tiv_tangent_mm": 0.1946261750041458,
+        "joc_tiv_lasat_1mm_mm": -0.8053738249958542,
+        "ridicare_daca_urmeaza_rola_mm": 3.595772597927521,
+        "z_banda_la_muchie_mm": 925.2042273990922
+      },
+      "revenire_B": {
+        "muchie": [
+          2876,
+          915.5499999970198
+        ],
+        "desprindere": [
+          2892.5795167310375,
+          916.6701580488287
+        ],
+        "joc_tiv_tangent_mm": 0.31592776261686595,
+        "joc_tiv_lasat_1mm_mm": -0.684072237383134,
+        "ridicare_daca_urmeaza_rola_mm": 4.782842773066932,
+        "z_banda_la_muchie_mm": 910.7671572239528
+      },
+      "intrare_B_joc_tangent_A_mm": 6.880692312007113,
+      "cursa_limba": [
+        {
+          "unghi_grade": 10.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 96.65610691040433,
+          "joc_B_mm": 111.15845186435239,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 9.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 94.91776831204422,
+          "joc_B_mm": 109.54825688809863,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 9.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 93.18079713555557,
+          "joc_B_mm": 107.93926554200924,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 9.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 91.44530531319377,
+          "joc_B_mm": 106.33156379330799,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 9.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 89.71123094552007,
+          "joc_B_mm": 104.7252423469995,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 8.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 87.97829838537564,
+          "joc_B_mm": 103.1203970028209,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 8.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 86.24707778294884,
+          "joc_B_mm": 101.51636582460097,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 8.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 84.51780622146693,
+          "joc_B_mm": 99.9127710910242,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 8.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 82.790639785092,
+          "joc_B_mm": 98.31092995880162,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 7.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 81.06574696052435,
+          "joc_B_mm": 96.7109608174957,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 7.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 79.3433099396258,
+          "joc_B_mm": 95.11298936689103,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 7.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 77.62352608582728,
+          "joc_B_mm": 93.51714921567995,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 7.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 75.90660958818351,
+          "joc_B_mm": 91.92358253822533,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 6.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 74.19279333086857,
+          "joc_B_mm": 90.3323648877528,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 6.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 72.48233101053857,
+          "joc_B_mm": 88.74159267875318,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 6.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 70.77549953947835,
+          "joc_B_mm": 87.15333338020034,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 6.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 69.07260177893986,
+          "joc_B_mm": 85.5679506711963,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 5.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 67.3739696547937,
+          "joc_B_mm": 83.98563849159855,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 5.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 65.67996771677649,
+          "joc_B_mm": 82.40660470734181,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 5.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 63.99082941209807,
+          "joc_B_mm": 80.83107239107632,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 5.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 62.30524073603325,
+          "joc_B_mm": 79.25928124071525,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 4.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 60.62525681909808,
+          "joc_B_mm": 77.69025515715711,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 4.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 58.95160191998829,
+          "joc_B_mm": 76.12377546942922,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 4.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 57.28486403076071,
+          "joc_B_mm": 74.56177561700109,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 4.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 55.62569808191591,
+          "joc_B_mm": 73.0045738418146,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 3.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 53.97483539390565,
+          "joc_B_mm": 71.4525144595791,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 3.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 52.332600022117205,
+          "joc_B_mm": 69.90597051778028,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 3.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 50.697176985354794,
+          "joc_B_mm": 68.36483429388848,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 3.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 49.07246676345732,
+          "joc_B_mm": 66.82698338654477,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 2.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 47.45967526847713,
+          "joc_B_mm": 65.29582694485774,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 2.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 45.860092295388725,
+          "joc_B_mm": 63.77188383293463,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 2.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 44.27344921002419,
+          "joc_B_mm": 62.25430496240894,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 2.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 42.69942008156809,
+          "joc_B_mm": 60.74224463386418,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 1.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 41.14316546833984,
+          "joc_B_mm": 59.23905662822175,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 1.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 39.60681200842218,
+          "joc_B_mm": 57.74546355486105,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 1.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 38.08934337741852,
+          "joc_B_mm": 56.2622591317479,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 1.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 36.592963215392984,
+          "joc_B_mm": 54.79030382488433,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 0.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 35.124270923298184,
+          "joc_B_mm": 53.32603689657893,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 0.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 33.68046620316914,
+          "joc_B_mm": 51.874211034842176,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 0.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 32.2689999604906,
+          "joc_B_mm": 50.43657234353823,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": 0.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 30.89218446331,
+          "joc_B_mm": 49.011755420613575,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -0.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 29.55375208224286,
+          "joc_B_mm": 47.600232222750186,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -0.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 28.257863082241347,
+          "joc_B_mm": 46.20387319437935,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -0.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 27.012440957689357,
+          "joc_B_mm": 44.82320711419419,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -1.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 25.816104769159857,
+          "joc_B_mm": 43.463877748536845,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -1.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 24.640944638720395,
+          "joc_B_mm": 42.127239835800026,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -1.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 23.517623650627574,
+          "joc_B_mm": 40.80897811048923,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -1.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 22.46333070810571,
+          "joc_B_mm": 39.51374371729053,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -2.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 21.486841500381193,
+          "joc_B_mm": 38.22616235616086,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -2.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 20.60288714014115,
+          "joc_B_mm": 36.95606891151059,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -2.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 19.819214179080475,
+          "joc_B_mm": 35.719256401418185,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -2.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 19.143142638169923,
+          "joc_B_mm": 34.516844461537886,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -3.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.58557731311418,
+          "joc_B_mm": 33.34874920511924,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -3.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.157770222617792,
+          "joc_B_mm": 32.21646285059654,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -3.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.85732744287005,
+          "joc_B_mm": 31.12614184474152,
+          "compresie_A_mm": 0.14267255712994853,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -3.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.708702008258495,
+          "joc_B_mm": 30.083835820130066,
+          "compresie_A_mm": 0.29129799174150506,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -4.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.692092067493466,
+          "joc_B_mm": 29.09279893165629,
+          "compresie_A_mm": 0.30790793250653437,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -4.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.76937591441278,
+          "joc_B_mm": 28.153746244467353,
+          "compresie_A_mm": 0.2306240855872197,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -4.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.842305796777946,
+          "joc_B_mm": 27.279011296265967,
+          "compresie_A_mm": 0.15769420322205363,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -4.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.90725200610896,
+          "joc_B_mm": 26.467350035282664,
+          "compresie_A_mm": 0.0927479938910416,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -5.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.96421330592486,
+          "joc_B_mm": 25.729642407750532,
+          "compresie_A_mm": 0.03578669407513857,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -5.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.01318861176403,
+          "joc_B_mm": 25.061549290845946,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -5.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.05417699120717,
+          "joc_B_mm": 24.47730435143863,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -5.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.08626898533711,
+          "joc_B_mm": 23.971611416803857,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -6.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.109935420972548,
+          "joc_B_mm": 23.568607762960433,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -6.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.12561308829149,
+          "joc_B_mm": 23.252093471921402,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -6.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.133301688815347,
+          "joc_B_mm": 22.976203104152777,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -6.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.1330010761629,
+          "joc_B_mm": 22.692815805093232,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -7.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.12471125605777,
+          "joc_B_mm": 22.40803101623585,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -7.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.108432386326886,
+          "joc_B_mm": 22.21654073435448,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -7.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.084164776895804,
+          "joc_B_mm": 21.57112500868698,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -7.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.05190888978482,
+          "joc_B_mm": 20.808665961014153,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -8.0,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 18.011665339099352,
+          "joc_B_mm": 20.088678889990515,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -8.25,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.9634348910191,
+          "joc_B_mm": 19.410118719319698,
+          "compresie_A_mm": 0.036565108980898486,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -8.5,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.90721846378212,
+          "joc_B_mm": 18.77508172304165,
+          "compresie_A_mm": 0.09278153621788121,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -8.75,
+          "cedare_mm": 0.0,
+          "joc_A_mm": 17.84301712766815,
+          "joc_B_mm": 18.190669022165242,
+          "compresie_A_mm": 0.1569828723318487,
+          "compresie_B_mm": 0.0,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -9.0,
+          "cedare_mm": 0.450439453125,
+          "joc_A_mm": 17.993279002975697,
+          "joc_B_mm": 17.877500630692232,
+          "compresie_A_mm": 0.006720997024302733,
+          "compresie_B_mm": 0.12249936930776784,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -9.25,
+          "cedare_mm": 1.339599609375,
+          "joc_A_mm": 18.351754743559646,
+          "joc_B_mm": 17.832895450605122,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.16710454939487818,
+          "reactie_opritor_echivalenta_N": 0.00024913785225633145
+        },
+        {
+          "unghi_grade": -9.5,
+          "cedare_mm": 2.125732421875,
+          "joc_A_mm": 18.649946101931636,
+          "joc_B_mm": 17.793713840574075,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.20628615942592532,
+          "reactie_opritor_echivalenta_N": 0
+        },
+        {
+          "unghi_grade": -9.75,
+          "cedare_mm": 2.823486328125,
+          "joc_A_mm": 18.89553700802519,
+          "joc_B_mm": 17.75872377283751,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.24127622716249064,
+          "reactie_opritor_echivalenta_N": 0.00020382151248127256
+        },
+        {
+          "unghi_grade": -10.0,
+          "cedare_mm": 3.420166015625,
+          "joc_A_mm": 19.08283926466366,
+          "joc_B_mm": 17.72903183968426,
+          "compresie_A_mm": 0.0,
+          "compresie_B_mm": 0.2709681603157392,
+          "reactie_opritor_echivalenta_N": 0
+        }
+      ],
+      "compresie_B_fara_cedare_mm": 1.9786224410916375,
+      "rost_minim_benzi_la_coborare_mm": 44.16657054838261,
+      "rezerva_rost_doua_semipliuri_mm": 8.166570548382609,
+      "presor_A": {
+        "joc_vertical_mm": 11.799163438054052,
+        "Y_min_mm": 2734.5,
+        "Z_banda_mm": 935.6664053131282,
+        "Z_presor_mm": 947.4655687511822,
+        "compresie_sau_ridicare_necesara_mm": 6.200836561945948
+      },
+      "presor_B": {
+        "joc_vertical_mm": 6.818756377458726,
+        "Y_min_mm": 3165.5,
+        "Z_banda_mm": 929.9088382073978,
+        "Z_presor_mm": 936.7275945848565,
+        "compresie_sau_ridicare_necesara_mm": 11.181243622541274
+      },
+      "Y_linie_pliu_mm": 2836.8,
+      "lungime_sustinuta_pana_la_tangenta_din_spate_mm": 875.2717640742308,
+      "depasire_tiv_din_fata_mm": 124.72823592576924,
+      "unghi_atingere_traiectorie_grade_la_pas_025": -4.25,
+      "rezerva_in_spate_la_prelungire_170_mm": 45.27176407423076,
+      "tiv_B_rev_sec_dupa_miscarea_efectiva": 5.333206603327815,
+      "traseu": [
+        [
+          2500,
+          953.18
+        ],
+        [
+          2544.0770504034995,
+          953.1899896318246
+        ],
+        [
+          2792.7342271532025,
+          930.3074273542445
+        ],
+        [
+          2807,
+          928.7999999970198
+        ],
+        [
+          2815.46,
+          928.0190000013342
+        ],
+        [
+          2876,
+          915.5499999970198
+        ],
+        [
+          2892.5795167310375,
+          916.6701580488287
+        ],
+        [
+          3710.2497421165654,
+          956.3332659966342
+        ]
+      ],
+      "s_mijloc_mm": 338.41398364119186,
+      "canal": [
+        [
+          2844.497268728246,
+          885
+        ],
+        [
+          2844.942350274425,
+          880
+        ],
+        [
+          2845.405925185216,
+          875
+        ],
+        [
+          2845.869500096006,
+          870
+        ],
+        [
+          2846.3330750067967,
+          865
+        ],
+        [
+          2846.7966499175873,
+          860
+        ],
+        [
+          2847.260224828378,
+          855
+        ],
+        [
+          2847.7237997391685,
+          850
+        ],
+        [
+          2848.187374649959,
+          845
+        ],
+        [
+          2848.6509495607497,
+          840
+        ],
+        [
+          2849.1145244715403,
+          835
+        ],
+        [
+          2849.578099382331,
+          830
+        ],
+        [
+          2850.041674293121,
+          825
+        ],
+        [
+          2850.505249203912,
+          820
+        ],
+        [
+          2850.9688241147023,
+          815
+        ],
+        [
+          2851.4323990254934,
+          810
+        ],
+        [
+          2851.8959739362836,
+          805
+        ],
+        [
+          2852.359548847074,
+          800
+        ],
+        [
+          2852.823123757865,
+          795
+        ],
+        [
+          2853.286698668655,
+          790
+        ],
+        [
+          2853.750273579446,
+          785
+        ],
+        [
+          2854.213848490236,
+          780
+        ],
+        [
+          2854.677423401027,
+          775
+        ],
+        [
+          2855.1409983118174,
+          770
+        ],
+        [
+          2855.6045732226085,
+          765
+        ],
+        [
+          2856.0681481333986,
+          760
+        ],
+        [
+          2856.531723044189,
+          755
+        ],
+        [
+          2856.99529795498,
+          750
+        ],
+        [
+          2857.4588728657704,
+          745
+        ],
+        [
+          2857.922447776561,
+          740
+        ],
+        [
+          2858.3860226873517,
+          735
+        ],
+        [
+          2858.8495975981423,
+          730
+        ],
+        [
+          2859.313172508933,
+          725
+        ],
+        [
+          2859.7767474197235,
+          720
+        ],
+        [
+          2860.2403223305137,
+          715
+        ],
+        [
+          2860.7038972413043,
+          710
+        ],
+        [
+          2861.167472152095,
+          705
+        ],
+        [
+          2861.6310470628855,
+          700
+        ],
+        [
+          2862.094621973676,
+          695
+        ],
+        [
+          2862.5581968844667,
+          690
+        ],
+        [
+          2863.0217717952573,
+          685
+        ],
+        [
+          2863.4853467060475,
+          680
+        ],
+        [
+          2863.9489216168386,
+          675
+        ],
+        [
+          2864.4124965276287,
+          670
+        ],
+        [
+          2864.87607143842,
+          665
+        ],
+        [
+          2865.33964634921,
+          660
+        ],
+        [
+          2865.803221260001,
+          655
+        ],
+        [
+          2866.266796170791,
+          650
+        ],
+        [
+          2866.730371081582,
+          645
+        ],
+        [
+          2867.1939459923724,
+          640
+        ],
+        [
+          2867.657520903163,
+          635
+        ],
+        [
+          2868.1210958139536,
+          630
+        ],
+        [
+          2868.5846707247442,
+          625
+        ],
+        [
+          2869.048245635535,
+          620
+        ],
+        [
+          2869.5118205463255,
+          615
+        ],
+        [
+          2869.9753954571156,
+          610
+        ],
+        [
+          2870.438970367906,
+          605
+        ],
+        [
+          2870.902545278697,
+          600
+        ],
+        [
+          2871.3661201894874,
+          595
+        ],
+        [
+          2871.6425554807947,
+          590
+        ],
+        [
+          2871.5107768408016,
+          585
+        ],
+        [
+          2871.0031163142776,
+          580
+        ],
+        [
+          2870.3638850826874,
+          575
+        ],
+        [
+          2869.496058957041,
+          570
+        ]
+      ],
+      "Z_banda_34_mm": 501.96486265545815,
+      "pozitie_34": 47,
+      "preluare_34": [
+        [
+          2869.496058957041,
+          501.96486265545815
+        ],
+        [
+          2874.496058957041,
+          502.6947304060167
+        ],
+        [
+          2879.496058957041,
+          503.42459815657514
+        ],
+        [
+          2884.496058957041,
+          504.15446590713367
+        ],
+        [
+          2889.496058957041,
+          504.88433365769214
+        ],
+        [
+          2894.496058957041,
+          505.61420140825066
+        ],
+        [
+          2899.496058957041,
+          506.27103075342427
+        ],
+        [
+          2904.496058957041,
+          506.13730767718715
+        ],
+        [
+          2909.496058957041,
+          505.21180092746516
+        ],
+        [
+          2914.496058957041,
+          504.21640715877743
+        ],
+        [
+          2919.496058957041,
+          503.22101339008964
+        ],
+        [
+          2924.496058957041,
+          502.2256196214019
+        ],
+        [
+          2929.496058957041,
+          501.2302258527141
+        ],
+        [
+          2934.496058957041,
+          500.2348320840264
+        ],
+        [
+          2939.496058957041,
+          499.2394383153386
+        ],
+        [
+          2944.496058957041,
+          498.24404454665085
+        ],
+        [
+          2949.496058957041,
+          497.24865077796306
+        ],
+        [
+          2954.496058957041,
+          496.25325700927533
+        ],
+        [
+          2959.496058957041,
+          495.2578632405876
+        ],
+        [
+          2964.496058957041,
+          494.2624694718998
+        ],
+        [
+          2969.496058957041,
+          493.2670757032121
+        ],
+        [
+          2974.496058957041,
+          492.2716819345243
+        ],
+        [
+          2979.496058957041,
+          491.27628816583655
+        ],
+        [
+          2984.496058957041,
+          490.28089439714876
+        ],
+        [
+          2989.496058957041,
+          489.285500628461
+        ],
+        [
+          2994.496058957041,
+          488.29010685977323
+        ],
+        [
+          2999.496058957041,
+          487.2947130910855
+        ],
+        [
+          3004.496058957041,
+          486.2993193223977
+        ],
+        [
+          3009.496058957041,
+          485.30392555371
+        ],
+        [
+          3014.496058957041,
+          484.3085317850222
+        ],
+        [
+          3019.496058957041,
+          483.31313801633445
+        ],
+        [
+          3024.496058957041,
+          482.3177442476467
+        ],
+        [
+          3029.496058957041,
+          481.3223504789589
+        ],
+        [
+          3034.496058957041,
+          480.3269567102712
+        ],
+        [
+          3039.496058957041,
+          479.3315629415834
+        ],
+        [
+          3044.496058957041,
+          478.33616917289567
+        ],
+        [
+          3049.496058957041,
+          477.3407754042079
+        ],
+        [
+          3054.496058957041,
+          476.34538163552014
+        ],
+        [
+          3059.496058957041,
+          475.34998786683235
+        ],
+        [
+          3064.496058957041,
+          474.3545940981446
+        ],
+        [
+          3069.496058957041,
+          473.3592003294568
+        ],
+        [
+          3074.496058957041,
+          472.3638065607691
+        ],
+        [
+          3079.496058957041,
+          471.36841279208136
+        ],
+        [
+          3084.496058957041,
+          470.37301902339357
+        ],
+        [
+          3089.496058957041,
+          469.37762525470583
+        ],
+        [
+          3094.496058957041,
+          468.38223148601804
+        ],
+        [
+          3099.496058957041,
+          467.3868377173303
+        ],
+        [
+          3104.496058957041,
+          466.3914439486425
+        ],
+        [
+          3109.496058957041,
+          465.3960501799548
+        ],
+        [
+          3114.496058957041,
+          464.400656411267
+        ],
+        [
+          3119.496058957041,
+          463.40526264257926
+        ],
+        [
+          3124.496058957041,
+          462.40986887389147
+        ],
+        [
+          3129.496058957041,
+          461.41447510520373
+        ],
+        [
+          3134.496058957041,
+          460.41908133651594
+        ],
+        [
+          3139.496058957041,
+          459.4236875678282
+        ],
+        [
+          3144.496058957041,
+          458.4282937991405
+        ],
+        [
+          3149.496058957041,
+          457.4329000304527
+        ],
+        [
+          3154.496058957041,
+          456.43750626176495
+        ],
+        [
+          3159.496058957041,
+          455.44211249307716
+        ],
+        [
+          3164.496058957041,
+          454.4467187243894
+        ],
+        [
+          3169.496058957041,
+          453.45132495570164
+        ],
+        [
+          3174.496058957041,
+          452.4559311870139
+        ],
+        [
+          3179.496058957041,
+          451.4605374183261
+        ],
+        [
+          3184.496058957041,
+          450.4651436496384
+        ],
+        [
+          3189.496058957041,
+          449.4697498809506
+        ],
+        [
+          3194.496058957041,
+          448.47435611226285
+        ],
+        [
+          3199.496058957041,
+          447.47896234357506
+        ],
+        [
+          3204.496058957041,
+          446.48356857488733
+        ],
+        [
+          3209.496058957041,
+          445.4881748061996
+        ],
+        [
+          3214.496058957041,
+          444.4927810375118
+        ],
+        [
+          3219.496058957041,
+          443.49738726882407
+        ]
+      ]
+    }
+  ],
+  "piscina_la_opritorul_B16": {
+    "depasire_tiv_din_fata_mm": 120.84199343217188,
+    "intrare_B_joc_tangent_A_mm": 6.142230773545634,
+    "rezerva_in_spate_la_prelungire_170_mm": 49.158006567828124
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "date": {
+    "format_cm": [
+      100,
+      200
+    ],
+    "t_6_straturi_mm": 36.0,
+    "t_12_straturi_necomprimat_mm": 72.0,
+    "viteza_mm_s": 180.0,
+    "iesire_F1_YZ_mm": [
+      2871.7859759492285,
+      570
+    ]
+  },
+  "inversare_fara_tuburi": {
+    "lungimea_dupa_F1_mm": 1000.0,
+    "mijlocul_pe_material_mm": 500.0,
+    "cap_tiv_YZ_la_inversare_mm": [
+      2386.9438096575723,
+      516.65228148944
+    ],
+    "marja_31_inainte_de_inversare_mm": 2.0212856687568035,
+    "deschidere_pana_la_gura_32_mm": 113.07562078579576,
+    "timp_avans_ideal_la_180_mm_s_s": 0.6379898751413017,
+    "traseu_pachet_6_straturi": {
+      "grosime_mm": 36.0,
+      "marja_mm": 23.090653842815428,
+      "prim_contact": null
+    },
+    "marja_6_straturi_la_reglaj24_mm": 4.274632455564916,
+    "impunere_pliu": {
+      "t": 54,
+      "alunecare_relativa_mm_s": [
+        -30,
+        0,
+        30
+      ],
+      "abatere_linie_pliu_mm": [
+        -9.569848127119526,
+        0,
+        9.569848127119526
+      ]
+    },
+    "lungime_activa_dreapta_de_la_gura_32_mm": 351.04990394853166,
+    "depasire_posibila_tiv_daca_senzorul_este_la_gura_mm": 148.95009605146834,
+    "joc_32_la_deschidere_maxima_mm": 59.09065384281551
+  },
+  "culoare": [
+    {
+      "faza": "47 +Y \u00b7 P32",
+      "reglaj_mm": 24,
+      "joc_normal_mm": 40.27463245556494,
+      "sectiune_critica_mm": [
+        [
+          2985.5240985322803,
+          490.07623355971725
+        ],
+        [
+          2993.3876114871837,
+          529.5757422077867
+        ]
+      ],
+      "treceri": [
+        {
+          "grosime_mm": 48,
+          "marja_mm": -7.725367544435162,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 92.32281832692448,
+            "YZ_centru_mm": [
+              2962.768997982403,
+              519.0772577776131
+            ]
+          }
+        },
+        {
+          "grosime_mm": 54,
+          "marja_mm": -13.725367544435104,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 83.59638732820405,
+            "YZ_centru_mm": [
+              2954.221085032958,
+              523.8378365295524
+            ]
+          }
+        },
+        {
+          "grosime_mm": 55,
+          "marja_mm": -14.725367544435088,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 82.36727100853449,
+            "YZ_centru_mm": [
+              2953.0173862966712,
+              524.5872791896655
+            ]
+          }
+        },
+        {
+          "grosime_mm": 56,
+          "marja_mm": -15.725367544435118,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 81.175839726141,
+            "YZ_centru_mm": [
+              2951.850647313106,
+              525.3293639482685
+            ]
+          }
+        },
+        {
+          "grosime_mm": 57,
+          "marja_mm": -16.725367544435038,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 80.02323875869654,
+            "YZ_centru_mm": [
+              2950.721990842952,
+              526.0638672875624
+            ]
+          }
+        },
+        {
+          "grosime_mm": 60,
+          "marja_mm": -19.72536754443511,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 76.78027313860204,
+            "YZ_centru_mm": [
+              2947.546724373515,
+              528.2254308265359
+            ]
+          }
+        },
+        {
+          "grosime_mm": 66,
+          "marja_mm": -25.725367544434985,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 71.02416278641759,
+            "YZ_centru_mm": [
+              2941.911966176998,
+              532.4060623608176
+            ]
+          }
+        },
+        {
+          "grosime_mm": 72,
+          "marja_mm": -31.725367544435063,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 65.97218904997642,
+            "YZ_centru_mm": [
+              2936.9677956758787,
+              536.4492125573531
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "faza": "47 +Y \u00b7 P32",
+      "reglaj_mm": 40,
+      "joc_normal_mm": 59.09065384281551,
+      "sectiune_critica_mm": [
+        [
+          2997.8503212954147,
+          487.62234449374097
+        ],
+        [
+          3009.3876114871837,
+          545.5757422077867
+        ]
+      ],
+      "treceri": [
+        {
+          "grosime_mm": 48,
+          "marja_mm": 11.090653842815442,
+          "prim_contact": null
+        },
+        {
+          "grosime_mm": 54,
+          "marja_mm": 5.0906538428154775,
+          "prim_contact": null
+        },
+        {
+          "grosime_mm": 55,
+          "marja_mm": 4.090653842815517,
+          "prim_contact": null
+        },
+        {
+          "grosime_mm": 56,
+          "marja_mm": 3.0906538428153922,
+          "prim_contact": null
+        },
+        {
+          "grosime_mm": 57,
+          "marja_mm": 2.0906538428154704,
+          "prim_contact": null
+        },
+        {
+          "grosime_mm": 60,
+          "marja_mm": -0.9093461571844834,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 123.62318653560865,
+            "YZ_centru_mm": [
+              2993.4881011164866,
+              519.0794787995578
+            ]
+          }
+        },
+        {
+          "grosime_mm": 66,
+          "marja_mm": -6.90934615718438,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 105.81892964517243,
+            "YZ_centru_mm": [
+              2976.0370744808733,
+              525.6124783285231
+            ]
+          }
+        },
+        {
+          "grosime_mm": 72,
+          "marja_mm": -12.909346157184505,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 95.8439686698163,
+            "YZ_centru_mm": [
+              2966.2646643370363,
+              530.6168284558771
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "faza": "49 \u2212Y \u00b7 P31",
+      "reglaj_mm": 20,
+      "joc_normal_mm": 39.9990563802251,
+      "sectiune_critica_mm": [
+        [
+          2567.4919319924857,
+          457.51752385053555
+        ],
+        [
+          2567.20967239075,
+          497.5155843138337
+        ]
+      ],
+      "treceri": [
+        {
+          "grosime_mm": 48,
+          "marja_mm": -7.998827974399735,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 252.2272043291176,
+            "YZ_centru_mm": [
+              2619.848836223986,
+              479.0553171904171
+            ]
+          }
+        },
+        {
+          "grosime_mm": 54,
+          "marja_mm": -13.998528987820931,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 214.3363937006059,
+            "YZ_centru_mm": [
+              2657.696071921694,
+              480.2421038885611
+            ]
+          }
+        },
+        {
+          "grosime_mm": 55,
+          "marja_mm": -14.998484587441665,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 208.0212585958538,
+            "YZ_centru_mm": [
+              2664.003944537979,
+              480.4399016715851
+            ]
+          }
+        },
+        {
+          "grosime_mm": 56,
+          "marja_mm": -15.998441562877119,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 201.70612349110215,
+            "YZ_centru_mm": [
+              2670.3118171542633,
+              480.6376994546091
+            ]
+          }
+        },
+        {
+          "grosime_mm": 57,
+          "marja_mm": -16.998399848193323,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 195.39098838635005,
+            "YZ_centru_mm": [
+              2676.619689770548,
+              480.8354972376331
+            ]
+          }
+        },
+        {
+          "grosime_mm": 60,
+          "marja_mm": -19.998281904073355,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 176.4455830720942,
+            "YZ_centru_mm": [
+              2695.543307619402,
+              481.42889058670505
+            ]
+          }
+        },
+        {
+          "grosime_mm": 66,
+          "marja_mm": -25.998072481174663,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 138.55477244358246,
+            "YZ_centru_mm": [
+              2733.3905433171103,
+              482.615677284849
+            ]
+          }
+        },
+        {
+          "grosime_mm": 72,
+          "marja_mm": -31.99788647629523,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 101.48862579288837,
+            "YZ_centru_mm": [
+              2770.4140634114265,
+              483.84200233195577
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "faza": "49 \u2212Y \u00b7 P31",
+      "reglaj_mm": 40,
+      "joc_normal_mm": 56.21258796492702,
+      "sectiune_critica_mm": [
+        [
+          2188.6958723125545,
+          552.8489241343286
+        ],
+        [
+          2203.6912407414848,
+          607.024508777185
+        ]
+      ],
+      "treceri": [
+        {
+          "grosime_mm": 48,
+          "marja_mm": 8.212587964927089,
+          "prim_contact": null
+        },
+        {
+          "grosime_mm": 54,
+          "marja_mm": 2.212587964927163,
+          "prim_contact": null
+        },
+        {
+          "grosime_mm": 55,
+          "marja_mm": 1.2125879649270352,
+          "prim_contact": null
+        },
+        {
+          "grosime_mm": 56,
+          "marja_mm": 0.21258796492706367,
+          "prim_contact": null
+        },
+        {
+          "grosime_mm": 57,
+          "marja_mm": -0.7874120350729115,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 628.2568155287403,
+            "YZ_centru_mm": [
+              2258.005525215662,
+              563.236167386926
+            ]
+          }
+        },
+        {
+          "grosime_mm": 60,
+          "marja_mm": -3.7874120350729577,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 384.38580615962456,
+            "YZ_centru_mm": [
+              2492.8696739627767,
+              499.7840499446455
+            ]
+          }
+        },
+        {
+          "grosime_mm": 66,
+          "marja_mm": -9.787412035072908,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 278.380378199351,
+            "YZ_centru_mm": [
+              2593.725738847836,
+              489.31958789937414
+            ]
+          }
+        },
+        {
+          "grosime_mm": 72,
+          "marja_mm": -15.787412035072897,
+          "prim_contact": {
+            "reper": "presor",
+            "distanta_mm": 240.48956757083977,
+            "YZ_centru_mm": [
+              2631.5729745455437,
+              490.5063745975181
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "jet_39": [
+    {
+      "axa_YZ_mm": [
+        2839,
+        537
+      ],
+      "unghi_in_jos_grade": 45,
+      "gura_YZ_mm": [
+        2845.363961030679,
+        530.636038969321
+      ],
+      "raza_YZ_mm": [
+        [
+          2845.363961030679,
+          530.636038969321
+        ],
+        [
+          2895,
+          481.0
+        ]
+      ],
+      "intersectie_cu_banda": true,
+      "degajare_tub_piese_mm": 13.239670133236338,
+      "degajare_tub_textil_mm": -5.927335979856412,
+      "degajare_ax_jet_piese_mm": 0.0,
+      "tinta_la_Y_iesire_F1_mm": [
+        2871.7859759492285,
+        504.2140240507715
+      ],
+      "distanta_gura_tinta_mm": 37.366
+    },
+    {
+      "axa_YZ_mm": [
+        2833.5,
+        545.5
+      ],
+      "unghi_in_jos_grade": 26,
+      "gura_YZ_mm": [
+        2841.5891464166925,
+        541.5546596788982
+      ],
+      "raza_YZ_mm": [
+        [
+          2841.5891464166925,
+          541.5546596788982
+        ],
+        [
+          2895,
+          515.5044458031995
+        ]
+      ],
+      "intersectie_cu_banda": false,
+      "degajare_tub_piese_mm": 3.1686497212532316,
+      "degajare_tub_textil_mm": 3.2779609918646884,
+      "degajare_ax_jet_piese_mm": 9.713736347592901,
+      "tinta_la_Y_iesire_F1_mm": [
+        2871.7859759492285,
+        526.8266818445124
+      ],
+      "distanta_gura_tinta_mm": 33.597
+    }
+  ],
+  "plaja_axe_jet_39": [
+    {
+      "axa_YZ_mm": [
+        2833.5,
+        545.5
+      ],
+      "unghi_in_jos_grade": 22,
+      "gura_YZ_mm": [
+        2841.844654691101,
+        542.1285406592568
+      ],
+      "raza_YZ_mm": [
+        [
+          2841.844654691101,
+          542.1285406592568
+        ],
+        [
+          2895,
+          520.6523871111378
+        ]
+      ],
+      "intersectie_cu_banda": false,
+      "degajare_tub_piese_mm": 3.1686497212532316,
+      "degajare_tub_textil_mm": 3.2779609918646884,
+      "degajare_ax_jet_piese_mm": 14.807692014865225,
+      "tinta_la_Y_iesire_F1_mm": [
+        2871.7859759492285,
+        530.0314616348177
+      ],
+      "distanta_gura_tinta_mm": 32.293
+    },
+    {
+      "axa_YZ_mm": [
+        2833.5,
+        545.5
+      ],
+      "unghi_in_jos_grade": 26,
+      "gura_YZ_mm": [
+        2841.5891464166925,
+        541.5546596788982
+      ],
+      "raza_YZ_mm": [
+        [
+          2841.5891464166925,
+          541.5546596788982
+        ],
+        [
+          2895,
+          515.5044458031995
+        ]
+      ],
+      "intersectie_cu_banda": false,
+      "degajare_tub_piese_mm": 3.1686497212532316,
+      "degajare_tub_textil_mm": 3.2779609918646884,
+      "degajare_ax_jet_piese_mm": 9.713736347592901,
+      "tinta_la_Y_iesire_F1_mm": [
+        2871.7859759492285,
+        526.8266818445124
+      ],
+      "distanta_gura_tinta_mm": 33.597
+    },
+    {
+      "axa_YZ_mm": [
+        2833.5,
+        545.5
+      ],
+      "unghi_in_jos_grade": 30,
+      "gura_YZ_mm": [
+        2841.29422863406,
+        541.0
+      ],
+      "raza_YZ_mm": [
+        [
+          2841.29422863406,
+          541.0
+        ],
+        [
+          2895,
+          509.992958444838
+        ]
+      ],
+      "intersectie_cu_banda": false,
+      "degajare_tub_piese_mm": 3.1686497212532316,
+      "degajare_tub_textil_mm": 3.2779609918646884,
+      "degajare_ax_jet_piese_mm": 4.260047079432103,
+      "tinta_la_Y_iesire_F1_mm": [
+        2871.7859759492285,
+        523.3955814795254
+      ],
+      "distanta_gura_tinta_mm": 35.209
+    }
+  ]
+}

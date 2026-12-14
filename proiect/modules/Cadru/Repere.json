@@ -1,0 +1,56 @@
+[
+  {
+    "id": "CB-TALPA",
+    "source": "modules/Cadru/CB-TALPA.dxf",
+    "t": 8,
+    "material": "S235JR",
+    "cantitate": 6,
+    "statut": "prototip",
+    "observatii": "Talpă de ancorare 100×76, patru Ø13. Se sudează la coloană în gabarit."
+  },
+  {
+    "id": "CB-LF-TALPA",
+    "source": "modules/Cadru/CB-COLIER.dxf",
+    "t": 8,
+    "material": "S235JR",
+    "cantitate": 4,
+    "statut": "prototip",
+    "observatii": "Contratalpă 116×68, patru Ø9 la 86×36. Plan înclinat 0,4592°."
+  },
+  {
+    "id": "CB-A1",
+    "source": "modules/Cadru/CB-A1.dxf",
+    "t": 8,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Contratalpă F1. Găuri aceleași cu talpa casetei."
+  },
+  {
+    "id": "CB-A2",
+    "source": "modules/Cadru/CB-A2.dxf",
+    "t": 8,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Contratalpă F1. Găuri aceleași cu talpa casetei."
+  },
+  {
+    "id": "CB-A3",
+    "source": "modules/Cadru/CB-A3.dxf",
+    "t": 8,
+    "material": "S235JR",
+    "cantitate": 4,
+    "statut": "prototip",
+    "observatii": "Contratalpă F1. Găuri aceleași cu talpa casetei."
+  },
+  {
+    "id": "CB-B",
+    "source": "modules/Cadru/CB-B.dxf",
+    "t": 8,
+    "material": "S235JR",
+    "cantitate": 6,
+    "statut": "prototip",
+    "observatii": "Trei contraplăci pe fiecare latură la Y3030, 3435 și 3840. Găuri comune cu talpa șinei B."
+  }
+]

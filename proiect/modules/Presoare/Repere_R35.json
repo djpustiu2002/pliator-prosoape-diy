@@ -1,0 +1,6 @@
+[
+  {"id":"R35-P31-OBRAZ-T5","source":"modules/Presoare/R35_31_wall.dxf","t":5,"material":"S235JR","cantitate":2,"statut":"R35 prototip","observatii":"Obrazul presorului 31 cu trecere Ø30 pentru fusul comun. Alezajele pentru M8 cu cap înecat se prelucrează dinspre fața interioară pentru axul 31.4 și dinspre exterior pentru celelalte role fixe. Cele două piese se execută în oglindă. Pilotul Ø5 al opritorului se filetează M6."},
+  {"id":"R35-P32-OBRAZ-T5","source":"modules/Presoare/R35_32_wall.dxf","t":5,"material":"S235JR","cantitate":2,"statut":"R35 prototip","observatii":"Obrazul 32 cu axa spate Y3518,276/Z521,231 la B=0. Trecere Ø30, orificii M8 la pas 71, degajări de cursă și două Ø6,6 suplimentare per obraz la traversa spate. Execută înecurile în oglindă. Filetează M6 la pilotul Ø5 al opritorului."},
+  {"id":"R35-P31-BRAT-T6","source":"modules/Presoare/R35_31_arm.dxf","t":6,"material":"S355JR","cantitate":2,"statut":"R35 prototip","observatii":"Braț între 31.4 și 31.5. Două perechi de Ø8,6 la pas de 71. Înec 90° dinspre obraz până când capul M8 rămâne la nivelul feței."},
+  {"id":"R35-P32-BRAT-T6","source":"modules/Presoare/R35_32_arm.dxf","t":6,"material":"S355JR","cantitate":2,"statut":"R35 prototip","observatii":"Braț între 32.4 și 32.1. Două perechi de Ø8,6 la pas de 71. Înec 90° dinspre obraz până când capul M8 rămâne la nivelul feței."}
+]

@@ -1,0 +1,371 @@
+<div id="f1-r29-cycle">
+  <style>
+    #f1-r29-cycle { display: grid; gap: calc(var(--font-size-base, 14px) * .85); }
+    #f1-r29-cycle .cycle-options { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 14px; }
+    #f1-r29-cycle .cycle-format { display: grid; gap: 3px; }
+    #f1-r29-cycle .cycle-options label { margin: 0; }
+    #f1-r29-cycle .cycle-stage { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    #f1-r29-cycle .cycle-stage input { flex: 1 1 135px; }
+    #f1-r29-cycle .cycle-stage output { flex-basis: 100%; }
+    #f1-r29-cycle svg { width: 100%; display: block; color: var(--foreground); }
+    #f1-r29-cycle figure { margin: 0; display: grid; gap: 6px; }
+    #f1-r29-cycle .cycle-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+    #f1-r29-cycle .lip-color { color: var(--viz-series-1, var(--blue)); }
+    #f1-r29-cycle .blade-color { color: var(--viz-series-3, var(--purple)); }
+    #f1-r29-cycle .cloth-color { color: var(--viz-series-2, var(--orange)); }
+    #f1-r29-cycle .belt { fill: var(--foreground); opacity: .60; }
+    #f1-r29-cycle .return-belt { fill: var(--foreground); opacity: .38; }
+    #f1-r29-cycle .lip { fill: var(--viz-series-1, var(--blue)); }
+    #f1-r29-cycle .blade { fill: var(--viz-series-3, var(--purple)); }
+    #f1-r29-cycle .cloth { stroke: var(--viz-series-2, var(--orange)); stroke-linecap: round; }
+    #f1-r29-cycle .hem { fill: var(--viz-series-2, var(--orange)); }
+    #f1-r29-cycle .hazard { fill: var(--red); }
+    #f1-r29-cycle .dashed { stroke-dasharray: 4 5; }
+    #f1-r29-cycle .motion { stroke: var(--foreground); fill: none; stroke-width: 1.2; }
+    #f1-r29-cycle svg text { fill: var(--foreground); font: inherit; }
+    #f1-r29-cycle svg path { stroke-linejoin: round; }
+  </style>
+  <h2>Ciclul F1 · R29</h2>
+  <div class="cycle-options">
+    <label class="cycle-format">Prosop
+      <select class="form-select" data-format>
+        <option value="0">Mâini · 50 × 90 cm</option>
+        <option value="1">Piscină · 100 × 200 cm</option>
+      </select>
+    </label>
+    <label class="form-check"><input class="form-check-input" type="checkbox" data-zoom checked> Detaliu rost</label>
+    <label class="form-check"><input class="form-check-input" type="checkbox" data-drop> Tiv lăsat cu 1 mm</label>
+  </div>
+  <figure>
+    <svg role="img" aria-label="Secțiunea geometrică a benzilor, buzelor, limbii și traseului prosopului în F1"></svg>
+    <figcaption class="cycle-legend text-small">
+      <span>Gri · benzi</span><span><b class="lip-color">◼</b> Buze</span>
+      <span><b class="blade-color">◆</b> Limbă</span><span><b class="cloth-color">●</b> Tiv</span>
+    </figcaption>
+  </figure>
+  <div class="cycle-stage">
+    <button class="btn btn-primary" type="button" data-play>Redă</button>
+    <button class="btn" type="button" data-next>Faza următoare</button>
+    <input class="form-range" type="range" min="0" max="600" value="0" aria-label="Poziție în ciclul F1" data-time>
+    <output class="tabular-nums" aria-live="polite"></output>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById("f1-r29-cycle");
+      const data = /*DATE_F1*/null;
+      if (!data) return;
+      const find = (selector) => root.querySelector(selector);
+      const svg = find("svg");
+      const dial = find("[data-time]");
+      const format = find("[data-format]");
+      const zoom = find("[data-zoom]");
+      const drop = find("[data-drop]");
+      const play = find("[data-play]");
+      const status = find("output");
+      const stages = ["Alimentare peste buze", "Centrare și oprire", "Inversare B",
+                      "Coborâre și cedare B", "Revenirea tivului", "Predare și resetare"];
+      const n = new Intl.NumberFormat("ro-RO", { maximumFractionDigits: 2 });
+      const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+      const mix = (a, b, t) => a + (b - a) * t;
+      const distance = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+      const interpolate = (a, b, f) => [mix(a[0], b[0], f), mix(a[1], b[1], f)];
+
+      function route(points) {
+        const lengths = [0];
+        points.slice(1).forEach((p, i) => lengths.push(lengths[i] + distance(p, points[i])));
+        return { points, lengths, length: lengths.at(-1) };
+      }
+
+      function position(r, s) {
+        const index = clamp(r.lengths.findLastIndex((l) => l <= s), 0, r.points.length - 2);
+        const t = (s - r.lengths[index]) / (r.lengths[index + 1] - r.lengths[index]);
+        return interpolate(r.points[index], r.points[index + 1], t);
+      }
+
+      function segment(r, start, end) {
+        if (end <= start) return [];
+        return [position(r, start), ...r.points.filter((p, i) => r.lengths[i] > start && r.lengths[i] < end),
+                position(r, end)];
+      }
+
+      function head(b, degrees) {
+        const a = degrees * Math.PI / 180;
+        const pivot = [3232.8 + b / 2 - 400 * Math.cos(a), 972 + 400 * Math.sin(a)];
+        const transform = ([y, z]) => [pivot[0] + y * Math.cos(a) + z * Math.sin(a),
+                                       pivot[1] - y * Math.sin(a) + z * Math.cos(a)];
+        return { tip: transform([0, -20]),
+                 tongue: [[-.6,-20],[.6,-20],[1.5,-19.1],[1.5,42],[4.5,45],[13.5,45],
+                          [13.5,48],[4.5,48],[-1.5,42],[-1.5,-19.1]].map(transform),
+                 mount: [[-15,48],[15,48],[15,78],[-15,78]].map(transform) };
+      }
+
+      function pathAt(y, points) {
+        const i = clamp(points.findLastIndex((p) => p[0] <= y), 0, points.length - 2);
+        const [p, q] = points.slice(i, i + 2);
+        return mix(p[1], q[1], (y - p[0]) / (q[0] - p[0]));
+      }
+
+      function model(value, spec, loweredHem) {
+        const step = Math.min(5, Math.floor(value / 100));
+        const progress = (value - 100 * step) / 100;
+        const t = spec.grosime_semipliu_ipoteza_mm;
+        const base = spec.B_initial_mm;
+        const down = spec.cursa_limba.at(-1);
+        const speed = data.viteza_mm_s;
+        const reference = route(spec.traseu);
+        const markA = reference.lengths[3];
+        const markB = reference.lengths[5];
+        const center = spec.s_mijloc_mm;
+        const half = spec.L_mm / 2;
+        const atCenter = center + half;
+        const begin = markA - 30;
+        const taken = markB + 42;
+        const timeBeforeHem = (atCenter - markB) / speed;
+        const discharge = route([...spec.canal, ...spec.preluare_34]);
+        const lag = loweredHem ? data.test_tiv_lasat_mm : 0;
+        const firstMargin = spec.intrare_A.joc_profil_complet_fata_de_tangenta_mm - lag;
+        const reverseMargin = spec.revenire_B.joc_profil_complet_fata_de_tangenta_mm - lag;
+        const parts = [];
+        let b = base;
+        let angle = 10;
+        let aDir = 1;
+        let bDir = 1;
+        let end;
+        let hit;
+        let centerAt;
+        let overhang = 0;
+        let note = "";
+
+        if (step < 3) {
+          const travel = step === 0 ? mix(begin, taken, progress)
+                         : step === 1 ? mix(taken, atCenter, clamp(progress / .98, 0, 1)) : atCenter;
+          if (step === 1 && progress > .98) aDir = bDir = 0;
+          if (step === 2) {
+            aDir = progress < .12 ? 0 : 1;
+            bDir = -aDir;
+          }
+          end = position(reference, travel);
+          if (step === 0 && firstMargin < 0 && travel >= markA) {
+            end = [spec.intrare_A.muchie[0], spec.intrare_A.muchie[1] + firstMargin];
+            hit = spec.intrare_A.muchie;
+          }
+          const limit = hit ? markA : Math.min(travel, reference.length);
+          const flat = segment(reference, travel - spec.L_mm, limit);
+          if (hit) flat[flat.length - 1] = end;
+          parts.push({ line: flat, thickness: t });
+          if (travel > reference.length) {
+            overhang = travel - reference.length;
+            const last = reference.points.at(-1);
+            end = [last[0] + overhang * .71, last[1] - overhang * .71];
+            parts.push({ line: [last, end], thickness: t, dashed: true });
+          }
+          if (step > 0) centerAt = position(reference, travel - half);
+          note = step === 0 ? `Marjă minimă peste buza A ${n.format(firstMargin)} mm`
+               : step === 1 ? `Joc sub presoare A/B ${n.format(spec.presor_A.joc_vertical_mm)} / ${n.format(spec.presor_B.joc_vertical_mm)} mm`
+               : `Tivul ajunge la buza B după ≈ ${n.format(timeBeforeHem)} s de mers invers`;
+          if (overhang > 0) note += ` · ${n.format(overhang)} mm dincolo de tangenta B`;
+          if (step === 2) note += ` · rezervă în spate ${n.format(spec.rezerva_in_spate_mm)} mm`;
+          if (hit) note = `Contact simulat la buza A · ${n.format(firstMargin)} mm`;
+        } else {
+          aDir = 1;
+          bDir = -1;
+          let drawn;
+          let inserted = 0;
+          let crease;
+          const downTime = .32;
+          const retractTime = .22;
+          const pullStart = downTime * speed;
+          if (step === 3) {
+            angle = mix(10, -10, progress);
+            const index = Math.min(79, Math.floor(progress * 80));
+            const [frame, next] = spec.cursa_limba.slice(index, index + 2);
+            const fraction = progress * 80 - index;
+            b += mix(frame.cedare_mm, next.cedare_mm, fraction);
+            drawn = progress * pullStart;
+            const tongue = head(b, angle).tip;
+            const level = pathAt(spec.Y_linie_pliu_mm, reference.points);
+            crease = [tongue[1] <= level ? tongue[0] : spec.Y_linie_pliu_mm,
+                      Math.min(level, tongue[1])];
+            note = `Cedare B ${n.format(b - base)} mm · joc B la limbă ${n.format(mix(frame.joc_B_mm, next.joc_B_mm, fraction))} mm`;
+          } else {
+            const afterHem = atCenter - markB + 18;
+            const travel = step === 4 ? mix(pullStart, afterHem, progress)
+                                      : mix(afterHem, half + discharge.length, progress);
+            drawn = travel;
+            const elapsed = (travel - pullStart) / speed;
+            angle = mix(-10, 10, clamp(elapsed / retractTime, 0, 1));
+            const closing = step === 5 && drawn >= half ? progress : 0;
+            b += down.cedare_mm * (1 - closing);
+            const belowTube = [head(base + down.cedare_mm, -10).tip, ...discharge.points];
+            const routeDown = route(belowTube);
+            const transition = routeDown.lengths[1];
+            const depth = travel - pullStart;
+            inserted = depth - transition;
+            crease = position(routeDown, Math.min(depth, routeDown.length));
+            note = step === 4 ? `Marjă la tivul care revine pe buza B ${n.format(reverseMargin)} mm`
+                              : `Predare spre banda 34 · poziția ${spec.pozitie_34} · sens −Y`;
+            if (step === 4 && reverseMargin < 0 && atCenter - travel <= markB) {
+              hit = [spec.revenire_B.muchie[0] + b - base, spec.revenire_B.muchie[1]];
+              drawn = atCenter - markB;
+              const stoppedDepth = drawn - pullStart;
+              inserted = stoppedDepth - transition;
+              crease = position(routeDown, Math.min(stoppedDepth, routeDown.length));
+              note = `Contact simulat la buza B · ${n.format(reverseMargin)} mm`;
+            }
+          }
+          centerAt = crease;
+          const aRoot = reference.lengths[4];
+          const rear = center - half + drawn;
+          const front = atCenter - drawn;
+          const rightShift = b - base;
+          let lineA = segment(reference, rear, aRoot);
+          const bApproach = segment(reference, markB, Math.min(front, reference.length))
+                           .map(([y,z]) => [y + rightShift,z]);
+          if (front > reference.length) {
+            const last = bApproach.at(-1);
+            const extra = front - reference.length;
+            parts.push({ line: [last, [last[0] + extra * .71, last[1] - extra * .71]],
+                         thickness: t, dashed: true });
+          }
+          let lineB = bApproach.reverse();
+          if (hit) {
+            lineB = [[hit[0] + 8, hit[1] + .1], [hit[0], hit[1] + reverseMargin]];
+          }
+          end = hit ? lineB.at(-1) : lineB[0];
+          const entry = spec.canal[0];
+          if (step > 3 && inserted >= 0) {
+            const inside = segment(discharge, 0, Math.min(discharge.length, inserted));
+            const passed = Math.max(0, drawn - half - 30);
+            const startAt = Math.floor(passed / 5);
+            if (rear >= aRoot) lineA = [];
+            if (front <= markB && !hit) lineB = [];
+            for (const [side, line] of [[-1, lineA], [1, lineB]]) {
+              if (hit && side === 1) {
+                parts.push({ line, thickness: t });
+                continue;
+              }
+              const shiftAt = ([y, z], i) => {
+                const along = i * 5 + passed;
+                const bend = clamp((along - (885 - spec.Z_banda_34_mm - 22)) / 22, 0, 1);
+                return [y + side * t * .49 * (1 - bend), z + side * bend * t * .49];
+              };
+              parts.push({ line: [...line, ...inside.slice(startAt).map(shiftAt)], thickness: t });
+            }
+          } else {
+            const midpoint = step === 3 && angle > -4 ? [spec.Y_linie_pliu_mm, crease[1]] : crease;
+            parts.push({ line: [...lineA, midpoint, ...lineB.reverse()], thickness: t });
+          }
+          if (step === 5 && progress > .96) {
+            parts.length = 0;
+            centerAt = null;
+            end = null;
+            b = base;
+            angle = 10;
+            aDir = bDir = 0;
+            note = `Limba sus · B la opritorul ${n.format(base)} mm`;
+          }
+        }
+        return { step, b, angle, aDir, bDir, parts, hit, end, centerAt, note };
+      }
+
+      function draw() {
+        const spec = data.formate[Number(format.value)];
+        const value = Number(dial.value);
+        const scene = model(value, spec, drop.checked);
+        const w = Math.max(250, Math.round(svg.getBoundingClientRect().width));
+        const close = zoom.checked;
+        const [left, right, bottom, ceiling] = close ? [2739, 2948, 820, 1138] : [1730, 4020, 320, 1170];
+        const height = close ? 333 : Math.max(215, w * .46);
+        const sx = (w - 14) / (right - left);
+        const sz = (height - 15) / (ceiling - bottom);
+        const scale = Math.min(sx, sz);
+        const map = ([y, z]) => [(w - scale * (right - left)) / 2 + (y - left) * scale,
+                                 height - 7 - (z - bottom) * scale];
+        const shape = (points) => points.map((p, i) => `${i ? "L" : "M"}${map(p).map((v) => v.toFixed(2)).join(" ")}`).join("");
+        const solid = (name, offset, css, height = 0) => {
+          const rings = data.geometrie[name].map((ring) => shape(ring.map(([y,z]) => [y + offset,z + height])) + "Z");
+          return `<path class="${css}" d="${rings.join("")}" fill-rule="evenodd"/>`;
+        };
+        const circle = (p, radius, css) => {
+          const [x,y] = map(p);
+          return `<circle class="${css}" cx="${x}" cy="${y}" r="${radius}"/>`;
+        };
+        const label = (p, value) => {
+          const [x,y] = map(p);
+          return `<text x="${x}" y="${y}" text-anchor="middle" class="text-small">${value}</text>`;
+        };
+        const heading = (center, z, direction) => {
+          if (!direction) return "";
+          const a = [center - direction * 13, z];
+          const b = [center + direction * 13, z];
+          return `<path class="motion" d="${shape([a,b])}" marker-end="url(#f1-motion-arrow)"/>`;
+        };
+        const h = head(scene.b, scene.angle);
+        const divider = !close && [1, 2].includes(scene.step)
+          ? [spec.presor_A, spec.presor_B].map(({Y_min_mm:y, Z_presor_mm:z}) =>
+              label([y, z + 100], y < 2800 ? `+ ${spec.H21_mm} mm` : `+ ${spec.H22_mm} mm`)).join("")
+          : "";
+        const strokes = scene.parts.filter(({line}) => line.length > 1).map(({line, thickness, dashed}) =>
+          `<path class="cloth ${dashed ? "dashed" : ""}" fill="none" stroke-width="${Math.max(2, thickness * scale)}" d="${shape(line.map(([y,z]) => [y,z + thickness / 2]))}"/>`);
+        svg.setAttribute("viewBox", `0 0 ${w} ${height}`);
+        svg.innerHTML = `
+          <title>${stages[scene.step]}</title>
+          <defs><marker id="f1-motion-arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3.5">
+          <path d="M1 1L6 3.5L1 6" fill="none" stroke="currentColor"/></marker></defs>
+          ${solid(String(spec.pozitie_34), 0, "return-belt")}
+          ${solid("19", 0, "belt")}${solid("20", scene.b, "belt")}
+          ${solid("21", 0, "return-belt", spec.H21_mm)}${solid("22", scene.b, "return-belt", spec.H22_mm)}
+          ${solid("A", 0, "lip")}${solid("B", scene.b, "lip")}
+          ${strokes.join("")}
+          <path class="blade" d="${shape(h.mount)}Z${shape(h.tongue)}Z"/>
+          ${scene.centerAt ? circle(scene.centerAt, 2.5, "hem") : ""}
+          ${scene.end ? circle(scene.end, 3.5, "hem") : ""}
+          ${scene.hit ? circle(scene.hit, 5, "hazard") : ""}
+          ${divider}
+          ${label([close ? 2785 : 2650, 1000], "A")}
+          ${label([close ? 2912 : 3250, 1000], "B")}
+          ${heading(close ? 2785 : 2650, 980, scene.aDir)}
+          ${heading(close ? 2912 : 3250, 980, scene.bDir)}
+          ${close ? "" : label([2680, 395], "34")}
+        `;
+        const message = `${stages[scene.step]} · B ${n.format(scene.b)} mm · ${scene.note}`;
+        if (message !== status.textContent) status.textContent = message;
+        dial.setAttribute("aria-valuetext", stages[scene.step]);
+        return scene.hit;
+      }
+
+      let frame = null;
+      let previous = 0;
+      let cursor = 0;
+      function stop() {
+        if (frame !== null) cancelAnimationFrame(frame);
+        frame = null;
+        play.textContent = "Redă";
+      }
+      function animate(now) {
+        if (previous) cursor += Math.min(45, now - previous) / 19;
+        previous = now;
+        dial.value = Math.min(600, Math.round(cursor));
+        const contact = draw();
+        if (cursor >= 600 || contact) stop();
+        else frame = requestAnimationFrame(animate);
+      }
+      play.addEventListener("click", () => {
+        if (frame !== null) { stop(); return; }
+        cursor = Number(dial.value) === 600 ? 0 : Number(dial.value);
+        previous = 0;
+        play.textContent = "Pauză";
+        frame = requestAnimationFrame(animate);
+      });
+      find("[data-next]").addEventListener("click", () => {
+        stop();
+        dial.value = Number(dial.value) >= 500 ? 0 : Math.floor(Number(dial.value) / 100 + 1) * 100;
+        draw();
+      });
+      dial.addEventListener("input", () => { stop(); draw(); });
+      for (const input of [format, zoom, drop]) input.addEventListener("change", draw);
+      new ResizeObserver(draw).observe(svg);
+      draw();
+    })();
+  </script>
+</div>

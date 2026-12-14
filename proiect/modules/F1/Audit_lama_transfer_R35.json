@@ -1,0 +1,112 @@
+{
+  "marje_minime_sub_tangente_CAD_mm": {
+    "A": {
+      "buza": 1.5363,
+      "suport": 1.5363,
+      "distantier": 11.2193,
+      "tija_M6": 14.2297,
+      "cap_M6": 12.2227
+    },
+    "B": {
+      "buza": 1.5543,
+      "suport": 1.5543,
+      "distantier": 5.6309,
+      "tija_M6": 8.6309,
+      "cap_M6": 6.6309
+    }
+  },
+  "joc_buza_banda_la_intindere_mm": {
+    "A": 1.2248,
+    "B": 1.6879
+  },
+  "pas_grade": 0.25,
+  "pozitii": [
+    {
+      "B_mm": -12,
+      "extreme": [
+        {
+          "unghi_grade": 10.0,
+          "interax_P16_mm": 282.9839,
+          "nas_YZ_mm": [
+            2829.4039,
+            1021.7631
+          ]
+        },
+        {
+          "unghi_grade": -10.0,
+          "interax_P16_mm": 255.2102,
+          "nas_YZ_mm": [
+            2836.3499,
+            882.8446
+          ]
+        }
+      ],
+      "joc_min_mm": {
+        "limba_buza_A": 7.7809,
+        "limba_buza_B": 9.5339,
+        "portlama_suport_A": 20.0557,
+        "portlama_suport_B": 39.5177,
+        "cap_M5_buza_A": 22.485,
+        "cap_M5_buza_B": 33.6751
+      }
+    },
+    {
+      "B_mm": 0,
+      "extreme": [
+        {
+          "unghi_grade": 10.0,
+          "interax_P16_mm": 282.8945,
+          "nas_YZ_mm": [
+            2835.4039,
+            1021.7631
+          ]
+        },
+        {
+          "unghi_grade": -10.0,
+          "interax_P16_mm": 255.111,
+          "nas_YZ_mm": [
+            2842.3499,
+            882.8446
+          ]
+        }
+      ],
+      "joc_min_mm": {
+        "limba_buza_A": 13.6898,
+        "limba_buza_B": 15.4427,
+        "portlama_suport_A": 20.4931,
+        "portlama_suport_B": 41.196,
+        "cap_M5_buza_A": 26.1843,
+        "cap_M5_buza_B": 35.7262
+      }
+    },
+    {
+      "B_mm": 16,
+      "extreme": [
+        {
+          "unghi_grade": 10.0,
+          "interax_P16_mm": 282.9732,
+          "nas_YZ_mm": [
+            2843.4039,
+            1021.7631
+          ]
+        },
+        {
+          "unghi_grade": -10.0,
+          "interax_P16_mm": 255.1983,
+          "nas_YZ_mm": [
+            2850.3499,
+            882.8446
+          ]
+        }
+      ],
+      "joc_min_mm": {
+        "limba_buza_A": 21.5682,
+        "limba_buza_B": 23.3212,
+        "portlama_suport_A": 21.9691,
+        "portlama_suport_B": 44.4877,
+        "cap_M5_buza_A": 32.0573,
+        "cap_M5_buza_B": 39.581
+      }
+    }
+  ]
+}

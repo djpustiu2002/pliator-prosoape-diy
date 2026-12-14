@@ -1,0 +1,182 @@
+﻿cod;familie;buc;material;T_mm;gabarit_mm;Dext_mm;Dint_mm;L_mm;desen;solid;stare;observații
+IN-CHEEK2D;tablă;1;S235JR;5;481.0 × 316.0;;;;DXF/IN-CHEEK2D.dxf;STEP/IN-CHEEK2D.step;prototip;Obraz antrenare. Găuri de lagăr și fante.
+IN-CHEEK-RETURN2D;tablă;1;S235JR;5;481.0 × 192.0;;;;DXF/IN-CHEEK-RETURN2D.dxf;STEP/IN-CHEEK-RETURN2D.step;prototip;Obraz opus. Fante de reglaj.
+IN-FLANGE2D;tablă;2;S235JR;10;60.0 × 119.0;;;;DXF/IN-FLANGE2D.dxf;STEP/IN-FLANGE2D.step;prototip;Patru găuri de asamblare pe receptor.
+IN-MOTOR2D;tablă;1;S235JR;10;208.0 × 144.96;;;;DXF/IN-MOTOR2D.dxf;STEP/IN-MOTOR2D.step;prototip;Pilot nominal Ø80. Alezare după debitare.
+IN-CASETA_CAPETE;tablă;2;S235JR;2;98.0 × 281.0;;;;DXF/IN-CASETA_CAPETE.dxf;STEP/IN-CASETA_CAPETE.step;prototip;Capete casetă. Găurire și îndoire după probă.
+IN-CASETA_JOS;tablă;1;S235JR;2;98.0 × 348.0;;;;DXF/IN-CASETA_JOS.dxf;STEP/IN-CASETA_JOS.step;prototip;Panou inferior.
+IN-CASETA_SUS;tablă;1;S235JR;2;98.0 × 348.0;;;;DXF/IN-CASETA_SUS.dxf;STEP/IN-CASETA_SUS.step;prototip;Panou superior.
+IN-CASETA_USA;tablă;1;S235JR;2;344.0 × 281.0;;;;DXF/IN-CASETA_USA.dxf;STEP/IN-CASETA_USA.step;prototip;Ușă, patru găuri de balama.
+IN-R01;tablă;2;S235JR;5;60.0 × 137.0;;;;DXF/IN-R01.dxf;STEP/IN-R01.step;prototip;Față receptor
+IN-R02;tablă;2;S235JR;8;60.0 × 137.0;;;;DXF/IN-R02.dxf;STEP/IN-R02.step;prototip;Ø6,8 pilot pentru filet M8
+IN-R03;tablă;2;S235JR;8;60.0 × 87.0;;;;DXF/IN-R03.dxf;STEP/IN-R03.step;prototip;Talpă receptor Ø11
+IN-R04;tablă;4;S235JR;5;87.0 × 165.0;;;;DXF/IN-R04.dxf;STEP/IN-R04.step;prototip;Nervură sudată
+IN-R05;tablă;2;S235JR;12;80.0 × 75.0;;;;DXF/IN-R05.dxf;STEP/IN-R05.step;prototip;Contraplacă Ø8,5 pilot pentru filet M10
+TR34-OBRAZ-M;tablă;1;S235JR;5;1647.0 × 511.0;;;;DXF/TR34-OBRAZ-M.dxf;STEP/TR34-OBRAZ-M.step;prototip;Obraz stâng R31, 4xØ9 suplimentar pentru motor
+TR34-OBRAZ-L;tablă;1;S235JR;5;1647.0 × 511.0;;;;DXF/TR34-OBRAZ-L.dxf;STEP/TR34-OBRAZ-L.step;prototip;Obraz dreapta R31, capăt la Y3625
+M34-PLACA-RED;tablă;1;S235JR;10;101.0 × 92.0;;;;DXF/M34-PLACA-RED.dxf;STEP/M34-PLACA-RED.step;prototip;"4×Ø6,6 pe cerc de pas 75; gol Ø62"
+M34-PLACA-TAMBUR;tablă;1;S235JR;10;108.0 × 108.0;;;;DXF/M34-PLACA-TAMBUR.dxf;STEP/M34-PLACA-TAMBUR.step;prototip;"4×Ø9 la 90×66; degajare capete prindere lagăr"
+M34-NERVURA;tablă;2;S235JR;6;106.0 × 52.0;;;;DXF/M34-NERVURA.dxf;STEP/M34-NERVURA.step;prototip;Sudează perpendicular între plăcile de 10 mm
+M34-CAPAC-PLAN;tablă;2;S235JR;2;89.0 × 104.0;;;;DXF/M34-CAPAC-PLAN.dxf;STEP/M34-CAPAC-PLAN.step;prototip;Placă a apărătorii demontabile. Perechile laterale sunt montate oglindit.
+M34-CAPAC-LAT;tablă;4;S235JR;2;89.0 × 41.75;;;;DXF/M34-CAPAC-LAT.dxf;STEP/M34-CAPAC-LAT.step;prototip;Placă a apărătorii demontabile. Perechile laterale sunt montate oglindit.
+CB-TALPA;tablă;6;S235JR;8;100.0 × 76.0;;;;DXF/CB-TALPA.dxf;STEP/CB-TALPA.step;prototip;Talpă de ancorare 100×76, patru Ø13. Se sudează la coloană în gabarit.
+CB-LF-TALPA;tablă;4;S235JR;8;116.0 × 68.0;;;;DXF/CB-LF-TALPA.dxf;STEP/CB-LF-TALPA.step;prototip;Contratalpă 116×68, patru Ø9 la 86×36. Plan înclinat 0,4592°.
+CB-A1;tablă;2;S235JR;8;37.0 × 69.0;;;;DXF/CB-A1.dxf;STEP/CB-A1.step;prototip;Contratalpă F1. Găuri aceleași cu talpa casetei.
+CB-A2;tablă;2;S235JR;8;37.0 × 44.0;;;;DXF/CB-A2.dxf;STEP/CB-A2.step;prototip;Contratalpă F1. Găuri aceleași cu talpa casetei.
+CB-A3;tablă;4;S235JR;8;37.0 × 26.0;;;;DXF/CB-A3.dxf;STEP/CB-A3.step;prototip;Contratalpă F1. Găuri aceleași cu talpa casetei.
+CB-B;tablă;6;S235JR;8;66.0 × 46.0;;;;DXF/CB-B.dxf;STEP/CB-B.step;prototip;Trei contraplăci pe fiecare latură la Y3030, 3435 și 3840. Găuri comune cu talpa șinei B.
+F1-P10-Ureche-T12;tablă;2;S355JR;12;40.0 × 107.0;;;;DXF/F1-P10-Ureche-T12.dxf;STEP/F1-P10-Ureche-T12.step;R34 semifabricat;40 ×107. Centrul pivotului este la 89 mm de baza consolei. Prelucrează Ø28 dinspre exterior pentru 6001-2RSH, cu umăr T2 și canal pentru siguranță.
+F1-P16-Ureche-T12;tablă;2;S355JR;12;40.0 × 35.0;;;;DXF/F1-P16-Ureche-T12.dxf;STEP/F1-P16-Ureche-T12.step;R34 semifabricat;40 ×35. Centrul pivotului este la 18 mm de jos. Prelucrează în oglindă Ø28 dinspre exterior pentru 6001-2RSH, cu umăr T2 și canal pentru siguranță.
+F1-P10-Talpa;tablă;1;S355JR;34;46.0 × 22.0;;;;DXF/F1-P10-Talpa.dxf;STEP/F1-P10-Talpa.step;R34 semifabricat;Fața de prindere 46 ×22. Două Ø9 la pas 26, perpendiculare pe fața YZ. Poziție Y3554/Z665.
+F1-P16-Talpa;tablă;1;S355JR;58;46.0 × 22.0;;;;DXF/F1-P16-Talpa.dxf;STEP/F1-P16-Talpa.step;R34 semifabricat;Fața de prindere 46 ×22. Două Ø9 la pas 26, perpendiculare pe fața YZ. Poziție Y3312,8/Z665.
+F1-A-T8;tablă;2;S355;8;347.21 × 550.492;;;;DXF/F1-A-T8.dxf;STEP/F1-A-T8.step;prototip;Obraz fix în oglindă. Pentru cele două M8 ale fiecărui KFL004 frezează pe fața exterioară înecul la 90°, Ø16,65 față de trecerea Ø9. La rola de întindere, înecul urmărește întreaga fantă.
+F1-B-T8;tablă;2;S355;8;1065.52 × 582.189;;;;DXF/F1-B-T8.dxf;STEP/F1-B-T8.step;prototip;Obraz mobil în oglindă, cu interfețe pentru traversa posterioară, presor 32 și jet 40. Îneacă prinderile KFL004 la 90°, Ø16,65 față de trecerea Ø9, iar la rola de întindere înecul urmărește întreaga fantă.
+F1-Traversa20-Flansa-T8;tablă;2;S355;8;68.0 × 46.0;;;;DXF/F1-Traversa20-Flansa-T8.dxf;STEP/F1-Traversa20-Flansa-T8.step;prototip;"68 × 46; 4 × Ø6,8 pilot pentru filet M8 la interax 46 × 22. Sudate la capetele RHS 30 × 30 × 3, L = 514. Prindere pe interiorul obrajilor B."
+F1-Levier17-T8;tablă;2;S355;8;518.0 × 37.9768;;;;DXF/F1-Levier17-T8.dxf;STEP/F1-Levier17-T8.step;R35 prototip;Finisare locaș p17 și găuri bolț după debitare. Execuție în pereche. Pe stânga, bolț frontal P16 Ø10 × 42 sub cap Ø16 × 3, inel de reținere și două distanțiere Ø14/10,1 × 3 și × 6 conform Audit_lama_transfer_R35.md.
+F1-AdaptorNMRV-T8;tablă;2;S355;8;98.0 × 103.9878;;;;DXF/F1-AdaptorNMRV-T8.dxf;STEP/F1-AdaptorNMRV-T8.step;prototip;Pentru 19 și 20. Ø60 g7 centraj separat de 4 mm. Găuri flanșă FA pe Ø75.
+F1-Talpa-A-T26;tablă;2;S355;26;37.0 × 350.0;;;;DXF/F1-Talpa-A-T26.dxf;STEP/F1-Talpa-A-T26.step;prototip;Talpă fixă pereche. Găuri Ø9 verticale dispuse pe X374.5 și Y2510/2590/2730/2800 în stânga.
+F1-Talpa-B-T22;tablă;2;S355;22;66.0 × 860.0;;;;DXF/F1-Talpa-B-T22.dxf;STEP/F1-Talpa-B-T22.step;prototip;Talpă ghidaj 66 × 860, trei perechi Ø9 spre cadru și 14 găuri pilot Ø4,2 pentru filet M5 la pas 60. Fața șinei se frezează.
+F1-Dop-rola-58-T8;tablă;20;S355;8;52.0 × 51.9684;;;;DXF/F1-Dop-rola-58-T8.dxf;STEP/F1-Dop-rola-58-T8.step;prototip;Dop semic finit Ø52 pentru țeava cu OD final 58. Potrivește după alezaj și sudează aliniat.
+F1-Dop-rola-55-T8;tablă;10;S355;8;49.0 × 48.9702;;;;DXF/F1-Dop-rola-55-T8.dxf;STEP/F1-Dop-rola-55-T8.step;prototip;Dop semifabricat Ø49 pentru țeava cu OD final 55. Potrivește după alezaj și sudează aliniat.
+F1-Levier18-T8;tablă;2;S355;8;34.0 × 273.9796;;;;DXF/F1-Levier18-T8.dxf;STEP/F1-Levier18-T8.step;prototip;Realizează în pereche. Fantele pe direcția levierului preiau variația radială a casetei.
+F1-Obraz-cap-lama-T8;tablă;2;S355;8;35.0 × 90.9927;;;;DXF/F1-Obraz-cap-lama-T8.dxf;STEP/F1-Obraz-cap-lama-T8.step;R28 prototip;Obraz de cap, suportă portlama la +63 mm local. Ø12,2 și Ø6,6 cu interax 12 se aliniază pereche cu levierul.
+F1-Limba-inox-T3;tablă;1;Inox 304;3;458.0 × 77.6916;;;;DXF/F1-Limba-inox-T3.dxf;STEP/F1-Limba-inox-T3.step;R28 prototip;Semifabricat plan, de îndoit la 90° cu R interior 3. Calibrează desfășurata după matrița atelierului și rotunjește nasul.
+F1-Platbanda-filetata-T6;tablă;1;S355;6;460.0 × 10.0;;;;DXF/F1-Platbanda-filetata-T6.dxf;STEP/F1-Platbanda-filetata-T6.step;R28 prototip;460×10, cinci Ø4,2 pilot M5. Fixează în RHS înainte de închiderea capetelor.
+F1-Presor21-Glisor-T8;tablă;2;S355;8;273.25 × 138.184;;;;DXF/F1-Presor21-Glisor-T8.dxf;STEP/F1-Presor21-Glisor-T8.step;prototip;Glisor A în oglindă, cursă −6…+10 mm. Ø6,8 se filetează M8. Îneacă pe fața exterioară prinderile Ø9 ale KFL004 la 90°, Ø16,65, urmărind întreaga fantă la rola de întindere. Sudează urechile în șablon.
+F1-Presor22-Glisor-T8;tablă;2;S355;8;733.03 × 131.49;;;;DXF/F1-Presor22-Glisor-T8.dxf;STEP/F1-Presor22-Glisor-T8.step;prototip;Glisor B în oglindă, cursă 0…16 mm. Ø6,8 se filetează M8. Îneacă pe fața exterioară prinderile Ø9 ale KFL004 la 90°, Ø16,65, urmărind întreaga fantă la rola de întindere. Verifică degajarea inferioară lângă 20.1.
+F1-Presor-Talpa-reglaj-T10;tablă;8;S355;10;24.0 × 34.0;;;;DXF/F1-Presor-Talpa-reglaj-T10.dxf;STEP/F1-Presor-Talpa-reglaj-T10.step;prototip;24 × 34 mm, orificiu Ø8,6 la 11 × 17 mm pentru șurub M8×70. Sudează la aripa fixă în unghi de 90°.
+F1-Presor-Aripa-reglaj-T6;tablă;8;S355;6;34.0 × 26.0;;;;DXF/F1-Presor-Aripa-reglaj-T6.dxf;STEP/F1-Presor-Aripa-reglaj-T6.step;prototip;34 × 26 mm, două Ø6,6 la pas 20 mm. Prinde pe obraz cu două M6 și piulițe scunde.
+F1-Presor-Ureche-glisor-T8;tablă;8;S355;8;32.0 × 20.0;;;;DXF/F1-Presor-Ureche-glisor-T8.dxf;STEP/F1-Presor-Ureche-glisor-T8.step;prototip;32 × 20 mm. Trece prin fereastra verticală a obrazului și se sudează pe glisorul presorului. Fața inferioară reazemă pe șurubul M8 de reglare.
+F1-Transfer-SuportA-T8;tablă;2;S355JR;8;106.0 × 23.3;;;;DXF/F1-Transfer-SuportA-T8.dxf;STEP/F1-Transfer-SuportA-T8.step;R35 prototip;Suport oglindit cu două Ø5 pilot pentru filet M6 la Y/Z 2722/912 și 2750/917. Pe fiecare suport, două distanțiere Ø12/6,6 × 26 și două M6×40 fără șaibă. Păstrează fața activă fără cordon.
+F1-Transfer-SuportB-T8;tablă;2;S355JR;8;105.0 × 17.0;;;;DXF/F1-Transfer-SuportB-T8.dxf;STEP/F1-Transfer-SuportB-T8.step;R35 prototip;Suport oglindit cu două Ø5 pilot pentru filet M6 la Y/Z 2925/907 și 2953/908 la B=0. Pe fiecare suport, două distanțiere Ø12/6,6 × 26 și două M6×40 fără șaibă. Sudează în șablon.
+F1-Transfer-BuzaA-T2;tablă;1;Inox 304;2;462.0 × 20.1905;;;;DXF/F1-Transfer-BuzaA-T2.dxf;STEP/F1-Transfer-BuzaA-T2.step;R35 prototip;Desfășurată 462 × 20,1905 mm. Îndoire 85,8204° față de plan, R interior 3, ax la 11,2626 mm de marginea de intrare. După îndoire, teșește dedesubt pe 2,5 mm până la un capăt de 0,6 mm. Finisează muchia pe toată lățimea.
+F1-Transfer-BuzaB-T2;tablă;1;Inox 304;2;462.0 × 18.9247;;;;DXF/F1-Transfer-BuzaB-T2.dxf;STEP/F1-Transfer-BuzaB-T2.step;R35 prototip;Desfășurată 462 × 18,9247 mm. Îndoire 94,7636° față de plan, R interior 3, ax la 9,1416 mm de cantul nervurii. La capătul dinspre bandă, teșește dedesubt pe 2,5 mm până la un capăt de 0,6 mm și finisează muchia.
+LAT-01;tablă;2;S355JR;10;130.0 × 320.0;;;;DXF/LAT-01.dxf;STEP/LAT-01.step;prototip ancorat;130 × 320 cu 4×Ø13 la pas 90 × 270. Găurește ancorele după calibrarea poziției portalului.
+LAT-02;tablă;4;S355JR;6;122.0 × 185.0;;;;DXF/LAT-02.dxf;STEP/LAT-02.step;prototip ancorat;Triunghi 122 × 185 pentru legătura montant-talpa, câte două în Y.
+LAT-03;tablă;1;S355JR;8;218.0 × 418.0;;;;DXF/LAT-03.dxf;STEP/LAT-03.step;prototip, verifică reperul comercial;Placă 218 × 418. 4×Ø9,5 la pas 165,1 × 368,3 pentru interfața APG LL-FH Rev B.
+LF-01;tablă;2;S355;5;88.0 × 122.9761;;;;DXF/LF-01.dxf;STEP/LF-01.step;prototip;Obraz fix de intrare. Ax Ø30, 2 × Ø9 la pas 71 pe orizontală pentru ASAHI KFL004, 4 × Ø9 la pas 46 × 20 spre suport. Degajare spre MO.
+LF-02;tablă;2;S355;5;100.0 × 122.9761;;;;DXF/LF-02.dxf;STEP/LF-02.step;prototip;Obraz întinzător ASAHI KFL004. Pas 71, fante Ø9 și Ø30 cu 12 mm geometric. Domeniu verificat −6…+1 mm din cauza pieptenelui.
+LF-03;tablă;2;Inox 304;2.5;377.0 × 2035.07;;;;DXF/LF-03.dxf;STEP/LF-03.step;prototip;"Lamă inox, comună stânga/dreapta; debavurare și rotunjire la contactul cu textilul; RHS posterior 20×60×2 separat."
+LF-04;tablă;1;S355;10;150.0 × 124.0;;;;DXF/LF-04.dxf;STEP/LF-04.step;prototip;Placă 150 × 124. Gabarit de reductor NMRV040 cu axa motorului în jos. Confirmă pilotul Ø62, PCD75 și fețele de montaj pe produs înainte de prelucrare.
+LF-05;tablă;1;Inox 304;1.35;1184.0 × 12.0;;;;DXF/LF-05.dxf;STEP/LF-05.step;prototip;Prelungire MO spre tamburul comun, 1184 × 12. Solidarizare coplanară cu pieptenele MO la Y−571 și rectificarea îmbinării. Verifică rigiditatea și jocul.
+LF-06;tablă;1;Inox 304;1.4;456.0 × 64.1;;;;DXF/LF-06.dxf;STEP/LF-06.step;prototip;Transfer LF spre F1 cu 2 găuri Ø5,5 la X489/911 pe Y2501. Confirmă fixarea înecată și degetele în spațiile dintre benzi.
+LF-07;tablă;4;S355;6;446.0 × 59.0;;;;DXF/LF-07.dxf;STEP/LF-07.step;prototip;"446×59; Ø3,3 este pilot pentru M4 după debitare. Cotele funcționale de planeitate și poziționare se prelucrează la mașină."
+LF-08;tablă;4;S355;8;116.0 × 68.0;;;;DXF/LF-08.dxf;STEP/LF-08.step;prototip;Talpă de sudat pe RHS, 116 × 68, 4 × Ø9 la 86 × 36. Plane de așezare ale cadrului la panta 0,4592°.
+LF-09;tablă;2;S355;3;46.0 × 30.4;;;;DXF/LF-09.dxf;STEP/LF-09.step;prototip;Nervură suport pieptene, H30,4 și lungime 46, în oglindă, sudată la interiorul obrazului LF-02, în fereastra Y2507,6–2510,6.
+LF-10;tablă;2;S355;4;16.0 × 16.7;;;;DXF/LF-10.dxf;STEP/LF-10.step;prototip;Ureche suport pieptene 16 × 16,7. Pilot Ø4,2 și filet M5. Sudură la cota Z947,4 a intradosului urechii și planul superior Z951,4.
+LF-11;tablă;2;S355;6;52.0 × 104.0;;;;DXF/LF-11.dxf;STEP/LF-11.step;prototip;Talpă de portal 52×104. Patru Ø9 la 26×86. Piulițe M8 captive sub lonjeronul LF, înainte de închidere.
+LF-12;tablă;2;S355;7;96.0 × 142.0;;;;DXF/LF-12.dxf;STEP/LF-12.step;prototip;"96×142. Două patine HGW20CC 53×40, pas între șine 70, 8 × Ø6,6; înecare la 90° pe intrados pentru cap de M6."
+LF-13;tablă;1;S355;6;80.0 × 80.0;;;;DXF/LF-13.dxf;STEP/LF-13.step;prototip;Placă 80×80 pentru motor cadru NEMA23. Pilot Ø38,5 și 4 × Ø5,5 pe pătrat 47,14. Confirmare după codul comandat.
+LF-14;tablă;1;S355;8;54.0 × 54.0;;;;DXF/LF-14.dxf;STEP/LF-14.step;prototip;"Palier inferior ax Ø12. Gaură lagăr 6001-2RS nominal Ø28, lăsată cu adaos la debitare; se alezează după montarea plăcii."
+LF-15;tablă;1;S355;8;68.0 × 46.0;;;;DXF/LF-15.dxf;STEP/LF-15.step;prototip;68×46, fantă Ø8,5 pe cursă de 12 mm. Întindere curea de format cu fulie liberă 20T și fus Ø8.
+LF-16;tablă;1;S355;8;80.0 × 80.0;;;;DXF/LF-16.dxf;STEP/LF-16.step;prototip;"Palier superior ax Ø12 și prindere distanțiere. Locaș Ø28 se alezează coaxial cu LF-14; pregătire debitare cu adaos."
+LF-17;tablă;4;S355;6;102.0 × 24.0;;;;DXF/LF-17.dxf;STEP/LF-17.step;prototip;Gușeu suport superior de șablon, sudat între placa LF-12 și șaua de 54 mm. Ferestre separate pentru ramurile curelei HTD.
+LF-18;tablă;2;Inox 304;3;392.0 × 2585.57;;;;DXF/LF-18.dxf;STEP/LF-18.step;prototip;Aripă T3 în oglindă. Fereastra de 124 mm se termină la prima îndoire. Verifică degajarea îndoirii cu un cupon și ajustează LF-20 pe poziție. R4,5 și K0,42 de probă.
+LF-19;tablă;2;S355;10;93.0 × 105.9814;;;;DXF/LF-19.dxf;STEP/LF-19.step;R35 prototip;Două lagăre KFL004 pe aceeași placă. Ø30 pentru ax și 2 × Ø9 la pas 71. Așează baza normală pe traversă și sudează în dispozitiv. Controlează după răcire.
+LF-20;tablă;2;Inox 304;2;124.0 × 71.992;;;;DXF/LF-20.dxf;STEP/LF-20.step;R35 prototip;Limbă de preluare T2 cu muchie frontală șlefuită, coborâtă față de coroană. Ajustează teșirea la capete și sudează continuu cu LF-18 la Y−286.
+LF-21;tablă;2;S355;8;18.0 × 139.0;;;;DXF/LF-21.dxf;STEP/LF-21.step;R35 prototip;Tălpi la Y local 70 și 200. Câte două Ø9. Distanțiere Ø18/8,5 L12. Confirmă întinderea transmisiei și gabaritul reductorului selectat.
+LF-22;tablă;2;Inox 304;1.35;268.0 × 32.4696;;;;DXF/LF-22.dxf;STEP/LF-22.step;R35 prototip;La exterior de benzile rampelor, profil în două pante. R2,7 și K0,42 de probă. Sudează la nivelul LF-05 și LF-18, apoi finisează îmbinările.
+LF-23;tablă;2;S355;4;50.0 × 99.0;;;;DXF/LF-23.dxf;STEP/LF-23.step;R35 prototip;Șa monobloc cu prelungire spre masa mobilă. 4 × Ø5,5 pe 30 × 38. Cuplajul final, prinderea înecată și rigiditatea se confirmă pe patina selectată.
+F2-P31-G1;tablă;2;S235JR;5;52.0 × 28.0;;;;DXF/F2-P31-G1.dxf;STEP/F2-P31-G1.step;R31 prototip;Prindere fixă a obrazului 31 de montantul exterior.
+F2-P31-G2;tablă;2;S235JR;5;52.0 × 76.5;;;;DXF/F2-P31-G2.dxf;STEP/F2-P31-G2.step;R31 prototip;Prindere pe F1-A la Y2655 × Z680/715. La Z680 se montează M8×25 ISO 7380-1 dinspre interior, cap Ø14×4,4 și piuliță la exterior. Verifică rezerva la trecerea întinzătorului.
+F2-P32-G1;tablă;2;S235JR;5;52.0 × 62.5;;;;DXF/F2-P32-G1.dxf;STEP/F2-P32-G1.step;prototip;Placă solidară cu B, Y3070 × Z720/744, trecere Ø9.
+F2-P32-G2;tablă;2;S235JR;5;69.5 × 51.0;;;;DXF/F2-P32-G2.dxf;STEP/F2-P32-G2.step;prototip;Placă solidară cu B, Y3280 × Z720/744, trecere Ø9.
+F2-TRAVERSA-FLANSA-T6;tablă;10;S235JR;6;56.0 × 40.0;;;;DXF/F2-TRAVERSA-FLANSA-T6.dxf;STEP/F2-TRAVERSA-FLANSA-T6.step;R35 prototip;56 × 40, R4, găuri pilot Ø5 la pas 44 pentru filet M6. Sudează două flanșe pe fiecare RHS 30×30×2 L466, apoi aliniază cu obrajii în șablon.
+F2-P32-GHIDAJ;tablă;1;Inox 304;3;468.0 × 40.0;;;;DXF/F2-P32-GHIDAJ.dxf;STEP/F2-P32-GHIDAJ.step;prototip;Ghidaj pe retur, 468 × 40 mm, cinci ferestre închise 66 × 25 cu R2 la pas 80. Finisează muchiile și probează cu îmbinarea benzii reale.
+F2-P32-GHIDAJ-URECHE;tablă;2;Inox 304;5;18.0 × 40.0;;;;DXF/F2-P32-GHIDAJ-URECHE.dxf;STEP/F2-P32-GHIDAJ-URECHE.step;prototip;Ureche 18 × 40 mm, sudată perpendicular la capetele ghidajului. Două Ø6,6 la pas 14 mm pentru M6, execuție în oglindă.
+F2-OUT-50;tablă;1;Inox 304;2;450.0 × 196.987;;;;DXF/F2-OUT-50.dxf;STEP/F2-OUT-50.step;R33 prototip;Șorț de evacuare desfășurat 450 × 196,987, patru Ø6,6. Muchia de intrare Y2026/Z592.
+F2-JET39-SUP;tablă;2;S235JR;6;45.5 × 45.5;;;;DXF/F2-JET39-SUP.dxf;STEP/F2-JET39-SUP.step;prototip;Axa inelului Ø12,1 la Y2825,5/Z541,5. Găuri Ø9 la Y2799/Z568 și Y2799/Z546. Rampă +Y, 36° în jos.
+F2-CAP51;tablă;8;S235JR;8;51.0 × 51.0;;;;DXF/F2-CAP51.dxf;STEP/F2-CAP51.step;prototip;Capac tambur Ø55×2. Ajustează după tub. Pentru două dopuri de rolă mobilă finisează gaura centrală la Ø20,04 conform modelului de montaj.
+F2-CAP54;tablă;10;S235JR;8;54.0 × 54.0;;;;DXF/F2-CAP54.dxf;STEP/F2-CAP54.step;prototip;Capac tambur Ø58×2. Ajustează după tub. Pentru două dopuri de rolă mobilă finisează gaura centrală la Ø20,04 conform modelului de montaj.
+F2-P31-POST;tablă;8;S235JR;3;38.0 × 572.5;;;;DXF/F2-P31-POST.dxf;STEP/F2-P31-POST.step;prototip;Patru plăci 38 ×572,5 pentru fiecare dintre cei doi montanți sudați 44×38.
+F2-P31-LUG;tablă;2;S235JR;17;52.0 × 35.0;;;;DXF/F2-P31-LUG.dxf;STEP/F2-P31-LUG.step;prototip;Punte sudată între montant și suportul 31-G1. Trei fețe de sprijin de planat după sudare.
+F2-OUT-BASE;tablă;2;S235JR;8;43.0 × 120.0;;;;DXF/F2-OUT-BASE.dxf;STEP/F2-OUT-BASE.step;prototip;Talpă de sudat pentru suportul de ieșire 50.
+F2-OUT-SHOE;tablă;2;S235JR;6;111.0 × 42.0;;;;DXF/F2-OUT-SHOE.dxf;STEP/F2-OUT-SHOE.step;prototip;Placă sudată deasupra montanților RHS 30×40×3 L397.
+F2-OUT-HEAD;tablă;2;S235JR;13;42.0 × 59.5789;;;;DXF/F2-OUT-HEAD.dxf;STEP/F2-OUT-HEAD.step;prototip;Piesă înclinată de suport. Două M6 perpendicular pe șorț, date din șablonul șorțului după asamblare.
+T34-BRAT-ROLA35;tablă;2;S355JR;21;93.0588 × 143.671;;;;DXF/T34-BRAT-ROLA35.dxf;STEP/T34-BRAT-ROLA35.step;prototip prelucrat;Brațul rolei mobile 35, DXF orientat la poziția 47. Două Ø6,8 la pas 75 sunt piloți M8 pentru ASAHI KFL005. Alezaj Ø25 de finisat și îmbinare la axul comun conform montajului.
+T34-OBRAZ-ROLA37;tablă;2;S355JR;22;95.0 × 204.0;;;;DXF/T34-OBRAZ-ROLA37.dxf;STEP/T34-OBRAZ-ROLA37.step;prototip prelucrat;Obraz mobil al întinzătorului. Două Ø6,8 la pas 75 sunt piloți M8 pentru ASAHI KFL005. Originea DXF este axul tamburului.
+T34-MONTANT-PIVOT36;tablă;2;S355JR;15;96.0 × 317.831;;;;DXF/T34-MONTANT-PIVOT36.dxf;STEP/T34-MONTANT-PIVOT36.step;prototip prelucrat;Montantul axului comun 36 cu trecere Ø45. Două Ø6,8 la pas 75 sunt piloți M8 pentru ASAHI KFL005. DXF raportat la axul pivotului. Fixare la suportul structural al cadrului.
+T34-FLANSA-TRAVERSA;tablă;4;S235JR;6;84.0 × 84.0;;;;DXF/T34-FLANSA-TRAVERSA.dxf;STEP/T34-FLANSA-TRAVERSA.step;prototip;"84 × 84, R5, 4 × Ø9 pe pătrat 60 × 60. Câte două flanșe sudate pe RHS 45 × 40 × 3, L490; lungime 502 cu flanșe. Montează cu 4 × M8 × 25 pe fiecare flanșă."
+T35-CAM50;tablă;2;S355JR;8;90.0 × 46.0;;;;DXF/T35-CAM50.dxf;STEP/T35-CAM50.step;R27 prototip;Braț dublu. Ochii la 50 mm. Finisează trecerea Ø16,2 și butucul după sudarea în dispozitiv.
+T35-BRIDA;tablă;1;S355JR;8;90.0 × 83.0;;;;DXF/T35-BRIDA.dxf;STEP/T35-BRIDA.step;R27 prototip;
+T35-RECEPTOR;tablă;1;S355JR;8;90.0 × 83.0;;;;DXF/T35-RECEPTOR.dxf;STEP/T35-RECEPTOR.step;R27 prototip;4× Ø6,8 pilot pentru filet M8. Se sudează de lonjeron pe fața X365.
+T35-URECHE-CB;tablă;1;S355JR;20;66.0 × 41.173;;;;DXF/T35-URECHE-CB.dxf;STEP/T35-URECHE-CB.step;R27 prototip;Gaură de finisat la Ø14,1 pentru pivotul OEM. Controlează grosimea utilă în furca CB.
+T35-LIMBA;tablă;1;S355JR;18;100.0 × 46.0;;;;DXF/T35-LIMBA.dxf;STEP/T35-LIMBA.step;R27 prototip;Muchii portante paralele în zona radială 52–77 mm. Finisează fețele de contact plan.
+T35-MONTANT;tablă;1;S355JR;8;128.0 × 413.0;;;;DXF/T35-MONTANT.dxf;STEP/T35-MONTANT.step;R27 prototip;Degajare Ø34 pentru capătul axului și distanțier. Se sudează pe talpa de 107×84.
+T35-RECEPTOR-STOP;tablă;1;S355JR;8;84.0 × 91.0;;;;DXF/T35-RECEPTOR-STOP.dxf;STEP/T35-RECEPTOR-STOP.step;R27 prototip;4× Ø6,8 pilot pentru M8. Se sudează pe fața lonjeronului.
+T35-BRIDA-STOP;tablă;1;S355JR;8;84.0 × 91.0;;;;DXF/T35-BRIDA-STOP.dxf;STEP/T35-BRIDA-STOP.step;R27 prototip;
+T35-TALPA-STOP;tablă;1;S355JR;10;107.0 × 84.0;;;;DXF/T35-TALPA-STOP.dxf;STEP/T35-TALPA-STOP.step;R27 prototip;
+T35-GUSEU-STOP;tablă;2;S355JR;6;99.0 × 70.0;;;;DXF/T35-GUSEU-STOP.dxf;STEP/T35-GUSEU-STOP.step;R27 prototip;
+T35-TALPA-CB;tablă;1;S355JR;8;53.0 × 66.0;;;;DXF/T35-TALPA-CB.dxf;STEP/T35-TALPA-CB.step;R27 prototip;
+T35-GUSEU-CB;tablă;2;S355JR;6;33.0 × 20.0;;;;DXF/T35-GUSEU-CB.dxf;STEP/T35-GUSEU-CB.step;R27 prototip;
+T35-BLOC-STOP;tablă;2;C45;23;24.0 × 26.0;;;;DXF/T35-BLOC-STOP.dxf;STEP/T35-BLOC-STOP.step;R27 prototip;Frezat din semifabricat. Ø10,2 indică pilotul pentru M12×1,75. Așază blocul după direcția șurubului în ansamblu.
+R35-P31-OBRAZ-T5;tablă;2;S235JR;5;587.88 × 282.051;;;;DXF/R35-P31-OBRAZ-T5.dxf;STEP/R35-P31-OBRAZ-T5.step;R35 prototip;Obrazul presorului 31 cu trecere Ø30 pentru fusul comun. Alezajele pentru M8 cu cap înecat se prelucrează dinspre fața interioară pentru axul 31.4 și dinspre exterior pentru celelalte role fixe. Cele două piese se execută în oglindă. Pilotul Ø5 al opritorului se filetează M6.
+R35-P32-OBRAZ-T5;tablă;2;S235JR;5;552.99 × 304.255;;;;DXF/R35-P32-OBRAZ-T5.dxf;STEP/R35-P32-OBRAZ-T5.step;R35 prototip;Obrazul 32 cu axa spate Y3518,276/Z521,231 la B=0. Trecere Ø30, orificii M8 la pas 71, degajări de cursă și două Ø6,6 suplimentare per obraz la traversa spate. Execută înecurile în oglindă. Filetează M6 la pilotul Ø5 al opritorului.
+R35-P31-BRAT-T6;tablă;2;S355JR;6;252.57 × 123.857;;;;DXF/R35-P31-BRAT-T6.dxf;STEP/R35-P31-BRAT-T6.step;R35 prototip;Braț între 31.4 și 31.5. Două perechi de Ø8,6 la pas de 71. Înec 90° dinspre obraz până când capul M8 rămâne la nivelul feței.
+R35-P32-BRAT-T6;tablă;2;S355JR;6;575.03 × 133.189;;;;DXF/R35-P32-BRAT-T6.dxf;STEP/R35-P32-BRAT-T6.step;R35 prototip;Braț între 32.4 și 32.1. Două perechi de Ø8,6 la pas de 71. Înec 90° dinspre obraz până când capul M8 rămâne la nivelul feței.
+R34-1-TUB;prelucrare;1;de confirmat;;;57.9692;52.9692;458;;STEP/R34-1-TUB.step;prototip;
+R34-1-DOP;prelucrare;2;de confirmat;;;52.9692;25;10;;STEP/R34-1-DOP.step;prototip;
+R34-2-TUB;prelucrare;1;de confirmat;;;54.9181;49.9181;458;;STEP/R34-2-TUB.step;prototip;
+R34-2-DOP;prelucrare;2;de confirmat;;;49.9181;25;10;;STEP/R34-2-DOP.step;prototip;
+R34-3-TUB;prelucrare;1;de confirmat;;;54.9181;49.9181;458;;STEP/R34-3-TUB.step;prototip;
+R34-3-DOP;prelucrare;2;de confirmat;;;49.9181;25;10;;STEP/R34-3-DOP.step;prototip;
+R34-4-TUB;prelucrare;1;de confirmat;;;57.9692;52.9692;458;;STEP/R34-4-TUB.step;prototip;
+R34-4-DOP;prelucrare;2;de confirmat;;;52.9692;25;10;;STEP/R34-4-DOP.step;prototip;
+R34-5-TUB;prelucrare;1;de confirmat;;;48.8161;43.8161;458;;STEP/R34-5-TUB.step;prototip;
+R34-5-DOP;prelucrare;2;de confirmat;;;43.8161;25;10;;STEP/R34-5-DOP.step;prototip;
+R34-6-TUB;prelucrare;1;de confirmat;;;57.9692;52.9692;458;;STEP/R34-6-TUB.step;prototip;
+R34-6-DOP;prelucrare;2;de confirmat;;;52.9692;25;10;;STEP/R34-6-DOP.step;prototip;
+R34-7-TUB;prelucrare;1;de confirmat;;;54.9181;49.9181;458;;STEP/R34-7-TUB.step;prototip;
+R34-7-DOP;prelucrare;2;de confirmat;;;49.9181;25;10;;STEP/R34-7-DOP.step;prototip;
+R34-1-FUS-CUPLAJ;prelucrare;1;de confirmat;;;25;;97;;STEP/R34-1-FUS-CUPLAJ.step;prototip;
+FUL-50-T28-19;prelucrare;1;de confirmat;;;50;19;28;;STEP/FUL-50-T28-19.step;"prototip; confirmă bombarea cu furnizorul curelei";
+FUL-150-T28-20;prelucrare;1;de confirmat;;;150;20;28;;STEP/FUL-150-T28-20.step;"prototip; confirmă bombarea cu furnizorul curelei";
+FUL-50-T28-18;prelucrare;1;de confirmat;;;50;18;28;;STEP/FUL-50-T28-18.step;"prototip; confirmă bombarea cu furnizorul curelei";
+FUL-56-T28-20;prelucrare;1;de confirmat;;;56;20;28;;STEP/FUL-56-T28-20.step;"prototip; confirmă bombarea cu furnizorul curelei";
+F1-DIST-NMRV-L32;prelucrare;4;C45;;;15;8.5;32;;STEP/F1-DIST-NMRV-L32.step;prototip;
+F1-BUCSA-PRESOR;prelucrare;18;oțel de precizie;;;8.85;8.1;8.3;;STEP/F1-BUCSA-PRESOR.step;prototip;
+F1-MANSON-PRESOR;prelucrare;18;POM-C;;;10;8.9;7.8;;STEP/F1-MANSON-PRESOR.step;prototip;
+F1-DIST-TRANSFER-L26;prelucrare;8;C45;;;12;6.6;26;;STEP/F1-DIST-TRANSFER-L26.step;prototip;
+F1-P16-DIST-L3;prelucrare;1;C45;;;14;10.1;3;;STEP/F1-P16-DIST-L3.step;prototip;
+F1-P16-DIST-L6;prelucrare;1;C45;;;14;10.1;6;;STEP/F1-P16-DIST-L6.step;prototip;
+F2-INTINZATOR-BUCSA;prelucrare;8;oțel de precizie;;;10;8.18;7.4;;STEP/F2-INTINZATOR-BUCSA.step;prototip;
+F2-INTINZATOR-MANSON;prelucrare;8;POM-C;;;12;10.1;5;;STEP/F2-INTINZATOR-MANSON.step;prototip;
+F2-INTINZATOR-SAIBA;prelucrare;16;POM-C;;;19;10.1;1;;STEP/F2-INTINZATOR-SAIBA.step;prototip;
+F2-OPRITOR-BUCSA;prelucrare;4;oțel de precizie;;;7;6.06;10.4;;STEP/F2-OPRITOR-BUCSA.step;prototip;
+F2-OPRITOR-MANSON;prelucrare;4;POM-C;;;8.35;7.05;10.2;;STEP/F2-OPRITOR-MANSON.step;prototip;
+F2-JET39-INEL;prelucrare;2;S235JR;;;18;12;11;;STEP/F2-JET39-INEL.step;prototip;
+LF-DIST-NMRV-L12;prelucrare;4;C45;;;18;8.5;12;;STEP/LF-DIST-NMRV-L12.step;prototip;
+F2-JET39-DIST;prelucrare;4;S235JR;;;16;8.4;2.5;;STEP/F2-JET39-DIST.step;prototip;
+F2-DIST-OBRAZ-M8;prelucrare;16;S235JR;;;16;6.75;16;;STEP/F2-DIST-OBRAZ-M8.step;R35 prototip;Sudează câte două distanțiere pe fiecare suport. Ø6,75 reprezintă anvelopa filetului interior în CAD. Alege pilotul după tarodul M8.
+F1-P16-BOLT-FRONTAL;prelucrare;1;C45;;;;;;;STEP/F1-P16-BOLT-FRONTAL.step;R35 prototip, confirmă canalul după fișa inelului de reținere;
+F1-AX-R35;prelucrare;13;C45;;;;;;;STEP/F1-AX-R35.step;R35 prototip;
+F1-AX-ANTRENAT-R35;prelucrare;2;C45;;;;;;;STEP/F1-AX-ANTRENAT-R35.step;R35 prototip;
+MO-AX-L1512;prelucrare;3;C45;;;20;;1512;;STEP/MO-AX-L1512.step;R35 prototip, finisare ajustaj după fișa portlagărului;
+MO-AX-L1545;prelucrare;1;C45;;;20;;1545;;STEP/MO-AX-L1545.step;Semifabricat fără canal de pană. Confirmă poziția și dimensiunile după fulia aleasă.;
+LF-AX-L1088;prelucrare;1;C45;;;20;;1088;;STEP/LF-AX-L1088.step;Semifabricat fără canal de pană. Confirmă poziția și dimensiunile după fulia aleasă.;
+LF-AX-L524;prelucrare;1;C45;;;20;;524;;STEP/LF-AX-L524.step;R35 prototip, finisare ajustaj după fișa portlagărului;
+LF-AX-RAMPA-L193;prelucrare;2;C45;;;20;;193;;STEP/LF-AX-RAMPA-L193.step;R35 prototip, finisare ajustaj după fișa portlagărului;
+F2-FUS-R35;prelucrare;14;C45;;;20;;62;;STEP/F2-FUS-R35.step;R35 prototip, finisare ajustaj după fișa portlagărului;
+F2-FUS-COMUN-R35;prelucrare;4;C45;;;20;;86;;STEP/F2-FUS-COMUN-R35.step;R35 prototip, finisare ajustaj după fișa portlagărului;
+T34-FUS-FIX-R35;prelucrare;9;C45;;;25;;70;;STEP/T34-FUS-FIX-R35.step;R35 prototip, finisare ajustaj după fișa portlagărului;
+T34-FUS-ROLA35;prelucrare;2;C45;;;25;;96;;STEP/T34-FUS-ROLA35.step;R35 prototip, finisare ajustaj după fișa portlagărului;
+T34-FUS-ROLA37;prelucrare;2;C45;;;25;;111;;STEP/T34-FUS-ROLA37.step;R35 prototip, finisare ajustaj după fișa portlagărului;
+MO-DOP-47-T8;prelucrare;8;S235JR;;;47;20;8;;STEP/MO-DOP-47-T8.step;R35 prototip, ajustează după alezajul țevii;
+LF-DOP-53-T8;prelucrare;4;S235JR;;;53;20.04;8;;STEP/LF-DOP-53-T8.step;R35 prototip, ajustează după alezajul țevii;
+LF-DOP-59-T8;prelucrare;4;S235JR;;;59;20.04;8;;STEP/LF-DOP-59-T8.step;R35 prototip, ajustează după alezajul țevii;
+MO-TUB-51-L1370;prelucrare;3;S235JR;;;51;47;1370;;STEP/MO-TUB-51-L1370.step;prototip;
+MO-TUB-51-L1295;prelucrare;1;S235JR;;;51;47;1295;;STEP/MO-TUB-51-L1295.step;prototip;
+LF-TUB-58-L902;prelucrare;1;S235JR;;;58;53.0;902;;STEP/LF-TUB-58-L902.step;prototip;
+LF-TUB-58-L396;prelucrare;1;S235JR;;;58;53.0;396;;STEP/LF-TUB-58-L396.step;prototip;
+LF-TUB-64-L116;prelucrare;2;S235JR;;;64;59.0;116;;STEP/LF-TUB-64-L116.step;prototip;
+F1-TUB-58-L458;prelucrare;8;S235JR;;;58;52;458;;STEP/F1-TUB-58-L458.step;prototip;
+F1-TUB-55-L458;prelucrare;2;S235JR;;;55;49;458;;STEP/F1-TUB-55-L458.step;prototip;
+F1-TUB-58-L444;prelucrare;2;S235JR;;;58;52;444;;STEP/F1-TUB-58-L444.step;prototip;
+F1-TUB-55-L444;prelucrare;3;S235JR;;;55;49;444;;STEP/F1-TUB-55-L444.step;prototip;
+F2-TUB-55-L386;prelucrare;4;S235JR;;;55;51;386;;STEP/F2-TUB-55-L386.step;prototip;
+F2-TUB-58-L386;prelucrare;5;S235JR;;;58;54;386;;STEP/F2-TUB-58-L386.step;prototip;
+F2-JET39-TUB-L620;prelucrare;1;de confirmat;;;12;10;620;;STEP/F2-JET39-TUB-L620.step;R35 prototip, material și racorduri de confirmat;Găurește un singur perete. Prima și ultima gaură sunt la 112 mm de capete.
+T35-AX-R27;prelucrare;1;C45;;;;;863;;STEP/T35-AX-R27.step;"R27 prototip; verifică ajustajele, reținerea și sarcina";
+T35-DIST-3;prelucrare;1;C45;;;29;20.1;3;;STEP/T35-DIST-3.step;R27 prototip;
+T35-DIST-11;prelucrare;1;C45;;;29;20.1;11;;STEP/T35-DIST-11.step;R27 prototip;
+T35-DIST-15;prelucrare;1;C45;;;29;20.1;15;;STEP/T35-DIST-15.step;R27 prototip;

@@ -1,0 +1,146 @@
+{
+  "F1_p22": [
+    {
+      "format": "maini",
+      "B_mm": -12,
+      "Trei tamburi, CAD": {
+        "joc_la_opritor_mm": 6.819,
+        "marja_la_grosime_estimata_mm": -0.681
+      },
+      "Doi tamburi terminali": {
+        "joc_la_opritor_mm": 11.151,
+        "marja_la_grosime_estimata_mm": 3.651
+      }
+    },
+    {
+      "format": "baie",
+      "B_mm": 0,
+      "Trei tamburi, CAD": {
+        "joc_la_opritor_mm": 6.819,
+        "marja_la_grosime_estimata_mm": -3.181
+      },
+      "Doi tamburi terminali": {
+        "joc_la_opritor_mm": 11.151,
+        "marja_la_grosime_estimata_mm": 1.151
+      }
+    },
+    {
+      "format": "baie_mare",
+      "B_mm": 8,
+      "Trei tamburi, CAD": {
+        "joc_la_opritor_mm": 6.819,
+        "marja_la_grosime_estimata_mm": -5.181
+      },
+      "Doi tamburi terminali": {
+        "joc_la_opritor_mm": 11.151,
+        "marja_la_grosime_estimata_mm": -0.849
+      }
+    },
+    {
+      "format": "piscina",
+      "B_mm": 16,
+      "Trei tamburi, CAD": {
+        "joc_la_opritor_mm": 6.819,
+        "marja_la_grosime_estimata_mm": -11.181
+      },
+      "Doi tamburi terminali": {
+        "joc_la_opritor_mm": 11.151,
+        "marja_la_grosime_estimata_mm": -6.849
+      }
+    }
+  ],
+  "F2": [
+    {
+      "presor": 31,
+      "role_pastrate": [
+        1,
+        4
+      ],
+      "geometrie_valida_toata_cursa": true,
+      "suprafata_maxima_intersectie_benzi_F1_mm2": 0.0,
+      "joc_minim_la_repaus_mm": 76.493,
+      "variatie_lungime_fara_compensator_mm": 0.0,
+      "lungime_max_min_neutra_fara_compensare_mm": [
+        1212.909,
+        1212.909
+      ],
+      "pretensionare_necesara_pentru_minim_4_procente": 4.0,
+      "deplasare_necesara_compensator_mm": null,
+      "marja_72mm_la_opritor_mm": 4.493,
+      "apare_contact_la_72_mm": false,
+      "pozitii_nemonotone": 0
+    },
+    {
+      "presor": 31,
+      "role_pastrate": [
+        1,
+        4,
+        5
+      ],
+      "geometrie_valida_toata_cursa": true,
+      "suprafata_maxima_intersectie_benzi_F1_mm2": 0.0,
+      "joc_minim_la_repaus_mm": 11.162,
+      "variatie_lungime_fara_compensator_mm": 31.252,
+      "lungime_max_min_neutra_fara_compensare_mm": [
+        1247.303,
+        1216.051
+      ],
+      "pretensionare_necesara_pentru_minim_4_procente": 6.67,
+      "deplasare_necesara_compensator_mm": null,
+      "marja_72mm_la_opritor_mm": 4.001,
+      "apare_contact_la_72_mm": true,
+      "pozitii_nemonotone": 0
+    },
+    {
+      "presor": 31,
+      "role_pastrate": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "geometrie_valida_toata_cursa": true,
+      "suprafata_maxima_intersectie_benzi_F1_mm2": 0.0,
+      "joc_minim_la_repaus_mm": 11.162,
+      "variatie_lungime_fara_compensator_mm": 31.252,
+      "lungime_max_min_neutra_fara_compensare_mm": [
+        1266.797,
+        1235.545
+      ],
+      "pretensionare_necesara_pentru_minim_4_procente": 6.63,
+      "deplasare_necesara_compensator_mm": 44.789,
+      "marja_72mm_la_opritor_mm": 4.001,
+      "apare_contact_la_72_mm": true,
+      "pozitii_nemonotone": 0
+    },
+    {
+      "presor": 32,
+      "role_pastrate": [
+        1,
+        4
+      ],
+      "geometrie_valida_toata_cursa": true,
+      "suprafata_maxima_intersectie_benzi_F1_mm2": 0.0,
+      "joc_minim_la_repaus_mm": 5.233,
+      "variatie_lungime_fara_compensator_mm": 36.449,
+      "lungime_max_min_neutra_fara_compensare_mm": [
+        652.167,
+        615.718
+      ],
+      "pretensionare_necesara_pentru_minim_4_procente": 10.16,
+      "deplasare_necesara_compensator_mm": null,
+      "marja_72mm_la_opritor_mm": 4.618,
+      "apare_contact_la_72_mm": true,
+      "pozitii_nemonotone": 0
+    },
+    {
+      "presor": 32,
+      "role_pastrate": [
+        1,
+        3,
+        4
+      ],
+      "geometrie_valida_toata_cursa": false
+    }
+  ]
+}

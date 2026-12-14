@@ -1,0 +1,292 @@
+{
+  "format_mm": [
+    1000,
+    2000
+  ],
+  "dimensiune_finala_teoretica_mm": [
+    333.3333333333333,
+    500.0
+  ],
+  "viteza_reper_mm_s": 180.0,
+  "cursa_B_mm": 16,
+  "cota_start_F1_YZ_mm": [
+    2871.7859759492285,
+    570
+  ],
+  "cadere_F1": [
+    [
+      2871.7859759492285,
+      570.0
+    ],
+    [
+      2871.7859759492285,
+      520.4898936096238
+    ]
+  ],
+  "primul_pliu_lungime_mm": 1000.0,
+  "pozitie_varf_la_inversare_YZ": [
+    2386.94027067894,
+    516.6532610504139
+  ],
+  "senzor_P32_studiu_Y_mm": 3021,
+  "senzor_parcare_studiu_Y_mm": 3096,
+  "dintre_senzori_traiectorie_mm": 75.79932086768102,
+  "tangenta_dreapta_Y_mm": 3564.3789534534226,
+  "plaja_activa_de_la_senzor_mm": 549.1700752741187,
+  "parcare_varf_Y_mm": 3550.3583048065284,
+  "retur_capat_P32_YZ_mm": [
+    3055.6309171368744,
+    470.1515933531343
+  ],
+  "stare": {
+    "toate_culoarele_au_cursa": true,
+    "rezerva_dupa_oprire_mm": 14.170075274118744,
+    "parcare_completa": true,
+    "senzor_parcare_in_fereastra": true,
+    "joc_tub39_cadere_mm": 11.285975949228483,
+    "joc_tub39_pliu_complet_prematur_mm": -6.109125531973643,
+    "joc_tub39_6_straturi_pana_la_pliu_mm": 18.73157285205562,
+    "joc_tub39_avans_12_straturi_mm": 3.4977358655291795,
+    "Y_minim_pentru_12_straturi_mm": 2881.6983346074308,
+    "joc_tub39_retur_mm": 19.611738419311834,
+    "jet_atinge_banda_inainte_de_tinta": false,
+    "tinta_jet_in_anvelopa_pliului_de_6_straturi": true,
+    "variatie_Z_sub_pachet_la_indexarea_35_mm": 50.25162176714042,
+    "index_fara_coliziuni_textil_32": true,
+    "iesire_50_salt_Y_mm": 26.079999999999927,
+    "iesire_50_diferenta_Z_mm": -1.3370679360083386,
+    "iesire_50_joc_minim_banda_mm": 5.122192839618011,
+    "gol_la_repaus_31_in_49_mm": 11.1617598144849,
+    "gol_la_repaus_32_in_47_mm": 5.2040686661004125,
+    "prosop_maini_ridica_31": true,
+    "senzor_P32_dupa_contact_initial": true
+  },
+  "jet_YZ": [
+    [
+      2839.919254042388,
+      539.1918166213013
+    ],
+    [
+      2871.7859759492285,
+      507.87647621898003
+    ]
+  ],
+  "axa_tub39_YZ": [
+    2833.5,
+    545.5
+  ],
+  "iesire_50_YZ": [
+    [
+      2026,
+      592
+    ],
+    [
+      1836,
+      540
+    ]
+  ],
+  "cadre": [
+    {
+      "nume": "Primul pliu F1 · 6 straturi, −Y",
+      "pozitie_34": 47,
+      "t_mm": 36.0,
+      "contacte": [
+        {
+          "sectiune": 31,
+          "deschidere_locala_maxima_mm": 30,
+          "rezerva_cursa_mm": 36,
+          "marja_la_cursa_maxima_mm": 6.221075607261302,
+          "distanta_minima_la_repaus_mm": -18.0,
+          "prim_contact_YZ_mm": [
+            2743.1492652462075,
+            501.7123362736122
+          ],
+          "puncte_blocate_mm": [],
+          "pozitii_nemonotone": 0
+        }
+      ]
+    },
+    {
+      "nume": "Al doilea pliu · 12 straturi, +Y",
+      "pozitie_34": 47,
+      "t_mm": 72.0,
+      "contacte": [
+        {
+          "sectiune": 32,
+          "deschidere_locala_maxima_mm": 66,
+          "rezerva_cursa_mm": 4,
+          "marja_la_cursa_maxima_mm": 4.618166383967797,
+          "distanta_minima_la_repaus_mm": -36.0,
+          "prim_contact_YZ_mm": [
+            2980.7020946344824,
+            531.3717321224616
+          ],
+          "puncte_blocate_mm": [],
+          "pozitii_nemonotone": 0
+        }
+      ]
+    },
+    {
+      "nume": "Evacuare comună · 12 straturi, −Y",
+      "pozitie_34": 49,
+      "t_mm": 72.0,
+      "contacte": [
+        {
+          "sectiune": 31,
+          "deschidere_locala_maxima_mm": 64,
+          "rezerva_cursa_mm": 2,
+          "marja_la_cursa_maxima_mm": 4.000981629723775,
+          "distanta_minima_la_repaus_mm": -36.0,
+          "prim_contact_YZ_mm": [
+            2748.7380408720323,
+            484.88245141384664
+          ],
+          "puncte_blocate_mm": [],
+          "pozitii_nemonotone": 0
+        },
+        {
+          "sectiune": 32,
+          "deschidere_locala_maxima_mm": 16,
+          "rezerva_cursa_mm": 54,
+          "marja_la_cursa_maxima_mm": 42.04560980954234,
+          "distanta_minima_la_repaus_mm": -15.681255102791578,
+          "prim_contact_YZ_mm": [
+            3113.1108881149917,
+            467.39255474618466
+          ],
+          "puncte_blocate_mm": [],
+          "pozitii_nemonotone": 0
+        }
+      ]
+    }
+  ],
+  "indexare_35": [
+    {
+      "punct": 47,
+      "variatie_Z_max_mm": 1.1368683772161603e-13,
+      "cursa_32_mm": 66,
+      "interfereaza_32": false
+    },
+    {
+      "punct": 104,
+      "variatie_Z_max_mm": 0.9977229742105465,
+      "cursa_32_mm": 66,
+      "interfereaza_32": false
+    },
+    {
+      "punct": 103,
+      "variatie_Z_max_mm": 7.659669720981924,
+      "cursa_32_mm": 58,
+      "interfereaza_32": false
+    },
+    {
+      "punct": 102,
+      "variatie_Z_max_mm": 21.89954537263185,
+      "cursa_32_mm": 44,
+      "interfereaza_32": false
+    },
+    {
+      "punct": 101,
+      "variatie_Z_max_mm": 40.817471530180114,
+      "cursa_32_mm": 26,
+      "interfereaza_32": false
+    },
+    {
+      "punct": 49,
+      "variatie_Z_max_mm": 50.25162176714042,
+      "cursa_32_mm": 16,
+      "interfereaza_32": false
+    }
+  ],
+  "prosop_maini_50x90": {
+    "sectiune": 31,
+    "deschidere_locala_maxima_mm": 6,
+    "rezerva_cursa_mm": 60,
+    "marja_la_cursa_maxima_mm": 60.99981555982055,
+    "distanta_minima_la_repaus_mm": -3.8382401855150605,
+    "prim_contact_YZ_mm": [
+      2608.612125934171,
+      463.07568222034155
+    ],
+    "puncte_blocate_mm": [],
+    "pozitii_nemonotone": 0
+  },
+  "alte_formate_F2": {
+    "baie": {
+      "format_mm": [
+        700,
+        1400
+      ],
+      "dimensiune_finala_teoretica_mm": [
+        233.33333333333334,
+        350.0
+      ],
+      "stare": {
+        "toate_culoarele_au_cursa": true,
+        "rezerva_dupa_oprire_mm": 180.34059705924517,
+        "parcare_completa": true,
+        "senzor_parcare_in_fereastra": true,
+        "joc_tub39_cadere_mm": 11.285975949228487,
+        "joc_tub39_pliu_complet_prematur_mm": 9.741123289535583,
+        "joc_tub39_6_straturi_pana_la_pliu_mm": 26.73019589682516,
+        "joc_tub39_avans_12_straturi_mm": 9.741123289535583,
+        "Y_minim_pentru_12_straturi_mm": 2863.7859759492285,
+        "joc_tub39_retur_mm": 51.61173841931179,
+        "jet_atinge_banda_inainte_de_tinta": false,
+        "tinta_jet_in_anvelopa_pliului_de_6_straturi": true,
+        "variatie_Z_sub_pachet_la_indexarea_35_mm": 51.673694471480246,
+        "index_fara_coliziuni_textil_32": true,
+        "iesire_50_salt_Y_mm": 26.079999999999927,
+        "iesire_50_diferenta_Z_mm": -1.3370679360083386,
+        "iesire_50_joc_minim_banda_mm": 5.122192839618011,
+        "gol_la_repaus_31_in_49_mm": 11.1617598144849,
+        "gol_la_repaus_32_in_47_mm": 2.8865943135077465,
+        "prosop_maini_ridica_31": true,
+        "senzor_P32_dupa_contact_initial": true
+      },
+      "senzor_P32_studiu_Y_mm": 3005,
+      "senzor_parcare_studiu_Y_mm": 3080,
+      "dintre_senzori_traiectorie_mm": 75.79932086768068,
+      "cursa_32_captura_mm": 38,
+      "cursa_32_retur_mm": 0
+    },
+    "baie_mare": {
+      "format_mm": [
+        900,
+        1800
+      ],
+      "dimensiune_finala_teoretica_mm": [
+        300.0,
+        450.0
+      ],
+      "stare": {
+        "toate_culoarele_au_cursa": true,
+        "rezerva_dupa_oprire_mm": 72.25533616667713,
+        "parcare_completa": true,
+        "senzor_parcare_in_fereastra": true,
+        "joc_tub39_cadere_mm": 13.285975949228487,
+        "joc_tub39_pliu_complet_prematur_mm": 6.4609974010676865,
+        "joc_tub39_6_straturi_pana_la_pliu_mm": 25.666643118065288,
+        "joc_tub39_avans_12_straturi_mm": 6.4609974010676865,
+        "Y_minim_pentru_12_straturi_mm": 2867.7859759492285,
+        "joc_tub39_retur_mm": 43.61173841931186,
+        "jet_atinge_banda_inainte_de_tinta": false,
+        "tinta_jet_in_anvelopa_pliului_de_6_straturi": true,
+        "variatie_Z_sub_pachet_la_indexarea_35_mm": 50.924633021879345,
+        "index_fara_coliziuni_textil_32": true,
+        "iesire_50_salt_Y_mm": 26.079999999999927,
+        "iesire_50_diferenta_Z_mm": -1.3370679360083386,
+        "iesire_50_joc_minim_banda_mm": 5.122192839618011,
+        "gol_la_repaus_31_in_49_mm": 11.1617598144849,
+        "gol_la_repaus_32_in_47_mm": 4.04533148980408,
+        "prosop_maini_ridica_31": true,
+        "senzor_P32_dupa_contact_initial": true
+      },
+      "senzor_P32_studiu_Y_mm": 3013,
+      "senzor_parcare_studiu_Y_mm": 3088,
+      "dintre_senzori_traiectorie_mm": 75.79932086767886,
+      "cursa_32_captura_mm": 44,
+      "cursa_32_retur_mm": 0
+    }
+  }
+}

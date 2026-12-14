@@ -1,0 +1,177 @@
+{
+  "47": {
+    "lungime_neutra_mm": 3627.369245932885,
+    "capete_tangenta_receptie_YZ_mm": [
+      [
+        2905.0501359263963,
+        506.06243199343214
+      ],
+      [
+        3564.379677664158,
+        409.54593744470424
+      ]
+    ],
+    "delta_Z37_mm": 0.0,
+    "rola_35_in_contact": true
+  },
+  "48": {
+    "lungime_neutra_mm": 3627.3692457533134,
+    "capete_tangenta_receptie_YZ_mm": [
+      [
+        2849.6883400656343,
+        501.5469372375354
+      ],
+      [
+        3563.857434529034,
+        409.6177684918755
+      ]
+    ],
+    "delta_Z37_mm": 0.30646151304244995,
+    "rola_35_in_contact": true
+  },
+  "49": {
+    "lungime_neutra_mm": 3627.369246091086,
+    "capete_tangenta_receptie_YZ_mm": [
+      [
+        2568.680994207152,
+        457.4837415141537
+      ],
+      [
+        3561.4330701264876,
+        409.83164187002563
+      ]
+    ],
+    "delta_Z37_mm": 0.8718797564506531,
+    "rola_35_in_contact": false
+  },
+  "101": {
+    "lungime_neutra_mm": 3627.3692461498604,
+    "capete_tangenta_receptie_YZ_mm": [
+      [
+        2967.252683715167,
+        449.38905885399845
+      ],
+      [
+        3561.9948624646413,
+        409.79946348929366
+      ]
+    ],
+    "delta_Z37_mm": 0.8383850455284119,
+    "rola_35_in_contact": true
+  },
+  "102": {
+    "lungime_neutra_mm": 3627.3692458123687,
+    "capete_tangenta_receptie_YZ_mm": [
+      [
+        2955.5053653391165,
+        472.68995282457604
+      ],
+      [
+        3563.110597427876,
+        409.7045313991626
+      ]
+    ],
+    "delta_Z37_mm": 0.5768528580665588,
+    "rola_35_in_contact": true
+  },
+  "103": {
+    "lungime_neutra_mm": 3627.3692457689644,
+    "capete_tangenta_receptie_YZ_mm": [
+      [
+        2935.9536856389022,
+        492.16757725866836
+      ],
+      [
+        3563.9388886747593,
+        409.6071717114745
+      ]
+    ],
+    "delta_Z37_mm": 0.22522634267807007,
+    "rola_35_in_contact": true
+  },
+  "104": {
+    "lungime_neutra_mm": 3627.369246117196,
+    "capete_tangenta_receptie_YZ_mm": [
+      [
+        2913.958788036366,
+        503.4956141060737
+      ],
+      [
+        3564.322462704963,
+        409.55425735506867
+      ]
+    ],
+    "delta_Z37_mm": 0.027592957019805908,
+    "rola_35_in_contact": true
+  },
+  "105": {
+    "lungime_neutra_mm": 3627.36924594367,
+    "capete_tangenta_receptie_YZ_mm": [
+      [
+        2887.838200169784,
+        508.33836668987664
+      ],
+      [
+        3564.3690679237725,
+        409.5474886496813
+      ]
+    ],
+    "delta_Z37_mm": 0.017790019512176514,
+    "rola_35_in_contact": true
+  },
+  "106": {
+    "lungime_neutra_mm": 3627.3692462297904,
+    "capete_tangenta_receptie_YZ_mm": [
+      [
+        2862.7006061913003,
+        505.751470825057
+      ],
+      [
+        3564.105774747864,
+        409.58476121441555
+      ]
+    ],
+    "delta_Z37_mm": 0.1777222752571106,
+    "rola_35_in_contact": true
+  },
+  "modificare": {
+    "delta_rola_extrema_YZ_mm": [
+      230.0,
+      -11.039999999999988
+    ],
+    "axa_rola_extrema_YZ_mm": [
+      3559.9750889679717,
+      379.45703440094906
+    ],
+    "axa_motor_M34_YZ_mm": [
+      2043.9750889679715,
+      561.3534994068802
+    ],
+    "puncte_cursa_35_37_cu_contur_valid": 362,
+    "lungime_neutra_nominala_mm": 3627.369245932885,
+    "crestere_lungime_neutra_fata_de_R25_mm": 453.8621635827685,
+    "lungime_neutra_min_max_fara_compensare_suplimentara_mm": [
+      3627.3618050790656,
+      3629.033269889871
+    ],
+    "delta_Z37_min_max_pentru_compensare_mm": [
+      -0.003930151462554932,
+      0.8718797564506531
+    ],
+    "Z37_min_max_compensat_mm": [
+      345.8747375261446,
+      351.21271966196946
+    ],
+    "delta_lungime_ciclu_compensat_mm": 6.775953806936741e-07,
+    "joc_rola35_banda49_R25_R31_mm_la_gol": [
+      15.42500000000128,
+      15.425000000001294
+    ],
+    "deschidere_ramura_libera_49_R25_R31_mm": [
+      763.6302607673479,
+      993.8950683259499
+    ],
+    "cap_cadru_34_Y_mm": 3625.0,
+    "traseu_extensie_mm": 230.26480755860197
+  }
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "IN-CHEEK2D",
+    "source": "modules/Alimentare/Debitare/R17_MO_cheek2d.dxf",
+    "t": 5,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Obraz antrenare. Găuri de lagăr și fante."
+  },
+  {
+    "id": "IN-CHEEK-RETURN2D",
+    "source": "modules/Alimentare/Debitare/R17_MO_cheek-return2d.dxf",
+    "t": 5,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Obraz opus. Fante de reglaj."
+  },
+  {
+    "id": "IN-FLANGE2D",
+    "source": "modules/Alimentare/Debitare/R17_MO_flange2d.dxf",
+    "t": 10,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Patru găuri de asamblare pe receptor."
+  },
+  {
+    "id": "IN-MOTOR2D",
+    "source": "modules/Alimentare/Debitare/R17_MO_motor2d.dxf",
+    "t": 10,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Pilot nominal Ø80. Alezare după debitare."
+  },
+  {
+    "id": "IN-CASETA_CAPETE",
+    "source": "modules/Alimentare/Debitare/R17_MO_caseta_capete.dxf",
+    "t": 2,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Capete casetă. Găurire și îndoire după probă."
+  },
+  {
+    "id": "IN-CASETA_JOS",
+    "source": "modules/Alimentare/Debitare/R17_MO_caseta_jos.dxf",
+    "t": 2,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Panou inferior."
+  },
+  {
+    "id": "IN-CASETA_SUS",
+    "source": "modules/Alimentare/Debitare/R17_MO_caseta_sus.dxf",
+    "t": 2,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Panou superior."
+  },
+  {
+    "id": "IN-CASETA_USA",
+    "source": "modules/Alimentare/Debitare/R17_MO_caseta_usa.dxf",
+    "t": 2,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Ușă, patru găuri de balama."
+  },
+  {
+    "id": "IN-R01",
+    "source": "modules/Alimentare/Debitare/R17_PL-R01.dxf",
+    "t": 5,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Față receptor"
+  },
+  {
+    "id": "IN-R02",
+    "source": "modules/Alimentare/Debitare/R17_PL-R02.dxf",
+    "t": 8,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Ø6,8 pilot pentru filet M8"
+  },
+  {
+    "id": "IN-R03",
+    "source": "modules/Alimentare/Debitare/R17_PL-R03.dxf",
+    "t": 8,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Talpă receptor Ø11"
+  },
+  {
+    "id": "IN-R04",
+    "source": "modules/Alimentare/Debitare/R17_PL-R04.dxf",
+    "t": 5,
+    "material": "S235JR",
+    "cantitate": 4,
+    "statut": "prototip",
+    "observatii": "Nervură sudată"
+  },
+  {
+    "id": "IN-R05",
+    "source": "modules/Alimentare/Debitare/R17_PL-R05.dxf",
+    "t": 12,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Contraplacă Ø8,5 pilot pentru filet M10"
+  },
+  {
+    "id": "TR34-OBRAZ-M",
+    "source": "modules/Transport34/M34-perete-motor.dxf",
+    "t": 5,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Obraz stâng R31, 4xØ9 suplimentar pentru motor"
+  },
+  {
+    "id": "TR34-OBRAZ-L",
+    "source": "modules/Transport34/R31_Perete34_5mm_prototip.dxf",
+    "t": 5,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Obraz dreapta R31, capăt la Y3625"
+  },
+  {
+    "id": "TR35-PLACA-PNEU",
+    "source": "modules/Transport34/R25_Placa_exterioara35_5mm_prototip.dxf",
+    "t": 5,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "referință R26, modul 48",
+    "observatii": "Montaj la exterior 4×M8"
+  },
+  {
+    "id": "TR35-BRAT",
+    "source": "modules/Transport34/R25_Brat_cilindru35_9mm_prototip.dxf",
+    "t": 9,
+    "material": "S235JR",
+    "cantitate": 4,
+    "statut": "referință R26, modul 48",
+    "observatii": "Finisare Ø20 și prindere arbore după asamblare"
+  },
+  {
+    "id": "TR35-INDEX",
+    "source": "modules/Transport34/R25_Disc_indexare35_8mm_prototip.dxf",
+    "t": 8,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "referință R26, modul 48",
+    "observatii": "Finisează găurile de indexare coaxial cu ghidajul"
+  },
+  {
+    "id": "M34-PLACA-RED",
+    "source": "modules/Transport34/M34-gear.dxf",
+    "t": 10,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "4×Ø6,6 pe cerc de pas 75; gol Ø62"
+  },
+  {
+    "id": "M34-PLACA-TAMBUR",
+    "source": "modules/Transport34/M34-wall.dxf",
+    "t": 10,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "4×Ø9 la 90×66; degajare capete prindere lagăr"
+  },
+  {
+    "id": "M34-NERVURA",
+    "source": "modules/Transport34/M34-web.dxf",
+    "t": 6,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Sudează perpendicular între plăcile de 10 mm"
+  },
+  {
+    "id": "PN32-CRANK",
+    "source": "modules/Pneumatic/R25_SC32_crank_prototip.dxf",
+    "t": 7,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Subansamblu de probă pentru acționare cu cap sferic"
+  },
+  {
+    "id": "PN32-LUG",
+    "source": "modules/Pneumatic/R25_SC32_lug_prototip.dxf",
+    "t": 18,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Subansamblu de probă pentru acționare cu cap sferic"
+  },
+  {
+    "id": "PN32-WALL",
+    "source": "modules/Pneumatic/R25_SC32_wall_prototip.dxf",
+    "t": 5,
+    "material": "S235JR",
+    "cantitate": 1,
+    "statut": "prototip",
+    "observatii": "Subansamblu de probă pentru acționare cu cap sferic"
+  },
+  {
+    "id": "M34-CAPAC-PLAN",
+    "source": "modules/Transport34/M34-guard-flat.dxf",
+    "t": 2,
+    "material": "S235JR",
+    "cantitate": 2,
+    "statut": "prototip",
+    "observatii": "Placă a apărătorii demontabile. Perechile laterale sunt montate oglindit."
+  },
+  {
+    "id": "M34-CAPAC-LAT",
+    "source": "modules/Transport34/M34-guard-side.dxf",
+    "t": 2,
+    "material": "S235JR",
+    "cantitate": 4,
+    "statut": "prototip",
+    "observatii": "Placă a apărătorii demontabile. Perechile laterale sunt montate oglindit."
+  }
+]

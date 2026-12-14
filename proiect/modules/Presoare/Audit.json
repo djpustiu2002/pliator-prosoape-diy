@@ -1,0 +1,110 @@
+{
+  "0": {
+    "pozitie_34": 49,
+    "B_c31_c32_mm": [
+      -12,
+      6,
+      0
+    ],
+    "intersectii": {}
+  },
+  "1": {
+    "pozitie_34": 47,
+    "B_c31_c32_mm": [
+      0,
+      0,
+      0
+    ],
+    "intersectii": {}
+  },
+  "2": {
+    "pozitie_34": 47,
+    "B_c31_c32_mm": [
+      16,
+      30,
+      0
+    ],
+    "intersectii": {}
+  },
+  "3": {
+    "pozitie_34": 47,
+    "B_c31_c32_mm": [
+      16,
+      0,
+      66
+    ],
+    "intersectii": {}
+  },
+  "4": {
+    "pozitie_34": 49,
+    "B_c31_c32_mm": [
+      16,
+      64,
+      0
+    ],
+    "intersectii": {}
+  },
+  "5": {
+    "pozitie_34": 49,
+    "B_c31_c32_mm": [
+      16,
+      66,
+      70
+    ],
+    "intersectii": {}
+  },
+  "6": {
+    "pozitie_34": 47,
+    "B_c31_c32_mm": [
+      16,
+      66,
+      70
+    ],
+    "intersectii": {}
+  },
+  "7": {
+    "pozitie_34": 47,
+    "B_c31_c32_mm": [
+      -12,
+      66,
+      70
+    ],
+    "intersectii": {}
+  },
+  "8": {
+    "pozitie_34": 49,
+    "B_c31_c32_mm": [
+      -12,
+      66,
+      70
+    ],
+    "intersectii": {}
+  },
+  "9": {
+    "pozitie_34": 47,
+    "B_c31_c32_mm": [
+      0,
+      38,
+      32
+    ],
+    "intersectii": {}
+  },
+  "10": {
+    "pozitie_34": 103,
+    "B_c31_c32_mm": [
+      16,
+      50,
+      66
+    ],
+    "intersectii": {}
+  },
+  "11": {
+    "pozitie_34": 101,
+    "B_c31_c32_mm": [
+      16,
+      60,
+      66
+    ],
+    "intersectii": {}
+  }
+}

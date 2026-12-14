@@ -1,0 +1,26 @@
+[
+  {
+    "presor": 31,
+    "pozitii_mm": 67,
+    "ridicare_critica_mm": 66,
+    "joc_nominal_minim_mm": 4.601,
+    "zone": [
+      "rola 2",
+      "ramura 5→următoarea"
+    ],
+    "joc_la_repaus_mm": 20.536,
+    "joc_la_opritor_mm": 4.601
+  },
+  {
+    "presor": 32,
+    "pozitii_mm": 71,
+    "ridicare_critica_mm": 70,
+    "joc_nominal_minim_mm": 5.178,
+    "zone": [
+      "rola 3",
+      "ramura 4→următoarea"
+    ],
+    "joc_la_repaus_mm": 5.917,
+    "joc_la_opritor_mm": 5.178
+  }
+]

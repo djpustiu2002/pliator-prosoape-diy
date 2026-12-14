@@ -1,0 +1,1220 @@
+{
+  "prag_intersectie_mm3": 0.5,
+  "suruburi": {
+    "tip": "Bossard BN 2100 3808877 ISO 10642 M6×16",
+    "cantitate": 32,
+    "per_capat": 2,
+    "angajare_nominala_mm": 8
+  },
+  "probe": {
+    "traverse / cheek-left": {
+      "perechi_candidate": 24,
+      "intersectii": []
+    },
+    "traverse / cheek-right": {
+      "perechi_candidate": 24,
+      "intersectii": []
+    },
+    "traverse / guard-envelope": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "traverse / drive / -6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "traverse / drive / +0": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "traverse / drive / +6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "traverse / rolls / -6": {
+      "perechi_candidate": 16,
+      "intersectii": []
+    },
+    "traverse / rolls / +0": {
+      "perechi_candidate": 16,
+      "intersectii": []
+    },
+    "traverse / rolls / +6": {
+      "perechi_candidate": 16,
+      "intersectii": []
+    },
+    "traverse / belts / -6": {
+      "perechi_candidate": 70,
+      "intersectii": []
+    },
+    "traverse / belts / +0": {
+      "perechi_candidate": 70,
+      "intersectii": []
+    },
+    "traverse / belts / +6": {
+      "perechi_candidate": 70,
+      "intersectii": []
+    },
+    "traverse / casetă / 0°": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "traverse / casetă / 100°": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / cheek-left": {
+      "perechi_candidate": 32,
+      "intersectii": []
+    },
+    "suruburi / cheek-right": {
+      "perechi_candidate": 32,
+      "intersectii": []
+    },
+    "suruburi / guard-envelope": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / drive / -6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / drive / +0": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / drive / +6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / rolls / -6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / rolls / +0": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / rolls / +6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / belts / -6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / belts / +0": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / belts / +6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / casetă / 0°": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suruburi / casetă / 100°": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suport_pieptene / cheek-left": {
+      "perechi_candidate": 4,
+      "intersectii": []
+    },
+    "suport_pieptene / cheek-right": {
+      "perechi_candidate": 4,
+      "intersectii": []
+    },
+    "suport_pieptene / guard-envelope": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suport_pieptene / drive / -6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suport_pieptene / drive / +0": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suport_pieptene / drive / +6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suport_pieptene / rolls / -6": {
+      "perechi_candidate": 4,
+      "intersectii": []
+    },
+    "suport_pieptene / rolls / +0": {
+      "perechi_candidate": 4,
+      "intersectii": []
+    },
+    "suport_pieptene / rolls / +6": {
+      "perechi_candidate": 4,
+      "intersectii": []
+    },
+    "suport_pieptene / belts / -6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suport_pieptene / belts / +0": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suport_pieptene / belts / +6": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suport_pieptene / casetă / 0°": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    },
+    "suport_pieptene / casetă / 100°": {
+      "perechi_candidate": 0,
+      "intersectii": []
+    }
+  },
+  "cursa_A_mm": [
+    -10,
+    10
+  ],
+  "montaj_lagar_A_grade": 22,
+  "probe_cursa_A": {
+    "-10": {
+      "A -10 / role_fixe": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -10 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -10 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -10 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -10 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -10 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "-9": {
+      "A -9 / role_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "A -9 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -9 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -9 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -9 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -9 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "-8": {
+      "A -8 / role_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "A -8 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -8 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -8 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -8 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -8 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "-7": {
+      "A -7 / role_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "A -7 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -7 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -7 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -7 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -7 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "-6": {
+      "A -6 / role_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "A -6 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -6 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -6 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -6 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -6 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "-5": {
+      "A -5 / role_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "A -5 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -5 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -5 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -5 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -5 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "-4": {
+      "A -4 / role_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "A -4 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -4 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -4 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -4 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -4 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "-3": {
+      "A -3 / role_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "A -3 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -3 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -3 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -3 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -3 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "-2": {
+      "A -2 / role_fixe": {
+        "perechi_candidate": 4,
+        "intersectii": []
+      },
+      "A -2 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -2 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -2 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -2 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -2 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "-1": {
+      "A -1 / role_fixe": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -1 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A -1 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A -1 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi -1 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi -1 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "0": {
+      "A 0 / role_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "A 0 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 0 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 0 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 0 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 0 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "1": {
+      "A 1 / role_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "A 1 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 1 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 1 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 1 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 1 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "2": {
+      "A 2 / role_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "A 2 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 2 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 2 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 2 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 2 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "3": {
+      "A 3 / role_fixe": {
+        "perechi_candidate": 8,
+        "intersectii": []
+      },
+      "A 3 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 3 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 3 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 3 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 3 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "4": {
+      "A 4 / role_fixe": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "A 4 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 4 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 4 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 4 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 4 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "5": {
+      "A 5 / role_fixe": {
+        "perechi_candidate": 12,
+        "intersectii": []
+      },
+      "A 5 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 5 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 5 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 5 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 5 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "6": {
+      "A 6 / role_fixe": {
+        "perechi_candidate": 12,
+        "intersectii": []
+      },
+      "A 6 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 6 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 6 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 6 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 6 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "7": {
+      "A 7 / role_fixe": {
+        "perechi_candidate": 14,
+        "intersectii": []
+      },
+      "A 7 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 7 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 7 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 7 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 7 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "8": {
+      "A 8 / role_fixe": {
+        "perechi_candidate": 14,
+        "intersectii": []
+      },
+      "A 8 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 8 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 8 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 8 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 8 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "9": {
+      "A 9 / role_fixe": {
+        "perechi_candidate": 14,
+        "intersectii": []
+      },
+      "A 9 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 9 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 9 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 9 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 9 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    },
+    "10": {
+      "A 10 / role_fixe": {
+        "perechi_candidate": 14,
+        "intersectii": []
+      },
+      "A 10 / șorț_față": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "A 10 / traverse": {
+        "perechi_candidate": 6,
+        "intersectii": []
+      },
+      "A 10 / șuruburi": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "benzi 10 / șorț_față": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "benzi 10 / traverse": {
+        "perechi_candidate": 70,
+        "intersectii": []
+      }
+    }
+  },
+  "jocuri_axiale_role": {
+    "alimentare": {
+      "planuri_lagăre_și_fixări_X_mm": [
+        2.0,
+        1398.0
+      ],
+      "câmp_benzi_X_mm": [
+        153.0,
+        1247.0
+      ],
+      "role": [
+        {
+          "lungime_țeavă_mm": 1370.0,
+          "capete_țeavă_X_mm": [
+            15.0,
+            1385.0
+          ],
+          "joc_axial_minim_st_dr_mm": [
+            13.0,
+            13.0
+          ],
+          "rezervă_sub_benzi_st_dr_mm": [
+            138.0,
+            138.0
+          ]
+        },
+        {
+          "lungime_țeavă_mm": 1370.0,
+          "capete_țeavă_X_mm": [
+            15.0,
+            1385.0
+          ],
+          "joc_axial_minim_st_dr_mm": [
+            13.0,
+            13.0
+          ],
+          "rezervă_sub_benzi_st_dr_mm": [
+            138.0,
+            138.0
+          ]
+        },
+        {
+          "lungime_țeavă_mm": 1370.0,
+          "capete_țeavă_X_mm": [
+            15.0,
+            1385.0
+          ],
+          "joc_axial_minim_st_dr_mm": [
+            13.0,
+            13.0
+          ],
+          "rezervă_sub_benzi_st_dr_mm": [
+            138.0,
+            138.0
+          ]
+        },
+        {
+          "lungime_țeavă_mm": 1295.0,
+          "capete_țeavă_X_mm": [
+            52.5,
+            1347.5
+          ],
+          "joc_axial_minim_st_dr_mm": [
+            50.5,
+            50.5
+          ],
+          "rezervă_sub_benzi_st_dr_mm": [
+            100.5,
+            100.5
+          ]
+        }
+      ]
+    },
+    "longitudinal": {
+      "planuri_lagăre_și_fixări_X_mm": [
+        489.3,
+        910.7
+      ],
+      "câmp_benzi_X_mm": [
+        514.0,
+        886.0
+      ],
+      "role": [
+        {
+          "lungime_țeavă_mm": 396.0,
+          "capete_țeavă_X_mm": [
+            502.0,
+            898.0
+          ],
+          "joc_axial_minim_st_dr_mm": [
+            12.7,
+            12.7
+          ],
+          "rezervă_sub_benzi_st_dr_mm": [
+            12.0,
+            12.0
+          ]
+        },
+        {
+          "lungime_țeavă_mm": 396.0,
+          "capete_țeavă_X_mm": [
+            502.0,
+            898.0
+          ],
+          "joc_axial_minim_st_dr_mm": [
+            12.7,
+            12.7
+          ],
+          "rezervă_sub_benzi_st_dr_mm": [
+            12.0,
+            12.0
+          ]
+        }
+      ]
+    }
+  },
+  "repere": [
+    {
+      "id": "IN-CHEEK2D",
+      "source": "modules/Alimentare/Debitare/R17_MO_cheek2d.dxf",
+      "t": 5,
+      "material": "S235JR",
+      "cantitate": 1,
+      "statut": "prototip",
+      "contururi": 38,
+      "cercuri": 29,
+      "origine_originala_xy_mm": [
+        -1050.0,
+        610.0
+      ],
+      "gabarit_xy_mm": [
+        481.0,
+        316.0
+      ],
+      "volum_mm3": 357769.0688,
+      "dxf": "IN-CHEEK2D.dxf",
+      "step": "IN-CHEEK2D.step"
+    },
+    {
+      "id": "IN-CHEEK-RETURN2D",
+      "source": "modules/Alimentare/Debitare/R17_MO_cheek-return2d.dxf",
+      "t": 5,
+      "material": "S235JR",
+      "cantitate": 1,
+      "statut": "prototip",
+      "contururi": 31,
+      "cercuri": 27,
+      "origine_originala_xy_mm": [
+        -1050.0,
+        734.0
+      ],
+      "gabarit_xy_mm": [
+        481.0,
+        192.0
+      ],
+      "volum_mm3": 341953.6778,
+      "dxf": "IN-CHEEK-RETURN2D.dxf",
+      "step": "IN-CHEEK-RETURN2D.step"
+    },
+    {
+      "id": "IN-TR01-FLANSA",
+      "source": "modules/Alimentare/Debitare/R17_MO_TR01-flansa.dxf",
+      "t": 8,
+      "material": "S235JR",
+      "cantitate": 2,
+      "statut": "prototip",
+      "contururi": 3,
+      "cercuri": 2,
+      "origine_originala_xy_mm": [
+        -27.9893,
+        -21.0438
+      ],
+      "gabarit_xy_mm": [
+        55.9787,
+        42.0876
+      ],
+      "volum_mm3": 10085.8382,
+      "dxf": "IN-TR01-FLANSA.dxf",
+      "step": "IN-TR01-FLANSA.step"
+    },
+    {
+      "id": "IN-TR02-FLANSA",
+      "source": "modules/Alimentare/Debitare/R17_MO_TR02-04-flansa.dxf",
+      "t": 8,
+      "material": "S235JR",
+      "cantitate": 6,
+      "statut": "prototip",
+      "contururi": 3,
+      "cercuri": 2,
+      "origine_originala_xy_mm": [
+        -25.0,
+        -13.0
+      ],
+      "gabarit_xy_mm": [
+        50.0,
+        26.0
+      ],
+      "volum_mm3": 10085.842,
+      "dxf": "IN-TR02-FLANSA.dxf",
+      "step": "IN-TR02-FLANSA.step"
+    },
+    {
+      "id": "IN-TR05-FLANSA",
+      "source": "modules/Alimentare/Debitare/R17_MO_TR05-flansa.dxf",
+      "t": 8,
+      "material": "S235JR",
+      "cantitate": 2,
+      "statut": "prototip",
+      "contururi": 3,
+      "cercuri": 2,
+      "origine_originala_xy_mm": [
+        -959.0,
+        801.012
+      ],
+      "gabarit_xy_mm": [
+        81.0,
+        91.956
+      ],
+      "volum_mm3": 26863.8659,
+      "dxf": "IN-TR05-FLANSA.dxf",
+      "step": "IN-TR05-FLANSA.step"
+    },
+    {
+      "id": "IN-TR06-FLANSA",
+      "source": "modules/Alimentare/Debitare/R17_MO_TR06-flansa.dxf",
+      "t": 8,
+      "material": "S235JR",
+      "cantitate": 2,
+      "statut": "prototip",
+      "contururi": 3,
+      "cercuri": 2,
+      "origine_originala_xy_mm": [
+        -836.0,
+        887.012
+      ],
+      "gabarit_xy_mm": [
+        54.0,
+        17.235
+      ],
+      "volum_mm3": 6058.8283,
+      "dxf": "IN-TR06-FLANSA.dxf",
+      "step": "IN-TR06-FLANSA.step"
+    },
+    {
+      "id": "IN-TR07-FLANSA",
+      "source": "modules/Alimentare/Debitare/R17_MO_TR07-flansa.dxf",
+      "t": 8,
+      "material": "S235JR",
+      "cantitate": 2,
+      "statut": "prototip",
+      "contururi": 3,
+      "cercuri": 2,
+      "origine_originala_xy_mm": [
+        -722.0,
+        886.0
+      ],
+      "gabarit_xy_mm": [
+        42.0,
+        122.0
+      ],
+      "volum_mm3": 40677.8296,
+      "dxf": "IN-TR07-FLANSA.dxf",
+      "step": "IN-TR07-FLANSA.step"
+    },
+    {
+      "id": "IN-TR08-FLANSA",
+      "source": "modules/Alimentare/Debitare/R17_MO_TR08-flansa.dxf",
+      "t": 8,
+      "material": "S235JR",
+      "cantitate": 2,
+      "statut": "prototip",
+      "contururi": 3,
+      "cercuri": 2,
+      "origine_originala_xy_mm": [
+        -605.0,
+        910.012
+      ],
+      "gabarit_xy_mm": [
+        32.0,
+        17.288
+      ],
+      "volum_mm3": 3052.7386,
+      "dxf": "IN-TR08-FLANSA.dxf",
+      "step": "IN-TR08-FLANSA.step"
+    }
+  ],
+  "vizualizari": {
+    "R17_Alimentare": {
+      "noduri_geometrie": 34,
+      "componente": {
+        "Masă operator": {
+          "corpuri_mesh": 418,
+          "limite_XYZ_min_max_mm": [
+            [
+              -114.0,
+              -1050.0,
+              591.0
+            ],
+            [
+              1525.0,
+              -558.0,
+              1008.0
+            ]
+          ]
+        }
+      }
+    },
+    "R17_Alimentare_cu_receptoare": {
+      "noduri_geometrie": 38,
+      "componente": {
+        "Masă operator": {
+          "corpuri_mesh": 418,
+          "limite_XYZ_min_max_mm": [
+            [
+              -114.0,
+              -1050.0,
+              591.0
+            ],
+            [
+              1525.0,
+              -558.0,
+              1008.0
+            ]
+          ]
+        },
+        "Receptoare MO": {
+          "corpuri_mesh": 10,
+          "limite_XYZ_min_max_mm": [
+            [
+              -115.0,
+              -575.0,
+              750.0
+            ],
+            [
+              1515.0,
+              -475.0,
+              932.0
+            ]
+          ]
+        },
+        "Plăci ancorare MO": {
+          "corpuri_mesh": 2,
+          "limite_XYZ_min_max_mm": [
+            [
+              -125.0,
+              -550.0,
+              738.0
+            ],
+            [
+              1525.0,
+              -475.0,
+              750.0
+            ]
+          ]
+        }
+      }
+    },
+    "R17_Masa_caseta_inchisa": {
+      "noduri_geometrie": 41,
+      "componente": {
+        "Masă operator": {
+          "corpuri_mesh": 418,
+          "limite_XYZ_min_max_mm": [
+            [
+              -114.0,
+              -1050.0,
+              591.0
+            ],
+            [
+              1525.0,
+              -558.0,
+              1008.0
+            ]
+          ]
+        },
+        "Receptoare MO": {
+          "corpuri_mesh": 10,
+          "limite_XYZ_min_max_mm": [
+            [
+              -115.0,
+              -575.0,
+              750.0
+            ],
+            [
+              1515.0,
+              -475.0,
+              932.0
+            ]
+          ]
+        },
+        "Plăci ancorare MO": {
+          "corpuri_mesh": 2,
+          "limite_XYZ_min_max_mm": [
+            [
+              -125.0,
+              -550.0,
+              738.0
+            ],
+            [
+              1525.0,
+              -475.0,
+              750.0
+            ]
+          ]
+        },
+        "Casetă închisă": {
+          "corpuri_mesh": 26,
+          "limite_XYZ_min_max_mm": [
+            [
+              -126.5,
+              -918.5,
+              614.5042296051979
+            ],
+            [
+              -15.0,
+              -569.5,
+              907.4923867122207
+            ]
+          ]
+        }
+      }
+    },
+    "R17_Masa_caseta_deschisa": {
+      "noduri_geometrie": 41,
+      "componente": {
+        "Masă operator": {
+          "corpuri_mesh": 418,
+          "limite_XYZ_min_max_mm": [
+            [
+              -114.0,
+              -1050.0,
+              591.0
+            ],
+            [
+              1525.0,
+              -558.0,
+              1008.0
+            ]
+          ]
+        },
+        "Receptoare MO": {
+          "corpuri_mesh": 10,
+          "limite_XYZ_min_max_mm": [
+            [
+              -115.0,
+              -575.0,
+              750.0
+            ],
+            [
+              1515.0,
+              -475.0,
+              932.0
+            ]
+          ]
+        },
+        "Plăci ancorare MO": {
+          "corpuri_mesh": 2,
+          "limite_XYZ_min_max_mm": [
+            [
+              -125.0,
+              -550.0,
+              738.0
+            ],
+            [
+              1525.0,
+              -475.0,
+              750.0
+            ]
+          ]
+        },
+        "Casetă deschisă": {
+          "corpuri_mesh": 26,
+          "limite_XYZ_min_max_mm": [
+            [
+              -404.523328,
+              -918.5,
+              614.5042296051979
+            ],
+            [
+              -15.0,
+              -569.5,
+              949.708904
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

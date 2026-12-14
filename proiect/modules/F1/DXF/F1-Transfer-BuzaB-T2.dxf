@@ -1,0 +1,70 @@
+  0
+SECTION
+  2
+BLOCKS
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LINE
+  8
+0
+ 10
+0
+ 20
+0
+ 11
+462
+ 21
+0
+  0
+LINE
+  8
+0
+ 10
+462
+ 20
+0
+ 11
+462
+ 21
+18.9247
+  0
+LINE
+  8
+0
+ 10
+462
+ 20
+18.9247
+ 11
+0
+ 21
+18.9247
+  0
+LINE
+  8
+0
+ 10
+0
+ 20
+18.9247
+ 11
+0
+ 21
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  0
+ENDSEC
+  0
+EOF

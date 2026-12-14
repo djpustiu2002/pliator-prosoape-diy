@@ -1,0 +1,70 @@
+{
+  "Evacuare": {
+    "revizie": "R35",
+    "setari": {
+      "p": 49,
+      "b": 16,
+      "c31": 64,
+      "c32": 0,
+      "swing": 10,
+      "W": 1000,
+      "h21": 5,
+      "h22": 10
+    },
+    "numar_module": 6,
+    "actionare35": "R27 SC50",
+    "noduri_geometrie": 251,
+    "interferente": {}
+  },
+  "Pliere": {
+    "revizie": "R35",
+    "setari": {
+      "p": 47,
+      "b": 16,
+      "c31": 30,
+      "c32": 0,
+      "swing": -10,
+      "W": 1000,
+      "h21": 5,
+      "h22": 10
+    },
+    "numar_module": 6,
+    "actionare35": "R27 SC50",
+    "noduri_geometrie": 251,
+    "interferente": {}
+  },
+  "Maini": {
+    "revizie": "R35",
+    "setari": {
+      "p": 49,
+      "b": -12,
+      "c31": 6,
+      "c32": 0,
+      "swing": 10,
+      "W": 500,
+      "h21": -5,
+      "h22": 0
+    },
+    "numar_module": 6,
+    "actionare35": "R27 SC50",
+    "noduri_geometrie": 251,
+    "interferente": {}
+  },
+  "Piscina": {
+    "revizie": "R35",
+    "setari": {
+      "p": 47,
+      "b": 16,
+      "c31": 0,
+      "c32": 68,
+      "swing": 10,
+      "W": 1000,
+      "h21": 5,
+      "h22": 10
+    },
+    "numar_module": 6,
+    "actionare35": "R27 SC50",
+    "noduri_geometrie": 251,
+    "interferente": {}
+  }
+}

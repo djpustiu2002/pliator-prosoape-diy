@@ -1,0 +1,42 @@
+[
+  {
+    "presor": 31,
+    "ridicare_mm": 0,
+    "intersectii_rigide": {}
+  },
+  {
+    "presor": 31,
+    "ridicare_mm": 18,
+    "intersectii_rigide": {}
+  },
+  {
+    "presor": 31,
+    "ridicare_mm": 36,
+    "intersectii_rigide": {}
+  },
+  {
+    "presor": 31,
+    "ridicare_mm": 66,
+    "intersectii_rigide": {}
+  },
+  {
+    "presor": 32,
+    "ridicare_mm": 0,
+    "intersectii_rigide": {}
+  },
+  {
+    "presor": 32,
+    "ridicare_mm": 18,
+    "intersectii_rigide": {}
+  },
+  {
+    "presor": 32,
+    "ridicare_mm": 36,
+    "intersectii_rigide": {}
+  },
+  {
+    "presor": 32,
+    "ridicare_mm": 70,
+    "intersectii_rigide": {}
+  }
+]

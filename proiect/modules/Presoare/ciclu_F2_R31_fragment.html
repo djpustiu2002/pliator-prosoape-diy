@@ -1,0 +1,141 @@
+<div id="ciclu-r31">
+  <h2>Ciclul F2 · prosop 100 × 200 cm</h2>
+  <div class="viz-controls">
+    <label class="form-label">Faza
+      <select class="form-select" data-phase>
+        <option>Preluare din F1 · 6 straturi</option>
+        <option>Inversare și jet 39 · 12 straturi</option>
+        <option>Evacuare după indexarea în 49</option>
+      </select>
+    </label>
+    <label class="form-label">Poziția pachetului
+      <input class="form-range" type="range" min="0" max="100" step="1" value="44" data-frame>
+    </label>
+  </div>
+  <canvas role="img" aria-label="Secțiunea Y–Z cu traseul benzii 34, presoarele 31 și 32, tubul 39 și pachetul de prosop"></canvas>
+  <div class="text-small tabular-nums" aria-live="polite" data-readout></div>
+  <script type="application/json" id="ciclu-r31-data">/*DATE_CICLU*/null</script>
+</div>
+<style>
+  #ciclu-r31 { display: grid; gap: calc(var(--font-size-base) * .75); }
+  #ciclu-r31 canvas { display: block; width: 100%; height: 224px; }
+  @media (max-width: 440px) {
+    #ciclu-r31 canvas { height: 189px; }
+  }
+</style>
+<script>
+(() => {
+  const root = document.getElementById("ciclu-r31");
+  const data = JSON.parse(document.getElementById("ciclu-r31-data").textContent);
+  const selector = root.querySelector("[data-phase]");
+  const scrubber = root.querySelector("[data-frame]");
+  const readout = root.querySelector("[data-readout]");
+  const canvas = root.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  const colorProbe = document.createElement("span");
+  colorProbe.hidden = true;
+  root.append(colorProbe);
+  const modePressers = [[0], [1], [0, 1]];
+  const length = data.dimensiune_finala_teoretica_mm[1];
+  const format = new Intl.NumberFormat("ro-RO", { maximumFractionDigits: 0 });
+
+  function draw() {
+    const resolve = (name, fallback = "--foreground") => {
+      colorProbe.style.color = `var(${name}, var(${fallback}))`;
+      return getComputedStyle(colorProbe).color;
+    };
+    const scale = window.devicePixelRatio || 1;
+    const width = canvas.clientWidth, height = canvas.clientHeight;
+    canvas.width = width * scale;
+    canvas.height = height * scale;
+    ctx.scale(scale, scale);
+    const phaseIndex = selector.selectedIndex;
+    const phase = data.cadre[phaseIndex];
+    const travelIndex = Math.round(Number(scrubber.value) * (phase.cadre.length - 1) / 100);
+    const row = phase.cadre[travelIndex];
+    const lifts = [0, 0];
+    modePressers[phaseIndex].forEach((value, i) => { lifts[value] = row.cursa[i]; });
+    const dark = resolve("--foreground");
+    const neutral = resolve("--muted-foreground");
+    const upperColor = resolve("--viz-series-2", "--green");
+    const textileColor = resolve("--viz-series-1", "--blue");
+    const jetColor = resolve("--viz-series-3", "--orange");
+    const plotY = (y) => 12 + (width - 24) * (y - 1825) / 1800;
+    const plotZ = (z) => height - 31 - (height - 58) * (z - 205) / 555;
+    const trace = (points) => points.forEach(([y, z], i) => {
+      if (i === 0) ctx.moveTo(plotY(y), plotZ(z));
+      else ctx.lineTo(plotY(y), plotZ(z));
+    });
+    const rings = (paths, color) => {
+      ctx.beginPath();
+      paths.forEach((path) => { trace(path); ctx.closePath(); });
+      ctx.fillStyle = color;
+      ctx.fill("evenodd");
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = color;
+      ctx.stroke();
+    };
+    function path(points, color, weight) {
+      if (!points.length) return;
+      ctx.beginPath();
+      ctx.lineCap = "round";
+      trace(points);
+      ctx.lineWidth = weight;
+      ctx.strokeStyle = color;
+      ctx.stroke();
+    }
+    function label(value, y, z, color = dark) {
+      ctx.fillStyle = color;
+      ctx.font = "12px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(value, plotY(y), plotZ(z));
+    }
+    rings(data.contururi.jos[phase.pozitie_34], neutral);
+    data.contururi.sus.forEach((items, i) => {
+      const current = items.find(([h]) => h === lifts[i]) || items[0];
+      rings(current[1], upperColor);
+    });
+    data.contururi.brate.forEach(({ pivot, centre }, i) => {
+      const roller = centre[lifts[i] / 2];
+      path([pivot, roller], dark, 2);
+      ctx.beginPath();
+      ctx.arc(plotY(pivot[0]), plotZ(pivot[1]), 3, 0, Math.PI * 2);
+      ctx.fillStyle = dark;
+      ctx.fill();
+    });
+    path(data.iesire_50_YZ, neutral, 2);
+    path(data.cadere_F1, neutral, 1.5);
+    const jetOn = phaseIndex === 1 && row.s <= 30;
+    const [y, z] = data.axa_tub39_YZ;
+    ctx.beginPath();
+    ctx.arc(plotY(y), plotZ(z), 3.5, 0, Math.PI * 2);
+    ctx.fillStyle = jetOn ? jetColor : dark;
+    ctx.fill();
+    if (jetOn) path(data.jet_YZ, jetColor, 2);
+    const transport = phase.traseu.filter(([s]) => s >= row.s - length && s <= row.s);
+    const weight = phase.t_mm * (height - 58) / 555;
+    if (phaseIndex === 1) {
+      const transition = data.stare.Y_minim_pentru_12_straturi_mm;
+      path(transport.filter(([, py]) => py <= transition).map(([, py, pz]) => [py, pz - 18]),
+           textileColor, weight / 2);
+      path(transport.filter(([, py]) => py >= transition).map(([, py, pz]) => [py, pz]),
+           textileColor, weight);
+    } else {
+      path(transport.map(([, py, pz]) => [py, pz]), textileColor, weight);
+    }
+    label("50", 2000, 612);
+    label("31", 2470, 712, upperColor);
+    label("39", 2800, 637, jetOn ? jetColor : dark);
+    label("32", 3190, 717, upperColor);
+    label("34", 3160, 325);
+    label("← Y mic", 1980, 182, neutral);
+    label("Y mare →", 3470, 182, neutral);
+    readout.textContent = `Rola 31.5 +${format.format(lifts[0])} mm · Rola 32.1 +${format.format(lifts[1])} mm · Banda 34 în ${phase.pozitie_34}`;
+  }
+  selector.addEventListener("change", () => { scrubber.value = 44; draw(); });
+  scrubber.addEventListener("input", draw);
+  new ResizeObserver(draw).observe(root);
+  new MutationObserver(draw).observe(document.documentElement, { attributes: true });
+  draw();
+})();
+</script>

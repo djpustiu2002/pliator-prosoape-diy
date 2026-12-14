@@ -1,0 +1,1967 @@
+{
+  "viteza_benzi_referinta_mm_s": 180.0,
+  "cazuri": [
+    {
+      "format": "maini",
+      "B_mm": -9.5159912109375,
+      "pozitie_35": 47,
+      "sens": -1,
+      "c31_mm": 25,
+      "c32_mm": 24,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 68.34718179059746,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 76.81762518032701,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 3.5279803437597366,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 12.956028445302763,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 23.021285668756853,
+            "YZ_centru_mm": [
+              2763.2861286374323,
+              494.0405069201532
+            ]
+          },
+          "32": {
+            "marja_mm": 87.81544001357987,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              508.0162849079936
+            ]
+          },
+          "39": {
+            "marja_mm": 15.073326110647177,
+            "YZ_centru_mm": [
+              2843.668463456956,
+              505.77420170002625
+            ]
+          },
+          "40": {
+            "marja_mm": 24.129374421566204,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              508.0162849079936
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 69.56319994257086,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.09555271517927601,
+        "panta_initiala_in_sensul_benzii": -0.1459735501117052
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 60.34718179059746,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 84.81762518032701,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -4.472019656240263,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 20.956028445302763,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 23.021285668756853,
+            "YZ_centru_mm": [
+              2763.2861286374323,
+              494.0405069201532
+            ]
+          },
+          "32": {
+            "marja_mm": 95.60331746233832,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              506.8484965071
+            ]
+          },
+          "39": {
+            "marja_mm": 15.073326110647177,
+            "YZ_centru_mm": [
+              2843.668463456956,
+              505.77420170002625
+            ]
+          },
+          "40": {
+            "marja_mm": 30.963554842188067,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              506.8484965071
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 21.705575505811684,
+          "YZ_centru_mm": [
+            2851.0279803437597,
+            548.2944244941883
+          ]
+        },
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 70.73098834346445,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.09659308422883087,
+        "panta_initiala_in_sensul_benzii": -0.1459735501117052
+      },
+      "t_6_straturi_mm": 15.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2888.4840087890625,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -4.472019656240263,
+          "marja_urmarire_mm": 15.073326110647173
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": -0.47201965624026343,
+          "marja_urmarire_mm": 15.073326110647173
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 3.5279803437597366,
+          "marja_urmarire_mm": 15.073326110647173
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 7.527980343759738,
+          "marja_urmarire_mm": 15.073326110647173
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 4.956028445302763,
+          "marja_urmarire_mm": 15.073326110647173
+        }
+      ],
+      "t_max_tuburi_montate_mm": 22.0518798828125,
+      "t_max_fara_tuburi_mm": 38.011962890625
+    },
+    {
+      "format": "maini",
+      "B_mm": -9.5159912109375,
+      "pozitie_35": 47,
+      "sens": 1,
+      "c31_mm": 25,
+      "c32_mm": 24,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 68.34718179059746,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 76.81762518032701,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 3.5279803437597366,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 12.956028445302763,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 77.51432547048667,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              508.0162849079936
+            ]
+          },
+          "32": {
+            "marja_mm": 20.29270424887609,
+            "YZ_centru_mm": [
+              2962.445170012448,
+              502.31793512431017
+            ]
+          },
+          "39": {
+            "marja_mm": 18.730362708775253,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              508.0162849079936
+            ]
+          },
+          "40": {
+            "marja_mm": 6.936206703298412,
+            "YZ_centru_mm": [
+              2891.9771243520063,
+              512.8259884320189
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 69.56319994257086,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.09555271517927601,
+        "panta_initiala_in_sensul_benzii": 0.14597355011164836
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 60.34718179059746,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 84.81762518032701,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -4.472019656240263,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 20.956028445302763,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 70.70153064816117,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              506.8484965071
+            ]
+          },
+          "32": {
+            "marja_mm": 20.29270424887609,
+            "YZ_centru_mm": [
+              2962.445170012448,
+              502.31793512431017
+            ]
+          },
+          "39": {
+            "marja_mm": 15.962833104092962,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              506.8484965071
+            ]
+          },
+          "40": {
+            "marja_mm": 6.936206703298412,
+            "YZ_centru_mm": [
+              2891.9771243520063,
+              512.8259884320189
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 21.705575505811684,
+          "YZ_centru_mm": [
+            2851.0279803437597,
+            548.2944244941883
+          ]
+        },
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 70.73098834346445,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.09659308422883087,
+        "panta_initiala_in_sensul_benzii": 0.1459735501117052
+      },
+      "t_6_straturi_mm": 15.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2888.4840087890625,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -4.472019656240263,
+          "marja_urmarire_mm": 6.936206703298405
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": -0.47201965624026343,
+          "marja_urmarire_mm": 6.936206703298405
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 3.5279803437597366,
+          "marja_urmarire_mm": 6.936206703298405
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 7.527980343759738,
+          "marja_urmarire_mm": 6.936206703298405
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 4.956028445302763,
+          "marja_urmarire_mm": 6.936206703298405
+        }
+      ],
+      "t_max_tuburi_montate_mm": 21.9361572265625,
+      "t_max_fara_tuburi_mm": 35.29248046875
+    },
+    {
+      "format": "maini",
+      "B_mm": -9.5159912109375,
+      "pozitie_35": 48,
+      "sens": 1,
+      "c31_mm": 25,
+      "c32_mm": 24,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 68.34718179059746,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 76.81762518032701,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 3.5279803437597366,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 12.956028445302763,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 77.67285814798329,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              507.60901321279965
+            ]
+          },
+          "32": {
+            "marja_mm": 32.100847053128085,
+            "YZ_centru_mm": [
+              2963.085317438572,
+              490.22506226064536
+            ]
+          },
+          "39": {
+            "marja_mm": 19.066232566297497,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              507.60901321279965
+            ]
+          },
+          "40": {
+            "marja_mm": 16.356920045132583,
+            "YZ_centru_mm": [
+              2883.1450110005703,
+              503.57999142774673
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 69.99492705412104,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.09591662449206058,
+        "panta_initiala_in_sensul_benzii": -0.16706127061769394
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 60.34718179059746,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 84.81762518032701,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -4.472019656240263,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 20.956028445302763,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 69.81583547235964,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              508.93407983677827
+            ]
+          },
+          "32": {
+            "marja_mm": 32.100847053128085,
+            "YZ_centru_mm": [
+              2963.085317438572,
+              490.22506226064536
+            ]
+          },
+          "39": {
+            "marja_mm": 14.035463147952619,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              508.93407983677827
+            ]
+          },
+          "40": {
+            "marja_mm": 16.356920045132583,
+            "YZ_centru_mm": [
+              2883.1450110005703,
+              503.57999142774673
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 21.70557550581168,
+          "YZ_centru_mm": [
+            2851.0279803437597,
+            548.2944244941883
+          ]
+        },
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 68.65843688917937,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.09472834497199845,
+        "panta_initiala_in_sensul_benzii": -0.15563772965464295
+      },
+      "t_6_straturi_mm": 15.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2888.4840087890625,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -4.472019656240263,
+          "marja_urmarire_mm": 14.035463147952601
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": -0.47201965624026343,
+          "marja_urmarire_mm": 16.356920045132597
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 3.5279803437597383,
+          "marja_urmarire_mm": 16.356920045132597
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 7.527980343759735,
+          "marja_urmarire_mm": 16.356920045132597
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 4.956028445302763,
+          "marja_urmarire_mm": 16.356920045132597
+        }
+      ],
+      "t_max_tuburi_montate_mm": 22.0518798828125,
+      "t_max_fara_tuburi_mm": 47.09619140625
+    },
+    {
+      "format": "maini",
+      "B_mm": -9.5159912109375,
+      "pozitie_35": 49,
+      "sens": -1,
+      "c31_mm": 20,
+      "c32_mm": 20,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 63.34718179059746,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              548.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 72.81762518032701,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              555.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 3.5279803437597366,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 12.956028445302763,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 25.002235492291092,
+            "YZ_centru_mm": [
+              2567.0279803437597,
+              465.01298237745164
+            ]
+          },
+          "32": {
+            "marja_mm": 114.24999991731208,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              451.05572120868135
+            ]
+          },
+          "39": {
+            "marja_mm": 68.38529122934638,
+            "YZ_centru_mm": [
+              2834.8906713308097,
+              452.21431204130295
+            ]
+          },
+          "40": {
+            "marja_mm": 73.4067663663558,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              451.05572120868135
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 126.45291382040347,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.13845147219235784,
+        "panta_initiala_in_sensul_benzii": 0.04800000000000182
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 55.34718179059746,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              548.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 80.81762518032701,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              555.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -4.472019656240263,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 20.956028445302763,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 25.002235492291092,
+            "YZ_centru_mm": [
+              2567.0279803437597,
+              465.01298237745164
+            ]
+          },
+          "32": {
+            "marja_mm": 119.914769003634,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              451.43972120868136
+            ]
+          },
+          "39": {
+            "marja_mm": 68.38529122934638,
+            "YZ_centru_mm": [
+              2834.8906713308097,
+              452.21431204130295
+            ]
+          },
+          "40": {
+            "marja_mm": 75.9845833354167,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              451.43972120868136
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 21.70557550581168,
+          "YZ_centru_mm": [
+            2851.0279803437597,
+            548.2944244941883
+          ]
+        },
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 126.06891382040351,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.13820163216103484,
+        "panta_initiala_in_sensul_benzii": 0.04800000000000182
+      },
+      "t_6_straturi_mm": 15.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2888.4840087890625,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -4.472019656240263,
+          "marja_urmarire_mm": 25.002235492291113
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": -0.47201965624026254,
+          "marja_urmarire_mm": 25.002235492291113
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 3.5279803437597366,
+          "marja_urmarire_mm": 25.002235492291113
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 7.527980343759738,
+          "marja_urmarire_mm": 25.002235492291113
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 4.956028445302762,
+          "marja_urmarire_mm": 25.002235492291113
+        }
+      ],
+      "t_max_tuburi_montate_mm": 22.0518798828125,
+      "t_max_fara_tuburi_mm": 39.99853515625
+    },
+    {
+      "format": "maini",
+      "B_mm": -9.5159912109375,
+      "pozitie_35": 49,
+      "sens": 1,
+      "c31_mm": 20,
+      "c32_mm": 20,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 63.34718179059746,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              548.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 72.81762518032701,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              555.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 3.5279803437597366,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 12.956028445302763,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 102.5403386636784,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              451.05572120868135
+            ]
+          },
+          "32": {
+            "marja_mm": 53.904430978279116,
+            "YZ_centru_mm": [
+              3159.0279803437597,
+              436.65572120868137
+            ]
+          },
+          "39": {
+            "marja_mm": 71.74725724761181,
+            "YZ_centru_mm": [
+              2859.0279803437597,
+              451.05572120868135
+            ]
+          },
+          "40": {
+            "marja_mm": 69.75894211584038,
+            "YZ_centru_mm": [
+              2884.308820703717,
+              449.8422408714034
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 126.45291382040347,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.13845147219235784,
+        "panta_initiala_in_sensul_benzii": -0.04800000000000182
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 55.34718179059746,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              548.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 80.81762518032701,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              555.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -4.472019656240263,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 20.956028445302763,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 96.63624839602392,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              451.43972120868136
+            ]
+          },
+          "32": {
+            "marja_mm": 54.61576740312979,
+            "YZ_centru_mm": [
+              3151.0279803437597,
+              437.0397212086814
+            ]
+          },
+          "39": {
+            "marja_mm": 69.90196925171135,
+            "YZ_centru_mm": [
+              2851.0279803437597,
+              451.43972120868136
+            ]
+          },
+          "40": {
+            "marja_mm": 69.75894211584038,
+            "YZ_centru_mm": [
+              2884.308820703717,
+              449.8422408714034
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 21.70557550581168,
+          "YZ_centru_mm": [
+            2851.0279803437597,
+            548.2944244941883
+          ]
+        },
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 126.06891382040351,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.13820163216103484,
+        "panta_initiala_in_sensul_benzii": -0.04800000000000182
+      },
+      "t_6_straturi_mm": 15.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2888.4840087890625,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -4.472019656240263,
+          "marja_urmarire_mm": 54.61576740312979
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": -0.47201965624026254,
+          "marja_urmarire_mm": 54.26009919070443
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 3.5279803437597366,
+          "marja_urmarire_mm": 53.90443097827907
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 7.527980343759738,
+          "marja_urmarire_mm": 53.54876276585372
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 4.956028445302762,
+          "marja_urmarire_mm": 53.193094553428374
+        }
+      ],
+      "t_max_tuburi_montate_mm": 22.0518798828125,
+      "t_max_fara_tuburi_mm": 69.1220703125
+    },
+    {
+      "format": "piscina",
+      "B_mm": 16.0,
+      "pozitie_35": 47,
+      "sens": -1,
+      "c31_mm": 25,
+      "c32_mm": 24,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 70.60517739606621,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 79.07562078579576,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 5.785975949228487,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 15.214024050771513,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 2.021285668756814,
+            "YZ_centru_mm": [
+              2761.7694797756776,
+              504.43039509232034
+            ]
+          },
+          "32": {
+            "marja_mm": 84.89273457280157,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              520.4898936096238
+            ]
+          },
+          "39": {
+            "marja_mm": -5.926673889352854,
+            "YZ_centru_mm": [
+              2842.151814595202,
+              516.1640898721935
+            ]
+          },
+          "40": {
+            "marja_mm": 17.973915049487083,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              520.4898936096238
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": {
+          "reper": "39",
+          "distanta_mm": 13.177962329554196,
+          "YZ_centru_mm": [
+            2858.746208811981,
+            518.5864325079699
+          ]
+        },
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 67.70087003173114,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.08378107575833785,
+        "panta_initiala_in_sensul_benzii": -0.14597355011176205
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 62.60517739606621,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 87.07562078579576,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -2.2140240507715134,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 23.214024050771513,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 2.021285668756814,
+            "YZ_centru_mm": [
+              2761.7694797756776,
+              504.43039509232034
+            ]
+          },
+          "32": {
+            "marja_mm": 92.88425243830659,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              519.3221052087301
+            ]
+          },
+          "39": {
+            "marja_mm": -5.926673889352854,
+            "YZ_centru_mm": [
+              2842.151814595202,
+              516.1640898721935
+            ]
+          },
+          "40": {
+            "marja_mm": 25.91148013187376,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              519.3221052087301
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 22.29409022406935,
+          "YZ_centru_mm": [
+            2863.7859759492285,
+            547.7059097759306
+          ]
+        },
+        "prim_contact_dupa_asezare": {
+          "reper": "39",
+          "distanta_mm": 5.093178488952042,
+          "YZ_centru_mm": [
+            2858.746208811981,
+            518.5864325079699
+          ]
+        },
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 68.86865843262473,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.0849400820452026,
+        "panta_initiala_in_sensul_benzii": -0.14597355011164836
+      },
+      "t_6_straturi_mm": 36.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2914.0,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -2.2140240507715117,
+          "marja_urmarire_mm": -5.926673889352923
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": 1.7859759492284866,
+          "marja_urmarire_mm": -5.926673889352923
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 5.785975949228487,
+          "marja_urmarire_mm": -5.926673889352923
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 9.785975949228483,
+          "marja_urmarire_mm": -5.926673889352923
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 7.214024050771513,
+          "marja_urmarire_mm": -5.926673889352923
+        }
+      ],
+      "t_max_tuburi_montate_mm": 30.065673828125,
+      "t_max_fara_tuburi_mm": 38.011962890625
+    },
+    {
+      "format": "piscina",
+      "B_mm": 16.0,
+      "pozitie_35": 47,
+      "sens": 1,
+      "c31_mm": 25,
+      "c32_mm": 24,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 70.60517739606621,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 79.07562078579576,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 5.785975949228487,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 15.214024050771513,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 74.95724652253824,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              520.4898936096238
+            ]
+          },
+          "32": {
+            "marja_mm": 4.274632455564905,
+            "YZ_centru_mm": [
+              2989.03854980243,
+              507.72980635022464
+            ]
+          },
+          "39": {
+            "marja_mm": 9.70849568888125,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              520.4898936096238
+            ]
+          },
+          "40": {
+            "marja_mm": -13.924214646825494,
+            "YZ_centru_mm": [
+              2911.3330087264553,
+              523.1993286261319
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": {
+          "reper": "40",
+          "distanta_mm": 18.647095339540012,
+          "YZ_centru_mm": [
+            2890.2375221695675,
+            523.1833313164567
+          ]
+        },
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 67.70087003173114,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.08378107575833785,
+        "panta_initiala_in_sensul_benzii": 0.14597355011164836
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 62.60517739606621,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 87.07562078579576,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -2.2140240507715134,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 23.214024050771513,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 67.60673996882952,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              519.3221052087301
+            ]
+          },
+          "32": {
+            "marja_mm": 4.274632455564905,
+            "YZ_centru_mm": [
+              2989.03854980243,
+              507.72980635022464
+            ]
+          },
+          "39": {
+            "marja_mm": 3.444745252328776,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              519.3221052087301
+            ]
+          },
+          "40": {
+            "marja_mm": -13.924214646825494,
+            "YZ_centru_mm": [
+              2911.3330087264553,
+              523.1993286261319
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 22.29409022406935,
+          "YZ_centru_mm": [
+            2863.7859759492285,
+            547.7059097759306
+          ]
+        },
+        "prim_contact_dupa_asezare": {
+          "reper": "40",
+          "distanta_mm": 26.73187918014217,
+          "YZ_centru_mm": [
+            2890.2375221695675,
+            523.1833313164567
+          ]
+        },
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 68.86865843262473,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.0849400820452026,
+        "panta_initiala_in_sensul_benzii": 0.14597355011176205
+      },
+      "t_6_straturi_mm": 36.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2914.0,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -2.2140240507715117,
+          "marja_urmarire_mm": -13.924214646825492
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": 1.7859759492284866,
+          "marja_urmarire_mm": -13.924214646825492
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 5.785975949228487,
+          "marja_urmarire_mm": -13.924214646825492
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 9.785975949228483,
+          "marja_urmarire_mm": -13.924214646825492
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 7.214024050771513,
+          "marja_urmarire_mm": -13.924214646825492
+        }
+      ],
+      "t_max_tuburi_montate_mm": 22.0711669921875,
+      "t_max_fara_tuburi_mm": 40.2685546875
+    },
+    {
+      "format": "piscina",
+      "B_mm": 16.0,
+      "pozitie_35": 48,
+      "sens": 1,
+      "c31_mm": 25,
+      "c32_mm": 24,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 70.60517739606621,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 79.07562078579576,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 5.785975949228487,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 15.214024050771513,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 76.19400504293718,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              516.1231626301039
+            ]
+          },
+          "32": {
+            "marja_mm": 15.305312530697897,
+            "YZ_centru_mm": [
+              2989.6386721343783,
+              496.43454145969025
+            ]
+          },
+          "39": {
+            "marja_mm": 11.868997843671455,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              516.1231626301039
+            ]
+          },
+          "40": {
+            "marja_mm": -0.4386144772976337,
+            "YZ_centru_mm": [
+              2909.6983656963744,
+              509.789470626792
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": {
+          "reper": "40",
+          "distanta_mm": 33.519328348290394,
+          "YZ_centru_mm": [
+            2904.8471197493473,
+            510.5999259387813
+          ]
+        },
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 72.12629401050572,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.08805032680256072,
+        "panta_initiala_in_sensul_benzii": -0.16706127061775078
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 62.60517739606621,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              553.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 87.07562078579576,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              559.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -2.2140240507715134,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 23.214024050771513,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 68.1588910242043,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              517.4596527950456
+            ]
+          },
+          "32": {
+            "marja_mm": 15.305312530697897,
+            "YZ_centru_mm": [
+              2989.6386721343783,
+              496.43454145969025
+            ]
+          },
+          "39": {
+            "marja_mm": 4.562928335166546,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              517.4596527950456
+            ]
+          },
+          "40": {
+            "marja_mm": -0.4386144772976337,
+            "YZ_centru_mm": [
+              2909.6983656963744,
+              509.789470626792
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 22.294090224069347,
+          "YZ_centru_mm": [
+            2863.7859759492285,
+            547.7059097759306
+          ]
+        },
+        "prim_contact_dupa_asezare": {
+          "reper": "40",
+          "distanta_mm": 41.63019796633912,
+          "YZ_centru_mm": [
+            2904.8471197493473,
+            510.5999259387813
+          ]
+        },
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 70.78980384556411,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.0867620875017118,
+        "panta_initiala_in_sensul_benzii": -0.16706127061775078
+      },
+      "t_6_straturi_mm": 36.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2914.0,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -2.214024050771515,
+          "marja_urmarire_mm": -0.43861447729760883
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": 1.7859759492284866,
+          "marja_urmarire_mm": -0.43861447729760883
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 5.785975949228487,
+          "marja_urmarire_mm": -0.43861447729760883
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 9.785975949228483,
+          "marja_urmarire_mm": -0.43861447729760883
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 7.21402405077151,
+          "marja_urmarire_mm": -0.43861447729760883
+        }
+      ],
+      "t_max_tuburi_montate_mm": 35.5528564453125,
+      "t_max_fara_tuburi_mm": 51.30078125
+    },
+    {
+      "format": "piscina",
+      "B_mm": 16.0,
+      "pozitie_35": 49,
+      "sens": -1,
+      "c31_mm": 20,
+      "c32_mm": 20,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 65.60517739606621,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              548.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 75.07562078579576,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              555.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 5.785975949228487,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 15.214024050771513,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 4.3783893595447765,
+            "YZ_centru_mm": [
+              2571.7859759492285,
+              475.35542646033764
+            ]
+          },
+          "32": {
+            "marja_mm": 107.07192526641792,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              460.95542646033766
+            ]
+          },
+          "39": {
+            "marja_mm": 47.385291229346336,
+            "YZ_centru_mm": [
+              2835.394091724178,
+              462.7022369031401
+            ]
+          },
+          "40": {
+            "marja_mm": 59.10354401728017,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              460.95542646033766
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 127.06529760946597,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.13187781052986236,
+        "panta_initiala_in_sensul_benzii": 0.04800000000000182
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 57.60517739606621,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              548.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 83.07562078579576,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              555.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -2.2140240507715134,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 23.214024050771513,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 4.003710736826022,
+            "YZ_centru_mm": [
+              2567.174345011029,
+              475.51145479553804
+            ]
+          },
+          "32": {
+            "marja_mm": 113.26276454752684,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              461.3394264603377
+            ]
+          },
+          "39": {
+            "marja_mm": 47.385291229346336,
+            "YZ_centru_mm": [
+              2835.394091724178,
+              462.7022369031401
+            ]
+          },
+          "40": {
+            "marja_mm": 62.9763334991916,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              461.3394264603377
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 22.29409022406935,
+          "YZ_centru_mm": [
+            2863.7859759492285,
+            547.7059097759306
+          ]
+        },
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 126.68129760946601,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.13161701929773922,
+        "panta_initiala_in_sensul_benzii": 0.04800000000000182
+      },
+      "t_6_straturi_mm": 36.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2914.0,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -2.2140240507715117,
+          "marja_urmarire_mm": 4.003710736826015
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": 1.7859759492284866,
+          "marja_urmarire_mm": 4.008271452204472
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 5.785975949228483,
+          "marja_urmarire_mm": 4.378389359544769
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 9.78597594922849,
+          "marja_urmarire_mm": 5.00215799038882
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 7.214024050771517,
+          "marja_urmarire_mm": 5.634709771745552
+        }
+      ],
+      "t_max_tuburi_montate_mm": 40.38427734375,
+      "t_max_fara_tuburi_mm": 40.38427734375
+    },
+    {
+      "format": "piscina",
+      "B_mm": 16.0,
+      "pozitie_35": 49,
+      "sens": 1,
+      "c31_mm": 20,
+      "c32_mm": 20,
+      "jeturi_pornite": false,
+      "rezultat": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 65.60517739606621,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              548.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 75.07562078579576,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              555.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": 5.785975949228487,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 15.214024050771513,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 95.21252742933571,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              460.95542646033766
+            ]
+          },
+          "32": {
+            "marja_mm": 35.3384005987162,
+            "YZ_centru_mm": [
+              3171.7859759492285,
+              446.5554264603377
+            ]
+          },
+          "39": {
+            "marja_mm": 55.81191938111748,
+            "YZ_centru_mm": [
+              2871.7859759492285,
+              460.95542646033766
+            ]
+          },
+          "40": {
+            "marja_mm": 49.98230119513461,
+            "YZ_centru_mm": [
+              2910.2695786024105,
+              459.1082135329849
+            ]
+          }
+        },
+        "prim_contact_cadere": null,
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 127.06529760946597,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.13187781052986236,
+        "panta_initiala_in_sensul_benzii": -0.04800000000000182
+      },
+      "rezultat_decalat_minus8_mm": {
+        "marje_cadere": {
+          "31": {
+            "marja_mm": 57.60517739606621,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              548.4373524806284
+            ]
+          },
+          "32": {
+            "marja_mm": 83.07562078579576,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              555.8877739009241
+            ]
+          },
+          "39": {
+            "marja_mm": -2.2140240507715134,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              537.0
+            ]
+          },
+          "40": {
+            "marja_mm": 23.214024050771513,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              536.0
+            ]
+          }
+        },
+        "marje_preluare": {
+          "31": {
+            "marja_mm": 88.72759489858097,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              461.3394264603377
+            ]
+          },
+          "32": {
+            "marja_mm": 36.04973702356688,
+            "YZ_centru_mm": [
+              3163.7859759492285,
+              446.9394264603377
+            ]
+          },
+          "39": {
+            "marja_mm": 52.61703155068395,
+            "YZ_centru_mm": [
+              2863.7859759492285,
+              461.3394264603377
+            ]
+          },
+          "40": {
+            "marja_mm": 49.98230119513461,
+            "YZ_centru_mm": [
+              2910.2695786024105,
+              459.1082135329849
+            ]
+          }
+        },
+        "prim_contact_cadere": {
+          "reper": "39",
+          "distanta_mm": 22.29409022406935,
+          "YZ_centru_mm": [
+            2863.7859759492285,
+            547.7059097759306
+          ]
+        },
+        "prim_contact_dupa_asezare": null,
+        "lungime_orizontala_verificata_mm": 300.0,
+        "cadere_pana_la_banda_mm": 126.68129760946601,
+        "timp_cadere_libera_s_de_la_570_la_contact": 0.13161701929773922,
+        "panta_initiala_in_sensul_benzii": -0.04800000000000182
+      },
+      "t_6_straturi_mm": 36.0,
+      "jeturi_YZ_mm": [
+        [
+          2839,
+          537
+        ],
+        [
+          2914.0,
+          536
+        ]
+      ],
+      "abateri_cadere": [
+        {
+          "delta_Y_mm": -8,
+          "marja_cadere_mm": -2.2140240507715117,
+          "marja_urmarire_mm": 36.0497370235669
+        },
+        {
+          "delta_Y_mm": -4,
+          "marja_cadere_mm": 1.7859759492284866,
+          "marja_urmarire_mm": 35.69406881114155
+        },
+        {
+          "delta_Y_mm": 0,
+          "marja_cadere_mm": 5.785975949228483,
+          "marja_urmarire_mm": 35.338400598716184
+        },
+        {
+          "delta_Y_mm": 4,
+          "marja_cadere_mm": 9.78597594922849,
+          "marja_urmarire_mm": 34.98273238629083
+        },
+        {
+          "delta_Y_mm": 8,
+          "marja_cadere_mm": 7.214024050771517,
+          "marja_urmarire_mm": 34.62706417386547
+        }
+      ],
+      "t_max_tuburi_montate_mm": 47.5687255859375,
+      "t_max_fara_tuburi_mm": 71.47509765625
+    }
+  ]
+}

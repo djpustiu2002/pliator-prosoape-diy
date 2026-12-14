@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.scad text eol=lf
+*.md text eol=lf
+*.dxf text eol=lf
+*.step text eol=lf
+*.glb binary
+*.7z.* binary

@@ -1,0 +1,264 @@
+{
+  "montaj": {
+    "-6": {
+      "belts/rolls": {
+        "perechi_candidate": 80,
+        "intersectii": []
+      },
+      "belts/structure": {
+        "perechi_candidate": 80,
+        "intersectii": []
+      },
+      "belts/transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "belts/guards": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "belts/sensors": {
+        "perechi_candidate": 11,
+        "intersectii": []
+      },
+      "guards/drive": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls/structure": {
+        "perechi_candidate": 28,
+        "intersectii": []
+      },
+      "rolls/transfer": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "rolls/guards": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "rolls/sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "transfer/sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls/drive": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      }
+    },
+    "0": {
+      "belts/rolls": {
+        "perechi_candidate": 80,
+        "intersectii": []
+      },
+      "belts/structure": {
+        "perechi_candidate": 80,
+        "intersectii": []
+      },
+      "belts/transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "belts/guards": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "belts/sensors": {
+        "perechi_candidate": 11,
+        "intersectii": []
+      },
+      "guards/drive": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls/structure": {
+        "perechi_candidate": 28,
+        "intersectii": []
+      },
+      "rolls/transfer": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "rolls/guards": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "rolls/sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "transfer/sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls/drive": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      }
+    },
+    "6": {
+      "belts/rolls": {
+        "perechi_candidate": 80,
+        "intersectii": []
+      },
+      "belts/structure": {
+        "perechi_candidate": 80,
+        "intersectii": []
+      },
+      "belts/transfer": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "belts/guards": {
+        "perechi_candidate": 10,
+        "intersectii": []
+      },
+      "belts/sensors": {
+        "perechi_candidate": 11,
+        "intersectii": []
+      },
+      "guards/drive": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls/structure": {
+        "perechi_candidate": 28,
+        "intersectii": []
+      },
+      "rolls/transfer": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "rolls/guards": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      },
+      "rolls/sensors": {
+        "perechi_candidate": 3,
+        "intersectii": []
+      },
+      "transfer/sensors": {
+        "perechi_candidate": 0,
+        "intersectii": []
+      },
+      "rolls/drive": {
+        "perechi_candidate": 2,
+        "intersectii": []
+      }
+    }
+  },
+  "GLB": {
+    "noduri_geometrie": 35,
+    "componente": {
+      "Benzi transportoare": {
+        "corpuri_mesh": 10,
+        "limite_XYZ_min_max_mm": [
+          [
+            153.0,
+            -1007.0300000011921,
+            761.9780000001192
+          ],
+          [
+            1247.0,
+            -597.972000002861,
+            929.1770000010729
+          ]
+        ]
+      },
+      "Tamburi, axe, lagăre": {
+        "corpuri_mesh": 80,
+        "limite_XYZ_min_max_mm": [
+          [
+            -89.0,
+            -1036.0,
+            758.8011782094836
+          ],
+          [
+            1446.0,
+            -569.0,
+            932.3558217905164
+          ]
+        ]
+      },
+      "Obraji, traverse și flanșe": {
+        "corpuri_mesh": 77,
+        "limite_XYZ_min_max_mm": [
+          [
+            -114.0,
+            -1050.0,
+            610.0
+          ],
+          [
+            1514.0,
+            -558.0,
+            927.0
+          ]
+        ]
+      },
+      "Antrenare laterală": {
+        "corpuri_mesh": 25,
+        "limite_XYZ_min_max_mm": [
+          [
+            -89.0,
+            -885.6169999986887,
+            591.0
+          ],
+          [
+            229.0,
+            -578.0,
+            866.6290000006557
+          ]
+        ]
+      },
+      "Trecerea la B1": {
+        "corpuri_mesh": 13,
+        "limite_XYZ_min_max_mm": [
+          [
+            -11.0,
+            -629.0,
+            909.0
+          ],
+          [
+            1411.0,
+            -566.0,
+            928.8
+          ]
+        ]
+      },
+      "Detecție și encoder": {
+        "corpuri_mesh": 17,
+        "limite_XYZ_min_max_mm": [
+          [
+            -10.0,
+            -722.0,
+            843.5126888155937
+          ],
+          [
+            1513.0,
+            -594.5,
+            1008.0
+          ]
+        ]
+      },
+      "Apărători": {
+        "corpuri_mesh": 1,
+        "limite_XYZ_min_max_mm": [
+          [
+            0.0,
+            -1027.0,
+            806.0
+          ],
+          [
+            1400.0,
+            -937.0,
+            878.0
+          ]
+        ]
+      }
+    }
+  }
+}

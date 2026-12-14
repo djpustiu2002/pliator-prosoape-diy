@@ -1,0 +1,65 @@
+{
+  "01_Cadru": {
+    "fisier": "Etape/01_Cadru.glb",
+    "module": [
+      "CA"
+    ],
+    "noduri_geometrie": 7,
+    "interferente_intre_module": {}
+  },
+  "02_Alimentare_28": {
+    "fisier": "Etape/02_Alimentare_28.glb",
+    "module": [
+      "CA",
+      "MO"
+    ],
+    "noduri_geometrie": 48,
+    "interferente_intre_module": {}
+  },
+  "03_Longitudinala_29": {
+    "fisier": "Etape/03_Longitudinala_29.glb",
+    "module": [
+      "CA",
+      "MO",
+      "LF"
+    ],
+    "noduri_geometrie": 95,
+    "interferente_intre_module": {}
+  },
+  "04_F1": {
+    "fisier": "Etape/04_F1.glb",
+    "module": [
+      "CA",
+      "MO",
+      "LF",
+      "F1"
+    ],
+    "noduri_geometrie": 151,
+    "interferente_intre_module": {}
+  },
+  "05_Bucla_34": {
+    "fisier": "Etape/05_Bucla_34.glb",
+    "module": [
+      "CA",
+      "MO",
+      "LF",
+      "F1",
+      "T34"
+    ],
+    "noduri_geometrie": 212,
+    "interferente_intre_module": {}
+  },
+  "06_Presoare_si_iesire_50": {
+    "fisier": "Utilaj_Maini.glb",
+    "module": [
+      "CA",
+      "MO",
+      "LF",
+      "F1",
+      "T34",
+      "PF2"
+    ],
+    "noduri_geometrie": 251,
+    "interferente_intre_module": {}
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "axa_primara_YZ": [
+    -545.0,
+    898.71221
+  ],
+  "axa_rampa_YZ_local": [
+    170.00546006189452,
+    37
+  ],
+  "interax_mm": 173.98521905856376,
+  "lungime_geometrica_neutra_mm": 544.05754951505,
+  "panta_fata_de_centru_grade": 13.26637413022379,
+  "panta_absoluta_grade": 13.725578635827148,
+  "diferenta_teoretica_avans_oriz_mm": 4.6612039827466605,
+  "joc_LF20_banda_mm": 0.9915970032748334,
+  "coborare_coroana_la_LF20_mm": 5.650000000000006,
+  "inclinare_LF20_grade": 23.53755945213281,
+  "joc_LF22_anvelopa_fulie_mm": 0.8089321241180549,
+  "LF22_rotație_grade": 30.968156028335073,
+  "LF22_axa_indoire_mm": 14.026537774322941,
+  "LF18_inclinari_grade": [
+    14.982735339365563,
+    19.513523491607415
+  ],
+  "cazuri": [
+    {
+      "W": 500,
+      "L": 900,
+      "abatere_mm": -20,
+      "sprijin_stanga_dreapta_mm": [
+        60.0,
+        20.0
+      ],
+      "pliuri_transversale": 1
+    },
+    {
+      "W": 500,
+      "L": 900,
+      "abatere_mm": 0,
+      "sprijin_stanga_dreapta_mm": [
+        40.0,
+        40.0
+      ],
+      "pliuri_transversale": 1
+    },
+    {
+      "W": 500,
+      "L": 900,
+      "abatere_mm": 20,
+      "sprijin_stanga_dreapta_mm": [
+        20.0,
+        60.0
+      ],
+      "pliuri_transversale": 1
+    },
+    {
+      "W": 700,
+      "L": 1400,
+      "abatere_mm": -20,
+      "sprijin_stanga_dreapta_mm": [
+        100,
+        100
+      ],
+      "pliuri_transversale": 2
+    },
+    {
+      "W": 700,
+      "L": 1400,
+      "abatere_mm": 0,
+      "sprijin_stanga_dreapta_mm": [
+        100,
+        100
+      ],
+      "pliuri_transversale": 2
+    },
+    {
+      "W": 700,
+      "L": 1400,
+      "abatere_mm": 20,
+      "sprijin_stanga_dreapta_mm": [
+        100,
+        100
+      ],
+      "pliuri_transversale": 2
+    },
+    {
+      "W": 900,
+      "L": 1800,
+      "abatere_mm": -20,
+      "sprijin_stanga_dreapta_mm": [
+        100,
+        100
+      ],
+      "pliuri_transversale": 2
+    },
+    {
+      "W": 900,
+      "L": 1800,
+      "abatere_mm": 0,
+      "sprijin_stanga_dreapta_mm": [
+        100,
+        100
+      ],
+      "pliuri_transversale": 2
+    },
+    {
+      "W": 900,
+      "L": 1800,
+      "abatere_mm": 20,
+      "sprijin_stanga_dreapta_mm": [
+        100,
+        100
+      ],
+      "pliuri_transversale": 2
+    },
+    {
+      "W": 1000,
+      "L": 2000,
+      "abatere_mm": -20,
+      "sprijin_stanga_dreapta_mm": [
+        100,
+        100
+      ],
+      "pliuri_transversale": 2
+    },
+    {
+      "W": 1000,
+      "L": 2000,
+      "abatere_mm": 0,
+      "sprijin_stanga_dreapta_mm": [
+        100,
+        100
+      ],
+      "pliuri_transversale": 2
+    },
+    {
+      "W": 1000,
+      "L": 2000,
+      "abatere_mm": 20,
+      "sprijin_stanga_dreapta_mm": [
+        100,
+        100
+      ],
+      "pliuri_transversale": 2
+    }
+  ],
+  "limite": "Șablon rigid și prosop centrat sau deplasat lateral. Nu modelează frecarea, deformarea tivului, rigiditatea tablei sau aderența."
+}

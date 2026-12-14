@@ -1,0 +1,54 @@
+{
+  "500×900": {
+    "width_mm": 501.0,
+    "center_mm": 700.0,
+    "skew_deg": 0.0,
+    "fold_left_mm": 616.5,
+    "fold_right_mm": 783.5,
+    "samples": 55
+  },
+  "700×1400": {
+    "width_mm": 701.0,
+    "center_mm": 700.0,
+    "skew_deg": 0.0,
+    "fold_left_mm": 583.1666666666666,
+    "fold_right_mm": 816.8333333333334,
+    "samples": 85
+  },
+  "900×1800": {
+    "width_mm": 901.0,
+    "center_mm": 700.0,
+    "skew_deg": 0.0,
+    "fold_left_mm": 549.8333333333334,
+    "fold_right_mm": 850.1666666666666,
+    "samples": 109
+  },
+  "1000×2000": {
+    "width_mm": 1001.0,
+    "center_mm": 700.0,
+    "skew_deg": 0.0,
+    "fold_left_mm": 533.1666666666666,
+    "fold_right_mm": 866.8333333333334,
+    "samples": 121
+  },
+  "decalaj mic și gol optic interior 14 mm": {
+    "width_mm": 499.98837850436365,
+    "center_mm": 704.0,
+    "skew_deg": 0.3906469887956101,
+    "fold_left_mm": 620.668603582606,
+    "fold_right_mm": 787.331396417394,
+    "samples": 55
+  },
+  "decalaj lateral 22 mm": {
+    "refuz": "Recenter or straighten towel"
+  },
+  "rotație 2,5°": {
+    "refuz": "Recenter or straighten towel"
+  },
+  "gol optic larg la interior": {
+    "refuz": "Too few valid profiles"
+  },
+  "margine stângă fără date": {
+    "refuz": "Too few valid profiles"
+  }
+}

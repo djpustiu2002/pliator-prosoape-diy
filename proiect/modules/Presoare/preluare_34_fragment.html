@@ -1,0 +1,178 @@
+<div id="preluare-34">
+  <style>
+    #preluare-34 { display: grid; gap: calc(var(--font-size-base, 14px) * .8); }
+    #preluare-34 .options { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 14px; }
+    #preluare-34 .options label { display: grid; gap: 4px; max-width: 100%; margin: 0; }
+    #preluare-34 .options .form-check { display: flex; align-items: center; gap: 6px; align-self: center; }
+    #preluare-34 .motion { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    #preluare-34 .motion input { flex: 1 1 120px; }
+    #preluare-34 output { flex-basis: 100%; }
+    #preluare-34 figure { display: grid; gap: 6px; margin: 0; }
+    #preluare-34 svg { display: block; width: 100%; color: var(--foreground); }
+    #preluare-34 svg text { fill: currentColor; }
+    #preluare-34 .upper { fill: var(--foreground); fill-opacity: .36; }
+    #preluare-34 .lower { fill: var(--viz-series-1, var(--blue)); fill-opacity: .85; }
+    #preluare-34 .trace { stroke: var(--muted-foreground); stroke-width: 1; stroke-dasharray: 4 5; fill: none; }
+    #preluare-34 .jet { fill: var(--background); stroke: var(--foreground); stroke-width: 1.25; }
+    #preluare-34 .feed { fill: none; stroke: var(--foreground); stroke-width: 1.3; }
+    #preluare-34 .towel { fill: var(--viz-series-2, var(--orange)); }
+    #preluare-34 .tail { fill: none; stroke: var(--viz-series-2, var(--orange)); stroke-linecap: round; stroke-linejoin: round; }
+    #preluare-34 .contact { fill: none; stroke: var(--red); stroke-width: 2; }
+  </style>
+  <h2>Preluarea pe banda 34 cu aerul oprit</h2>
+  <div class="options">
+    <label>Prosop
+      <select class="form-select" data-format>
+        <option value="maini">Mâini · 50 × 90 cm</option>
+        <option value="piscina" selected>Piscină · 100 × 200 cm</option>
+      </select>
+    </label>
+    <label>Poziție 35 și sens bandă
+      <select class="form-select" data-route>
+        <option value="47,-1">47 · −Y, spre 31</option>
+        <option value="47,1">47 · +Y, spre 32</option>
+        <option value="48,1">48 · +Y, referință</option>
+        <option value="49,-1">49 · −Y, spre 31</option>
+        <option value="49,1">49 · +Y, probă</option>
+      </select>
+    </label>
+    <label class="form-check"><input class="form-check-input" type="checkbox" data-deviation> Cădere −8 mm pe Y</label>
+  </div>
+  <figure>
+    <svg role="img" aria-label="Secțiunea cu banda 34, presoare, tuburi oprite și frontul prosopului"></svg>
+    <figcaption class="text-small">Cercul colorat indică secțiunea frontală a pachetului.</figcaption>
+  </figure>
+  <div class="motion">
+    <button class="btn btn-primary" type="button" data-play>Redă</button>
+    <input class="form-range" type="range" min="0" max="1000" value="0" data-time aria-label="Avansul probei">
+    <output class="tabular-nums" aria-live="polite"></output>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById("preluare-34");
+      const model = /*DATE_PRELUARE*/null;
+      if (!model) return;
+      const find = (selector) => root.querySelector(selector);
+      const svg = find("svg");
+      const format = find("[data-format]");
+      const mode = find("[data-route]");
+      const deviation = find("[data-deviation]");
+      const dial = find("[data-time]");
+      const output = find("output");
+      const play = find("[data-play]");
+      const n = new Intl.NumberFormat("ro-RO", {maximumFractionDigits: 2});
+
+      function route(points) {
+        const marks = [0];
+        points.slice(1).forEach(([y,z], i) => {
+          marks.push(marks.at(-1) + Math.hypot(y - points[i][0], z - points[i][1]));
+        });
+        return {points, marks, length: marks.at(-1)};
+      }
+
+      function pointAt({points, marks, length}, offset) {
+        const s = Math.min(length, Math.max(0, offset));
+        const i = Math.min(points.length - 2, marks.findLastIndex((point) => point <= s));
+        const ratio = (s - marks[i]) / (marks[i + 1] - marks[i]);
+        return points[i].map((value, dimension) => value + (points[i + 1][dimension] - value) * ratio);
+      }
+
+      function draw() {
+        const [pose, direction] = mode.value.split(",").map(Number);
+        const selected = model.cazuri.find((c) => c.format === format.value &&
+                                                 c.pozitie_35 === pose && c.sens === direction);
+        const result = deviation.checked ? selected.rezultat_decalat_minus8_mm : selected.rezultat;
+        const drop = route(result.trasee[0]);
+        const deck = route(result.trasee[1]);
+        const full = route([...drop.points, ...deck.points.slice(1)]);
+        const collision = result.prim_contact_cadere || result.prim_contact_dupa_asezare;
+        const stopAt = collision ? collision.distanta_mm + (result.prim_contact_cadere ? 0 : drop.length) : full.length;
+        const progress = Number(dial.value) / 1000;
+        const distance = progress * stopAt;
+        const packet = pointAt(full, distance);
+        const width = Math.max(290, Math.round(svg.getBoundingClientRect().width));
+        const height = width < 440 ? 260 : 332;
+        const scale = (width - 18) / 690;
+        const map = ([y,z]) => [9 + (y - 2525) * scale, height / 2 + (505 - z) * scale];
+        const polyline = (points) => points.map((p, i) =>
+          `${i ? "L" : "M"}${map(p).map((value) => value.toFixed(2)).join(" ")}`).join("");
+        const solid = (name, rings) => `<path class="${name}" fill-rule="evenodd" d="${
+          rings.map((points) => polyline(points) + "Z").join("")}"/>`;
+        const line = (css, points, extra = "") => `<path class="${css}" d="${polyline(points)}" ${extra}/>`;
+        const circle = (css, point, radius) => {
+          const [x,y] = map(point);
+          return `<circle class="${css}" cx="${x}" cy="${y}" r="${radius}"/>`;
+        };
+        const text = (point, label) => {
+          const [x,y] = map(point);
+          return `<text class="text-small" x="${x}" y="${y}" text-anchor="middle">${label}</text>`;
+        };
+        const radius = selected.t_6_straturi_mm * scale / 2;
+        const tailStart = Math.max(0, distance - 95);
+        const tail = [pointAt(full, tailStart),
+                      ...full.points.filter((p, index) => full.marks[index] > tailStart &&
+                                                         full.marks[index] < distance), packet];
+        const yArrow = direction < 0 ? 2675 : 3040;
+        const tailWidth = Math.max(3, radius * 2);
+        svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+        svg.innerHTML = `
+          <title>Banda 34 către ${direction < 0 ? "presorul 31" : "presorul 32"}</title>
+          <defs><marker id="sageata-34" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3.5">
+          <path d="M1 1L6 3.5L1 6" fill="none" stroke="currentColor"/></marker></defs>
+          ${solid("lower",model.trasee_34[pose])}
+          ${solid("upper",selected.geometrie["31"])}${solid("upper",selected.geometrie["32"])}
+          ${line("trace", full.points)}
+          ${selected.jeturi_YZ_mm.map((center, i) => circle("jet",center,9*scale) +
+              text([center[0]+(i===0?-20:20), center[1]+24],String(39+i))).join("")}
+          ${line("tail",tail,`stroke-width="${tailWidth}"`)}
+          ${circle("towel",packet,Math.max(1.7,radius))}
+          ${collision && progress >= .995 ? circle("contact",packet,radius+4) : ""}
+          ${text([2655,608],"Presor 31")}${text([3070,608],"Presor 32")}
+          ${text([drop.points[0][0],624],"F1")}
+          ${line("feed",[[yArrow-direction*54,401],[yArrow+direction*54,401]],"marker-end=\"url(#sageata-34)\"")}
+          ${text([yArrow,375],"34")}
+        `;
+        const turn = direction < 0 ? "31" : "32";
+        const event = progress >= .995 && collision ? `Contact cu tubul ${collision.reper} ${result.prim_contact_cadere ? "în cădere" : "după atingerea benzii"}`
+                    : progress >= .995 ? `Culoar liber spre ${turn} în zona verificată`
+                    : distance < drop.length ? "Coborâre din F1" : `Deplasare spre ${turn} după contactul cu 34`;
+        const threshold = deviation.checked ? "" : ` · prag geometric ${n.format(selected.t_max_tuburi_montate_mm)} mm`;
+        const message = `${event} · ${selected.t_6_straturi_mm} mm pachet${threshold}`;
+        if (message !== output.textContent) output.textContent = message;
+        dial.setAttribute("aria-valuetext",event);
+      }
+
+      let frame = null;
+      let previous = null;
+      let progress = 0;
+      function stop() {
+        if (frame !== null) cancelAnimationFrame(frame);
+        frame = null;
+        play.textContent = "Redă";
+      }
+      function animate(now) {
+        if (previous !== null) progress += Math.min(45,now - previous) / 3.6;
+        previous = now;
+        dial.value = Math.min(1000, Math.round(progress));
+        draw();
+        if (progress >= 1000) stop();
+        else frame = requestAnimationFrame(animate);
+      }
+      play.addEventListener("click", () => {
+        if (frame !== null) { stop(); return; }
+        progress = Number(dial.value) === 1000 ? 0 : Number(dial.value);
+        previous = null;
+        play.textContent = "Pauză";
+        frame = requestAnimationFrame(animate);
+      });
+      dial.addEventListener("input",() => { stop(); draw(); });
+      for (const select of [format,mode,deviation]) select.addEventListener("change",() => {
+        stop();
+        dial.value = 0;
+        draw();
+      });
+      new ResizeObserver(draw).observe(svg);
+      draw();
+    })();
+  </script>
+</div>
