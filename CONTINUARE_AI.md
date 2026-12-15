@@ -1,5 +1,7 @@
 # Continuare și verificare independentă · R38 · 15 decembrie 2026
 
+**Audit independent R38 pentru R39 — prioritate P0:** [lame portante, transfer pasiv, depunere prin avans și revenire liberă](AUDIT_R38_PENTRU_R39_2026-12-15.md). Evaluați această variantă înainte de continuarea proiectării LF; R38 rămâne referință, nu eliberare la fabricație.
+
 **Etapa activă este exclusiv plierea longitudinală. F1 și F2 rămân suspendate.** Nu este o versiune pentru execuție. Nu folosiți listele de debitare din reviziile precedente pentru acest modul.
 
 [Decizia și rezultatele](proiect/R38/README.md) · [Simulare HTML de descărcat](proiect/R38/Simulare_LF38.html) · [GLB 50 × 90](proiect/modules/LF38/LF38_500_feed.glb) · [STEP comprimat](proiect/R38/R38_LF_500_STEP.zip) · [Cote pe formate](proiect/R38/Retete.csv) · [Surse](proiect/R38/Surse_LF.md) · [Riscuri](proiect/R38/Riscuri.md)
