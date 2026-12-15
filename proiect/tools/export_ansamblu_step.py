@@ -139,13 +139,13 @@ def inspect(output):
     return total,volume
 
 
-def export(output, state, reimport=True):
+def export(output, state, reimport=True, *, groups=None, revision=None):
     partial = output.with_suffix(".partial.step")
     count_and_group, reference_volume, ids = {}, 0, []
     with partial.open("w",encoding="ascii",newline="\n",buffering=1024*1024) as stream:
-        writer = Step(stream,output.name,"R37" if state.get("lf37") else "R36")
+        writer = Step(stream,output.name,revision or ("R37" if state.get("lf37") else "R36"))
         with TemporaryDirectory(prefix="pliator-step-") as directory:
-            for index,(name,(_,source,spec)) in enumerate(sources(state,single_cylinder=True,coaxial=True).items()):
+            for index,(name,(_,source,spec)) in enumerate((groups if groups is not None else sources(state,single_cylinder=True,coaxial=True)).items()):
                 csg = Path(directory)/f"{index}.csg"
                 run(MOD/source,csg,spec)
                 parts = [piece for solid,_,_ in solids(csg) for piece in solid.decompose()]

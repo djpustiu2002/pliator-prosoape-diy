@@ -1,4 +1,18 @@
-# Dosarul R36
+# Dosarul tehnic · R38 · 15 decembrie 2026
+
+**Etapa activă este exclusiv plierea longitudinală. F1 și F2 rămân suspendate.** Nu este o versiune pentru execuție. Nu folosiți listele de debitare din reviziile precedente pentru acest modul.
+
+[Decizia și rezultatele](R38/README.md) · [Simulare HTML de descărcat](R38/Simulare_LF38.html) · [GLB 50 × 90](modules/LF38/LF38_500_feed.glb) · [STEP comprimat](R38/R38_LF_500_STEP.zip) · [Cote pe formate](R38/Retete.csv) · [Surse](R38/Surse_LF.md) · [Riscuri](R38/Riscuri.md)
+
+Două poziții manuale ale rampelor la 33 mm distanță, lame pregătite înainte de alimentare și ghidaje reglabile. Cele patru formate au fost studiate în secțiune. Rămân de rezolvat centrarea robustă la ±20 mm, păstrarea tivului, rigiditatea și eliberarea după cele două mișcări. Rezultatele sunt digitale. [Metoda și limitele](R38/Metoda.md)
+
+[Arhiva R37 A1](R37/Prim_exemplar/README.md) separă configurația simplificată de vechiul studiu cu F2. Nu se construiește un banc separat.
+
+---
+
+## Istoric R36 · instrucțiuni depășite
+
+### Dosarul R36
 
 [Audit și limite](docs/R36_Audit.md) · [Poziție suplimentară la încărcare](Ansamblu/Utilaj_Intrare.glb) · [Calcul trecere sub șablon](docs/R36_Margini.csv) · [Stare proiect](../STATUS.md)
 

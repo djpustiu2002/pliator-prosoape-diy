@@ -58,6 +58,7 @@ def check(path):
                 metoda="Recitire STEP fațetat, triunghiuri, muchii orientate în perechi, volum pozitiv, inventar și volum total. Fără verificarea completă a suprafețelor suport sau a ansamblului în OpenCascade.")
     print(result)
     dst='R37/Prim_exemplar/Control_STEP.json' if info['stare'].get('directA1') else ('docs/R37_STEP.json' if info['stare'].get('lf37') else 'docs/R36_STEP.json')
+    if info['stare'].get('lf38'): dst='R38/Control_STEP.json'
     (Path(__file__).resolve().parents[1]/dst).write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n','utf8')
 
 if __name__=="__main__":check(Path(sys.argv[1]))

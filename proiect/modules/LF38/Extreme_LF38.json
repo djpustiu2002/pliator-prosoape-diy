@@ -1,0 +1,230 @@
+{
+  "pairs": [
+    [
+      "deflector",
+      "wings"
+    ],
+    [
+      "deflector",
+      "shell"
+    ],
+    [
+      "deflector",
+      "structure"
+    ],
+    [
+      "deflector",
+      "template_proxy"
+    ],
+    [
+      "deflector",
+      "knives"
+    ],
+    [
+      "deflector",
+      "guide_moving"
+    ],
+    [
+      "deflector",
+      "guide_fixed"
+    ],
+    [
+      "deflector",
+      "operator"
+    ],
+    [
+      "deflector",
+      "frame"
+    ],
+    [
+      "deflector",
+      "motor"
+    ],
+    [
+      "deflector",
+      "transfers"
+    ],
+    [
+      "deflector",
+      "cylinder_envelope"
+    ],
+    [
+      "knife-S",
+      "knife-D"
+    ],
+    [
+      "knives",
+      "template_proxy"
+    ],
+    [
+      "knives",
+      "wings"
+    ],
+    [
+      "knives",
+      "shell"
+    ],
+    [
+      "knives",
+      "structure"
+    ],
+    [
+      "knives",
+      "guide_fixed"
+    ],
+    [
+      "knives",
+      "motor"
+    ],
+    [
+      "guide_moving",
+      "shell"
+    ],
+    [
+      "guide_moving",
+      "structure"
+    ],
+    [
+      "guide_moving",
+      "template_proxy"
+    ],
+    [
+      "guide_moving",
+      "wings"
+    ],
+    [
+      "cylinder_envelope",
+      "shell"
+    ],
+    [
+      "cylinder_envelope",
+      "structure"
+    ],
+    [
+      "cylinder_envelope",
+      "guide_fixed"
+    ],
+    [
+      "template_proxy",
+      "shell"
+    ],
+    [
+      "template_proxy",
+      "wings"
+    ],
+    [
+      "template_proxy",
+      "structure"
+    ],
+    [
+      "template_proxy",
+      "guide_fixed"
+    ],
+    [
+      "template_proxy",
+      "motor"
+    ],
+    [
+      "template_proxy",
+      "transfers"
+    ],
+    [
+      "template_proxy",
+      "operator"
+    ],
+    [
+      "template_proxy",
+      "frame"
+    ],
+    [
+      "wings",
+      "operator"
+    ],
+    [
+      "guide_fixed",
+      "structure"
+    ],
+    [
+      "cylinder_envelope",
+      "guide_moving"
+    ],
+    [
+      "cylinder_envelope",
+      "knives"
+    ],
+    [
+      "shell",
+      "wings"
+    ],
+    [
+      "shell",
+      "transfers"
+    ],
+    [
+      "shell",
+      "operator"
+    ],
+    [
+      "shell",
+      "structure"
+    ],
+    [
+      "motor",
+      "structure"
+    ],
+    [
+      "motor",
+      "wings"
+    ],
+    [
+      "structure",
+      "operator"
+    ],
+    [
+      "motor",
+      "shell"
+    ],
+    [
+      "wings",
+      "structure"
+    ],
+    [
+      "shell",
+      "guide_fixed"
+    ],
+    [
+      "transfers",
+      "wings"
+    ],
+    [
+      "knives",
+      "operator"
+    ]
+  ],
+  "configurations": {
+    "500/feed/8": {},
+    "500/left/8": {},
+    "500/right/8": {},
+    "500/feed/14": {},
+    "500/left/14": {},
+    "500/right/14": {},
+    "700/feed/8": {},
+    "700/left/8": {},
+    "700/right/8": {},
+    "700/feed/14": {},
+    "700/left/14": {},
+    "700/right/14": {},
+    "900/feed/8": {},
+    "900/left/8": {},
+    "900/right/8": {},
+    "900/feed/14": {},
+    "900/left/14": {},
+    "900/right/14": {},
+    "1000/feed/8": {},
+    "1000/left/8": {},
+    "1000/right/8": {},
+    "1000/feed/14": {},
+    "1000/left/14": {},
+    "1000/right/14": {}
+  }
+}

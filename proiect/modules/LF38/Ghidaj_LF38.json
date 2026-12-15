@@ -1,0 +1,79 @@
+{
+  "shim": 1.5,
+  "pairs": [
+    [
+      "deflector",
+      "wings"
+    ],
+    [
+      "deflector",
+      "shell"
+    ],
+    [
+      "deflector",
+      "structure"
+    ],
+    [
+      "deflector",
+      "template_proxy"
+    ],
+    [
+      "deflector",
+      "knives"
+    ],
+    [
+      "deflector",
+      "guide_moving"
+    ],
+    [
+      "deflector",
+      "guide_fixed"
+    ],
+    [
+      "deflector",
+      "operator"
+    ],
+    [
+      "deflector",
+      "frame"
+    ],
+    [
+      "deflector",
+      "motor"
+    ],
+    [
+      "deflector",
+      "transfers"
+    ],
+    [
+      "deflector",
+      "cylinder_envelope"
+    ]
+  ],
+  "configurations": {
+    "500/feed/8": {},
+    "500/right/8": {},
+    "500/feed/10": {},
+    "500/right/10": {},
+    "500/feed/14": {},
+    "500/right/14": {},
+    "700/feed/8": {},
+    "700/right/8": {},
+    "700/feed/10": {},
+    "700/right/10": {},
+    "700/feed/14": {},
+    "700/right/14": {},
+    "900/feed/8": {},
+    "900/right/8": {},
+    "900/feed/10": {},
+    "900/right/10": {},
+    "900/feed/14": {},
+    "900/right/14": {},
+    "1000/feed/8": {},
+    "1000/right/8": {},
+    "1000/feed/10": {},
+    "1000/right/10": {},
+    "1000/feed/14": {},
+    "1000/right/14": {}
+  }
+}
