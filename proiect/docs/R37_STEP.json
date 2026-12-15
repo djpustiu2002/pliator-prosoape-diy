@@ -1,0 +1,21 @@
+{
+  "fisier": "R37_H45.step",
+  "sha256": "53714c00b3146fdf995363e1430e81876d5f7991d94ad7cb88d8f323d728ff9a",
+  "solide": 2958,
+  "fete": 1865664,
+  "volum_reconstruit_mm3": 127631155.33780843,
+  "volum_sursa_mm3": 127631123.31367423,
+  "setari": {
+    "p": 49,
+    "b": -12,
+    "c31": 0,
+    "c32": 0,
+    "swing": 10,
+    "W": 500,
+    "h21": -5,
+    "h22": 0,
+    "intrare": true,
+    "lf37": true
+  },
+  "metoda": "Recitire STEP fațetat, triunghiuri, muchii orientate în perechi, volum pozitiv, inventar și volum total. Fără verificarea completă a suprafețelor suport sau a ansamblului în OpenCascade."
+}

@@ -1,0 +1,4 @@
+﻿W;B;t;lf_initial_min;lf_final_min;dx_limita_mm;unghi_limita_grade;joc_suplimentar_rost_F1;rezerva_B;pozitii_lama;cedare_B;compresie_B;cadere_34;s_pana_la_31;rezerva_canal_ideala;repaus_mm;cursa_min_mm;limita_mm;trece;t_front_canal_contact_s;lungime_traseu_34;depasire_iesire_la_eliberare
+500;-12;15.0;6.82;30.20992;2.99999;0.19099;8.31726;586.25204;81;2.48401;0.22418;118.94428;250.74551;80.31021;-3.838;6;61.503;True;3.6969;840.39148;0
+700;0;20.0;101.99497;129.46951;3.14705;0.13481;12.79378;341.83493;81;0.0;0.0;116.66978;243.1462;340.18401;-8.838;10;56.503;True;3.59816;841.78092;0
+900;8;24.0;196.1449;227.14676;3.13636;0.10417;16.76059;145.66083;81;0.0;0.0;114.85948;237.26058;547.87993;-12.0;14;52.503;True;3.5212;843.97159;56.02841

@@ -1,0 +1,436 @@
+{
+  "revizie": "R37",
+  "audit_cazuri": {
+    "500/intrare/0.0": {},
+    "500/intrare/0.125": {},
+    "500/intrare/0.25": {},
+    "500/intrare/0.375": {},
+    "500/intrare/0.5": {},
+    "500/intrare/0.625": {},
+    "500/intrare/0.75": {},
+    "500/intrare/0.875": {},
+    "500/feed/1": {},
+    "500/left/0.25": {},
+    "500/left/0.5": {},
+    "500/left/0.75": {},
+    "500/left/1": {},
+    "500/right/0.25": {},
+    "500/right/0.5": {},
+    "500/right/0.75": {},
+    "500/right/1": {},
+    "700/intrare/0.0": {},
+    "700/intrare/0.125": {},
+    "700/intrare/0.25": {},
+    "700/intrare/0.375": {},
+    "700/intrare/0.5": {},
+    "700/intrare/0.625": {},
+    "700/intrare/0.75": {},
+    "700/intrare/0.875": {},
+    "700/feed/1": {},
+    "700/left/0.25": {},
+    "700/left/0.5": {},
+    "700/left/0.75": {},
+    "700/left/1": {},
+    "700/right/0.25": {},
+    "700/right/0.5": {},
+    "700/right/0.75": {},
+    "700/right/1": {},
+    "900/feed/1": {},
+    "900/left/0.25": {},
+    "900/left/0.5": {},
+    "900/left/0.75": {},
+    "900/left/1": {},
+    "900/right/0.25": {},
+    "900/right/0.5": {},
+    "900/right/0.75": {},
+    "900/right/1": {},
+    "1000/feed/1": {},
+    "1000/left/0.25": {},
+    "1000/left/0.5": {},
+    "1000/left/0.75": {},
+    "1000/left/1": {},
+    "1000/right/0.25": {},
+    "1000/right/0.5": {},
+    "1000/right/0.75": {},
+    "1000/right/1": {}
+  },
+  "extreme_întindere": {
+    "W1000/right/ramp=0/LF=-6": {},
+    "W1000/right/ramp=0/LF=1": {}
+  },
+  "perechi": [
+    [
+      "knives",
+      "template_proxy"
+    ],
+    [
+      "knives",
+      "wings"
+    ],
+    [
+      "knives",
+      "shell"
+    ],
+    [
+      "knives",
+      "structure"
+    ],
+    [
+      "knives",
+      "guide_fixed"
+    ],
+    [
+      "knives",
+      "motor"
+    ],
+    [
+      "guide_moving",
+      "shell"
+    ],
+    [
+      "guide_moving",
+      "structure"
+    ],
+    [
+      "guide_moving",
+      "template_proxy"
+    ],
+    [
+      "guide_moving",
+      "wings"
+    ],
+    [
+      "cylinder_envelope",
+      "shell"
+    ],
+    [
+      "cylinder_envelope",
+      "structure"
+    ],
+    [
+      "cylinder_envelope",
+      "guide_fixed"
+    ],
+    [
+      "template_proxy",
+      "shell"
+    ],
+    [
+      "template_proxy",
+      "wings"
+    ],
+    [
+      "template_proxy",
+      "structure"
+    ],
+    [
+      "template_proxy",
+      "guide_fixed"
+    ],
+    [
+      "template_proxy",
+      "motor"
+    ],
+    [
+      "template_proxy",
+      "transfers"
+    ],
+    [
+      "template_proxy",
+      "operator"
+    ],
+    [
+      "template_proxy",
+      "frame"
+    ],
+    [
+      "wings",
+      "operator"
+    ],
+    [
+      "guide_fixed",
+      "structure"
+    ],
+    [
+      "cylinder_envelope",
+      "guide_moving"
+    ],
+    [
+      "cylinder_envelope",
+      "knives"
+    ],
+    [
+      "shell",
+      "wings"
+    ],
+    [
+      "shell",
+      "transfers"
+    ],
+    [
+      "shell",
+      "operator"
+    ],
+    [
+      "shell",
+      "structure"
+    ],
+    [
+      "motor",
+      "structure"
+    ],
+    [
+      "motor",
+      "wings"
+    ],
+    [
+      "structure",
+      "operator"
+    ],
+    [
+      "motor",
+      "shell"
+    ],
+    [
+      "wings",
+      "structure"
+    ],
+    [
+      "shell",
+      "guide_fixed"
+    ],
+    [
+      "transfers",
+      "wings"
+    ],
+    [
+      "knives",
+      "operator"
+    ]
+  ],
+  "desene": {
+    "LF-02": {
+      "linii": 436,
+      "contururi": 8,
+      "limite": [
+        [
+          -50.0,
+          -104.988,
+          50.0,
+          36.0681
+        ],
+        [
+          -30.862,
+          24.5875,
+          -9.86195,
+          33.5723
+        ],
+        [
+          -21.0,
+          -14.9746,
+          21.0,
+          14.9746
+        ],
+        [
+          9.86195,
+          -33.5723,
+          30.862,
+          -24.5875
+        ],
+        [
+          -27.5,
+          -71.4924,
+          -18.5,
+          -62.5076
+        ],
+        [
+          18.5,
+          -71.4924,
+          27.5,
+          -62.5076
+        ],
+        [
+          -27.5,
+          -91.4924,
+          -18.5,
+          -82.5076
+        ],
+        [
+          18.5,
+          -91.4924,
+          27.5,
+          -82.5076
+        ]
+      ]
+    },
+    "LF-18": {
+      "linii": 354,
+      "contururi": 7,
+      "limite": [
+        [
+          0.0,
+          0.0,
+          399.0,
+          2943.82
+        ],
+        [
+          5.7,
+          2237.54,
+          12.3,
+          2246.53
+        ],
+        [
+          5.7,
+          1857.53,
+          12.3,
+          1866.52
+        ],
+        [
+          5.7,
+          1498.72,
+          12.3,
+          1505.31
+        ],
+        [
+          5.7,
+          1137.51,
+          12.3,
+          1146.5
+        ],
+        [
+          5.7,
+          777.497,
+          12.3,
+          786.486
+        ],
+        [
+          5.7,
+          397.485,
+          12.3,
+          406.474
+        ]
+      ]
+    },
+    "LF-25R": {
+      "linii": 4,
+      "contururi": 1,
+      "limite": [
+        [
+          0.0,
+          0.0,
+          29.0,
+          2360.08
+        ]
+      ]
+    },
+    "LF-26": {
+      "linii": 112,
+      "contururi": 3,
+      "limite": [
+        [
+          0.0,
+          0.0,
+          40.0,
+          2265.07
+        ],
+        [
+          16.7,
+          88.7085,
+          23.3,
+          95.2974
+        ],
+        [
+          16.7,
+          36.7069,
+          23.3,
+          43.2957
+        ]
+      ]
+    },
+    "LF-09": {
+      "linii": 5,
+      "contururi": 1,
+      "limite": [
+        [
+          0.0,
+          0.0,
+          46.0,
+          30.4
+        ]
+      ]
+    },
+    "LF-23R": {
+      "linii": 224,
+      "contururi": 5,
+      "limite": [
+        [
+          0.0,
+          0.0,
+          78.0,
+          99.0
+        ],
+        [
+          35.25,
+          42.2546,
+          40.75,
+          47.7453
+        ],
+        [
+          65.25,
+          42.2546,
+          70.75,
+          47.7453
+        ],
+        [
+          35.25,
+          4.25465,
+          40.75,
+          9.74536
+        ],
+        [
+          65.25,
+          4.25465,
+          70.75,
+          9.74536
+        ]
+      ]
+    },
+    "LF-27": {
+      "linii": 220,
+      "contururi": 5,
+      "limite": [
+        [
+          0.0,
+          0.0,
+          78.0,
+          52.0
+        ],
+        [
+          35.25,
+          42.2546,
+          40.75,
+          47.7453
+        ],
+        [
+          65.25,
+          42.2546,
+          70.75,
+          47.7453
+        ],
+        [
+          35.25,
+          4.25464,
+          40.75,
+          9.74535
+        ],
+        [
+          65.25,
+          4.25464,
+          70.75,
+          9.74535
+        ]
+      ]
+    }
+  },
+  "domeniu": "Perechi rigide relevante în cursa LF, plus racord la cadru și masa de alimentare. Prag volum pozitiv 0,5 mm³."
+}

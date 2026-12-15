@@ -1,0 +1,320 @@
+{
+  "revizie": "R37",
+  "stare": "R37 studiu, blocat pentru fabricație",
+  "rezumat": {
+    "coduri": 187,
+    "bucati": 564,
+    "comune": 171,
+    "DXF_total": 119,
+    "STEP_total": 187,
+    "DXF_reimportate": 9,
+    "STEP_reimportate": 16
+  },
+  "retrase": [
+    "LF-19",
+    "LF-20",
+    "LF-24",
+    "LF-AX-RAMPA-L147p7",
+    "LF-BRIDA-D25",
+    "LF-RETINERE-D17p5",
+    "LF-ROLA-RAMPA-D30-L128"
+  ],
+  "inlocuite": {
+    "LF-02": "LF-02",
+    "LF-18": "LF-18",
+    "LF-23": "LF-23R",
+    "LF-25": "LF-25R",
+    "LF-AX-L524": "LF-AX-L570",
+    "LF-TUB-58-L396": "LF-TUB-58-L458"
+  },
+  "placi": [
+    {
+      "id": "LF-02",
+      "t": 5,
+      "material": "S355",
+      "cantitate": 2,
+      "statut": "R37 studiu, blocat pentru fabricație",
+      "source": "modules/LF37/Debitare/LF-02.dxf",
+      "observatii": "Obraz întinzător. KFL004 întors spre exterior la −55°. Fante de 12 mm, reglaj de lucru −6…+1.",
+      "contururi": 8,
+      "cercuri": 4,
+      "origine_originala_xy_mm": [
+        -50.0,
+        -104.988
+      ],
+      "gabarit_xy_mm": [
+        100.0,
+        141.0561
+      ],
+      "volum_mm3": 57777.0157,
+      "dxf": "LF-02.dxf",
+      "step": "LF-02.step"
+    },
+    {
+      "id": "LF-18",
+      "t": 3,
+      "material": "Inox 304",
+      "cantitate": 2,
+      "statut": "R37 studiu, blocat pentru fabricație",
+      "source": "modules/LF37/Debitare/LF-18.dxf",
+      "observatii": "Aripă desfășurată în oglindă, degajare R12 la ieșire. R interior 17, K 0,42 de probă. Verifică îndoirea și alunecarea.",
+      "contururi": 7,
+      "cercuri": 1,
+      "origine_originala_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        399.0,
+        2943.82
+      ],
+      "volum_mm3": 3459689.5394,
+      "dxf": "LF-18.dxf",
+      "step": "LF-18.step"
+    },
+    {
+      "id": "LF-23R",
+      "t": 4,
+      "material": "S355",
+      "cantitate": 2,
+      "statut": "R37 studiu, blocat pentru fabricație",
+      "source": "modules/LF37/Debitare/LF-23R.dxf",
+      "observatii": "Șa posterioară 78×52 cu extensie. Confirmă prinderea cuplajului și capetele șuruburilor.",
+      "contururi": 5,
+      "cercuri": 4,
+      "origine_originala_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        78.0,
+        99.0
+      ],
+      "volum_mm3": 21107.865,
+      "dxf": "LF-23R.dxf",
+      "step": "LF-23R.step"
+    },
+    {
+      "id": "LF-25R",
+      "t": 2,
+      "material": "Inox 304",
+      "cantitate": 2,
+      "statut": "R37 studiu, blocat pentru fabricație",
+      "source": "modules/LF37/Debitare/LF-25R.dxf",
+      "observatii": "Glisieră sub retur X476…505 și oglindă. Debavurează. Joc nominal 2,2 mm față de returul întins.",
+      "contururi": 1,
+      "cercuri": 0,
+      "origine_originala_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        29.0,
+        2360.08
+      ],
+      "volum_mm3": 136884.64,
+      "dxf": "LF-25R.dxf",
+      "step": "LF-25R.step"
+    },
+    {
+      "id": "LF-26",
+      "t": 4,
+      "material": "CFRP UD propus",
+      "cantitate": 2,
+      "statut": "R37 studiu, blocat pentru fabricație",
+      "source": "modules/LF37/Debitare/LF-26.dxf",
+      "observatii": "Șablon drept înainte de deformare. Două Ø6,6. Înecările lipsesc în semifabricat. Verifică delaminarea și prinderea.",
+      "contururi": 3,
+      "cercuri": 2,
+      "origine_originala_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        40.0,
+        2265.07
+      ],
+      "volum_mm3": 362137.5042,
+      "dxf": "LF-26.dxf",
+      "step": "LF-26.step"
+    },
+    {
+      "id": "LF-27",
+      "t": 4,
+      "material": "S355",
+      "cantitate": 2,
+      "statut": "R37 studiu, blocat pentru fabricație",
+      "source": "modules/LF37/Debitare/LF-27.dxf",
+      "observatii": "Șa anterioară, patru Ø5,5 pe 30×38. Confirmă patina HGW15CC.",
+      "contururi": 5,
+      "cercuri": 4,
+      "origine_originala_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        78.0,
+        52.0
+      ],
+      "volum_mm3": 15843.865,
+      "dxf": "LF-27.dxf",
+      "step": "LF-27.step"
+    },
+    {
+      "id": "LF-28",
+      "t": 2.6,
+      "material": "Inox 304 propus",
+      "cantitate": 1,
+      "statut": "R37 studiu, blocat pentru fabricație",
+      "source": "R37/Atelier/Surse/LF-28.dxf",
+      "observatii": "Masă centrală X513…887, Y−508…2418. Planeitatea și fixarea sunt deschise.",
+      "contururi": 1,
+      "cercuri": 0,
+      "origine_originala_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        374.0,
+        2926.094
+      ],
+      "volum_mm3": 2845333.7835,
+      "dxf": "LF-28.dxf",
+      "step": "LF-28.step"
+    },
+    {
+      "id": "LF-29-S",
+      "t": 20,
+      "material": "S355 propus",
+      "cantitate": 2,
+      "statut": "R37 studiu, blocat pentru fabricație",
+      "source": "R37/Atelier/Surse/LF-29-S.dxf",
+      "observatii": "Consolă decalată a patinei, propunere monobloc. Fixarea și racordurile interioare rămân de definit.",
+      "contururi": 1,
+      "cercuri": 0,
+      "origine_originala_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        60.0,
+        41.0
+      ],
+      "volum_mm3": 26000.0,
+      "dxf": "LF-29-S.dxf",
+      "step": "LF-29-S.step"
+    },
+    {
+      "id": "LF-29-D",
+      "t": 20,
+      "material": "S355 propus",
+      "cantitate": 2,
+      "statut": "R37 studiu, blocat pentru fabricație",
+      "source": "R37/Atelier/Surse/LF-29-D.dxf",
+      "observatii": "Consolă decalată a patinei, propunere monobloc. Fixarea și racordurile interioare rămân de definit.",
+      "contururi": 1,
+      "cercuri": 0,
+      "origine_originala_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "gabarit_xy_mm": [
+        60.0,
+        44.5
+      ],
+      "volum_mm3": 30200.0,
+      "dxf": "LF-29-D.dxf",
+      "step": "LF-29-D.step"
+    }
+  ],
+  "prelucrari": [
+    {
+      "cod": "LF-AX-L570",
+      "familie": "prelucrare",
+      "buc": 1,
+      "material": "C45",
+      "solid": "STEP/LF-AX-L570.step",
+      "stare": "R37 studiu, blocat pentru fabricație",
+      "observații": "Ax posterior X415…985. Ajustajele și reținerea axială rămân de stabilit.",
+      "Dext_mm": 20,
+      "Dint_mm": "",
+      "L_mm": 570,
+      "volum_mm3": 179070.7813
+    },
+    {
+      "cod": "LF-TUB-58-L458",
+      "familie": "prelucrare",
+      "buc": 1,
+      "material": "S235JR",
+      "solid": "STEP/LF-TUB-58-L458.step",
+      "stare": "R37 studiu, blocat pentru fabricație",
+      "observații": "Tambur posterior X471…929, dopurile LF-DOP-53-T8 rămân comune. Verifică bătaia la montaj.",
+      "Dext_mm": 58,
+      "Dint_mm": 53,
+      "L_mm": 458,
+      "volum_mm3": 199640.3592
+    },
+    {
+      "cod": "LF-30",
+      "familie": "prelucrare",
+      "buc": 12,
+      "material": "S355 propus",
+      "solid": "STEP/LF-30.step",
+      "stare": "R37 studiu, blocat pentru fabricație",
+      "observații": "Cale sub glisieră la șase traverse pe fiecare parte. Confirmă metoda de fixare.",
+      "gabarit_mm": "23 × 22",
+      "L_mm": 16.4,
+      "volum_mm3": 8298.4
+    },
+    {
+      "cod": "LF-31",
+      "familie": "prelucrare",
+      "buc": 2,
+      "material": "S355 propus",
+      "solid": "STEP/LF-31.step",
+      "stare": "R37 studiu, blocat pentru fabricație",
+      "observații": "Anvelopă tijă de legătură cu masa actuatorului posterior. Prinderi deschise.",
+      "gabarit_mm": "24 × 20",
+      "L_mm": 87,
+      "volum_mm3": 41760.0
+    },
+    {
+      "cod": "LF-32",
+      "familie": "profil",
+      "buc": 4,
+      "material": "S355 propus",
+      "solid": "STEP/LF-32.step",
+      "stare": "R37 studiu, blocat pentru fabricație",
+      "observații": "Traversă sub șine. Secțiune ideală fără razele colțurilor.",
+      "gabarit_mm": "64 × 30",
+      "T_mm": 3,
+      "L_mm": 432,
+      "volum_mm3": 228096.0
+    },
+    {
+      "cod": "LF-33",
+      "familie": "prelucrare",
+      "buc": 2,
+      "material": "S355 propus",
+      "solid": "STEP/LF-33.step",
+      "stare": "R37 studiu, blocat pentru fabricație",
+      "observații": "Portșablon. Două anvelope Ø6,1 adânci de 16 în CAD. Soluția de fixare M6 rămâne deschisă.",
+      "gabarit_mm": "54 × 72",
+      "L_mm": 32,
+      "volum_mm3": 123480.8107
+    },
+    {
+      "cod": "LF-34",
+      "familie": "profil",
+      "buc": 2,
+      "material": "S355 propus",
+      "solid": "STEP/LF-34.step",
+      "stare": "R37 studiu, blocat pentru fabricație",
+      "observații": "Lonjeron pereche în oglindă. Degajări coborâte până la Z−84. Confirmă colțurile și rigiditatea.",
+      "gabarit_mm": "52 × 65",
+      "T_mm": 3,
+      "L_mm": 3115.7365,
+      "volum_mm3": 2059269.1254
+    }
+  ]
+}

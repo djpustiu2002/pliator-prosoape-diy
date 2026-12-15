@@ -1,0 +1,1330 @@
+{
+  "model": "Euler–Bernoulli cu greutate proprie și contact plan unilateral",
+  "material_activ": "Carbon UD",
+  "grosime_activa_mm": 4,
+  "E_flex_activ_ipotetic_N_mm2": 120000.0,
+  "rho_activ_kg_m3": 1600.0,
+  "repere": {
+    "densitate_carbon_placa_3_2_mm": "https://zoltek.com/wp-content/uploads/TDS_PX35_Pultruded_Profiles.pdf#page=1",
+    "inox_304": "https://otke-cdn.outokumpu.com/-/media/files/products/core/outokumpu-core-range-datasheet.pdf?modified=20221122121748&revision=f7b9e135-3cda-4a66-a99c-cf9de462e819#page=10"
+  },
+  "g_m_s2": 9.81,
+  "latime_mm": 40.0,
+  "numar_sabloane": 2,
+  "mu_ipotetic": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "statii_Y_intrare_incastrare_capat_mm": [
+    -467.0,
+    -358.0,
+    1798.0
+  ],
+  "origine_locala_YZ_mm": [
+    -545.0,
+    898.71221
+  ],
+  "panta_masa_grade": 0.4592045056033588,
+  "Z_fix_mm": 45.0,
+  "Z_banda_mm": 30.4,
+  "lungime_libera_mm": 2156.069246432027,
+  "cazuri": [
+    {
+      "material": "Carbon UD",
+      "E_flex_N_mm2": 120000.0,
+      "rho_kg_m3": 1600.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 0,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 25600000.0,
+      "sageata_libera_liniarizata_mm": 264.99021666513994,
+      "joc_initial_Y770_mm": 2.237076651974043,
+      "q_N_mm": 0.0025113600000000002,
+      "greutate_portiune_libera_N": 5.414666062719536,
+      "sageata_mm": 14.600000000000001,
+      "tranzitie_a_mm": 1809.272933340141,
+      "contact_plat_mm": 346.79631309188585,
+      "Y_intrare_in_joc_initial_mm": 1451.2148249582308,
+      "Y_prim_contact_mm": 1451.2148249582308,
+      "Z_intrados_pe_reazem_mm": 30.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          639.3242394031192,
+          45.0
+        ],
+        [
+          1091.6424727381545,
+          30.4
+        ],
+        [
+          1543.9607060731896,
+          30.4
+        ],
+        [
+          1996.278939408225,
+          30.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.8219001974267551,
+      "reactiune_incastrare_N": 3.029157115915398,
+      "moment_incastrare_Nm": 1.3701429951651032,
+      "tensiune_nominala_max_MPa": 12.845090579672842,
+      "reactiune_concentrata_N": 1.514578557957699,
+      "reactiune_distribuita_totala_N": 0.8709303888464386,
+      "normala_un_sablon_N": 2.3855089468041375,
+      "normala_pereche_N": 4.771017893608275,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.47710178936082753,
+        "0.30": 1.4313053680824825,
+        "0.50": 2.3855089468041375
+      }
+    },
+    {
+      "material": "Carbon UD",
+      "E_flex_N_mm2": 120000.0,
+      "rho_kg_m3": 1600.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 3,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 25600000.0,
+      "sageata_libera_liniarizata_mm": 264.99021666513994,
+      "joc_initial_Y770_mm": 2.237076651974043,
+      "q_N_mm": 0.0025113600000000002,
+      "greutate_portiune_libera_N": 5.414666062719536,
+      "sageata_mm": 11.600000000000001,
+      "tranzitie_a_mm": 1708.167165481971,
+      "contact_plat_mm": 447.90208095005573,
+      "Y_intrare_in_joc_initial_mm": 687.7036224073858,
+      "Y_prim_contact_mm": 1350.1123043119458,
+      "Z_intrados_pe_reazem_mm": 33.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          614.0477974385767,
+          45.0
+        ],
+        [
+          1041.0895888090695,
+          33.4
+        ],
+        [
+          1468.1313801795623,
+          33.4
+        ],
+        [
+          1895.173171550055,
+          33.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.6916822438491662,
+      "reactiune_incastrare_N": 2.859881795136536,
+      "moment_incastrare_Nm": 1.221289044902967,
+      "tensiune_nominala_max_MPa": 11.449584795965315,
+      "reactiune_concentrata_N": 1.429940897568268,
+      "reactiune_distribuita_totala_N": 1.124843370014732,
+      "normala_un_sablon_N": 2.554784267583,
+      "normala_pereche_N": 5.109568535166,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.5109568535166,
+        "0.30": 1.5328705605497999,
+        "0.50": 2.554784267583
+      }
+    },
+    {
+      "material": "Carbon UD",
+      "E_flex_N_mm2": 120000.0,
+      "rho_kg_m3": 1600.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 6,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 25600000.0,
+      "sageata_libera_liniarizata_mm": 264.99021666513994,
+      "joc_initial_Y770_mm": 2.237076651974043,
+      "q_N_mm": 0.0025113600000000002,
+      "greutate_portiune_libera_N": 5.414666062719536,
+      "sageata_mm": 8.600000000000001,
+      "tranzitie_a_mm": 1585.0409436097548,
+      "contact_plat_mm": 571.028302822272,
+      "Y_intrare_in_joc_initial_mm": 434.20300788065197,
+      "Y_prim_contact_mm": 1226.9900368820868,
+      "Z_intrados_pe_reazem_mm": 36.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          583.2662419705226,
+          45.0
+        ],
+        [
+          979.5264778729613,
+          36.4
+        ],
+        [
+          1375.7867137754001,
+          36.4
+        ],
+        [
+          1772.0469496778387,
+          36.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.5526429108467644,
+      "reactiune_incastrare_N": 2.653738949429196,
+      "moment_incastrare_Nm": 1.0515712221243032,
+      "tensiune_nominala_max_MPa": 9.858480207415342,
+      "reactiune_concentrata_N": 1.326869474714598,
+      "reactiune_distribuita_totala_N": 1.4340576385757413,
+      "normala_un_sablon_N": 2.7609271132903395,
+      "normala_pereche_N": 5.521854226580679,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.5521854226580679,
+        "0.30": 1.6565562679742036,
+        "0.50": 2.7609271132903395
+      }
+    },
+    {
+      "material": "Carbon UD",
+      "E_flex_N_mm2": 120000.0,
+      "rho_kg_m3": 1600.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 8,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 25600000.0,
+      "sageata_libera_liniarizata_mm": 264.99021666513994,
+      "joc_initial_Y770_mm": 2.237076651974043,
+      "q_N_mm": 0.0025113600000000002,
+      "greutate_portiune_libera_N": 5.414666062719536,
+      "sageata_mm": 6.600000000000001,
+      "tranzitie_a_mm": 1483.5488667318925,
+      "contact_plat_mm": 672.5203797001343,
+      "Y_intrare_in_joc_initial_mm": 290.57204032560537,
+      "Y_prim_contact_mm": 1125.5012196231883,
+      "Z_intrados_pe_reazem_mm": 38.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          557.8932227510571,
+          45.0
+        ],
+        [
+          928.7804394340302,
+          38.4
+        ],
+        [
+          1299.6676561170034,
+          38.4
+        ],
+        [
+          1670.5548727999765,
+          38.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.4531407613198953,
+      "reactiune_incastrare_N": 2.483816854637204,
+      "moment_incastrare_Nm": 0.9212159199666495,
+      "tensiune_nominala_max_MPa": 8.636399249687338,
+      "reactiune_concentrata_N": 1.241908427318602,
+      "reactiune_distribuita_totala_N": 1.6889407807637293,
+      "normala_un_sablon_N": 2.930849208082331,
+      "normala_pereche_N": 5.861698416164662,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.5861698416164662,
+        "0.30": 1.7585095248493987,
+        "0.50": 2.930849208082331
+      }
+    },
+    {
+      "material": "Carbon UD",
+      "E_flex_N_mm2": 120000.0,
+      "rho_kg_m3": 1600.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 0,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 10800000.0,
+      "sageata_libera_liniarizata_mm": 471.09371851580437,
+      "joc_initial_Y770_mm": 1.0135017255688936,
+      "q_N_mm": 0.00188352,
+      "greutate_portiune_libera_N": 4.060999547039652,
+      "sageata_mm": 14.600000000000001,
+      "tranzitie_a_mm": 1566.8763226521514,
+      "contact_plat_mm": 589.1929237798754,
+      "Y_intrare_in_joc_initial_mm": 1208.8259993172444,
+      "Y_prim_contact_mm": 1208.8259993172444,
+      "Z_intrados_pe_reazem_mm": 30.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          578.7250867311218,
+          45.0
+        ],
+        [
+          970.4441673941596,
+          30.4
+        ],
+        [
+          1362.1632480571975,
+          30.4
+        ],
+        [
+          1753.8823287202354,
+          30.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.9490269032921225,
+      "reactiune_incastrare_N": 1.9674952608278538,
+      "moment_incastrare_Nm": 0.7707054347803707,
+      "tensiune_nominala_max_MPa": 12.845090579672844,
+      "reactiune_concentrata_N": 0.9837476304139269,
+      "reactiune_distribuita_totala_N": 1.1097566557978709,
+      "normala_un_sablon_N": 2.0935042862117976,
+      "normala_pereche_N": 4.187008572423595,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.41870085724235956,
+        "0.30": 1.2561025717270786,
+        "0.50": 2.0935042862117976
+      }
+    },
+    {
+      "material": "Carbon UD",
+      "E_flex_N_mm2": 120000.0,
+      "rho_kg_m3": 1600.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 3,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 10800000.0,
+      "sageata_libera_liniarizata_mm": 471.09371851580437,
+      "joc_initial_Y770_mm": 1.0135017255688936,
+      "q_N_mm": 0.00188352,
+      "greutate_portiune_libera_N": 4.060999547039652,
+      "sageata_mm": 11.600000000000001,
+      "tranzitie_a_mm": 1479.316159217844,
+      "contact_plat_mm": 676.7530872141829,
+      "Y_intrare_in_joc_initial_mm": 547.6059018342064,
+      "Y_prim_contact_mm": 1121.2686480509205,
+      "Z_intrados_pe_reazem_mm": 33.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          556.8350458725449,
+          45.0
+        ],
+        [
+          926.6640856770059,
+          33.4
+        ],
+        [
+          1296.493125481467,
+          33.4
+        ],
+        [
+          1666.322165285928,
+          33.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.7986729270484388,
+      "reactiune_incastrare_N": 1.8575477148066624,
+      "moment_incastrare_Nm": 0.6869750877579186,
+      "tensiune_nominala_max_MPa": 11.44958479596531,
+      "reactiune_concentrata_N": 0.9287738574033312,
+      "reactiune_distribuita_totala_N": 1.2746779748296577,
+      "normala_un_sablon_N": 2.203451832232989,
+      "normala_pereche_N": 4.406903664465978,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.4406903664465978,
+        "0.30": 1.3220710993397933,
+        "0.50": 2.203451832232989
+      }
+    },
+    {
+      "material": "Carbon UD",
+      "E_flex_N_mm2": 120000.0,
+      "rho_kg_m3": 1600.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 6,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 10800000.0,
+      "sageata_libera_liniarizata_mm": 471.09371851580437,
+      "joc_initial_Y770_mm": 1.0135017255688936,
+      "q_N_mm": 0.00188352,
+      "greutate_portiune_libera_N": 4.060999547039652,
+      "sageata_mm": 8.600000000000001,
+      "tranzitie_a_mm": 1372.6857232045056,
+      "contact_plat_mm": 783.3835232275212,
+      "Y_intrare_in_joc_initial_mm": 328.0679297790887,
+      "Y_prim_contact_mm": 1014.6416366851215,
+      "Z_intrados_pe_reazem_mm": 36.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          530.1774368692104,
+          45.0
+        ],
+        [
+          873.3488676703367,
+          36.4
+        ],
+        [
+          1216.520298471463,
+          36.4
+        ],
+        [
+          1559.6917292725896,
+          36.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.6381304704037994,
+      "reactiune_incastrare_N": 1.7236540089134336,
+      "moment_incastrare_Nm": 0.5915088124449205,
+      "tensiune_nominala_max_MPa": 9.858480207415342,
+      "reactiune_concentrata_N": 0.8618270044567168,
+      "reactiune_distribuita_totala_N": 1.4755185336695007,
+      "normala_un_sablon_N": 2.3373455381262174,
+      "normala_pereche_N": 4.674691076252435,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.4674691076252435,
+        "0.30": 1.4024073228757303,
+        "0.50": 2.3373455381262174
+      }
+    },
+    {
+      "material": "Carbon UD",
+      "E_flex_N_mm2": 120000.0,
+      "rho_kg_m3": 1600.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 8,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 10800000.0,
+      "sageata_libera_liniarizata_mm": 471.09371851580437,
+      "joc_initial_Y770_mm": 1.0135017255688936,
+      "q_N_mm": 0.00188352,
+      "greutate_portiune_libera_N": 4.060999547039652,
+      "sageata_mm": 6.600000000000001,
+      "tranzitie_a_mm": 1284.7910063454335,
+      "contact_plat_mm": 871.2782400865933,
+      "Y_intrare_in_joc_initial_mm": 203.67986310627967,
+      "Y_prim_contact_mm": 926.7497427388787,
+      "Z_intrados_pe_reazem_mm": 38.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          508.20375765444237,
+          45.0
+        ],
+        [
+          829.4015092408007,
+          38.4
+        ],
+        [
+          1150.599260827159,
+          38.4
+        ],
+        [
+          1471.7970124135175,
+          38.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.5232382446704851,
+      "reactiune_incastrare_N": 1.613286370847834,
+      "moment_incastrare_Nm": 0.5181839549812403,
+      "tensiune_nominala_max_MPa": 8.636399249687338,
+      "reactiune_concentrata_N": 0.806643185423917,
+      "reactiune_distribuita_totala_N": 1.6410699907679003,
+      "normala_un_sablon_N": 2.4477131761918174,
+      "normala_pereche_N": 4.895426352383635,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.4895426352383635,
+        "0.30": 1.4686279057150904,
+        "0.50": 2.4477131761918174
+      }
+    },
+    {
+      "material": "Aluminiu",
+      "E_flex_N_mm2": 69000.0,
+      "rho_kg_m3": 2700.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 0,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 14720000.0,
+      "sageata_libera_liniarizata_mm": 777.6886793433454,
+      "joc_initial_Y770_mm": 0.31339101909605205,
+      "q_N_mm": 0.00423792,
+      "greutate_portiune_libera_N": 9.137248980839216,
+      "sageata_mm": 14.600000000000001,
+      "tranzitie_a_mm": 1382.3248074127866,
+      "contact_plat_mm": 773.7444390192402,
+      "Y_intrare_in_joc_initial_mm": 1024.2804113151317,
+      "Y_prim_contact_mm": 1024.2804113151317,
+      "Z_intrados_pe_reazem_mm": 30.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          532.5872079212807,
+          45.0
+        ],
+        [
+          878.1684097744773,
+          30.4
+        ],
+        [
+          1223.7496116276739,
+          30.4
+        ],
+        [
+          1569.3308134808706,
+          30.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 1.0757016333036,
+      "reactiune_incastrare_N": 3.905454631887198,
+      "moment_incastrare_Nm": 1.3496517054707116,
+      "tensiune_nominala_max_MPa": 12.65298473878792,
+      "reactiune_concentrata_N": 1.952727315943599,
+      "reactiune_distribuita_totala_N": 3.2790670330084186,
+      "normala_un_sablon_N": 5.231794348952017,
+      "normala_pereche_N": 10.463588697904035,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 1.0463588697904036,
+        "0.30": 3.13907660937121,
+        "0.50": 5.231794348952017
+      }
+    },
+    {
+      "material": "Aluminiu",
+      "E_flex_N_mm2": 69000.0,
+      "rho_kg_m3": 2700.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 3,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 14720000.0,
+      "sageata_libera_liniarizata_mm": 777.6886793433454,
+      "joc_initial_Y770_mm": 0.31339101909605205,
+      "q_N_mm": 0.00423792,
+      "greutate_portiune_libera_N": 9.137248980839216,
+      "sageata_mm": 11.600000000000001,
+      "tranzitie_a_mm": 1305.077749488336,
+      "contact_plat_mm": 850.9914969436909,
+      "Y_intrare_in_joc_initial_mm": 440.94085177440206,
+      "Y_prim_contact_mm": 947.0358343328653,
+      "Z_intrados_pe_reazem_mm": 33.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          513.2754434401679,
+          45.0
+        ],
+        [
+          839.5448808122519,
+          33.4
+        ],
+        [
+          1165.814318184336,
+          33.4
+        ],
+        [
+          1492.0837555564199,
+          33.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.9052855062641784,
+      "reactiune_incastrare_N": 3.687210064074406,
+      "moment_incastrare_Nm": 1.203023953078242,
+      "tensiune_nominala_max_MPa": 11.27834956010852,
+      "reactiune_concentrata_N": 1.843605032037203,
+      "reactiune_distribuita_totala_N": 3.6064338847276067,
+      "normala_un_sablon_N": 5.45003891676481,
+      "normala_pereche_N": 10.90007783352962,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 1.090007783352962,
+        "0.30": 3.270023350058886,
+        "0.50": 5.45003891676481
+      }
+    },
+    {
+      "material": "Aluminiu",
+      "E_flex_N_mm2": 69000.0,
+      "rho_kg_m3": 2700.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 6,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 14720000.0,
+      "sageata_libera_liniarizata_mm": 777.6886793433454,
+      "joc_initial_Y770_mm": 0.31339101909605205,
+      "q_N_mm": 0.00423792,
+      "greutate_portiune_libera_N": 9.137248980839216,
+      "sageata_mm": 8.600000000000001,
+      "tranzitie_a_mm": 1211.0065743767045,
+      "contact_plat_mm": 945.0626720553223,
+      "Y_intrare_in_joc_initial_mm": 247.2607376814048,
+      "Y_prim_contact_mm": 852.9676805032468,
+      "Z_intrados_pe_reazem_mm": 36.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          489.75764966226006,
+          45.0
+        ],
+        [
+          792.5092932564362,
+          36.4
+        ],
+        [
+          1095.2609368506123,
+          36.4
+        ],
+        [
+          1398.0125804447885,
+          36.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.723317518430469,
+      "reactiune_incastrare_N": 3.4214326544550158,
+      "moment_incastrare_Nm": 1.035844359583041,
+      "tensiune_nominala_max_MPa": 9.71104087109101,
+      "reactiune_concentrata_N": 1.7107163272275079,
+      "reactiune_distribuita_totala_N": 4.005099999156692,
+      "normala_un_sablon_N": 5.7158163263842,
+      "normala_pereche_N": 11.4316326527684,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 1.14316326527684,
+        "0.30": 3.42948979583052,
+        "0.50": 5.7158163263842
+      }
+    },
+    {
+      "material": "Aluminiu",
+      "E_flex_N_mm2": 69000.0,
+      "rho_kg_m3": 2700.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 8,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 14720000.0,
+      "sageata_libera_liniarizata_mm": 777.6886793433454,
+      "joc_initial_Y770_mm": 0.31339101909605205,
+      "q_N_mm": 0.00423792,
+      "greutate_portiune_libera_N": 9.137248980839216,
+      "sageata_mm": 6.600000000000001,
+      "tranzitie_a_mm": 1133.4643677594238,
+      "contact_plat_mm": 1022.604878672603,
+      "Y_intrare_in_joc_initial_mm": 137.52348029729944,
+      "Y_prim_contact_mm": 775.4279643074351,
+      "Z_intrados_pe_reazem_mm": 38.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          470.37209800793994,
+          45.0
+        ],
+        [
+          753.7381899477958,
+          38.4
+        ],
+        [
+          1037.1042818876517,
+          38.4
+        ],
+        [
+          1320.4703738275077,
+          38.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.5930900759612604,
+      "reactiune_incastrare_N": 3.2023542089433445,
+      "moment_incastrare_Nm": 0.9074385971954246,
+      "tensiune_nominala_max_MPa": 8.507236848707105,
+      "reactiune_concentrata_N": 1.6011771044716723,
+      "reactiune_distribuita_totala_N": 4.333717667424198,
+      "normala_un_sablon_N": 5.93489477189587,
+      "normala_pereche_N": 11.86978954379174,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 1.186978954379174,
+        "0.30": 3.560936863137522,
+        "0.50": 5.93489477189587
+      }
+    },
+    {
+      "material": "Aluminiu",
+      "E_flex_N_mm2": 69000.0,
+      "rho_kg_m3": 2700.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 0,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 6210000.0,
+      "sageata_libera_liniarizata_mm": 1382.5576521659475,
+      "joc_initial_Y770_mm": 0.010741358083148356,
+      "q_N_mm": 0.0031784400000000003,
+      "greutate_portiune_libera_N": 6.852936735629412,
+      "sageata_mm": 14.600000000000001,
+      "tranzitie_a_mm": 1197.1283995009048,
+      "contact_plat_mm": 958.940846931122,
+      "Y_intrare_in_joc_initial_mm": 839.0899513525067,
+      "Y_prim_contact_mm": 839.0899513525067,
+      "Z_intrados_pe_reazem_mm": 30.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          486.28810594331014,
+          45.0
+        ],
+        [
+          785.5702058185364,
+          30.4
+        ],
+        [
+          1084.8523056937627,
+          30.4
+        ],
+        [
+          1384.1344055689888,
+          30.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 1.2420646148553345,
+      "reactiune_incastrare_N": 2.5366671934064375,
+      "moment_incastrare_Nm": 0.7591790843272752,
+      "tensiune_nominala_max_MPa": 12.65298473878792,
+      "reactiune_concentrata_N": 1.2683335967032188,
+      "reactiune_distribuita_totala_N": 3.0479359455197557,
+      "normala_un_sablon_N": 4.316269542222974,
+      "normala_pereche_N": 8.632539084445948,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.8632539084445949,
+        "0.30": 2.5897617253337843,
+        "0.50": 4.316269542222974
+      }
+    },
+    {
+      "material": "Aluminiu",
+      "E_flex_N_mm2": 69000.0,
+      "rho_kg_m3": 2700.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 3,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 6210000.0,
+      "sageata_libera_liniarizata_mm": 1382.5576521659475,
+      "joc_initial_Y770_mm": 0.010741358083148356,
+      "q_N_mm": 0.0031784400000000003,
+      "greutate_portiune_libera_N": 6.852936735629412,
+      "sageata_mm": 11.600000000000001,
+      "tranzitie_a_mm": 1130.2304849707225,
+      "contact_plat_mm": 1025.8387614613043,
+      "Y_intrare_in_joc_initial_mm": 333.9030737578098,
+      "Y_prim_contact_mm": 772.1941853812814,
+      "Z_intrados_pe_reazem_mm": 33.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          469.56362731076456,
+          45.0
+        ],
+        [
+          752.1212485534452,
+          33.4
+        ],
+        [
+          1034.6788697961258,
+          33.4
+        ],
+        [
+          1317.2364910388064,
+          33.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 1.0453046683517102,
+      "reactiune_incastrare_N": 2.3949131884335624,
+      "moment_incastrare_Nm": 0.6767009736065112,
+      "tensiune_nominala_max_MPa": 11.27834956010852,
+      "reactiune_concentrata_N": 1.1974565942167812,
+      "reactiune_distribuita_totala_N": 3.2605669529790684,
+      "normala_un_sablon_N": 4.458023547195849,
+      "normala_pereche_N": 8.916047094391699,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.8916047094391699,
+        "0.30": 2.6748141283175095,
+        "0.50": 4.458023547195849
+      }
+    },
+    {
+      "material": "Aluminiu",
+      "E_flex_N_mm2": 69000.0,
+      "rho_kg_m3": 2700.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 6,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 6210000.0,
+      "sageata_libera_liniarizata_mm": 1382.5576521659475,
+      "joc_initial_Y770_mm": 0.010741358083148356,
+      "q_N_mm": 0.0031784400000000003,
+      "greutate_portiune_libera_N": 6.852936735629412,
+      "sageata_mm": 8.600000000000001,
+      "tranzitie_a_mm": 1048.7624575601953,
+      "contact_plat_mm": 1107.3067888718315,
+      "Y_intrare_in_joc_initial_mm": 166.17117474540572,
+      "Y_prim_contact_mm": 690.7287744777295,
+      "Z_intrados_pe_reazem_mm": 36.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          449.19662045813277,
+          45.0
+        ],
+        [
+          711.3872348481816,
+          36.4
+        ],
+        [
+          973.5778492382304,
+          36.4
+        ],
+        [
+          1235.7684636282793,
+          36.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.8352003388809589,
+      "reactiune_incastrare_N": 2.2222856970717517,
+      "moment_incastrare_Nm": 0.5826624522654605,
+      "tensiune_nominala_max_MPa": 9.711040871091008,
+      "reactiune_concentrata_N": 1.1111428485358759,
+      "reactiune_distribuita_totala_N": 3.519508190021784,
+      "normala_un_sablon_N": 4.6306510385576605,
+      "normala_pereche_N": 9.261302077115321,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.9261302077115321,
+        "0.30": 2.7783906231345963,
+        "0.50": 4.6306510385576605
+      }
+    },
+    {
+      "material": "Aluminiu",
+      "E_flex_N_mm2": 69000.0,
+      "rho_kg_m3": 2700.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 8,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 6210000.0,
+      "sageata_libera_liniarizata_mm": 1382.5576521659475,
+      "joc_initial_Y770_mm": 0.010741358083148356,
+      "q_N_mm": 0.0031784400000000003,
+      "greutate_portiune_libera_N": 6.852936735629412,
+      "sageata_mm": 6.600000000000001,
+      "tranzitie_a_mm": 981.6089367641285,
+      "contact_plat_mm": 1174.4603096678984,
+      "Y_intrare_in_joc_initial_mm": 71.13592210913905,
+      "Y_prim_contact_mm": 623.5774104499208,
+      "Z_intrados_pe_reazem_mm": 38.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          432.4082402591161,
+          45.0
+        ],
+        [
+          677.8104744501483,
+          38.4
+        ],
+        [
+          923.2127086411804,
+          38.4
+        ],
+        [
+          1168.6149428322126,
+          38.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.6848332768788808,
+      "reactiune_incastrare_N": 2.079990072645718,
+      "moment_incastrare_Nm": 0.5104342109224265,
+      "tensiune_nominala_max_MPa": 8.507236848707107,
+      "reactiune_concentrata_N": 1.039995036322859,
+      "reactiune_distribuita_totala_N": 3.732951626660835,
+      "normala_un_sablon_N": 4.772946662983694,
+      "normala_pereche_N": 9.545893325967388,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 0.9545893325967388,
+        "0.30": 2.8637679977902164,
+        "0.50": 4.772946662983694
+      }
+    },
+    {
+      "material": "Inox 304",
+      "E_flex_N_mm2": 200000.0,
+      "rho_kg_m3": 7900.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 0,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 42666666.66666667,
+      "sageata_libera_liniarizata_mm": 785.0335168704769,
+      "joc_initial_Y770_mm": 0.3041876747953829,
+      "q_N_mm": 0.01239984,
+      "greutate_portiune_libera_N": 26.734913684677704,
+      "sageata_mm": 14.600000000000001,
+      "tranzitie_a_mm": 1379.0801151435799,
+      "contact_plat_mm": 776.989131288447,
+      "Y_intrare_in_joc_initial_mm": 1021.0358232556403,
+      "Y_prim_contact_mm": 1021.0358232556403,
+      "Z_intrados_pe_reazem_mm": 30.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          531.7760348539789,
+          45.0
+        ],
+        [
+          876.5460636398739,
+          30.4
+        ],
+        [
+          1221.3160924257688,
+          30.4
+        ],
+        [
+          1566.0861212116638,
+          30.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 1.0782319415220873,
+      "reactiune_incastrare_N": 11.400248516641312,
+      "moment_incastrare_Nm": 3.930464009248781,
+      "tensiune_nominala_max_MPa": 36.84810008670732,
+      "reactiune_concentrata_N": 5.700124258320656,
+      "reactiune_distribuita_totala_N": 9.634540909715737,
+      "normala_un_sablon_N": 15.334665168036393,
+      "normala_pereche_N": 30.669330336072786,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 3.066933033607279,
+        "0.30": 9.200799100821836,
+        "0.50": 15.334665168036393
+      }
+    },
+    {
+      "material": "Inox 304",
+      "E_flex_N_mm2": 200000.0,
+      "rho_kg_m3": 7900.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 3,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 42666666.66666667,
+      "sageata_libera_liniarizata_mm": 785.0335168704769,
+      "joc_initial_Y770_mm": 0.3041876747953829,
+      "q_N_mm": 0.01239984,
+      "greutate_portiune_libera_N": 26.734913684677704,
+      "sageata_mm": 11.600000000000001,
+      "tranzitie_a_mm": 1302.0143770726993,
+      "contact_plat_mm": 854.0548693593275,
+      "Y_intrare_in_joc_initial_mm": 439.0655203100424,
+      "Y_prim_contact_mm": 943.9725603034981,
+      "Z_intrados_pe_reazem_mm": 33.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          512.5096003362588,
+          45.0
+        ],
+        [
+          838.0131946044336,
+          33.4
+        ],
+        [
+          1163.5167888726085,
+          33.4
+        ],
+        [
+          1489.0203831407832,
+          33.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.907415101404575,
+      "reactiune_incastrare_N": 10.763179968934095,
+      "moment_incastrare_Nm": 3.50345376564327,
+      "tensiune_nominala_max_MPa": 32.844879052905654,
+      "reactiune_concentrata_N": 5.381589984467047,
+      "reactiune_distribuita_totala_N": 10.590143731276564,
+      "normala_un_sablon_N": 15.97173371574361,
+      "normala_pereche_N": 31.94346743148722,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 3.1943467431487225,
+        "0.30": 9.583040229446166,
+        "0.50": 15.97173371574361
+      }
+    },
+    {
+      "material": "Inox 304",
+      "E_flex_N_mm2": 200000.0,
+      "rho_kg_m3": 7900.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 6,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 42666666.66666667,
+      "sageata_libera_liniarizata_mm": 785.0335168704769,
+      "joc_initial_Y770_mm": 0.3041876747953829,
+      "q_N_mm": 0.01239984,
+      "greutate_portiune_libera_N": 26.734913684677704,
+      "sageata_mm": 8.600000000000001,
+      "tranzitie_a_mm": 1208.1640125932745,
+      "contact_plat_mm": 947.9052338387523,
+      "Y_intrare_in_joc_initial_mm": 245.84002611934798,
+      "Y_prim_contact_mm": 850.1252100143156,
+      "Z_intrados_pe_reazem_mm": 36.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          489.04700921640256,
+          45.0
+        ],
+        [
+          791.0880123647212,
+          36.4
+        ],
+        [
+          1093.1290155130398,
+          36.4
+        ],
+        [
+          1395.1700186613584,
+          36.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.7250191545453435,
+      "reactiune_incastrare_N": 9.98736029994306,
+      "moment_incastrare_Nm": 3.016592323798494,
+      "tensiune_nominala_max_MPa": 28.28055303561088,
+      "reactiune_concentrata_N": 4.99368014997153,
+      "reactiune_distribuita_totala_N": 11.753873234763116,
+      "normala_un_sablon_N": 16.747553384734644,
+      "normala_pereche_N": 33.49510676946929,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 3.349510676946929,
+        "0.30": 10.048532030840786,
+        "0.50": 16.747553384734644
+      }
+    },
+    {
+      "material": "Inox 304",
+      "E_flex_N_mm2": 200000.0,
+      "rho_kg_m3": 7900.0,
+      "grosime_mm": 4,
+      "strat_uniform_mm": 8,
+      "I_mm4": 213.33333333333334,
+      "EI_N_mm2": 42666666.66666667,
+      "sageata_libera_liniarizata_mm": 785.0335168704769,
+      "joc_initial_Y770_mm": 0.3041876747953829,
+      "q_N_mm": 0.01239984,
+      "greutate_portiune_libera_N": 26.734913684677704,
+      "sageata_mm": 6.600000000000001,
+      "tranzitie_a_mm": 1130.8038186238168,
+      "contact_plat_mm": 1025.26542780821,
+      "Y_intrare_in_joc_initial_mm": 136.36035192319432,
+      "Y_prim_contact_mm": 772.7675006206305,
+      "Z_intrados_pe_reazem_mm": 38.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          469.70696072403814,
+          45.0
+        ],
+        [
+          752.4079153799923,
+          38.4
+        ],
+        [
+          1035.1088700359467,
+          38.4
+        ],
+        [
+          1317.8098246919008,
+          38.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.594485395068246,
+      "reactiune_incastrare_N": 9.3478576148829,
+      "moment_incastrare_Nm": 2.642648271715327,
+      "tensiune_nominala_max_MPa": 24.774827547331192,
+      "reactiune_concentrata_N": 4.67392880744145,
+      "reactiune_distribuita_totala_N": 12.713127262353355,
+      "normala_un_sablon_N": 17.387056069794806,
+      "normala_pereche_N": 34.77411213958961,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 3.4774112139589612,
+        "0.30": 10.432233641876882,
+        "0.50": 17.387056069794806
+      }
+    },
+    {
+      "material": "Inox 304",
+      "E_flex_N_mm2": 200000.0,
+      "rho_kg_m3": 7900.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 0,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 18000000.0,
+      "sageata_libera_liniarizata_mm": 1395.61514110307,
+      "joc_initial_Y770_mm": 0.009567072953398537,
+      "q_N_mm": 0.00929988,
+      "greutate_portiune_libera_N": 20.051185263508277,
+      "sageata_mm": 14.600000000000001,
+      "tranzitie_a_mm": 1194.3184135683089,
+      "contact_plat_mm": 961.750832863718,
+      "Y_intrare_in_joc_initial_mm": 836.2800556681716,
+      "Y_prim_contact_mm": 836.2800556681716,
+      "Z_intrados_pe_reazem_mm": 30.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          485.5856094601612,
+          45.0
+        ],
+        [
+          784.1652128522384,
+          30.4
+        ],
+        [
+          1082.7448162443156,
+          30.4
+        ],
+        [
+          1381.3244196363928,
+          30.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 1.2449860191013546,
+      "reactiune_incastrare_N": 7.404678618650429,
+      "moment_incastrare_Nm": 2.2108860052024397,
+      "tensiune_nominala_max_MPa": 36.84810008670733,
+      "reactiune_concentrata_N": 3.7023393093252146,
+      "reactiune_distribuita_totala_N": 8.944167335532633,
+      "normala_un_sablon_N": 12.646506644857848,
+      "normala_pereche_N": 25.293013289715695,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 2.52930132897157,
+        "0.30": 7.587903986914708,
+        "0.50": 12.646506644857848
+      }
+    },
+    {
+      "material": "Inox 304",
+      "E_flex_N_mm2": 200000.0,
+      "rho_kg_m3": 7900.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 3,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 18000000.0,
+      "sageata_libera_liniarizata_mm": 1395.61514110307,
+      "joc_initial_Y770_mm": 0.009567072953398537,
+      "q_N_mm": 0.00929988,
+      "greutate_portiune_libera_N": 20.051185263508277,
+      "sageata_mm": 11.600000000000001,
+      "tranzitie_a_mm": 1127.5775266375288,
+      "contact_plat_mm": 1028.491719794498,
+      "Y_intrare_in_joc_initial_mm": 332.2789890691573,
+      "Y_prim_contact_mm": 769.5413122530963,
+      "Z_intrados_pe_reazem_mm": 33.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          468.9003877274662,
+          45.0
+        ],
+        [
+          750.7947693868483,
+          33.4
+        ],
+        [
+          1032.6891510462306,
+          33.4
+        ],
+        [
+          1314.5835327056127,
+          33.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 1.047763507928504,
+      "reactiune_incastrare_N": 6.990890458950548,
+      "moment_incastrare_Nm": 1.970692743174339,
+      "tensiune_nominala_max_MPa": 32.844879052905654,
+      "reactiune_concentrata_N": 3.495445229475274,
+      "reactiune_distribuita_totala_N": 9.564849575082457,
+      "normala_un_sablon_N": 13.060294804557731,
+      "normala_pereche_N": 26.120589609115463,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 2.6120589609115465,
+        "0.30": 7.836176882734638,
+        "0.50": 13.060294804557731
+      }
+    },
+    {
+      "material": "Inox 304",
+      "E_flex_N_mm2": 200000.0,
+      "rho_kg_m3": 7900.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 6,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 18000000.0,
+      "sageata_libera_liniarizata_mm": 1395.61514110307,
+      "joc_initial_Y770_mm": 0.009567072953398537,
+      "q_N_mm": 0.00929988,
+      "greutate_portiune_libera_N": 20.051185263508277,
+      "sageata_mm": 8.600000000000001,
+      "tranzitie_a_mm": 1046.3007268439183,
+      "contact_plat_mm": 1109.7685195881086,
+      "Y_intrare_in_joc_initial_mm": 164.94080244121432,
+      "Y_prim_contact_mm": 688.2671228248075,
+      "Z_intrados_pe_reazem_mm": 36.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          448.5811877790635,
+          45.0
+        ],
+        [
+          710.1563694900431,
+          36.4
+        ],
+        [
+          971.7315512010226,
+          36.4
+        ],
+        [
+          1233.3067329120022,
+          36.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.8371651144018593,
+      "reactiune_incastrare_N": 6.486980802374146,
+      "moment_incastrare_Nm": 1.6968331821366531,
+      "tensiune_nominala_max_MPa": 28.280553035610886,
+      "reactiune_concentrata_N": 3.243490401187073,
+      "reactiune_distribuita_totala_N": 10.32071405994706,
+      "normala_un_sablon_N": 13.564204461134132,
+      "normala_pereche_N": 27.128408922268264,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 2.7128408922268266,
+        "0.30": 8.138522676680479,
+        "0.50": 13.564204461134132
+      }
+    },
+    {
+      "material": "Inox 304",
+      "E_flex_N_mm2": 200000.0,
+      "rho_kg_m3": 7900.0,
+      "grosime_mm": 3,
+      "strat_uniform_mm": 8,
+      "I_mm4": 90.0,
+      "EI_N_mm2": 18000000.0,
+      "sageata_libera_liniarizata_mm": 1395.61514110307,
+      "joc_initial_Y770_mm": 0.009567072953398537,
+      "q_N_mm": 0.00929988,
+      "greutate_portiune_libera_N": 20.051185263508277,
+      "sageata_mm": 6.600000000000001,
+      "tranzitie_a_mm": 979.304833624676,
+      "contact_plat_mm": 1176.7644128073507,
+      "Y_intrare_in_joc_initial_mm": 70.12862338930165,
+      "Y_prim_contact_mm": 621.2733813113018,
+      "Z_intrados_pe_reazem_mm": 38.4,
+      "control_bezier_grad_4_yz_local_mm": [
+        [
+          187.00600606808396,
+          45.0
+        ],
+        [
+          431.83221447425296,
+          45.0
+        ],
+        [
+          676.658422880422,
+          38.4
+        ],
+        [
+          921.4846312865909,
+          38.4
+        ],
+        [
+          1166.31083969276,
+          38.4
+        ]
+      ],
+      "unghi_max_relativ_grade": 0.6864443949252272,
+      "reactiune_incastrare_N": 6.071611624086302,
+      "moment_incastrare_Nm": 1.486489652839871,
+      "tensiune_nominala_max_MPa": 24.77482754733118,
+      "reactiune_concentrata_N": 3.035805812043151,
+      "reactiune_distribuita_totala_N": 10.943767827378824,
+      "normala_un_sablon_N": 13.979573639421975,
+      "normala_pereche_N": 27.95914727884395,
+      "frecare_pereche_N_la_mu": {
+        "0.10": 2.795914727884395,
+        "0.30": 8.387744183653185,
+        "0.50": 13.979573639421975
+      }
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+{
+  "revizie": "R37",
+  "traseu": {
+    "statii_Y_mm": [
+      -545.0,
+      -340.0,
+      1878.0,
+      2460.64
+    ],
+    "axe_yZ_locale_mm": [
+      [
+        0.0,
+        0
+      ],
+      [
+        205.00658419228455,
+        54
+      ],
+      [
+        2423.077821941002,
+        54
+      ],
+      [
+        3005.7365351790154,
+        0
+      ]
+    ],
+    "raze_neutre_mm": [
+      29.7,
+      20.7,
+      20.7,
+      29.7
+    ],
+    "tangente_yZ_mm": [
+      [
+        [
+          -6.339034856548153,
+          29.015627463273432
+        ],
+        [
+          200.58846898923585,
+          74.2230130804633
+        ]
+      ],
+      [
+        [
+          205.00658419228455,
+          74.7
+        ],
+        [
+          2423.077821941002,
+          74.7
+        ]
+      ],
+      [
+        [
+          2424.670838602846,
+          74.63861182141592
+        ],
+        [
+          3008.022167780791,
+          29.61192130898806
+        ]
+      ],
+      [
+        [
+          3005.7365351790154,
+          -29.7
+        ],
+        [
+          -3.637200993467639e-15,
+          -29.7
+        ]
+      ]
+    ],
+    "segmente_drepte_mm": [
+      211.8081668920919,
+      2218.0712377487175,
+      585.0864689190628,
+      3005.7365351790154
+    ],
+    "infasurari_grade": [
+      167.67624129873693,
+      12.323758701263063,
+      4.4136939854104025,
+      175.5863060145896
+    ],
+    "arce_mm": [
+      86.91712389453413,
+      4.452366427057653,
+      1.5945932889722592,
+      91.01740709265665
+    ],
+    "panta_mesei_grade": 0.4592045056033588,
+    "pante_locale_grade": [
+      12.323758701263063,
+      0.0,
+      -4.4136939854104025
+    ],
+    "pante_absolute_grade": [
+      12.782963206866423,
+      0.4592045056033588,
+      -3.954489479807043
+    ],
+    "bucla_laterala_mm": 6204.683899442108,
+    "bucla_centrala_mm": 6198.083673981265,
+    "supliment_urcare_mm": 4.865771209782281,
+    "supliment_coborare_mm": 1.7344542510616066,
+    "supliment_total_mm": 6.600225460842921,
+    "metoda": "Tangente exterioare și arce pe fibra neutră la jumătatea benzii T1,4. Retur comun direct. Lungimile geometrice nu includ pretensionarea."
+  },
+  "X_benzi_mm": [
+    [
+      478,
+      503
+    ],
+    [
+      897,
+      922
+    ]
+  ],
+  "X_aripi_mm": [
+    [
+      108,
+      507
+    ],
+    [
+      893,
+      1292
+    ]
+  ],
+  "Z_local_mm": {
+    "centru": 30.4,
+    "aripa": 74,
+    "banda_laterala": 75.4
+  },
+  "sablon_mm": {
+    "material": "CFRP",
+    "latime": 40,
+    "grosime": 4,
+    "plecare_conservatoare_Z": 30.4
+  },
+  "sectiuni": {
+    "500": {
+      "intrare": {
+        "S": {
+          "X_pliu_mm": 616.6666666666666,
+          "X_varf_mm": 520,
+          "Z_varf_mm": 61.5,
+          "unghi_fir_grade": 21.681204523694046,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              109.66666666666663,
+              74
+            ],
+            [
+              113.66666666666663,
+              75.4
+            ]
+          ],
+          "drum_mm": 122.25376099876087
+        },
+        "D": {
+          "X_pliu_mm": 783.3333333333334,
+          "X_varf_mm": 880,
+          "Z_varf_mm": 65,
+          "unghi_fir_grade": 21.681204523694046,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              109.66666666666663,
+              74
+            ],
+            [
+              113.66666666666663,
+              75.4
+            ]
+          ],
+          "drum_mm": 122.25376099876087
+        }
+      },
+      "pregatire": {
+        "S": {
+          "X_pliu_mm": 616.6666666666666,
+          "X_varf_mm": 584.6666666666666,
+          "Z_varf_mm": 61.5,
+          "unghi_fir_grade": 44.18284143909011,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              32.0,
+              61.5
+            ],
+            [
+              113.66666666666663,
+              75.4
+            ]
+          ],
+          "drum_mm": 127.46411595110905
+        },
+        "D": {
+          "X_pliu_mm": 783.3333333333334,
+          "X_varf_mm": 815.3333333333334,
+          "Z_varf_mm": 65,
+          "unghi_fir_grade": 47.2356368961463,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              32.0,
+              65
+            ],
+            [
+              113.66666666666663,
+              75.4
+            ]
+          ],
+          "drum_mm": 129.45539168327616
+        }
+      }
+    },
+    "700": {
+      "intrare": {
+        "S": {
+          "X_pliu_mm": 583.3333333333334,
+          "X_varf_mm": 520,
+          "Z_varf_mm": 61.5,
+          "unghi_fir_grade": 29.734102296126274,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              76.33333333333337,
+              74
+            ],
+            [
+              80.33333333333337,
+              75.4
+            ]
+          ],
+          "drum_mm": 92.14547647024429
+        },
+        "D": {
+          "X_pliu_mm": 816.6666666666666,
+          "X_varf_mm": 880,
+          "Z_varf_mm": 65,
+          "unghi_fir_grade": 29.734102296126274,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              76.33333333333337,
+              74
+            ],
+            [
+              80.33333333333337,
+              75.4
+            ]
+          ],
+          "drum_mm": 92.14547647024429
+        }
+      },
+      "pregatire": {
+        "S": {
+          "X_pliu_mm": 583.3333333333334,
+          "X_varf_mm": 551.3333333333334,
+          "Z_varf_mm": 61.5,
+          "unghi_fir_grade": 44.18284143909011,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              32.0,
+              61.5
+            ],
+            [
+              80.33333333333337,
+              75.4
+            ]
+          ],
+          "drum_mm": 94.91533253311474
+        },
+        "D": {
+          "X_pliu_mm": 816.6666666666666,
+          "X_varf_mm": 848.6666666666666,
+          "Z_varf_mm": 65,
+          "unghi_fir_grade": 47.2356368961463,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              32.0,
+              65
+            ],
+            [
+              80.33333333333337,
+              75.4
+            ]
+          ],
+          "drum_mm": 96.56875446096598
+        }
+      }
+    },
+    "900": {
+      "intrare": {
+        "S": {
+          "X_pliu_mm": 550.0,
+          "X_varf_mm": 518.0,
+          "Z_varf_mm": 61.5,
+          "unghi_fir_grade": 45.39696209759744,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              43.0,
+              74
+            ],
+            [
+              47.0,
+              75.4
+            ]
+          ],
+          "drum_mm": 65.47484099015956
+        },
+        "D": {
+          "X_pliu_mm": 850.0,
+          "X_varf_mm": 882.0,
+          "Z_varf_mm": 65,
+          "unghi_fir_grade": 47.2356368961463,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              32.0,
+              65
+            ],
+            [
+              43.0,
+              74
+            ],
+            [
+              47.0,
+              75.4
+            ]
+          ],
+          "drum_mm": 65.57977858801482
+        }
+      },
+      "pregatire": {
+        "S": {
+          "X_pliu_mm": 550.0,
+          "X_varf_mm": 518.0,
+          "Z_varf_mm": 61.5,
+          "unghi_fir_grade": 45.39696209759744,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              43.0,
+              74
+            ],
+            [
+              47.0,
+              75.4
+            ]
+          ],
+          "drum_mm": 65.47484099015956
+        },
+        "D": {
+          "X_pliu_mm": 850.0,
+          "X_varf_mm": 882.0,
+          "Z_varf_mm": 65,
+          "unghi_fir_grade": 47.2356368961463,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              32.0,
+              65
+            ],
+            [
+              43.0,
+              74
+            ],
+            [
+              47.0,
+              75.4
+            ]
+          ],
+          "drum_mm": 65.57977858801482
+        }
+      }
+    },
+    "1000": {
+      "intrare": {
+        "S": {
+          "X_pliu_mm": 533.3333333333334,
+          "X_varf_mm": 501.33333333333337,
+          "Z_varf_mm": 61.5,
+          "unghi_fir_grade": 58.86905087095006,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              26.33333333333337,
+              74
+            ],
+            [
+              30.33333333333337,
+              75.4
+            ]
+          ],
+          "drum_mm": 55.173220666362475
+        },
+        "D": {
+          "X_pliu_mm": 866.6666666666666,
+          "X_varf_mm": 898.6666666666666,
+          "Z_varf_mm": 65,
+          "unghi_fir_grade": 58.86905087095006,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              26.33333333333337,
+              74
+            ],
+            [
+              30.33333333333337,
+              75.4
+            ]
+          ],
+          "drum_mm": 55.173220666362475
+        }
+      },
+      "pregatire": {
+        "S": {
+          "X_pliu_mm": 533.3333333333334,
+          "X_varf_mm": 501.33333333333337,
+          "Z_varf_mm": 61.5,
+          "unghi_fir_grade": 58.86905087095006,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              26.33333333333337,
+              74
+            ],
+            [
+              30.33333333333337,
+              75.4
+            ]
+          ],
+          "drum_mm": 55.173220666362475
+        },
+        "D": {
+          "X_pliu_mm": 866.6666666666666,
+          "X_varf_mm": 898.6666666666666,
+          "Z_varf_mm": 65,
+          "unghi_fir_grade": 58.86905087095006,
+          "traseu_uZ_mm": [
+            [
+              0,
+              30.4
+            ],
+            [
+              26.33333333333337,
+              74
+            ],
+            [
+              30.33333333333337,
+              75.4
+            ]
+          ],
+          "drum_mm": 55.173220666362475
+        }
+      }
+    }
+  },
+  "conventie": "Decentrare pozitivă spre dreapta. Rezerva este minimul la cele două tivuri. Se scade traseul peste conturul superior al obstacolelor, în coordonata u spre exterior. Rezerva negativă indică deficit. Contactul geometric se limitează între 0 și 25 mm.",
+  "praguri_studiu_R36_mm": {
+    "intrare": 8,
+    "pregatire": 3
+  },
+  "cazuri": 36,
+  "minime_extreme": [
+    {
+      "W_mm": 500,
+      "abatere_max_mm": 20,
+      "unghi_max_grade": 1,
+      "intrare_min_mm": 16.521246560226047,
+      "intrare_contact_min_mm": 16.521246560226047,
+      "intrare_decentrare_max_contact_integral_mm": 11.521246560226047,
+      "intrare_decentrare_max_filtru_mm": 28.521246560226047,
+      "pregatire_min_mm": 9.319615875710753,
+      "pregatire_contact_min_mm": 9.319615875710753,
+      "pregatire_decentrare_max_contact_integral_mm": 4.319615875710753,
+      "pregatire_decentrare_max_filtru_mm": 26.319615875710753
+    },
+    {
+      "W_mm": 700,
+      "abatere_max_mm": 20,
+      "unghi_max_grade": 1,
+      "intrare_min_mm": 108.91786566172749,
+      "intrare_contact_min_mm": 25,
+      "intrare_decentrare_max_contact_integral_mm": 103.91786566172749,
+      "intrare_decentrare_max_filtru_mm": 120.91786566172749,
+      "pregatire_min_mm": 104.4945876710058,
+      "pregatire_contact_min_mm": 25,
+      "pregatire_decentrare_max_contact_integral_mm": 99.4945876710058,
+      "pregatire_decentrare_max_filtru_mm": 121.4945876710058
+    },
+    {
+      "W_mm": 900,
+      "abatere_max_mm": 20,
+      "unghi_max_grade": 1,
+      "intrare_min_mm": 198.6445184388061,
+      "intrare_contact_min_mm": 25,
+      "intrare_decentrare_max_contact_integral_mm": 193.6445184388061,
+      "intrare_decentrare_max_filtru_mm": 210.6445184388061,
+      "pregatire_min_mm": 198.6445184388061,
+      "pregatire_contact_min_mm": 25,
+      "pregatire_decentrare_max_contact_integral_mm": 193.6445184388061,
+      "pregatire_decentrare_max_filtru_mm": 215.6445184388061
+    },
+    {
+      "W_mm": 1000,
+      "abatere_max_mm": 20,
+      "unghi_max_grade": 1,
+      "intrare_min_mm": 240.631553807883,
+      "intrare_contact_min_mm": 25,
+      "intrare_decentrare_max_contact_integral_mm": 235.631553807883,
+      "intrare_decentrare_max_filtru_mm": 252.631553807883,
+      "pregatire_min_mm": 240.631553807883,
+      "pregatire_contact_min_mm": 25,
+      "pregatire_decentrare_max_contact_integral_mm": 235.631553807883,
+      "pregatire_decentrare_max_filtru_mm": 257.631553807883
+    }
+  ],
+  "sub_prag": [],
+  "contact_partial": [
+    {
+      "W_mm": 500,
+      "L_mm": 900,
+      "decentrare_mm": -20,
+      "rotatie_grade": -1,
+      "aripa_S_proiectie_mm": 69.10834089232026,
+      "banda_S_proiectie_mm": 25,
+      "intrare_S_mm": 56.52124656022605,
+      "contact_intrare_S_mm": 25,
+      "pregatire_S_mm": 51.31089160787786,
+      "contact_pregatire_S_mm": 25,
+      "aripa_D_proiectie_mm": 29.108340892320257,
+      "banda_D_proiectie_mm": 25,
+      "intrare_D_mm": 16.521246560226047,
+      "contact_intrare_D_mm": 16.521246560226047,
+      "pregatire_D_mm": 9.319615875710753,
+      "contact_pregatire_D_mm": 9.319615875710753,
+      "avertizare": "trece filtrul geometric"
+    },
+    {
+      "W_mm": 500,
+      "L_mm": 900,
+      "decentrare_mm": -20,
+      "rotatie_grade": 0,
+      "aripa_S_proiectie_mm": 77.0,
+      "banda_S_proiectie_mm": 25,
+      "intrare_S_mm": 64.41290566790582,
+      "contact_intrare_S_mm": 25,
+      "pregatire_S_mm": 59.202550715557635,
+      "contact_pregatire_S_mm": 25,
+      "aripa_D_proiectie_mm": 37.0,
+      "banda_D_proiectie_mm": 25,
+      "intrare_D_mm": 24.412905667905818,
+      "contact_intrare_D_mm": 24.412905667905818,
+      "pregatire_D_mm": 17.211274983390524,
+      "contact_pregatire_D_mm": 17.211274983390524,
+      "avertizare": "trece filtrul geometric"
+    },
+    {
+      "W_mm": 500,
+      "L_mm": 900,
+      "decentrare_mm": -20,
+      "rotatie_grade": 1,
+      "aripa_S_proiectie_mm": 69.10834089232026,
+      "banda_S_proiectie_mm": 25,
+      "intrare_S_mm": 56.52124656022605,
+      "contact_intrare_S_mm": 25,
+      "pregatire_S_mm": 51.31089160787786,
+      "contact_pregatire_S_mm": 25,
+      "aripa_D_proiectie_mm": 29.108340892320257,
+      "banda_D_proiectie_mm": 25,
+      "intrare_D_mm": 16.521246560226047,
+      "contact_intrare_D_mm": 16.521246560226047,
+      "pregatire_D_mm": 9.319615875710753,
+      "contact_pregatire_D_mm": 9.319615875710753,
+      "avertizare": "trece filtrul geometric"
+    },
+    {
+      "W_mm": 500,
+      "L_mm": 900,
+      "decentrare_mm": 20,
+      "rotatie_grade": -1,
+      "aripa_S_proiectie_mm": 29.108340892320257,
+      "banda_S_proiectie_mm": 25,
+      "intrare_S_mm": 16.521246560226047,
+      "contact_intrare_S_mm": 16.521246560226047,
+      "pregatire_S_mm": 11.310891607877863,
+      "contact_pregatire_S_mm": 11.310891607877863,
+      "aripa_D_proiectie_mm": 69.10834089232026,
+      "banda_D_proiectie_mm": 25,
+      "intrare_D_mm": 56.52124656022605,
+      "contact_intrare_D_mm": 25,
+      "pregatire_D_mm": 49.31961587571075,
+      "contact_pregatire_D_mm": 25,
+      "avertizare": "trece filtrul geometric"
+    },
+    {
+      "W_mm": 500,
+      "L_mm": 900,
+      "decentrare_mm": 20,
+      "rotatie_grade": 0,
+      "aripa_S_proiectie_mm": 37.0,
+      "banda_S_proiectie_mm": 25,
+      "intrare_S_mm": 24.412905667905818,
+      "contact_intrare_S_mm": 24.412905667905818,
+      "pregatire_S_mm": 19.202550715557635,
+      "contact_pregatire_S_mm": 19.202550715557635,
+      "aripa_D_proiectie_mm": 77.0,
+      "banda_D_proiectie_mm": 25,
+      "intrare_D_mm": 64.41290566790582,
+      "contact_intrare_D_mm": 25,
+      "pregatire_D_mm": 57.211274983390524,
+      "contact_pregatire_D_mm": 25,
+      "avertizare": "trece filtrul geometric"
+    },
+    {
+      "W_mm": 500,
+      "L_mm": 900,
+      "decentrare_mm": 20,
+      "rotatie_grade": 1,
+      "aripa_S_proiectie_mm": 29.108340892320257,
+      "banda_S_proiectie_mm": 25,
+      "intrare_S_mm": 16.521246560226047,
+      "contact_intrare_S_mm": 16.521246560226047,
+      "pregatire_S_mm": 11.310891607877863,
+      "contact_pregatire_S_mm": 11.310891607877863,
+      "aripa_D_proiectie_mm": 69.10834089232026,
+      "banda_D_proiectie_mm": 25,
+      "intrare_D_mm": 56.52124656022605,
+      "contact_intrare_D_mm": 25,
+      "pregatire_D_mm": 49.31961587571075,
+      "contact_pregatire_D_mm": 25,
+      "avertizare": "trece filtrul geometric"
+    }
+  ],
+  "reducere_abateri_W500": [
+    {
+      "W_mm": 500,
+      "abatere_max_mm": 20,
+      "unghi_max_grade": 1,
+      "intrare_min_mm": 16.521246560226047,
+      "intrare_contact_min_mm": 16.521246560226047,
+      "intrare_decentrare_max_contact_integral_mm": 11.521246560226047,
+      "intrare_decentrare_max_filtru_mm": 28.521246560226047,
+      "pregatire_min_mm": 9.319615875710753,
+      "pregatire_contact_min_mm": 9.319615875710753,
+      "pregatire_decentrare_max_contact_integral_mm": 4.319615875710753,
+      "pregatire_decentrare_max_filtru_mm": 26.319615875710753
+    },
+    {
+      "W_mm": 500,
+      "abatere_max_mm": 15,
+      "unghi_max_grade": 1,
+      "intrare_min_mm": 21.521246560226047,
+      "intrare_contact_min_mm": 21.521246560226047,
+      "intrare_decentrare_max_contact_integral_mm": 11.521246560226047,
+      "intrare_decentrare_max_filtru_mm": 28.521246560226047,
+      "pregatire_min_mm": 14.319615875710753,
+      "pregatire_contact_min_mm": 14.319615875710753,
+      "pregatire_decentrare_max_contact_integral_mm": 4.319615875710753,
+      "pregatire_decentrare_max_filtru_mm": 26.319615875710753
+    },
+    {
+      "W_mm": 500,
+      "abatere_max_mm": 10,
+      "unghi_max_grade": 1,
+      "intrare_min_mm": 26.521246560226047,
+      "intrare_contact_min_mm": 25,
+      "intrare_decentrare_max_contact_integral_mm": 11.521246560226047,
+      "intrare_decentrare_max_filtru_mm": 28.521246560226047,
+      "pregatire_min_mm": 19.319615875710753,
+      "pregatire_contact_min_mm": 19.319615875710753,
+      "pregatire_decentrare_max_contact_integral_mm": 4.319615875710753,
+      "pregatire_decentrare_max_filtru_mm": 26.319615875710753
+    },
+    {
+      "W_mm": 500,
+      "abatere_max_mm": 10,
+      "unghi_max_grade": 0.5,
+      "intrare_min_mm": 30.476445459680377,
+      "intrare_contact_min_mm": 25,
+      "intrare_decentrare_max_contact_integral_mm": 15.476445459680377,
+      "intrare_decentrare_max_filtru_mm": 32.47644545968038,
+      "pregatire_min_mm": 23.274814775165083,
+      "pregatire_contact_min_mm": 23.274814775165083,
+      "pregatire_decentrare_max_contact_integral_mm": 8.274814775165083,
+      "pregatire_decentrare_max_filtru_mm": 30.274814775165083
+    },
+    {
+      "W_mm": 500,
+      "abatere_max_mm": 5,
+      "unghi_max_grade": 0.25,
+      "intrare_min_mm": 37.44703666995349,
+      "intrare_contact_min_mm": 25,
+      "intrare_decentrare_max_contact_integral_mm": 17.44703666995349,
+      "intrare_decentrare_max_filtru_mm": 34.44703666995349,
+      "pregatire_min_mm": 30.245405985438197,
+      "pregatire_contact_min_mm": 25,
+      "pregatire_decentrare_max_contact_integral_mm": 10.245405985438197,
+      "pregatire_decentrare_max_filtru_mm": 32.2454059854382
+    },
+    {
+      "W_mm": 500,
+      "abatere_max_mm": 0,
+      "unghi_max_grade": 0,
+      "intrare_min_mm": 44.41290566790582,
+      "intrare_contact_min_mm": 25,
+      "intrare_decentrare_max_contact_integral_mm": 19.412905667905818,
+      "intrare_decentrare_max_filtru_mm": 36.41290566790582,
+      "pregatire_min_mm": 37.211274983390524,
+      "pregatire_contact_min_mm": 25,
+      "pregatire_decentrare_max_contact_integral_mm": 12.211274983390524,
+      "pregatire_decentrare_max_filtru_mm": 34.211274983390524
+    }
+  ],
+  "limite": "Filtru geometric comparativ. Grosimea tivului, presiunea, frecarea, săgeata, migrarea și alunecarea necesită probe. Contactul parțial poate reduce tracțiunea."
+}

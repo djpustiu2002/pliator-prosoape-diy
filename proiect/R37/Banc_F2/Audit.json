@@ -1,0 +1,92 @@
+{
+  "Intrare": {
+    "setari": {
+      "p": 49,
+      "b": -12,
+      "c31": 0,
+      "c32": 0,
+      "swing": 10,
+      "W": 1000,
+      "h21": 5,
+      "h22": 10,
+      "lf37": true,
+      "drop32": 46
+    },
+    "interferente": {}
+  },
+  "Baie": {
+    "setari": {
+      "p": 49,
+      "b": 0,
+      "c31": 30,
+      "c32": 12,
+      "swing": 10,
+      "W": 1000,
+      "h21": 5,
+      "h22": 10,
+      "lf37": true,
+      "drop32": 46
+    },
+    "interferente": {}
+  },
+  "Mare": {
+    "setari": {
+      "p": 49,
+      "b": 8,
+      "c31": 38,
+      "c32": 16,
+      "swing": 10,
+      "W": 1000,
+      "h21": 5,
+      "h22": 10,
+      "lf37": true,
+      "drop32": 46
+    },
+    "interferente": {}
+  },
+  "Piscina": {
+    "setari": {
+      "p": 49,
+      "b": 16,
+      "c31": 62,
+      "c32": 32,
+      "swing": 10,
+      "W": 1000,
+      "h21": 5,
+      "h22": 10,
+      "lf37": true,
+      "drop32": 46
+    },
+    "interferente": {}
+  },
+  "Repaus": {
+    "setari": {
+      "p": 49,
+      "b": 16,
+      "c31": 0,
+      "c32": 0,
+      "swing": 10,
+      "W": 1000,
+      "h21": 5,
+      "h22": 10,
+      "lf37": true,
+      "drop32": 46
+    },
+    "interferente": {}
+  },
+  "Limita": {
+    "setari": {
+      "p": 49,
+      "b": 16,
+      "c31": 66,
+      "c32": 70,
+      "swing": 10,
+      "W": 1000,
+      "h21": 5,
+      "h22": 10,
+      "lf37": true,
+      "drop32": 46
+    },
+    "interferente": {}
+  }
+}

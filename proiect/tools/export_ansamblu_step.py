@@ -46,14 +46,15 @@ def refs(items):
 
 
 class Step:
-    def __init__(self, stream, name):
+    def __init__(self, stream, name, rev):
+        self.rev=rev
         self.stream = stream
         self.index = 19
         self.name = name
         stream.write(f"""ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION(('STEP faceted assembly'),'2;1');
-FILE_NAME('{name}','{datetime.now().astimezone().isoformat(timespec="seconds")}',(''),(''),'','Pliator R36','');
+FILE_NAME('{name}','{datetime.now().astimezone().isoformat(timespec="seconds")}',(''),(''),'','Pliator {self.rev}','');
 FILE_SCHEMA(('AUTOMOTIVE_DESIGN'));
 ENDSEC;
 DATA;
@@ -63,7 +64,7 @@ DATA;
 #4=PRODUCT_DEFINITION_SHAPE('','',#5);
 #5=PRODUCT_DEFINITION('design','',#6,#9);
 #6=PRODUCT_DEFINITION_FORMATION('','',#7);
-#7=PRODUCT('Pliator R36','Pliator R36','',(#8));
+#7=PRODUCT('Pliator {self.rev}','Pliator {self.rev}','',(#8));
 #8=PRODUCT_CONTEXT('',#2,'mechanical');
 #9=PRODUCT_DEFINITION_CONTEXT('part definition',#2,'design');
 #11=AXIS2_PLACEMENT_3D('',#13,#14,#15);
@@ -116,7 +117,7 @@ DATA;
         return self.entity(f"DIRECTION('',({coords}))")
 
     def close(self, solids_ids):
-        self.stream.write(f"#10=FACETED_BREP_SHAPE_REPRESENTATION('Pliator R36',(#11,{refs(solids_ids)}),#12);\n")
+        self.stream.write(f"#10=FACETED_BREP_SHAPE_REPRESENTATION('Pliator {self.rev}',(#11,{refs(solids_ids)}),#12);\n")
         self.stream.write("ENDSEC;\nEND-ISO-10303-21;\n")
 
 
@@ -142,7 +143,7 @@ def export(output, state, reimport=True):
     partial = output.with_suffix(".partial.step")
     count_and_group, reference_volume, ids = {}, 0, []
     with partial.open("w",encoding="ascii",newline="\n",buffering=1024*1024) as stream:
-        writer = Step(stream,output.name)
+        writer = Step(stream,output.name,"R37" if state.get("lf37") else "R36")
         with TemporaryDirectory(prefix="pliator-step-") as directory:
             for index,(name,(_,source,spec)) in enumerate(sources(state,single_cylinder=True,coaxial=True).items()):
                 csg = Path(directory)/f"{index}.csg"
@@ -185,7 +186,7 @@ if __name__=="__main__":
     parser.add_argument("--fara-reimport",action="store_true",help="Numără corpurile fără a încărca ansamblul mare în memorie.")
     args = parser.parse_args()
     data = json.loads(args.audit.read_text(encoding="utf-8"))[args.pozitie]
-    if data.get("revizie")!="R36": raise ValueError("Este necesar un audit R36")
+    if data.get("revizie") not in ("R36","R37"): raise ValueError("Este necesar un audit R36 sau R37")
     if data["interferente"]:
         raise SystemExit("Poziția de export are interferențe")
     export(args.destinatie.resolve(),data["setari"],not args.fara_reimport)

@@ -6,6 +6,8 @@ part="all";
 pozitie=47;
 left35=270;
 z37_control=undef;
+directA1=false;
+assert(!directA1 || pozitie==49);
 $fn=64;
 rec=[for (p=trasee) if(p[0]==pozitie) p][0];
 axes=rec[1];
@@ -450,6 +452,32 @@ module spring37_mounts() {
     }
 }
 
+// A1. Two M12 vertical tie rods, manual adjustment with the machine isolated.
+module locked37() {
+    y=t.x;
+    pair() {
+        color("#49665c") box(320,y-25,65,45,50,40);
+        color("#49665c") box(320,y-25,105,10,50,171);
+        color("#49665c") difference() {
+            box(330,y-19,264,40,38,12);
+            cylz(13,14,[350,y,263]);
+        }
+        color("#cb905b") difference(){
+            box(332,y-16,t.y-196,58,32,22);
+            cylz(13,24,[350,y,t.y-197]);
+        }
+        color("#a4b9b8") cylz(12,200,[350,y,110]);
+        for(plate=[[264,276],[t.y-196,t.y-174]]){
+            for(z=[plate.x-2.5,plate.y])
+                color("#788385") ringz(24,13,2.5,[350,y,z]);
+            for(z=[plate.x-13.3,plate.y+2.5,plate.y+13.3])
+                color("#d99b58") translate([350,y,z]) linear_extrude(10.8) difference(){
+                    circle(d=18/cos(30),$fn=6);
+                    circle(d=12.1);
+                }
+        }
+    }
+}
 module index_disc(theta) {
     difference() {
         translate(p) circle(d=136);
@@ -490,7 +518,7 @@ if((part=="banda" || part=="all") && is_undef(z37_control))
         polygon(rec[2]);
         polygon(rec[3]);
     }
-if(part=="role" || part=="all") for(i=[0:6]) roll(i);
+if(part=="role" || part=="all") for(i=[0:6]) if(!directA1 || i!=4) roll(i);
 if(part=="cadru" || part=="all") base_frame();
 if(part=="pereti" || part=="all") {
     color("#6f9396") section(444,5) wall_profile(true);
@@ -499,13 +527,16 @@ if(part=="pereti" || part=="all") {
 }
 if(part=="fixe" || part=="all") fixed_bearings();
 if(part=="suruburi" || part=="all") fixed_bolts();
+if(!directA1) {
 if(part=="pivot" || part=="all") { pivot_stand(); rocker(); }
 if(part=="brat35" || part=="all") direct_35_arm();
 if(part=="suport35" || part=="all") direct_35_bracket();
 if(part=="pneumatic35" || part=="all") direct_35_cylinders();
-if(part=="tensionare" || part=="all") takeup();
 if(part=="arcuri37" || part=="all") spring37_mounts();
 if(part=="index35" || part=="all") index35();
+}
+if(part=="tensionare" || part=="all") takeup();
+if(directA1 && (part=="manual37" || part=="all")) locked37();
 if(part=="dxf-perete") wall_profile();
 if(part=="dxf-perete-motor") wall_profile(true);
 if(part=="dxf-flansa-traversa") cassette_tie_flange();

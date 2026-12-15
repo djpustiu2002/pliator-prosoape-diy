@@ -1,0 +1,83 @@
+{
+  "sursa": "modules/Transport34/R25_Modul_34.scad",
+  "placi": [
+    {
+      "cod": "A1-37-JUG",
+      "cantitate": 2,
+      "material_propus": "S355JR",
+      "gabarit_mm": [
+        58,
+        32,
+        22
+      ],
+      "axa_gaura_XY_mm": [
+        18,
+        16
+      ],
+      "diametru_mm": 13,
+      "volum_teoretic_mm3": 37911.88962848829,
+      "volum_STEP_recitit_mm3": 37911.88962848836,
+      "centru_masa_STEP_mm": [
+        29.847259643383524,
+        16.0,
+        10.999999999999998
+      ],
+      "masa_kg_la_7850": 0.29760833358363303,
+      "moment_radacina_Nm_la_1000N": 40,
+      "sigma_nominala_MPa_la_1000N": 15.49586776859504,
+      "dxf": "DXF/A1-37-JUG.dxf",
+      "step": "STEP/A1-37-JUG.step"
+    },
+    {
+      "cod": "A1-37-CONS",
+      "cantitate": 2,
+      "material_propus": "S355JR",
+      "gabarit_mm": [
+        40,
+        38,
+        12
+      ],
+      "axa_gaura_XY_mm": [
+        20,
+        19
+      ],
+      "diametru_mm": 13,
+      "volum_teoretic_mm3": 16647.212524629973,
+      "volum_STEP_recitit_mm3": 16647.21252462992,
+      "centru_masa_STEP_mm": [
+        19.99999999999998,
+        18.999999999999996,
+        5.999999999999999
+      ],
+      "masa_kg_la_7850": 0.13068061831834527,
+      "moment_radacina_Nm_la_1000N": 20,
+      "sigma_nominala_MPa_la_1000N": 21.92982456140351,
+      "dxf": "DXF/A1-37-CONS.dxf",
+      "step": "STEP/A1-37-CONS.step"
+    }
+  ],
+  "verificari_acces": {
+    "tija_fata_montant_mm": 20,
+    "saiba_fata_montant_mm": 8,
+    "jug_fata_montant_mm": 2,
+    "cap_cheie_diametru_ipotetic_mm": 35,
+    "cap_cheie_grosime_mm": 5.8,
+    "joc_intre_chei_pe_piulite_suprapuse_mm": 5.000000000000001,
+    "joc_min_insertie_cap_mm": 1.5,
+    "joc_min_cap_centrat_mm": 2.5,
+    "latime_maner_ipotetica_mm": 16,
+    "unghiuri_grade": [
+      -19,
+      11,
+      0.25
+    ],
+    "esantioane": 121,
+    "joc_min_maner_mm": 2.7711676505574214,
+    "joc_filet_sub_piulita_la_Z325_mm": 5.700000000000003,
+    "joc_intre_piulite_la_Z371_mm": 29.599999999999994,
+    "joc_cap_tija_fata_baza_mm": 5,
+    "joc_lateral_intre_jug_si_bucsa_mm": 3,
+    "rezerva_X_cap_tija_fata_fus_mm": 14
+  },
+  "limite": "Verificări locale de gabarit. Modelul cheii nu reproduce conturul real."
+}

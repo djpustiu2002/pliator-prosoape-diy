@@ -7,6 +7,10 @@ part="all";
 k=0;
 h=0;
 B=0;
+drop32=0;
+spring37=false;
+adjust37=0;
+include <R37_Arc.scad>
 $fn=64;
 
 rear=[[2759.268,557.792],[3518.276,521.231]][k];
@@ -79,6 +83,7 @@ module wall(){
             for(q=tie_holes(rear_tie())) disk(q,6.6);
         }
         disk(stop_point(),5);
+        if(spring37) disk(upper37(),14);
     }
 }
 
@@ -99,6 +104,7 @@ module arm_profile(){
         }
         disk(rear,30);
         disk(nose,30);
+        if(spring37) disk(lower37(),14);
         for(q=concat(bolts(rear,71,0),bolts(nose,71,0))) disk(q,8.6);
         hull() for(a=[0:1:ceil(-angle(cap))]) disk(stop_pocket(a),8.6);
     }
@@ -222,6 +228,7 @@ module crosspiece(q){
 }
 if(part=="dx-wall") wall();
 if(part=="dx-arm") arm_profile();
+translate([0,0,k==1?-drop32:0]){
 if(part=="all" || part=="obraz") translate([0,offset_y,0]){
     pair() cheek();
     for(j=[0,1]) crosspiece(beam(k,j));
@@ -233,3 +240,5 @@ if(part=="all" || part=="tamburi") translate([0,offset_y,0]) {
     drums(); other_drums();
 }
 if(part=="all" || part=="benzi") translate([0,offset_y,0]) belts();
+if(spring37 && (part=="all" || part=="arc")) translate([0,offset_y,0]) pair() spring_unit37();
+}

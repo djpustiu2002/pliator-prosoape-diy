@@ -9,6 +9,8 @@ c31=0;
 c32=0;
 J39=false;
 J40=true;
+// R37 bench only. B wall and its bolts keep their original height.
+drop32=0;
 $fn=64;
 assert(b>=-12 && b<=16, "B outside current approved CAD range");
 assert(c31>=0 && c31<=presser_max_opening[0] && c32>=0 && c32<=presser_max_opening[1],
@@ -280,13 +282,14 @@ module internals(k){
 module route_parts(k){
     route(k); carrier(k); internals(k);
 }
+function bracket_holes(k,j)=[for(q=carrier_holes(k,j)) q-[0,k==1?drop32:0]];
 module guide2d(k,j){
     difference(){
         hull(){
-            for(q=carrier_holes(k,j)) disk(q,28);
+            for(q=bracket_holes(k,j)) disk(q,28);
             for(q=wall_fasteners(k,j)) disk(q,k==0?25:27);
         }
-        for(q=carrier_holes(k,j)) disk(q,9);
+        for(q=bracket_holes(k,j)) disk(q,9);
         for(q=wall_fasteners(k,j)) disk(q,9);
     }
 }
@@ -295,7 +298,7 @@ module fixed_mounts(k){
       for(j=[0,1]){
         color("#4b6469") section(435,5) guide2d(k,j);
         color("#5d7681") {
-            for(q=carrier_holes(k,j)) {
+            for(q=bracket_holes(k,j)) {
                 // Weld a tapped spacer onto the bracket, then insert M8×20
                 // from the removable cheek. Minor-cylinder thread envelope.
                 ring(16,6.75,440,16,q);
@@ -500,7 +503,7 @@ if(part=="all" || part=="32R") route_parts(1);
 if(part=="all" || part=="31G") { base31(); fixed_mounts(0); local_motion(0); }
 if(part=="all" || part=="32G") { fixed_mounts(1); local_motion(1); guide32(); }
 if(part=="31fix") { base31(); fixed_mounts(0); }
-if(part=="32fix") { fixed_mounts(1); guide32(); }
+if(part=="32fix") { fixed_mounts(1); translate([0,0,-drop32]) guide32(); }
 if(part=="all" || part=="50") outlet();
 if(part=="all" || part=="jeturi") {
     if(J39) air_manifold(0);

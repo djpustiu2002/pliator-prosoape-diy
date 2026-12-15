@@ -6,12 +6,14 @@ import numpy as np
 def checks(a, b, volumes):
     entries = []
     candidates = 0
+    if not volumes[a] or not volumes[b]:
+        return {"perechi_candidate":0, "intersectii":[]}
+    bounds_b = np.stack([v[2] for v in volumes[b]])
     for ia, (left, lc, lbound) in enumerate(volumes[a],1):
-        for ib, (right, rc, rbound) in enumerate(volumes[b],1):
-            common_low = np.maximum(lbound[:3],rbound[:3])
-            common_high = np.minimum(lbound[3:],rbound[3:])
-            if any(common_high - common_low <= 0.01):
-                continue
+        widths = np.minimum(lbound[3:],bounds_b[:,3:]) - np.maximum(lbound[:3],bounds_b[:,:3])
+        for pos in np.flatnonzero((widths > 0.01).all(axis=1)):
+            ib = int(pos) + 1
+            right,rc,rbound = volumes[b][pos]
             candidates += 1
             same_volume = left ^ right
             if same_volume.is_empty():

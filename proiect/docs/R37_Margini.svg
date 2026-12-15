@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1100" viewBox="0 0 1480 1100">
+<title>R37 · Traseul lateral și rezerva pe bandă</title>
+<rect width="1480" height="1100" fill="#f3f6f7"/>
+<g font-family="Arial, sans-serif">
+<text x="44" y="53" text-anchor="start" font-size="36" font-weight="700" fill="#152e42">R37    /    Rampele joase și sprijinul tivurilor</text>
+<text x="44" y="87" text-anchor="start" font-size="21" font-weight="400" fill="#4b6477">LF 29     •     Cote în mm     •     Calcul geometric pe material inextensibil     •     De verificat pe banc</text>
+<rect x="36" y="112" width="1408" height="310" rx="6" fill="#ffffff"/>
+<text x="62" y="151" text-anchor="start" font-size="25" font-weight="700" fill="#152e42">01    Traseul lateral pe fibra neutră</text>
+<text x="1408" y="151" text-anchor="end" font-size="18" font-weight="400" fill="#4b6477">Plan local y–Z    ·    Z mărit de 4 ori</text>
+<polyline points="103.000,262.804 1373.000,262.804" stroke="#2465aa" stroke-width="2" stroke-dasharray="9 6" stroke-linejoin="round" fill="none"/>
+<polyline points="103.000,363.196 102.266,363.110 101.534,362.852 100.808,362.424 100.089,361.827 99.380,361.062 98.683,360.132 98.001,359.042 97.336,357.793 96.691,356.391 96.067,354.841 95.467,353.147 94.893,351.316 94.347,349.353 93.830,347.266 93.344,345.062 92.892,342.747 92.474,340.331 92.093,337.822 91.748,335.227 91.443,332.556 91.176,329.819 90.951,327.023 90.766,324.180 90.624,321.298 90.523,318.388 90.466,315.459 90.452,312.522 90.480,309.587 90.551,306.663 90.665,303.761 90.822,300.891 91.020,298.062 91.259,295.285 91.538,292.568 91.856,289.921 92.213,287.353 92.606,284.872 93.035,282.489 93.499,280.209 93.994,278.042 94.521,275.995 95.077,274.074 95.660,272.287 96.268,270.639 96.899,269.136 97.551,267.784 98.221,266.586 98.908,265.548 99.609,264.671 100.322,263.961" stroke="#007667" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="100.322,263.961 187.754,187.556" stroke="#007667" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<ellipse cx="103.0" cy="313.0" rx="12.25323629298284" ry="49.01294517193136" stroke="#4b6477" fill="none"/>
+<text x="155.0" y="330" text-anchor="middle" font-size="16" font-weight="400" fill="#4b6477">Ø58</text>
+<polyline points="187.754,187.556 187.790,187.524 187.827,187.493 187.864,187.462 187.901,187.432 187.938,187.403 187.975,187.374 188.012,187.346 188.049,187.319 188.086,187.292 188.123,187.266 188.160,187.241 188.197,187.216 188.234,187.192 188.271,187.168 188.309,187.145 188.346,187.123 188.383,187.101 188.420,187.080 188.458,187.060 188.495,187.040 188.532,187.021 188.570,187.003 188.607,186.985 188.644,186.968 188.682,186.952 188.719,186.936 188.757,186.921 188.794,186.906 188.831,186.892 188.869,186.879 188.906,186.866 188.944,186.854 188.981,186.843 189.019,186.832 189.057,186.822 189.094,186.813 189.132,186.804 189.169,186.796 189.207,186.789 189.244,186.782 189.282,186.776 189.320,186.770 189.357,186.765 189.395,186.761 189.432,186.758 189.470,186.755 189.508,186.752 189.545,186.751 189.583,186.750 189.620,186.749" stroke="#007667" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="189.620,186.749 1126.812,186.749" stroke="#007667" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<text x="282.6204868181153" y="207" text-anchor="middle" font-size="17" font-weight="400" fill="#4b6477">R20    Y−340</text>
+<polyline points="1126.812,186.749 1126.825,186.749 1126.839,186.750 1126.852,186.750 1126.866,186.750 1126.879,186.750 1126.893,186.751 1126.906,186.751 1126.920,186.752 1126.933,186.753 1126.947,186.754 1126.960,186.754 1126.974,186.755 1126.987,186.756 1127.001,186.758 1127.014,186.759 1127.027,186.760 1127.041,186.761 1127.054,186.763 1127.068,186.764 1127.081,186.766 1127.095,186.768 1127.108,186.770 1127.122,186.771 1127.135,186.773 1127.149,186.775 1127.162,186.777 1127.176,186.780 1127.189,186.782 1127.203,186.784 1127.216,186.787 1127.229,186.789 1127.243,186.792 1127.256,186.795 1127.270,186.797 1127.283,186.800 1127.297,186.803 1127.310,186.806 1127.324,186.809 1127.337,186.813 1127.351,186.816 1127.364,186.819 1127.377,186.823 1127.391,186.826 1127.404,186.830 1127.418,186.833 1127.431,186.837 1127.445,186.841 1127.458,186.845 1127.472,186.849 1127.485,186.853" stroke="#007667" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="1127.485,186.853 1373.966,262.953" stroke="#007667" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<text x="1033.8119002941137" y="207" text-anchor="middle" font-size="17" font-weight="400" fill="#4b6477">R20    Y1878</text>
+<polyline points="1373.966,262.953 1374.730,263.283 1375.488,263.801 1376.237,264.503 1376.974,265.387 1377.695,266.450 1378.399,267.688 1379.083,269.096 1379.744,270.669 1380.380,272.400 1380.987,274.285 1381.565,276.314 1382.111,278.482 1382.622,280.779 1383.098,283.197 1383.535,285.727 1383.933,288.360 1384.290,291.085 1384.604,293.892 1384.875,296.771 1385.101,299.711 1385.282,302.701 1385.417,305.729 1385.505,308.785 1385.546,311.857 1385.540,314.933 1385.487,318.002 1385.387,321.052 1385.240,324.071 1385.047,327.049 1384.810,329.975 1384.528,332.836 1384.202,335.624 1383.835,338.326 1383.427,340.933 1382.979,343.435 1382.494,345.823 1381.974,348.087 1381.420,350.220 1380.834,352.213 1380.219,354.059 1379.577,355.751 1378.910,357.282 1378.220,358.647 1377.512,359.840 1376.786,360.857 1376.046,361.695 1375.294,362.350 1374.534,362.819 1373.769,363.102 1373.000,363.196" stroke="#007667" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="1373.000,363.196 103.000,363.196" stroke="#007667" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<ellipse cx="1373.0" cy="313.0" rx="12.25323629298284" ry="49.01294517193136" stroke="#4b6477" fill="none"/>
+<text x="1321.0" y="330" text-anchor="middle" font-size="16" font-weight="400" fill="#4b6477">Ø58</text>
+<text x="730" y="223" text-anchor="middle" font-size="18" font-weight="700" fill="#007667">Bandă laterală    •    Z75,4 pe fața activă</text>
+<text x="730" y="287" text-anchor="middle" font-size="18" font-weight="700" fill="#2465aa">Bandă centrală    •    Z30,4 pe fața activă</text>
+<text x="730" y="347" text-anchor="middle" font-size="18" font-weight="400" fill="#4b6477">Retur comun</text>
+<text x="255" y="248" text-anchor="start" font-size="19" font-weight="700" fill="#152e42">Urcare   12,32°</text>
+<text x="255" y="322" text-anchor="start" font-size="18" font-weight="700" fill="#ad4b13">+4,87 mm</text>
+<text x="1100" y="248" text-anchor="start" font-size="19" font-weight="700" fill="#152e42">Coborâre   −4,41°</text>
+<text x="1100" y="322" text-anchor="start" font-size="18" font-weight="700" fill="#ad4b13">+1,73 mm</text>
+<text x="62" y="402" text-anchor="start" font-size="21" font-weight="700" fill="#007667">Buclă laterală   6204,68</text>
+<text x="560" y="402" text-anchor="start" font-size="21" font-weight="700" fill="#2465aa">Buclă centrală   6198,08</text>
+<text x="1408" y="402" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b13">Drum suplimentar   +6,60</text>
+<rect x="36" y="444" width="815" height="440" rx="6" fill="#ffffff"/>
+<text x="62" y="486" text-anchor="start" font-size="25" font-weight="700" fill="#152e42">02    Secțiune dreaptă la pregătire</text>
+<text x="62" y="522" text-anchor="start" font-size="19" font-weight="400" fill="#4b6477">500 × 900    ·    20 spre stânga    ·    1° oblic    ·    Scări egale</text>
+<polyline points="75.000,800.000 235.000,800.000" stroke="#4b6477" stroke-width="16" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="59.000,808.000 243.000,808.000" stroke="#2465aa" stroke-width="5" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="363.000,669.600 595.000,669.600" stroke="#4b6477" stroke-width="6" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="673.667,633.600 825.667,633.600" stroke="#4b6477" stroke-width="5" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="689.667,628.000 789.667,628.000" stroke="#007667" stroke-width="7" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="235.000,808.000 363.000,669.600 689.667,628.000 726.945,628.000" stroke="#ad4b13" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<polyline points="689.667,603.000 689.667,573.000 789.667,573.000 789.667,603.000" stroke="#007667" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<text x="739.6666666666665" y="566" text-anchor="middle" font-size="17" font-weight="700" fill="#007667">Bandă 25</text>
+<text x="63" y="581" text-anchor="start" font-size="20" font-weight="700" fill="#ad4b13">Tiv pe bandă</text>
+<text x="63" y="619" text-anchor="start" font-size="34" font-weight="700" fill="#ad4b13">9,32 mm</text>
+<polyline points="260.000,608.000 338.000,580.000 588.000,580.000 708.306,628.000" stroke="#ad4b13" stroke-width="1.7" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<text x="405" y="702" text-anchor="start" font-size="19" font-weight="400" fill="#4b6477">Lamă D    Z65</text>
+<text x="632" y="650" text-anchor="start" font-size="18" font-weight="400" fill="#4b6477">Aripă    Z74</text>
+<text x="74" y="775" text-anchor="start" font-size="18" font-weight="400" fill="#4b6477">CFRP 40 × 4</text>
+<text x="235" y="844" text-anchor="middle" font-size="18" font-weight="700" fill="#2465aa">Pliu    Z30,4</text>
+<text x="480" y="814" text-anchor="start" font-size="19" font-weight="700" fill="#152e42">Drum până la bandă    129,46</text>
+<text x="480" y="847" text-anchor="start" font-size="19" font-weight="400" fill="#4b6477">Material disponibil    138,78</text>
+<rect x="871" y="444" width="573" height="440" rx="6" fill="#ffffff"/>
+<text x="897" y="486" text-anchor="start" font-size="25" font-weight="700" fill="#152e42">03    Contact geometric minim</text>
+<text x="897" y="522" text-anchor="start" font-size="19" font-weight="400" fill="#4b6477">500 × 900    ·    Ambele laturi și sensuri</text>
+<text x="900" y="569" text-anchor="start" font-size="18" font-weight="700" fill="#4b6477">Abatere</text>
+<text x="1086" y="569" text-anchor="end" font-size="18" font-weight="700" fill="#4b6477">Unghi</text>
+<text x="1230" y="569" text-anchor="end" font-size="18" font-weight="700" fill="#4b6477">Intrare</text>
+<text x="1414" y="569" text-anchor="end" font-size="18" font-weight="700" fill="#4b6477">Pregătire</text>
+<rect x="890" y="581" width="537" height="39" rx="6" fill="#faf0e9"/>
+<text x="900" y="610" text-anchor="start" font-size="20" font-weight="400" fill="#152e42">±20</text>
+<text x="1086" y="610" text-anchor="end" font-size="20" font-weight="400" fill="#152e42">1,00°</text>
+<text x="1230" y="610" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b13">16,52</text>
+<text x="1414" y="610" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b13">9,32</text>
+<rect x="890" y="622" width="537" height="39" rx="6" fill="#eff5f5"/>
+<text x="900" y="651" text-anchor="start" font-size="20" font-weight="400" fill="#152e42">±15</text>
+<text x="1086" y="651" text-anchor="end" font-size="20" font-weight="400" fill="#152e42">1,00°</text>
+<text x="1230" y="651" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b13">21,52</text>
+<text x="1414" y="651" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b13">14,32</text>
+<rect x="890" y="663" width="537" height="39" rx="6" fill="#ffffff"/>
+<text x="900" y="692" text-anchor="start" font-size="20" font-weight="400" fill="#152e42">±10</text>
+<text x="1086" y="692" text-anchor="end" font-size="20" font-weight="400" fill="#152e42">1,00°</text>
+<text x="1230" y="692" text-anchor="end" font-size="21" font-weight="700" fill="#007667">25,00</text>
+<text x="1414" y="692" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b13">19,32</text>
+<rect x="890" y="704" width="537" height="39" rx="6" fill="#eff5f5"/>
+<text x="900" y="733" text-anchor="start" font-size="20" font-weight="400" fill="#152e42">±10</text>
+<text x="1086" y="733" text-anchor="end" font-size="20" font-weight="400" fill="#152e42">0,50°</text>
+<text x="1230" y="733" text-anchor="end" font-size="21" font-weight="700" fill="#007667">25,00</text>
+<text x="1414" y="733" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b13">23,27</text>
+<rect x="890" y="745" width="537" height="39" rx="6" fill="#ffffff"/>
+<text x="900" y="774" text-anchor="start" font-size="20" font-weight="400" fill="#152e42">±5</text>
+<text x="1086" y="774" text-anchor="end" font-size="20" font-weight="400" fill="#152e42">0,25°</text>
+<text x="1230" y="774" text-anchor="end" font-size="21" font-weight="700" fill="#007667">25,00</text>
+<text x="1414" y="774" text-anchor="end" font-size="21" font-weight="700" fill="#007667">25,00</text>
+<rect x="890" y="786" width="537" height="39" rx="6" fill="#eff5f5"/>
+<text x="900" y="815" text-anchor="start" font-size="20" font-weight="400" fill="#152e42">0</text>
+<text x="1086" y="815" text-anchor="end" font-size="20" font-weight="400" fill="#152e42">0,00°</text>
+<text x="1230" y="815" text-anchor="end" font-size="21" font-weight="700" fill="#007667">25,00</text>
+<text x="1414" y="815" text-anchor="end" font-size="21" font-weight="700" fill="#007667">25,00</text>
+<text x="897" y="863" text-anchor="start" font-size="18" font-weight="400" fill="#4b6477">Contact limitat la lățimea benzii de 25 mm.</text>
+<rect x="36" y="907" width="1408" height="160" rx="6" fill="#16364a"/>
+<text x="63" y="950" text-anchor="start" font-size="25" font-weight="700" fill="#ffffff">La 500 × 900, tivul acoperă doar o parte din bandă la abaterile maxime.</text>
+<text x="63" y="993" text-anchor="start" font-size="21" font-weight="400" fill="#e0f6f0">La 1° oblic, limita teoretică a decentrării pentru acoperire integrală în ambele faze este de circa 4,32 mm.</text>
+<text x="63" y="1031" text-anchor="start" font-size="20" font-weight="400" fill="#dce6ea">Grosimea tivului, frecarea, săgeata și alunecarea pot modifica sprijinul real. Tracțiunea rămâne de măsurat.</text>
+</g></svg>

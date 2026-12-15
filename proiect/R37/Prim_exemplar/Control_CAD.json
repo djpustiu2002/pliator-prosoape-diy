@@ -1,0 +1,110 @@
+{
+  "W500_preluare": {
+    "revizie": "R37",
+    "setari": {
+      "p": 49,
+      "b": -12,
+      "h21": -5,
+      "h22": 0,
+      "c31": 6,
+      "c32": 0,
+      "swing": 10,
+      "W": 500,
+      "lf37": true,
+      "directA1": true
+    },
+    "grupuri": 40,
+    "perechi": 638,
+    "interferente": {}
+  },
+  "W500_lama": {
+    "revizie": "R37",
+    "setari": {
+      "p": 49,
+      "b": -12,
+      "h21": -5,
+      "h22": 0,
+      "c31": 0,
+      "c32": 0,
+      "swing": -10,
+      "W": 500,
+      "lf37": true,
+      "directA1": true
+    },
+    "grupuri": 40,
+    "perechi": 638,
+    "interferente": {}
+  },
+  "W700_preluare": {
+    "revizie": "R37",
+    "setari": {
+      "p": 49,
+      "b": 0,
+      "h21": -3,
+      "h22": 2,
+      "c31": 10,
+      "c32": 0,
+      "swing": 10,
+      "W": 700,
+      "lf37": true,
+      "directA1": true
+    },
+    "grupuri": 40,
+    "perechi": 638,
+    "interferente": {}
+  },
+  "W700_lama": {
+    "revizie": "R37",
+    "setari": {
+      "p": 49,
+      "b": 0,
+      "h21": -3,
+      "h22": 2,
+      "c31": 0,
+      "c32": 0,
+      "swing": -10,
+      "W": 700,
+      "lf37": true,
+      "directA1": true
+    },
+    "grupuri": 40,
+    "perechi": 638,
+    "interferente": {}
+  },
+  "W900_preluare": {
+    "revizie": "R37",
+    "setari": {
+      "p": 49,
+      "b": 8,
+      "h21": -1,
+      "h22": 4,
+      "c31": 14,
+      "c32": 0,
+      "swing": 10,
+      "W": 900,
+      "lf37": true,
+      "directA1": true
+    },
+    "grupuri": 40,
+    "perechi": 638,
+    "interferente": {}
+  },
+  "W900_lama": {
+    "revizie": "R37",
+    "setari": {
+      "p": 49,
+      "b": 8,
+      "h21": -1,
+      "h22": 4,
+      "c31": 0,
+      "c32": 0,
+      "swing": -10,
+      "W": 900,
+      "lf37": true,
+      "directA1": true
+    },
+    "grupuri": 40,
+    "perechi": 638,
+    "interferente": {}
+  }
+}
