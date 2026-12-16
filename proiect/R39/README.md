@@ -1,5 +1,7 @@
 # R39-C · Pliere longitudinală fără role presoare
 
+> **Referință pentru Codex:** [Audit consolidat surse industriale, brevete, manuale și CAD – 16.12.2026](AUDIT_SURSE_INDUSTRIALE_2026-12-16.md). Cercetare externă; nu autorizează fabricația și nu schimbă deciziile R39-C.
+
 **Studiu de prim exemplar, 16 decembrie 2026. Nu este eliberat pentru fabricație.** Înlocuiește configurațiile B și B2. F1 și F2 rămân suspendate. Obiectivul imediat este să transportăm frotirul pe lame, să depunem cele două margini și să eliberăm pachetul fără a-l trage înapoi.
 
 [Secțiuni interactive](Sectiuni.html) · [Simulare 2D](cadere/Monitor.html) · [STEP fațetat, arhivă](R39C_LF_500_STEP.zip) · [Pregătirea fabricației](atelier/Atelier.md) · [Surse CAD](../modules/LF39/LF_29.scad)
