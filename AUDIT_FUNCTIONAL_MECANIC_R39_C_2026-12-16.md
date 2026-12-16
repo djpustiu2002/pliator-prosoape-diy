@@ -1,11 +1,11 @@
 # ATF-01 — Audit funcțional, mecanic și de constructibilitate
 **Cerințe pentru următoarea revizie Codex | 16.12.2026**  
 Bază: R39-C, commit `dbefb557eb8d200b3a4a8e4bf113101079b57d71` (09:17 EET), și documentația F1/F2 R36.  
-Statut: cerințe de proiectare și verificare; nu constituie aprobare pentru fabricație.
+Statut: cerințe de proiectare și verificare; nu constituie aprobare pentru fabricație. **Actualizare:** vezi [decizia activă LF-AIR20](proiect/R39/AUDIT_SURSE_INDUSTRIALE_2026-12-16.md) și [promptul Codex](proiect/R39/PROMPT_CODEX_AUDIT_INDUSTRIAL.md). F1/F2 rămân în backlog până la calificarea LF; secțiunile lor rămân cerințe pentru integrarea ulterioară.
 
 ## 1. Obiectiv și reguli de decizie
 
-Realizarea unui utilaj industrial pentru prosoape de frotir 500–600 g/m², cu alimentare manuală, pliere longitudinală în trei, unul sau două pliuri transversale și evacuare automată. Formatele de studiu existente: 500×900, 700×1400, 900×1800 și 1000×2000 mm. Se prioritizează formatele uzuale 500×900 și 700×1400; celelalte rămân în domeniul de verificare al proiectului. Nu se schimbă arhitectura preventiv. Fiecare modificare trebuie justificată prin eliminarea unui risc funcțional, simplificarea execuției sau mentenanței.
+Realizarea unui utilaj industrial pentru prosoape de frotir 500–600 g/m², cu alimentare manuală, pliere longitudinală în trei, unul sau două pliuri transversale și evacuare automată. Formatele de studiu existente: 500×900, 700×1400, 900×1800 și 1000×2000 mm. Se prioritizează formatele uzuale 500×900 și 700×1400; celelalte rămân în domeniul de verificare al proiectului. Conform deciziei utilizatorului din 16.12.2026 se schimbă arhitectura LF în LF-AIR20; restul modulelor și principiile de verificare se păstrează. Fiecare modificare trebuie justificată prin eliminarea unui risc funcțional, simplificarea execuției sau mentenanței.
 
 Clasificarea fiecărui rezultat:
 - **P0 — funcțional / siguranță:** blocare, agățare, imposibilitate de pliere, pierdere de tracțiune/control, coliziune reală, deteriorare, montaj imposibil, protecție insuficientă. Se rezolvă înainte de probele relevante.
@@ -16,21 +16,16 @@ Clasificarea fiecărui rezultat:
 La fiecare constatare se indică revizia, reperul, poziția, formatul, dovada, consecința, soluția minimă, criteriul de acceptare și metoda de verificare. Nu se schimbă arbitrar cerințele utilizatorului.
 
 ## 2. Alimentare și transport longitudinal comun
+- Masă plană cu benzi fixe distribuite pe lățimea utilă, inclusiv sub șabloane și sub aripi; fără benzi laterale repoziționabile, fără rampe laterale portante mari. Refolosește alimentarea și LF cu motor comun și traseu continuu dacă se validează. Reproiectează distribuția și lățimile benzilor pentru cele patru profile 20×20, fără să forțezi benzile existente de 51 mm în rosturi prea mici.
+- Verifică tensiunea, diametre efective, raze minime, traseu retur, schimbarea benzilor, coada prosopului, capete de profil racordate, frecarea sub șabloane, contactul centrului cu benzile și transferul de la alimentator. Recalculează tracțiunea de la zero: vechile +0,086 N / −0,065 N la W500 pe R39-C nu se transferă. Măsoară pe materiale cumpărate și tiv real.
+- Encoder și senzori de format/centrare/ocupare; confirmă zona liberă înainte de schimbarea șabloanelor. Verifică fluxul articolelor succesive și sincronizarea cu F1/F2 când se reia integrarea.
 
-- Cele șase benzi centrale nominale de 51 mm se prelungesc neîntrerupt de la masa de alimentare până la ieșirea de sub șabloane. Nu se introduce un tambur de transfer în calea suprafeței active centrale. Benzile laterale mai scurte ale mesei rămân sincronizate, cu același motor pentru alimentare și LF, prin transmisie calculată la diametre efective, nu doar la turații egale.
-- Proiectează schimbarea de pantă, traseul de retur, ghidarea, tensionarea, paralelismul, accesul la reglaj și schimbarea benzilor. Verifică raza minimă de încovoiere, inclusiv în sens invers, conform furnizorului. Nu presupune că o bandă întinsă geometric este suficient de aderentă.
-- Elimină golul de transfer central, dar verifică separat susținerea cozii, capetele benzilor laterale, urcarea marginilor pe lame și rezistența sub șabloane. Păstrează racorduri scurte, rotunjite; nu reveni la rampe lungi fără dovadă de necesitate.
-- Recalculează bilanțul de tracțiune după geometria nouă; R39-C are +0,086 N marjă minimă la W500 și μ ipotetic 0,70, respectiv −0,065 N la μ 0,55. Acestea sunt rezultate ale configurației vechi și nu se transferă automat. Măsoară coeficienții pe frotir și materialele cumpărate, inclusiv tiv, pornire, viteză constantă și extragere.
-- Păstrează soluția fără presoare longitudinale suplimentare ca bază; introdu o apăsare locală sau un sprijin antrenat numai dacă noul bilanț/probele o cer.
-- Encoder și fotocelule pentru poziție, ocupare, format și permisiune de alimentare. F1/F2 au acționare independentă de alimentare/LF. Permite încărcarea următorului prosop numai când lungimea și distanța liberă garantează că oprirea LF nu prinde coada precedentului și că traseul aval este rezervat. Simulează două și apoi mai multe articole, inclusiv formate diferite. Nu îngheța distanța de 700 mm discutată pentru vechea geometrie; recalculeaz-o.
-
-## 3. Plierea longitudinală
-
-- Păstrează șabloanele cu capăt liber în aval și lamele portante; stânga depune, se retrage complet, apoi dreapta depune și se retrage complet. Benzile repornesc numai după degajarea ambelor lame. Verifică traseul integral al tivului, înălțimea în funcție de grosime, pachetul de trei straturi și alunecarea axială la extragere.
-- Separă eroarea de depunere de recapturarea materialului. În simularea R39-C la ±20 mm, 42/48 secțiuni au retur liber, 5 sunt oprite și una are recontact; 0/48 ating simultan pragul estetic de 10 mm. Cele 42 nu se resping automat, dar nici nu echivalează cu 42 de cicluri complete. Investighează individual cele șase secțiuni problematice și interacțiunea dintre ambele aripi. Toleranțele finale se stabilesc după verificarea gabaritului aval.
-- Nu presupune că centrul textilului este fix: verifică menținerea lui prin frecare/apăsare reală. Analizează descărcarea primei aripi când a doua o acoperă, deformarea șabloanelor și agățarea la capătul liber.
-- Optimizează separat poziția inițială și finală a lamelor. Preseturile trebuie să aibă opritoare fizice/blocare și confirmarea pozițiilor; nu opri un cilindru convențional doar pe timp. Reglajul formatului se execută fără material în zona de reglare.
-- Lamele lungi trebuie ghidate fără punere în diagonală: verifică sincronismul capetelor sub sarcină excentrică, rigiditatea profilului, cuplajul flotant și jocurile. R39-C estimează numai 2,59 mm rezervă de joc înaintea toleranțelor și dinamicii; verifică prin calcul actualizat și măsurare. Preferă profil simplu de rigidizare și o legătură mecanică sincronă dacă analiza o cere; nu dubla actuatoarele fără necesitate.
+## 3. Plierea longitudinală — LF-AIR20, decizie activă
+- Patru profile pătrate FIXE 20×20 mm exterior, două pe latură, perechi pentru 500×900 și 700×1400. Alimentare pneumatică individuală la mijlocul fiecărui profil către ambele capete. Profil neted cu intrare/ieșire racordată, fața superioară aproximativ la nivelul feței superioare a șablonului; duze spre interior, ușor în sus, sub marginea prosopului. Fără ridicarea barelor, fără lame culisante, cilindri lungi sau patine de pliere. 
+- Șabloane superioare reglabile, libere în aval. Selectează perechea corectă și suflă secvențial: stânga, pauză, dreapta; inițial cu benzi oprite. Evacuare după confirmarea plierii/pachetului liber. Validează prima aripă să nu fie răsturnată de al doilea jet. Supape independente și presiune/debit calificate. 
+- P0: barele inactive pot împinge centrul prosopului mare sub șablon și lua contactul cu benzile; la axe de treimi egale și offset identic, doar ~13 mm liber între profilele vecine. Verifică ambele formate cu tiv și presiune reală, toate barele active/inactive, geometria racordului de alimentare central sub masă, traseul benzilor și accesul. 
+- **Analiză obligatorie detaliată:** [audit industrial actualizat, decizia LF-AIR20 A–E](proiect/R39/AUDIT_SURSE_INDUSTRIALE_2026-12-16.md): geometrie, calcule de sensibilitate pentru profil/orificii/debit, distribuitor median, control, documentație, probe și criterii. Parametrii pneumatici nu sunt validați și nu se eliberează fabricația. Studiază 900×1800 și 1000×2000 ca extindere, nu compatibilitate implicită cu numai patru profile.
+- Rezultatele de depunere și revenire ale lamelor R39-C rămân în istoric, nu criterii de acceptare pentru LF-AIR20. Lama transversală F1 este o componentă distinctă și nu se elimină din acest motiv.
 
 ## 4. Transfer LF → F1
 
@@ -77,7 +72,7 @@ Decizie utilizator: se folosește caseta mobilă pe patine (caseta B a ansamblul
 
 ## 9. Validare CAD și documentație atelier
 
-- Reintegrează într-un ansamblu complet masa, LF R39-C modificat, F1, F2, evacuare, cadru, transmisii, fixări și protecții. Păstrează geometria existentă verificată unde nu se schimbă. Arhivează reviziile vechi; indică explicit care surse sunt active.
+- După calificarea LF, reintegrează într-un ansamblu complet masa, LF-AIR20, F1, F2, evacuare, cadru, transmisii, fixări și protecții. Păstrează geometria existentă verificată unde nu se schimbă. Arhivează reviziile vechi; indică explicit care surse sunt active.
 - Verifică baleierea curselor și combinațiilor admise (inclusiv poziții intermediare, extreme de grosime și întinzătoare), joc minim cu toleranțe cumulate, deformare, bătaie și rosturi ale benzilor. Separă contactele intenționate de interferențe reale și erorile de discretizare. Nu declara verificat întregul utilaj din teste pe câteva poziții. Modelele textile trebuie să includă tiv și grosime reală, compresibilitate, alunecare și tranzitul continuu; marchează ipotezele modelului.
 - Verifică rezistența/rigiditatea cadrului, suporturilor, ghidajelor, arborilor, transmisiei, arcurilor și cilindrilor sub sarcina reală; include inversări, solicitări excentrice, oboseală și efectul sudurii. Calculează motorul la forța totală, pierderi, inerție, accelerație, frânare și regim de funcționare. Fără supradimensionări nejustificate, fără alegerea grosimii tablei doar după aspect.
 - Livrează: ansamblu STEP și surse CAD parametrice; subansamble și vederi explodate; BOM cu coduri și cantități; listă profile cu lungime/unghi/găuri; DXF și desene de execuție cu toleranțe, îndoiri, suduri, filete și finisaje; registru îmbinări; instrucțiuni de montaj, reglaj și demontaj; scheme și rutare electrică/pneumatică; raport interferențe și simulare secvență. Fiecare ID trebuie să coincidă în CAD, BOM și desen. Nu autoriza debitarea din fișiere fațetate sau cote neconfirmate.
@@ -87,7 +82,7 @@ Decizie utilizator: se folosește caseta mobilă pe patine (caseta B a ansamblul
 | Etapă | Criteriu funcțional obligatoriu | Metodă |
 |---|---|---|
 | Alimentare/LF | Prosopul avansează fără pierderea tracțiunii, răsucire sau agățare | Model actualizat + măsurare aderență și probe textile |
-| LF | Ambele pliuri se formează; lamele revin fără recapturare | Simulare cu ambele aripi + filmare/marcaje și măsurare |
+| LF | Ambele pliuri se formează prin jeturi secvențiale, fără ridicarea centrului, agățare pe profile sau desfacerea primei aripi | Secțiuni CAD + probe textile, filmare/marcaje, presiune și debit dinamic la mijloc/capete |
 | LF→F1 | Transfer complet fără cădere prematură sau tiv prins | Verificare rost/tangente + probă |
 | F1 | Caseta se deschide elastic; lama iese liber; pliul rămâne capturat | Cursă/forță/arcuri + secvență instrumentată |
 | F2 simplu | Tranzit fără inversare/J40 | Secvență și probă W500 |
@@ -103,7 +98,7 @@ După verificarea statică și acceptul de siguranță, efectuează probe în go
 ## 11. Ordinea de implementare pentru Codex
 
 1. Reconfirmă ultimul commit și păstrează modificările locale existente; publică o revizie coerentă, fără a suprascrie munca nouă.
-2. Transport continuu alimentare–LF; recalcul tracțiune, desprindere lame și interfață LF→F1.
+2. LF-AIR20: transport cu benzi fixe, patru profile fixe alimentate central, verificări geometrice, calcul aer, probe pe textile și interfață LF→F1. F1/F2 rămân suspendate până la calificarea LF.
 3. F1: rost minim, casetă elastică pe patine, arcuri/opritoare, inserție și retragere sigură a lamei.
 4. F2: predare activă F1–F2, compensare 35/37, J40 și evacuare, apoi integrare ciclu complet.
 5. În paralel cu fiecare modul, simplifică prinderile și înlocuiește modelele generice cu piese comerciale confirmate. Audit final de montabilitate și siguranță.
@@ -115,4 +110,4 @@ După verificarea statică și acceptul de siguranță, efectuează probe în go
 - [Tracțiune](https://github.com/djpustiu2002/pliator-prosoape-diy/blob/main/proiect/R39/tractiune/Schiuri.md) · [Desprindere](https://github.com/djpustiu2002/pliator-prosoape-diy/blob/main/proiect/R39/cadere/README.md) · [Acționarea lamelor](https://github.com/djpustiu2002/pliator-prosoape-diy/blob/main/proiect/R39/Actionare.md)
 - [Audit R36](https://github.com/djpustiu2002/pliator-prosoape-diy/blob/main/proiect/docs/R36_Audit.md) · [Secvență F1](https://github.com/djpustiu2002/pliator-prosoape-diy/blob/main/proiect/docs/F1_Secventa.md) · [Control R36](https://github.com/djpustiu2002/pliator-prosoape-diy/blob/main/proiect/docs/R36_Control.md)
 
-Auditul se bazează pe documentația citită și deciziile utilizatorului. Nu au fost rulate independent simulările CAD, nu s-au verificat fizic componentele comerciale, nu s-au dimensionat definitiv arcurile/cilindrii și nu s-au efectuat probe textile. Cotele și codurile producătorilor trebuie confirmate în următoarea revizie. Nu există încă validare integrată R39-C + F1/F2.
+Auditul se bazează pe documentația citită și deciziile utilizatorului. Nu au fost rulate independent simulările CAD, nu s-au verificat fizic componentele comerciale, nu s-au dimensionat definitiv arcurile/cilindrii și nu s-au efectuat probe textile. Cotele și codurile producătorilor trebuie confirmate în următoarea revizie. Nu există încă validare integrată LF-AIR20 + F1/F2, iar LF-AIR20 nu a fost modelat sau probat în această actualizare documentară.

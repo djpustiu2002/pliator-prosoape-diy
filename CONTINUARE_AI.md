@@ -1,3 +1,13 @@
+# Direcție activă Codex · LF-AIR20 · 16.12.2026
+
+**Decizia utilizatorului:** înlocuiește lamele longitudinale R39-C cu patru profile pătrate 20×20 mm fixe, alimentate pneumatic la mijloc, perechi pentru W500/W700, benzi fixe pe toată lățimea utilă și șabloane reglabile. Jeturi secvențiale; profile fără ridicare. 
+
+**[Prompt de execuție actualizat](proiect/R39/PROMPT_CODEX_AUDIT_INDUSTRIAL.md)** · **[Audit consolidat actualizat, inclusiv toate sursele industriale](proiect/R39/AUDIT_SURSE_INDUSTRIALE_2026-12-16.md)** · [Audit funcțional](AUDIT_FUNCTIONAL_MECANIC_R39_C_2026-12-16.md).
+
+CAD existent R39-C rămâne referință istorică. Proiectează o revizie nouă, verifică P0: profil inactiv, distribuția benzilor/rosturi, tracțiune și debit uniform al profilelor, siguranță pneumatică. F1/F2 rămân suspendate până la calificarea LF. Nu se comandă sau debitează piese pe baza studiului. Înregistrările de mai jos sunt istorice și nu prevalează asupra acestei decizii.
+
+---
+
 # Continuare și verificare independentă · R39-C · 16 decembrie 2026
 
 **Etapa activă este [plierea longitudinală fără role presoare](proiect/R39/README.md).** Șase benzi centrale, două racorduri scurte, două lame portante și șabloane libere la ieșire. F1 și F2 rămân suspendate. Nu se debitează și nu se comandă piese după această revizie.

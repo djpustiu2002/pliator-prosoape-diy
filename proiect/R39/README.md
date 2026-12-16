@@ -1,5 +1,7 @@
 # R39-C · Pliere longitudinală fără role presoare
 
+> **Actualizare decizie 16.12.2026:** R39-C rămâne baza CAD istorică; următoarea revizie se proiectează LF-AIR20, cu 4 profile fixe 20×20 mm alimentate la mijloc, fără lame longitudinale. Urmează [promptul actualizat](PROMPT_CODEX_AUDIT_INDUSTRIAL.md) și [decizia activă din auditul consolidat](AUDIT_SURSE_INDUSTRIALE_2026-12-16.md). Restul acestui README descrie numai geometria veche deja existentă, nu arhitectura nouă.
+
 > **Pornire Codex:** [Prompt executabil pentru audit și dezvoltare](PROMPT_CODEX_AUDIT_INDUSTRIAL.md). Citește integral promptul și auditul asociat înainte de lucru.
 
 > **Referință pentru Codex:** [Audit consolidat surse industriale, brevete, manuale și CAD – 16.12.2026](AUDIT_SURSE_INDUSTRIALE_2026-12-16.md). Cercetare externă; nu autorizează fabricația și nu schimbă deciziile R39-C.

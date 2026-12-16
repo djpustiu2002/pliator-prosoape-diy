@@ -1,8 +1,54 @@
 # ATF-01 / R39-C — Audit consolidat de documentație industrială, brevete, CAD și transfer tehnologic
 
 **Data:** 16.12.2026 · **Destinatar:** Codex / ingineria Rotex Clean  
-**Statut:** referință de cercetare și audit de soluții; **NU este o eliberare pentru fabricație**.  
+**Statut:** decizie de arhitectură LF-AIR20 și audit de soluții; **NU este o eliberare pentru fabricație**.  
 **Bază internă:** [README R39-C](README.md), [README proiect](../../README.md), [comparație](Comparatie.md), [Jensen](Jensen.md), [service Girbau](Service_Girbau.md), [service online](Service_online.md), [tracțiune](tractiune/Schiuri.md), [flexie](tractiune/Flexie.md), [acționare](Actionare.md), [role](Role.md), [riscuri atelier](atelier/Control.csv).
+
+
+## DECIZIE ACTIVĂ — 16.12.2026: LF pneumatic cu patru profile fixe 20×20 mm (LF-AIR20)
+
+**Decizie explicită a utilizatorului, ulterioară R39-C:** reproiectează longitudinalul pentru ambele formate prioritare (500×900 și 700×1400 mm, frotir 500–600 g/m²) prin jeturi de aer, nu cu lame. R39-C, Jensen cu lame și celelalte arhitecturi rămân documentație de comparație, nu sarcini de reconstruit înainte de această variantă. F1/F2 rămân în backlog pentru integrare după calificarea LF; păstrează deciziile tehnice despre ele din auditul funcțional. Nu se autorizează fabricația sau achiziția pe baza acestui studiu.
+
+### A. Arhitectura decisă
+- Masă plană cu benzi longitudinale fixe pe lățimea utilă, inclusiv sub șabloane și sub aripi; fără benzi care se deplasează lateral, fără rampe laterale portante mari, fără lame longitudinale / patine / actuatoare / mecanisme de revenire. Păstrează pe cât posibil un singur motor pentru alimentare și LF, cu traseu continuu și viteze periferice corelate. Oprire controlată la pliu inițial; optimizarea plierii din mers numai după probe.
+- Patru distribuitoare longitudinale FIXE, profile pătrate 20×20 mm exterior (preferință constructivă inox neted, material, grosime și calificare ca element pneumatic de stabilit), două pe fiecare latură, la pozițiile pentru format mic și mare. Doar perechea corespunzătoare rețetei este alimentată; două impulsuri separate stânga/dreapta, nicidecum simultane. Nicio ridicare activă a profilelor. Alimentare unică la mijlocul lungimii fiecărui profil, de jos sau din lateral într-o zonă liberă, debit împărțit spre cele două capete etanșe. Prinderi demontabile fără piese proeminente în calea textilului. Patru supape independente; eventual zonare pneumatică numai dacă măsurarea o cere.
+- Fața superioară a fiecărui profil aproximativ la nivelul feței superioare a șablonului relevant, NU la +50 mm arbitrar; înălțimea rezultă din geometria șablonului și a tivului. Orificii pe zona superioară/interioară care chiar injectează aer sub aripa textilă, orientate spre centru și ușor în sus; 15–25° este interval de încercare, nu cotă de găurire. Capetele de intrare și ieșire netezite/racordate progresiv cu piese fără muchii/praguri. Nu închide zona duzelor sub o rampă. Evită agățarea frotirului în bavuri, cordoane, capete, racord și găuri. Verifică dacă direcția jetului rămâne corectă când materialul se sprijină pe profil.
+- Două șabloane superioare subțiri, libere în aval, cu poziții confirmate pentru cele două formate; reglaj simetric existent adaptat numai dacă e necesar. Pe durata plierii sunt fixe. Nu se schimbă poziția fără zonă liberă. Un grilaj superior permeabil la aer sau dispozitiv de retenție a primei aripi se introduce numai dacă testul arată ridicare/desfacere, fără blocarea extragerii. Nu adăuga prese sau alte actuatoare preventiv.
+
+### B. Audit geometric P0 — conflict între cele patru profile și benzile fixe
+- Pentru pliu ideal în trei părți egale, la W500 axele pliurilor ar fi X=±83,33 mm față de centrul longitudinal, iar la W700 X=±116,67 mm; diferența de 33,33 mm pe fiecare latură. Acestea sunt axe teoretice de pliere, NU axe ale țevilor. Pozițiile reale ale duzelor vor avea offset exterior către aripă optimizat din secțiuni și probe. Folosește rețetele și dimensiunea finală cerută (nu presupune W/3 dacă se dorește altă suprapunere).
+- Dacă offsetul este identic pentru cele două formate, profilele de 20 mm lasă doar ~13,33 mm între ele. O bandă existentă de 51 mm nu încape în acel rost; nici o bandă nominală de 13 mm nu are automat joc suficient la urmărire. Reproiectează distribuția benzilor fixe pe lățime, inclusiv rolele, distanțierele, ghidajele și întinzătoarele; nu obliga montarea unei benzi între cele două profile dacă susținerea poate fi validată altfel. Nu conserva mecanic cele șase benzi vechi doar pentru că existau. Optimizează pozițiile și lățimile pe ambele formate și verifică deplasarea axială la tensionare.
+- La W700 profilele W500 nealimentate pot fi sub zona centrală, sub șablon sau pe linia pliului: riscul principal este să ridice prosopul din contactul cu benzile centrale, să împiedice trecerea pe sub șablon ori să formeze o cută nedorită. La W500 verifică intrarea excentrică și eventualul contact cu profilele exterioare W700 nealimentate. Modelează secțiuni pentru fiecare profil activ/inactiv, + toleranțe și tiv măsurat. În caz de imposibilitate, testează offset diferențiat, distribuție alternată a benzilor, înălțimi fixe adaptate și/sau două zone longitudinale succesive; acestea sunt alternative documentate doar după ce configurația de bază a fost testată, nu revenire automată la profile mobile/lame. Nu masca o incompatibilitate cu o simulare textilă rigidă.
+- Verifică gabaritul de montaj al racordului median sub masă, între retururile benzilor, traverse, tamburi și cadrul existent; verifică schimbarea de bandă, curățarea scamelor, demontarea profilelor, accesul la fitting și capete. Profilul pătrat are avantajul prinderii simple și al orientării fixe a duzelor, dar muchiile trebuie să fie rotunjite/netezite.
+
+### C. Alimentare centrală și distribuție aer — calcul preliminar, nu dimensionare finală
+Alimentarea mediană este o alegere bună: două ramuri cu lungime aproximativ L/2 și debit aproximativ Q/2, cu pierderi mai mici și simetrie potențială față de alimentarea dintr-un capăt. **Nu garantează uniformitatea**: racordul, jetul la intrare, scurgerea axială variabilă, presiunea tranzitorie, perforațiile acoperite de material și scamele pot modifica debitul. Modelul trebuie să compare alimentarea centrală și unilaterală folosind aceleași valori; validează presiunea/debitul la mijloc și spre ambele capete în timpul impulsului, nu doar static.
+- Exemplu de geometrie: 20×20 exterior cu perete ipotetic 1,5 mm -> interior 17×17, A≈289 mm² (neglijând razele colțurilor). Pentru L=1.400 mm, volum aproximativ 0,405 L; lungimea activă trebuie dedusă din lungimea reală, toleranțe, oprire, tiv și racorduri, nu înghețată la exact 900/1.400 mm. Profilele pentru formatul mic pot fi mai scurte. Testează lungimi active adecvate și eventual zonarea numai dacă e justificată.
+- Exemplu de sensibilitate **fără prescripție de găurire**: 36 orificii egale Ø1,0 / Ø1,5 / Ø2,0 mm ar însuma ~28,3 / 63,6 / 113,1 mm², adică ~14,1 / 31,8 / 56,5 mm² pe ramură. Compară cu aria de curgere reală a racordului, supapei și furtunului. Un port/filet nominal sau diametru exterior de furtun nu indică aria efectivă. Debitul variază cu pătratul diametrului: mărirea de la 1 la 2 mm înseamnă de patru ori aria și, la aceeași presiune locală și regim, aproximativ de patru ori debitul.
+- Model de ordin de mărime: aer ideal la 20°C, presiune locală ipotetică 4 bar absolut, descărcare la atmosferă, Cd ipotetic 0,7; în regim strangulat, ~33 L/min aer liber la 20°C și 1 atm pe mm² de orificiu. Cele trei arii de mai sus ar cere circa 0,93 / 2,10 / 3,73 m³/min pe O SINGURĂ bară dacă presiunea se menține. Un impuls ipotetic de 0,3 s ar consuma ~4,7 / 10,5 / 18,7 L aer liber, plus umplerea distribuitorului dacă este depresurizat. Acestea sunt exemple ideale de sensibilitate, nu setări, debit real, presiune recomandată sau consum măsurat. Folosește presiune absolută în model; distinge debitul instantaneu de media pe ciclu, condițiile de referință Nl/min și FAD-ul compresorului. Referință ecuație curgere compresibilă: https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/ .
+- Dimensionează din măsurătoare și calcul: număr/pas/diametru/poziție duze, pierderea de presiune pe fiecare ramură, secțiunea racordului central, debit nominal/comportament supapă (date ISO 6358 sau curbe furnizor), furtunuri, regulator, filtru, eventual rezervor tampon certificat, capacitate și ciclu de lucru compresor. Nu presupune că 20 mm exterior asigură singur debitul și nu încerca să compensezi lipsa debitului prin creșterea necontrolată a presiunii. Un rezervor improvizat din profil nu este acceptat. Verifică rezistența la presiune a fețelor plane, colțurilor, orificiilor, sudurilor și capacelor, oboseală la impulsuri și etanșeitatea, conform evaluării de risc și cerințelor aplicabile; folosește componente certificate acolo unde este necesar. Dacă profil comercial necalificat nu poate fi justificat, păstrează forma/montajul de 20×20 ca țintă și propune un distribuitor calificat sau presiune de lucru validată. Nicio probă sub presiune fără procedură sigură, protecție, limitare de presiune, izolare/depresurizare și verificare de specialist.
+- Propune măsurarea uniformității jeturilor (presiune dinamică și debit/forță pe puncte repetabile) la capete și mijloc, cu și fără textile. Prag inițial de studiu: variație a debitului/forței între poziții ≤±10% față de media la aceeași rețetă, de confirmat după corelarea cu pliu. Dacă distribuția nu e bună, optimizează restricțiile/duzele și pierderile înainte de a mări presiunea sau a multiplica racordurile. Monitorizează zgomot, condens, scame, uzură și consum de aer.
+
+### D. Secvență și validare
+1. Selectare rețetă W500/W700 (lungime, lățime, toleranță de centrare). Confirmare poziție șabloane, disponibilitate F1, presiune stabilă și stare sigură. Dacă se amestecă formatele, schimbă șabloanele numai când zona este liberă; cele patru profile și benzile NU se mișcă. Inițial, operare pe loturi este acceptabilă dacă schimbarea automată e încă nevalidată.
+2. Alimentare și poziționare cu encoder + senzori; verifică front/coadă în câmpul de pliere și oprirea benzilor, fără pierderea aderenței. Activează doar bara stângă selectată; pulsează și lasă materialul să se așeze, apoi bara dreaptă selectată. Timpul impulsului/pauzei se califică experimental. Nu deduce captura din simpla deschidere a electrovalvei; confirmă rezultatul la prototip prin cameră/senzor adecvat și criteriu măsurabil. Nu activa bara nepotrivită; nici două bare simultan în versiunea inițială.
+3. Ambele supape închise; confirmă pachetul liber, repornire lină și ieșire din capetele libere ale șabloanelor; transfer F1 după calificare. Interblocare în caz de format incert, presiune insuficientă, blocaj, lipsă confirmare sau pierdere energie; prevenire repornire neintenționată. Evită suflarea celui de-al doilea prosop care se află încă în câmpul precedent. Optimizarea din mers/opririlor următoare e ulterioară.
+4. Probe întâi pe o secțiune reprezentativă cu toate cele patru profile, banda reală, ghidaj, tiv, apoi pe lungimea utilă integrală și ambele formate; verifică inclusiv al doilea jet care poate desfăcea primul pliu. Măsoară centrare (0, ±3, ±10, ±20 mm și rotire), forțe de tragere, presiune/debit în impuls, video stânga/dreapta, poziții margini, suprapunere, dimensiune pliată, timp ciclu și consum aer. Mase nominale (fără variația umezelii/tivului): 0,225–0,270 kg și 0,490–0,588 kg; folosește eșantioane reale spălate. Testează frecarea și tracțiunea cu toate profilele montate și jet oprit/pornit. R39-C vechi nu are rezultate transferabile automat.
+5. Criterii preliminare: fără agățare, pierdere tracțiune, ridicare a centrului, pliu nedorit, desfacere primă aripă sau blocare la extragere; limitele de calitate ale pachetului stabilite din rețetele aprobate. Înregistrează rata de reușită și defectele, nu declara industrial validat înainte de testele de repetabilitate și anduranță. Formatele 900×1800 și 1000×2000 rămân analiză viitoare, nu promite compatibilitate cu numai patru bare dimensionate pentru primele două.
+6. Livrează revizie CAD nouă parametrizată, păstrează R39-C intact; secțiuni frontale și longitudinale cu fiecare format, toate profilele active/inactive, benzi, șabloane, racorduri și anvelopă textil. Verifică geometria reală și componente comerciale 1:1, BOM diferențial (eliminate lame, cilindri LF, patine, suporturi speciale; adăugate bare fixe, valve, racorduri și ghidaje conforme), schema pneumatică, model de debit și secvența PLC, plan probe, registru de riscuri și cost comparativ. Arată ce e dovedit și ce e NEVALIDAT. Nu genera desene de debitare aprobate până la calificarea critică LF.
+
+### E. Documentarea industrială de referință pentru noua variantă
+- [US5556360A – High production folder construction](https://patents.google.com/patent/US5556360A/en): bare de aer opuse, situate sub aripi; suflare secvențială peste ghidaje, reglajul distanței barelor și șabloanelor, control din senzori, oprire minimă. Fig. 5–6 pentru secțiune și relația bară/ghidaj. Nu demonstrează profilul pătrat fix cu două poziții sau alimentarea centrală propusă.
+- [US5300007A – Folder construction](https://patents.google.com/patent/US5300007A/en): grilaj superior permeabil pentru limitarea ridicării și ghidarea aripii; verifică fig. 11–14 și efectul asupra pachetului.
+- [Texfinity t.Towel, broșură p.3](https://www.texfinity.com/media/dragdrop/2015_04_23/t.Towel%20folder%20English.pdf#page=3): pliu primar cu aer pulsatoriu peste șabloane, două pliuri transversale cu inversarea benzilor și jet; confirmă principiul industrial, nu cote ale ATF.
+- [Electrolux 1.3 SN14945](https://tools.electroluxprofessional.com/Mirror/Doc/ELS/OM/OM_Towel_Folder_1.3_SN14945_GBFR.pdf): verifică mecanismul de suflare, reglaje și secvențe. [B&C PF manual](https://bandctech.com/Manuals/PF-Commercial-Small-Piece-Folder-Manual.pdf) pentru rețete, role, F1/F2; [Yamamoto FT12B manual](https://www.onomichi-yamamoto.co.jp/file/manual_dl?file=FT12B_J_Installation_Operation+and+Maintenance+Instructions_1.0.7.pdf&pk=532), [portal CAD](https://www.onomichi-yamamoto.co.jp/download/manual/), [DXF FT12B](https://www.onomichi-yamamoto.co.jp/file/manual_dl?file=FT12B.dxf&pk=217) (DXF neinspectat, nu proiect de execuție confirmat).
+- [HJ Weir piese/service](https://www.weirlaundry.co.uk/spares-and-servicing/), [Automa 1982 US4573959A](https://patents.google.com/patent/US4573959A/en) pentru cercetare istorică și comparație. Dosarul de surse anterior, inclusiv Jensen, Electrolux/VEGA, Girbau, CLM, Baiqiang/Sea Lion, OLMA, B&C, Yamamoto, CAD China, imagini, coduri și piste de transfer, rămâne integral. Reconstrucția Jensen din cataloage este cercetare comparativă, nu condiție de blocare a implementării LF-AIR20. Respectă licențele și nu substitui cote estimate celor confirmate.
+
+**Limite:** aceasta este o decizie de arhitectură și un audit de fezabilitate preliminar; nici simularea CAD nouă, nici dimensionarea finală pneumatică, nici probele fizice nu au fost efectuate.
+
+---
+
+> **Arhivă tehnică păstrată:** secțiunile 0–8 de mai jos păstrează cercetarea externă și măsurătorile R39-C de dinaintea deciziei. Instrucțiunile vechi despre preferința lamelor, cursa, sprijinul lateral antrenat sau cumpărarea unui model nu prevalează asupra deciziei LF-AIR20. Nu pierde referințele originale.
 
 ## 0. Cum se utilizează dosarul
 
@@ -18,7 +64,7 @@ Acest audit consolidează cercetarea externă din conversațiile din 16 decembri
 
 Linkurile externe sunt centralizate din cercetarea anterioară; unele necesită cont, abonament ori acces regional. Nu s-au achiziționat arhive, nu s-a obținut proiectul industrial complet și nu s-au descărcat toate fișierele CAD. Imaginile de mai jos sunt linkuri către planșe publice originale (pot să nu se încarce inline); nu sunt capturi reconstituite. Nu redistribuim arhive sau manuale comerciale cu drepturi neclarificate. Pentru utilizarea comercială, verificare licență și libertate de operare, inclusiv brevete active în jurisdicțiile relevante.
 
-## 1. Rezumat executiv și decizia cerută Codex
+## 1. Rezumat executiv istoric — anterior deciziei LF-AIR20
 
 Cea mai mare valoare practică nu este încă un brevet generic, ci convergența între:
 1. **Jensen Butterfly / Tematic / ALPHA T5:** lame longitudinale culisante, șabloane reglabile, sprijin lateral antrenat; cataloage de piese cu cilindri, axe, curele și repere.
@@ -31,9 +77,9 @@ Cea mai mare valoare practică nu este încă un brevet generic, ci convergența
 8. **OLMA:** reglarea șabloanelor, ghidarea și tensionarea benzilor, desene de layout.
 9. **CAD public pentru ultima stație a unui pliator de cearșafuri:** de inspectat ca referință F2, nu ca mașină completă.
 
-**Decizie:** nu înlocui R39-C automat cu o soluție externă. Compară experimental LF39C cu o alternativă de sprijin lateral antrenat, de tip Jensen. Păstrează F1 și F2 suspendate până când LF poate alimenta, plia și elibera prosop real repetabil. Nu genera comenzi de materiale sau DXF de atelier aprobate pe baza acestui document.
+**Decizie istorică (depășită pentru LF):** această comparație surse rămâne utilă; arhitectura activă de studiu este LF-AIR20 din secțiunea de mai sus. Nu se autorizează fabricația.
 
-## 2. Starea actuală din repository (R39-C)
+## 2. Starea CAD de bază în repository (R39-C, istoric pentru noul LF)
 
 Conform [README R39-C](README.md), nu mai există role presoare longitudinale, benzi laterale repoziționate sau rampe lungi în soluția activă. Alimentatorul R17 are benzi proprii; LF are șase benzi de 51 mm pe tamburi comuni, racorduri scurte de 240 mm, două lame portante și șabloane libere la ieșire. La schimbarea formatului, racordurile sunt deplasate în gol; în timpul pliului rămân fixe. Benzile se opresc la pliere; prima lamă trebuie să elibereze tivul și să revină integral înaintea celei de-a doua. Nu porni evacuarea înainte de eliberarea ambelor lame.
 
@@ -50,7 +96,7 @@ Simularea transversală internă: 72/72 aripi la centru sau ±3 mm au îndeplini
 
 **Interpretare:** tracțiunea, depunerea tivului și centrarea sunt blocajele reale, nu simpla alegere a cilindrului. În proiectul comercial de referință, transportul lateral activ poate rezolva o problemă pe care lama portantă pasivă R39-C o lasă deschisă.
 
-## 3. P0 — documente de citit înainte de următoarea revizie LF
+## 3. Documente de referință industrială — catalog păstrat; prioritizare conform LF-AIR20
 
 ### 3.1 Jensen: familia Butterfly / Tematic / ALPHA
 
@@ -400,56 +446,13 @@ Căutări de reluat:
 
 Criterii obligatorii de achiziție: dovadă autorizare și licență de fabricație, video al utilajului funcțional, capturi cu carcasa ascunsă, arbore ansamblu, listă completă de fișiere, piese parametrice, desene de execuție cu toleranțe, tablă desfășurată/DXF, BOM, pneumatică/electrică, software dacă licențiabil, procedură de montaj și reglare. Preferă un extras de probă și verificarea ansamblului înaintea plății. Nu solicita documentație internă fără acordul titularului.
 
-## 9. Plan de lucru pentru Codex — prioritate LF, nu relansare F1/F2
+## 9. Plan de lucru actualizat pentru Codex — LF-AIR20
 
-### 9.1 Matrice de alternative
+1. Citește decizia activă A–E de la început și promptul asociat. Arhivează R39-C și folosește o revizie parametrică nouă. Nu relansa dezvoltarea lamelor culisante.
+2. Prioritizează studiul geometric al celor 4 profile fixe, distribuția benzilor și interferențele cu profilul inactiv; dacă există conflict, compară alternative fixe înainte de orice mecanism mobil.
+3. Proiectează alimentarea centrală și distribuția jeturilor în ambele jumătăți; verifică debitul și secvența distinctă pe perechea mic/mare. Califică elementele sub presiune.
+4. Folosește sursele industriale ca referință pentru traiectoria materialului, tracțiune, șabloane, transport, reglaj, role și eventual F1/F2. Menține inventarul Jensen și catalogul de piese la nivelul disponibil, fără a bloca LF-AIR20. 
+5. Livrează calcule + secțiuni + CAD + BOM diferențial + plan probe reale + registru surse și riscuri. F1/F2 rămân suspendate până la calificarea LF, cu documentația păstrată. 
+6. Nu comanda componente și nu marca proiectul apt de fabricat: validarea pe material real și siguranța sunt obligatorii.
 
-| Variantă | Tracțiune / avantaj | Risc principal | Decizie |
-|---|---|---|---|
-| A: R39-C | 6 benzi centrale, lame portante, simplă | μ minim ridicat, coada, tivul, centrare | Referință activă, test prioritar |
-| B: Jensen cu sprijin lateral antrenat | Transport activ pe margini, mai puțină tragere pasivă | repoziționare/uzură benzi, cursa lamelor, complexitate | Alternativă de test dacă A pierde rezerva; concept separat |
-| C: CLM cu lame electrice | poziții și viteză controlabile, acționări sub masă | rigiditate, cost, sincronizare și siguranță | Studiu cinematic separat, fără schimbare automată |
-| D: Sea Lion / Baiqiang reglaj | actuator comun și reglaj simetric | joc, blocare, poziționare repetabilă | Comparație cu șurubul opus existent; reglaj în gol |
-| E: aer sub margini pentru W500 | reducere elemente mobile | variație frotir, presiune, zgomot, tiv | Banc/test funcțional; nu soluție implicită |
-| F: clapete pivotante / formatori diagonali | posibil pliere din mers | spațiu, blocare textil, alt flux | Numai alternativă dacă A/B nu sunt viabile |
-
-### 9.2 Probe pe material real — fără debitarea unui ansamblu complet înainte de validare
-
-1. Măsoară pe materiale reprezentative: prosoape 500×900 și 700×1400 mm, 500–600 g/m², apoi 900×1800 și 1000×2000. Măsoară efectiv masa, grosimea liberă/comprimată, tivul, umezeala, deformarea după spălare și variația dimensiunilor. Nu presupune nominalele.
-2. Determină aderența statică/dinamică pe **ambele** mese și rezistențele pe racord, lamă, talpa șablonului. Folosește forță măsurată și sarcină normală documentată; repetă pe prosoape diferite, sensuri și viteze. Separă alunecarea pe bandă de rezistența la trecerea tivului. Măsoară efectul susținerii cozii.
-3. Actualizează modelul tracțiunii R39 cu distribuțiile măsurate; caută rezervă în cazul defavorabil, nu doar medie. Compară A și B (sprijin lateral antrenat) cu aceleași condiții. Nu interpreta μ=0,615 ca specificație de achiziție validată.
-4. Înregistrează video frontal/lateral cu repere dimensionale: alimentare, oprire, lamă stânga avansată, depunere tiv, revenire, lamă dreapta, revenire, evacuare. Măsoară deplasarea corpului și a primului pliu în timpul celui de-al doilea. Confirmă că pachetul nu este tras înapoi.
-5. Centrare: test la 0, ±3, ±10, ±20 mm, inclusiv introducere oblică. R39 cere realiniere la ±20 mm; compară ghidaje și senzor de lățime/margine înainte de intrare. Nu tolera abaterea prin creșterea arbitrară a cursei.
-6. Reglaj format: confirmă pozițiile racordurilor, șabloanelor și lamelor pentru toate rețetele, cu transport oprit și fără textil. Verifică repere, joc, rigiditate și repetabilitate. Dacă adoptăm piepteni mobili, compară schimbarea în gol, cu mișcare controlată a benzii numai dacă ghidarea și siguranța o permit. Aceasta este alternativă, nu geometrie R39-C.
-7. Acționări: măsoară forța necesară la cursă completă, inclusiv frecare și tiv. Dimensionează cilindru/motor după curba de forță, viteză, inerție și pierderi. Pentru pneumatică lungă, verifică flambaj, sarcini laterale (preluate de ghidaj, nu tijă), amortizare și lungime instalată. Pentru electric, dimensionează cuplu și accelerație, referențiere, reținere, interblocări.
-8. Control: oprire și confirmare alimentare, lamă stânga home înainte de dreapta, ambele home înainte de evacuare; senzor blocaj, pierdere presiune, pană de curent, reluare manuală, temporizări numai cu confirmare poziție. Reproiectează circuitele de siguranță separat; evaluare de risc, apărători pentru strivire/antrenare, oprire de urgență și prevenirea repornirii. Consultă specialist în securitate de mașini și standardele aplicabile înainte de probe motorizate.
-9. Propune criterii măsurabile (de aprobat): repetabilitate pliu, pachet eliberat, rezervă de tracțiune, fără blocaje, recuperare sigură, ciclu și consum aer. Începe cu serii mici instrumentate, apoi test de anduranță și eșantion suficient pentru o rată de blocare relevantă. Nu pretinde productivitate industrială înainte de test.
-
-```mermaid
-flowchart TD
-  A["Confirmare rețetă și poziții"] --> B["Alimentare / măsurare / centrare"]
-  B --> C{"Poziție și tracțiune conforme?"}
-  C -- Nu --> X["Oprire controlată / realiniere"]
-  C -- Da --> D["Oprire benzi LF"]
-  D --> E["Lamă stânga: depunere, revenire confirmată"]
-  E --> F["Lamă dreapta: depunere, revenire confirmată"]
-  F --> G{"Ambele lame retrase și pachet liber?"}
-  G -- Nu --> X
-  G -- Da --> H["Evacuare LF; interfață F1 de studiat ulterior"]
-```
-
-### 9.3 Livrabile Codex
-
-- [ ] Creează registru de surse deduplicat cu URL, producător, model, ediție, pagină/figură, reper, unități, tip M/P/C/B/T și stare: neconsultat / verificat text / verificat planșă / fișier inspectat / confirmat prin probă. Marchează linkurile expirate, nu inventa repere.
-- [ ] Extrage în tabel tehnic doar cotele verificabile din Jensen, Electrolux, Girbau, Yamamoto și B&C; atașează referința exactă, fără a copia manualele integral în repo public.
-- [ ] Compară secțiunea LF39C cu secțiunea Jensen din brevet și imaginile Electrolux/Girbau. Notează explicit diferențele de sprijin lateral, poziția lamei, frecarea și eliberarea tivului.
-- [ ] Propune două soluții distincte A/B, fără a modifica R39-C până la decizie documentată. Pentru fiecare, descrie BOM diferențial, cost estimat separat de prețuri verificate, riscuri și probe.
-- [ ] Analizează mecanismele de reglaj cu șurub opus, curea cu ramuri opuse și biele; nu confunda cursa de reglaj și cursa de pliere.
-- [ ] Măsoară tracțiunea pe textile reale înainte de optimizarea finală a lamelor sau alegerea motoarelor.
-- [ ] Inspectează CAD-ul Bed Sheet Folder doar dacă se poate obține legal; inventariază fișiere, verifică unități, arbori de ansamblu, geometrii și licență. Pune analiza F2 în backlog.
-- [ ] După validarea LF, deschide separat audit F1/F2 și stivuitor: B&C p.50–52, Yamamoto FT12B p.41–43, Girbau p.61–71, CN222225545U, CN107503101A, CN202429664U și CN203199767U.
-- [ ] Nu transforma imaginile în cote de debitare prin scalare arbitrară. Nu comanda piese sau elibera fișiere de fabricație pe baza cercetării.
-- [ ] Verifică și arhivează doar sursele a căror redistribuire este autorizată. Păstrează în repo public linkuri și propriile analize; sursele comerciale pot fi păstrate separat în condițiile licenței.
-- [ ] În noua revizie notează ce ai adoptat, ce ai respins și de ce, cu dovadă; dacă o sursă este contradictorie, consemnează contradicția.
-
-**Concluzie:** cercetarea demonstrează existența mai multor arhitecturi industriale și a documentației de service detaliate, nu existența unei arhive CAD comune tuturor mărcilor. Proiectul industrial complet, cotat și licențiat rămâne neidentificat. Acum avem suficiente referințe pentru a testa critic arhitectura LF39C și a evita copierea nevalidată a mecanismelor. Prioritatea este tracțiunea măsurată, centrarea și depunerea/eliberarea repetabilă a prosopului; abia apoi F1/F2, transmisie și stivuire.
+**Concluzie:** cercetarea industrială rămâne utilă; abordarea LF-AIR20 este decizia de proiectare curentă, nevalidată fizic. Proiectul industrial complet extern rămâne neidentificat.
