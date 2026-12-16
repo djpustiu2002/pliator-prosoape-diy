@@ -1,0 +1,25 @@
+reper;buc;tip;date nominale mm;stare
+C01;6;cumpărat;benzi 51 × 1,4 ipotetic, axa neutră calculată pentru două role Ø58;fără comandă până la verificarea materialului
+C02;1;fabricat;manta Ø58/53 L902 față;potrivire dop de stabilit
+C03;1;fabricat;manta Ø58/53 L458 spate;potrivire dop de stabilit
+C04;4;fabricat;dop Ø53 × 8 alezaj Ø20,04;ajustaj și sudură de probat
+C05;1;fabricat;arbore față Ø20 × 1088;de verificat transmisie și reținere axială
+C06;1;fabricat;arbore spate Ø20 × 570;de verificat reținere axială și reglaj
+C07;4;cumpărat;ASAHI KFL004 două găuri, ax Ø20;model furnizor, vezi Ajustaj.json
+C08;2;fabricat;lamă portantă T2,5 profil knife;rigiditate și cuplaj în lucru
+C09;2;fabricat;profil 20 × 60 × 2 L2113,07;suport lamă, găuri pereche neeliberate
+C10;2;fabricat;șablon 40 × 4 × 2265,07 în proiecție;3,5 oțel și 0,5 strat ipotetic, locașuri de finisat
+C11;2;fabricat;racord L240 proiectat T1,5, variantă stânga/dreapta;profilul depinde de h și cote, nu se taie din proiecție
+C12;4;fabricat;bază reglaj racord 221 × 28 × 6;fante, control ligament
+C13;4;fabricat;sanie racord 115 × 20 × 12;două poziții de filet M6
+C14;8;cumpărat;M6 × 16 și bucșe 8/6,1 L6,15;lungime angajată și ghidare de verificat
+C15;1;fabricat;șurub transversal dublu Tr16×4, corp L956, fusuri Ø8;interfață motor, flancuri și fixare axială deschise
+C16;2;fabricat;piulițe filet stânga și dreapta;corp 32 × 28 × 24 de studiu
+C17;2;cumpărat;SKF W608-2Z 8 × 22 × 7;gabarit lagăre șurub
+C18;2;cumpărat;SMC MY1B25-400Z;comparație de cursă, vezi Actionare.md
+C19;4;cumpărat;patine HGW15CC pe patru tronsoane;gabarit și găurire de reconfirmat pe cod livrat
+C20;1;ansamblu;reglaj simetric șabloane, motor curea două fulii patru patine;gabarit de studiu
+C21;1;ansamblu;antrenare tambur LF cu suport și transmisie;interfață de studiu
+C22;1;fabricat;placă de alunecare lățime 374 × 2,6;control săgeată, vezi Role.md
+C23;9;fabricat;traverse placa 22 × 10,2 × 2 L362;verificat semifabricat și fixări capete
+C24;1;set;rest profile plane cotate în Profile.csv;referințe suprapuse BOM, nu însumați de două ori

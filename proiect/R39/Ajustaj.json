@@ -1,0 +1,18 @@
+{
+  "STEP": "KFL004.stp",
+  "sha256": "7e8714285cef06be4d679a18ce7d281e114c9fad65070e677c9d37a86dd1cddd",
+  "intersectii": {
+    "19.98": {
+      "solide_comune": 0,
+      "mm3": 0.0
+    },
+    "20.0": {
+      "solide_comune": 0,
+      "mm3": 0.0
+    },
+    "20.02": {
+      "solide_comune": 1,
+      "mm3": 12.888732734
+    }
+  }
+}

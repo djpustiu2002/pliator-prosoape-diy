@@ -1,0 +1,49 @@
+<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>R39-C · Traseul longitudinal</title>
+<style>body{margin:28px auto;max-width:1180px;padding:0 16px;font:16px/1.45 system-ui;color:#142c3c;background:#f1f5f6}h1{font-size:clamp(22px,3vw,34px);line-height:1.2;margin:.2em 0}b{color:#126e70}select{font:inherit;border:1px solid #c1ced3;padding:6px;border-radius:4px}label{display:inline-block;margin:5px 16px 5px 0}svg{display:block;width:100%;margin:12px 0;background:#fff;border-radius:10px}text{font:16px system-ui;fill:#17334b}.label{font-weight:bold;font-size:19px}.muted{fill:#4a6575;font-size:14px}a{color:#126e70}</style>
+<b>R39-C &nbsp; / &nbsp; PLĂCI PORTANTE &nbsp; / &nbsp; STUDIU</b><h1>Traseul prosopului între lame și șabloane</h1>
+<label>Format <select id="format"><option value="500">50 × 90 cm</option><option value="700">70 × 140 cm</option><option value="900">90 × 180 cm</option><option value="1000">100 × 200 cm</option></select></label>
+<label>Grosime <select id="layer"><option>3</option><option selected>5</option><option>8</option></select> mm</label>
+<label>Poziție <select id="pose"><option value="0">Alimentare</option><option value="1">Lamă stânga avansată</option><option value="2">Lamă dreapta avansată</option></select></label>
+<svg id="view" viewBox="0 0 1120 830" aria-label="Secțiuni de studiu"></svg>
+<p id="info"></p><p>În verde sunt benzile, în albastru lamele, în ocru racordurile de intrare și în gri închis șabloanele. Cotele sunt în mm. Verticala este amplificată. Desenul arată geometria nominală la grosime constantă. Conturul punctat reprezintă poziția articolului la oprire.</p>
+<p><a href="cadere/Monitor.html">Urmărește desprinderea tivului în modelul 2D</a> · <a href="tractiune/Schiuri.md">Ipotezele calculului de aderență</a></p>
+<script>
+const $=s=>document.getElementById(s),fmt=n=>n.toFixed(2).replace('.',','),teal='#158780',blue='#6a95bd',ink='#21394b',gold='#de9939';
+function draw(){
+ const w=+$('format').value,h=+$('layer').value,p=+$('pose').value,L=({500:900,700:1400,900:1800,1000:2000})[w],c=({3:8,5:10,8:14})[h],g=w/3-c,x=700-g/2,u=x-36,S=u+(p===1?g+32:0),D=1400-u-(p===2?g+32:0),left=17+2*h,right=17+3*h,A=X=>560+(X-700)*.85,B=Y=>74+(Y+625)*.31;
+ const belts=[529,586,643,706,763,820]; let t='';
+ const text=(x,y,n,cls='')=>t+='<text x="'+x+'" y="'+y+'" class="'+cls+'">'+n+'</text>';
+ const rect=(x,y,a,b,color,e='')=>t+='<rect x="'+x+'" y="'+y+'" width="'+a+'" height="'+b+'" fill="'+color+'" '+e+'/>';
+ const line=(x,y,a,b,color=ink,n=1)=>t+='<path d="M'+x+' '+y+' L'+a+' '+b+'" stroke="'+color+'" stroke-width="'+n+'"/>';
+ text(30,37,'01    Vedere de sus   ·   deplasare spre dreapta →','label');
+ text(790,37,'Lungime prosop   '+L+' mm');
+ const topX=X=>192-(X-700)*.21;
+ for(let a of belts)rect(B(-545),topX(a+51),B(2460)-B(-545),51*.21,teal);
+ for(let a of [x,1400-x-40])rect(B(-467),topX(a+40),B(1798)-B(-467),40*.21,ink);
+ for(let a of [u-377,1400-u])rect(B(-507),topX(a+377),B(-267)-B(-507),377*.21,gold);
+ for(let a of [S-377,D])rect(B(-265),topX(a+377),B(1806)-B(-265),377*.21,blue,'fill-opacity="0.88"');
+ rect(B(770-L/2),topX(700+w/2),L*.31,w*.21,'none','stroke="#aa3b33" stroke-width="2" stroke-dasharray="6 4"');
+ text(68,329,'Intrare');text(B(770)-62,329,'Centru Y770');text(B(1798)-45,329,'Capete libere');text(950,329,'Spre F1');
+ line(30,350,1090,350,'#c7d7de');
+ text(30,387,'02    Secțiune transversală la Y770','label');text(720,387,'Deschidere g = '+fmt(g)+'   ·   cursă '+fmt(g+32));
+ const Z=z=>556-z*3.2;
+ for(let a of belts)rect(A(a),556,51*.85,7,teal);
+ for(let a of [x,1400-x-40])rect(A(a),Z(h+4),40*.85,12.8,ink);
+ rect(A(S-377),Z(left),377*.85,8,blue);rect(A(D),Z(right),377*.85,8,blue);
+ line(A(700),407,A(700),566,'#a1aeb3');
+ text(56,426,'Stânga   +'+left);text(938,426,'Dreapta   +'+right);
+ text(30,590,'Z0 = suprafața benzilor centrale');text(650,590,'Șabloane 40 × 4   ·   6 benzi de 51   ·   fără role deasupra');
+ line(30,610,1090,610,'#c7d7de');text(30,648,'03    Profil longitudinal   ·   proiecții pe piste diferite','label');
+ const H=z=>783-z*2.35;rect(B(-545),783,B(2460)-B(-545),6,teal);
+ for (const z of [left,right]){for(let i=0;i<60;i++){let a=i/60;
+ rect(B(-507+i*4),H(3+(z+.25-3)*a*a*(3-2*a)),1.6,4,gold)}
+ rect(B(-265),H(z),B(1806)-B(-265),5.87,blue)}
+ for(let i=0;i<43;i++){let a=i/43;
+ rect(B(-358+i*6),H(h+9-5*a*a*(3-2*a)),2,9.4,ink)}
+ rect(B(-467),H(h+9),109*.31,9.4,ink);rect(B(-100),H(h+4),1898*.31,9.4,ink);
+ text(59,676,'Racord 240');text(300,676,'Sub șablon la intrare   '+(h+5));text(733,676,'Înălțime de lucru nominală   '+h);
+ text(54,814,'−507');text(B(-100)-14,814,'−100');text(B(1798)-14,814,'1798');text(977,814,'2460,64');
+ $('view').innerHTML=t;$('info').textContent='Poziția activă a muchiilor lamelor pe X este '+fmt(S)+' la stânga și '+fmt(D)+' la dreapta. Șabloanele rămân pe loc în timpul pliului. Racordurile scurte se reglează înainte de intrarea articolului.';
+}
+document.querySelectorAll('select').forEach(e=>e.onchange=draw);draw();
+</script></html>

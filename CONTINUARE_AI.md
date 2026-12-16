@@ -1,3 +1,13 @@
+# Continuare și verificare independentă · R39-C · 16 decembrie 2026
+
+**Etapa activă este [plierea longitudinală fără role presoare](proiect/R39/README.md).** Șase benzi centrale, două racorduri scurte, două lame portante și șabloane libere la ieșire. F1 și F2 rămân suspendate. Nu se debitează și nu se comandă piese după această revizie.
+
+[Secțiuni interactive](proiect/R39/Sectiuni.html) · [GLB pentru 50 × 90](proiect/modules/LF39/LF39C_500_feed.glb) · [STEP comprimat](proiect/R39/R39C_LF_500_STEP.zip) · [Tracțiune](proiect/R39/tractiune/Schiuri.md) · [Service](proiect/R39/Service_Girbau.md) · [Pregătire atelier](proiect/R39/atelier/Atelier.md)
+
+Prioritatea este măsurarea aderenței pe ambele mese, a frecării sub șabloane și a forței necesare susținerii cozii. La 50 × 90 cm rezerva calculată este mică. La ±20 mm abatere modelul nu atinge precizia cerută. Înregistrările de mai jos sunt istorice.
+
+---
+
 # Continuare și verificare independentă · R38 · 15 decembrie 2026
 
 **Audit independent R38 pentru R39 — prioritate P0:** [lame portante, transfer pasiv, depunere prin avans și revenire liberă](AUDIT_R38_PENTRU_R39_2026-12-15.md). Evaluați această variantă înainte de continuarea proiectării LF; R38 rămâne referință, nu eliberare la fabricație.

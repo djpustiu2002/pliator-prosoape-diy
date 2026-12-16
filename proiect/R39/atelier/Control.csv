@@ -1,0 +1,11 @@
+punct;ipoteza sau cerință;dovadă curentă;confirmare necesară;stare
+01;aderență fără role, μ comun minim 0,615 la pornire lentă;tractiune/Schiuri.md;forțe pe cele două benzi și pe ambele fețe reale;deschis
+02;250 mm pe R17, restul susținut;marjă 0,086 N la μ 0,70 pe W500;măsurați forța suplimentară de coadă și testați suportul amonte;deschis
+03;intrare sub șabloane h+5 și contact de la Y−100;Flexie.csv și Service_Girbau.md;forță maximă pe tiv, uzură în gol, tasare, etalonare talpă;deschis
+04;depunere și retur liber până la ±3;cadere/Cazuri.csv, centrul impus;urmărire video ambelor margini și eliberare reală;deschis
+05;±20 și oblicitate;Filtru.csv și 48 eșecuri de precizie la ±20;oprire înainte de intrare sau sistem de realiniere;blocat
+06;garda mantalei minim 10 la toate extremitățile;Role.md și Ajustaj.json;control după sudare și tensionare, toleranțe și retenție;deschis
+07;fixări și aliniere cu tablele;Audit_CAD.json și Audit_intern.json;închidere prinderi, jocuri, toleranțe, opritoare seriale și acces;blocat
+08;rețete și sincronizare;retete.py și Actionare.md;cote la cele două capete, confirmări independente, teste de pierdere semnal;deschis
+09;eliberare completă la ieșire;traseu idealizat până când coada depășește șabloanele;tracțiune și sincronizare pe transfer către F1;deschis
+10;protecții la zone de prindere și forfecare;Atelier.md;analiză risc și probe de securitate autorizate înaintea oricărei mișcări;blocat

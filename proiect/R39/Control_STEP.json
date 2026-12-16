@@ -1,0 +1,16 @@
+{
+  "fisier": "R39C_LF_500.step",
+  "sha256": "13ad24c9946753c616a8b6bc2100bea718900c1802ecfc4be791a999cbd22d39",
+  "solide": 344,
+  "fete": 173330,
+  "volum_reconstruit_mm3": 34456687.763946794,
+  "volum_sursa_mm3": 34456687.769677795,
+  "setari": {
+    "lf39": true,
+    "W": 500,
+    "phase": "feed",
+    "progress": 0,
+    "layer": 5
+  },
+  "metoda": "Recitire STEP fațetat, triunghiuri, muchii orientate în perechi, volum pozitiv, inventar și volum total. Fără verificarea completă a suprafețelor suport sau a ansamblului în OpenCascade."
+}
