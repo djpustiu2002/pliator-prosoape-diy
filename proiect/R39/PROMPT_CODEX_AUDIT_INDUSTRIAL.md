@@ -1,6 +1,6 @@
 # Prompt executabil Codex — ATF-01 / LF-AIR20 (16.12.2026)
 
-**Instrucțiune activă a proprietarului:** reproiectează LF fără lame longitudinale. Patru bare/profile pătrate 20×20 mm FIXE cu alimentare la mijloc, două pe fiecare latură (perechi pentru 500×900 și 700×1400 mm), masă plană cu benzi fixe, partea superioară a barelor la nivelul șabloanelor, racorduri progresive la capete, jeturi orientate spre centru ușor în sus, suflare secvențială. Citește integral [auditul consolidat actualizat](AUDIT_SURSE_INDUSTRIALE_2026-12-16.md), în special decizia activă A–E. Aceasta prevalează asupra instrucțiunilor anterioare de a conserva sau reconstrui lamele. Nu este autorizare de fabricație.
+**Instrucțiune activă a proprietarului:** reproiectează LF fără lame longitudinale. Patru țevi ROTUNDE FIXE cu alimentare la mijloc, două pe fiecare latură (perechi pentru 500×900 și 700×1400 mm), masă plană cu benzi fixe, partea superioară a barelor la nivelul șabloanelor, racorduri progresive la capete, jeturi orientate spre centru ușor în sus, suflare secvențială. Citește integral [auditul consolidat actualizat](AUDIT_SURSE_INDUSTRIALE_2026-12-16.md), în special decizia activă A–E. Aceasta prevalează asupra instrucțiunilor anterioare de a conserva sau reconstrui lamele. Nu este autorizare de fabricație.
 
 **Supliment prioritar obligatoriu:** citește [REPERE_LF_AIR20_INDUSTRIALE_2026-12-16.md](REPERE_LF_AIR20_INDUSTRIALE_2026-12-16.md) și [registrul CSV](REPERE_LF_AIR20_COTE.csv). Deschide desenele OEM Chicago p.19–21 și service fig.7-18/19, manualul Foltex AT230, Electrolux SN14945 §§5.5/5.6 și desenele brevetelor US/CN; livrează cote și poziționare relativă prin plan, secțiuni X-Z/Y-Z proprii, cu câmpuri pentru necunoscute. LOW/HIGH Chicago nu confirmă înălțimi sau formate diferite; cotele ATF ale pliurilor nu sunt axe de țevi. Verifică aerul pulsat cu ON/OFF distincte, nu transfera presiuni OEM la profil necalificat.
 
@@ -27,7 +27,7 @@ Dacă lipsesc măsurători, execută partea digitală posibilă și listează bl
 
 ## SUPLIMENT FINAL PRIORITAR — 16.12.2026: LF pneumatic, țevi rotunde și geometrie jet
 
-Proprietarul acceptă și țeavă rotundă; nu bloca proiectul la profil pătrat 20×20. Compară Ø20/22/25 mm și profilul existent, cu patru distribuitoare fixe în ciclu (două perechi pentru formate), alimentare mediană, coliere rotative blocabile și reglaje X/Z. Păstrează toate referințele anterioare. Nu autoriza fabricația.
+Decizie obligatorie a proprietarului: exclusiv țevi rotunde pentru distribuitoarele LF; elimină profilul pătrat din soluția activă. Compară Ø20/22/25 mm, cu patru distribuitoare fixe în ciclu (două perechi pentru formate), alimentare mediană, coliere rotative blocabile și reglaje X/Z. Păstrează toate referințele anterioare. Nu autoriza fabricația.
 
 ### Surse și sarcini noi
 - https://patents.google.com/patent/EP2392727A1/de — studiază barele 26/27, șabloanele 20/21, conul 28 și aripa 29: jetul inferior ascendent spre centru lovește aproximativ mijlocul aripii; investighează și aspirația centrală. Nu confunda aplicația șervețelelor cu validarea frotirului.
@@ -44,3 +44,6 @@ Proprietarul acceptă și țeavă rotundă; nu bloca proiectul la profil pătrat
 
 ### Livrabile obligatorii
 Actualizează registrul de cote cu sursă, pagină/figură, reper, unitate și statut C/D/E/N. Nu inventa CAD OEM, diametru/pas găuri sau coordonate din desene nescalate. Modelează parametric secțiuni pentru 500×900 și 700×1400, inclusiv rețeta finală reală (nu presupune treimi egale dacă ținta diferă). Compară bare sub nivelul benzilor cu bare ridicate la nivelul șabloanelor; păstrează masa plană și verifică agățarea tivului, bare inactive, rosturi și returul benzilor. Verifică poziția jetului față de mijlocul aripii, deflectoare, grilă, coliere, alimentare flexibilă mediană, acces service. Calculează debit instantaneu, pierdere presiune, Cv valve, rezervor certificat, uniformitate și consum mediu; nu aplica presiuni OEM unor bare necalificate. Plan de test pe frotir 500–600 g/m²: presiune, unghi, pas/diametru duze, ON/OFF, durată, decalaj, calitate pliu și repetabilitate. Livrează STEP/DXF proprii numai după verificarea interferențelor, BOM și raport de validare; păstrează Jensen și modulele F1/F2. Nu declara test fizic efectuat dacă nu a fost efectuat.
+
+
+**DECIZIE FINALĂ PREVALENTĂ:** distribuitoarele LF vor fi exclusiv țevi rotunde. Toate referințele anterioare la profil pătrat 20×20 sunt istorice, nu cerințe active. Diametrul și grosimea se dimensionează prin calcul și validare; păstrează alimentarea centrală și colierele reglabile, fixe în ciclu.
