@@ -4,6 +4,7 @@
 **Statut:** decizie de arhitectură LF-AIR20 și audit de soluții; **NU este o eliberare pentru fabricație**.  
 **Bază internă:** [README R39-C](README.md), [README proiect](../../README.md), [comparație](Comparatie.md), [Jensen](Jensen.md), [service Girbau](Service_Girbau.md), [service online](Service_online.md), [tracțiune](tractiune/Schiuri.md), [flexie](tractiune/Flexie.md), [acționare](Actionare.md), [role](Role.md), [riscuri atelier](atelier/Control.csv).
 
+> **Supliment prioritar de documentație (16.12.2026):** [repere dimensionale și desene industriale LF-AIR20](REPERE_LF_AIR20_INDUSTRIALE_2026-12-16.md) și [registru de cote CSV](REPERE_LF_AIR20_COTE.csv). Chicago Air Chicago Express (4 bare OEM, manual aliniere), Foltex AT230 (cote șabloane, aer pulsat), Electrolux SN14945 și brevete US/CN. Separă cotele verificate de parametrii proiectului; nu prelua automat dimensiuni/înălțimi ale altor utilaje.
 
 ## DECIZIE ACTIVĂ — 16.12.2026: LF pneumatic cu patru profile fixe 20×20 mm (LF-AIR20)
 

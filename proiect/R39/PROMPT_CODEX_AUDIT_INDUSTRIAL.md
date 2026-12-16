@@ -2,6 +2,8 @@
 
 **Instrucțiune activă a proprietarului:** reproiectează LF fără lame longitudinale. Patru bare/profile pătrate 20×20 mm FIXE cu alimentare la mijloc, două pe fiecare latură (perechi pentru 500×900 și 700×1400 mm), masă plană cu benzi fixe, partea superioară a barelor la nivelul șabloanelor, racorduri progresive la capete, jeturi orientate spre centru ușor în sus, suflare secvențială. Citește integral [auditul consolidat actualizat](AUDIT_SURSE_INDUSTRIALE_2026-12-16.md), în special decizia activă A–E. Aceasta prevalează asupra instrucțiunilor anterioare de a conserva sau reconstrui lamele. Nu este autorizare de fabricație.
 
+**Supliment prioritar obligatoriu:** citește [REPERE_LF_AIR20_INDUSTRIALE_2026-12-16.md](REPERE_LF_AIR20_INDUSTRIALE_2026-12-16.md) și [registrul CSV](REPERE_LF_AIR20_COTE.csv). Deschide desenele OEM Chicago p.19–21 și service fig.7-18/19, manualul Foltex AT230, Electrolux SN14945 §§5.5/5.6 și desenele brevetelor US/CN; livrează cote și poziționare relativă prin plan, secțiuni X-Z/Y-Z proprii, cu câmpuri pentru necunoscute. LOW/HIGH Chicago nu confirmă înălțimi sau formate diferite; cotele ATF ale pliurilor nu sunt axe de țevi. Verifică aerul pulsat cu ON/OFF distincte, nu transfera presiuni OEM la profil necalificat.
+
 ## 1. Sincronizare
 Verifică branch/commit, git status, AGENTS.md și modificările locale. Păstrează R39-C ca bază istorică și nu suprascrie munca utilizatorului. Creează o revizie separată în structura repo (de ex. LF-AIR20, numerotare conform HEAD), citește README, STATUS, fișierele CAD, rețetele, BOM, verificările existente și [auditul funcțional](../../AUDIT_FUNCTIONAL_MECANIC_R39_C_2026-12-16.md). Nu presupune că rezultatele de tracțiune ale lamelor se transferă.
 
