@@ -1,0 +1,28 @@
+Reper;4T;DUO;Tip;Decizie si limite
+Lame LF, ghidaje si cilindri;0;0;eliminat;doar longitudinal
+Presa centrala peste LF;0;0;exclus;nu inchide zona pliului
+Tub virtual Ø20 ID17 L1080;2;0;studiu;grosime si calificare presiune deschise
+Tub virtual Ø20 ID17 L1580;2;2;studiu;alimentare mediana ID13 rezervat
+Racord progresiv 125;8;4;propriu;netezire si fixare de verificat
+Colier in doua parti;8;4;propriu;2 strangeri pe capat
+Sa intermediara;4;2;propriu;Y734
+Cala nominala 1;12;6;propriu;reglaj Z in gol
+Traverse inferioare;5;3;propriu;gauri alungite X
+Traverse RHS sub pat;9;9;propriu;cate trei cale pe traversa
+Sablon 40x4 in pozitie de lucru;2;2;studiu;cale flexibila de calificat
+Punte cu fante si 2 blocuri;1;1;studiu;reglare manuala pe lot
+Banda centrala 42;6;6;achizitie;lungime si pretensionare de stabilit
+Banda suplimentara 26;0;2;achizitie;X ±160
+Banda laterala 45;6;6;achizitie;X ±249.5 ±301.5 ±353.5
+Pat banda;12;14;propriu;finisaj si fixare deschise
+Tambur Ø58 x 800;2;2;propriu;fara adaptarea C380
+Arbore Ø20;2;2;propriu;blocare axiala de confirmat
+Dop terminal tambur;4;4;propriu;prelucrare de stabilit
+Perete LF;2;2;studiu;5 mm local verificare structurala deschisa
+ASAHI KFL004;4;4;comercial;volum rezervat si gauri verificate pe STEP OEM
+Valve individuale 3/2 NC;4;2;functie;curba si timpi necalificati
+Furtun si priza mediana;4;2;functie;verifica golire si gabarit
+Izolare purjare reglare protectii;1;1;functie;proiect de siguranta separat
+Sistem encoder si senzori;1;1;functie;vezi secventa si masuratori
+Antrenare LF;1;1;functie;cuplu rapoarte si montaj neinchise
+F1 lama si F2;istoric;istoric;fara modificare;numai interfata de studiu

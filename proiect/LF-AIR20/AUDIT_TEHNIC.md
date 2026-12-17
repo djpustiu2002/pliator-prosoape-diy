@@ -1,0 +1,38 @@
+# Audit tehnic LF-AIR20 · studiu digital
+
+[Decizie și comparație](COMPARATIE_VARIANTE.md) · [Registre OEM](REGISTRU_SURSE.md) · [Brevete](BREVETE.md) · [Teste](control/PLAN_TESTE.md) · [Variantă compactă](COMPACT.md)
+
+**Nu se debitează, nu se comandă și nu se pun sub presiune piese după acest dosar.** Prima verificare urmărește compatibilitatea geometrică și secvența. Nu există încercări fizice. Nu se declară reproducere dimensională a unei mașini comerciale.
+
+## Ce s-a implementat
+
+Pentru cele două formate de bază folosim masa oprită, jeturi succesive orientate în sus și spre centru, pauză, confirmare, apoi avans. [Electrolux §5.5–5.6](https://tools.electroluxprofessional.com/Mirror/Doc/ELS/OM/OM_Towel_Folder_1.3_SN14945_GBFR.pdf#page=34) deplasează și țevile cu ghidajele. La ATF ele sunt fixe în ciclu. [Chicago PL-11](https://www.manualslib.com/manual/2483342/Chicago-Dryer-Air-Chicago-Express.html?page=21) documentează două familii de bare. Alegerea perechii după lățime, alimentarea mediană și cotele sunt ipoteze ATF. Am păstrat [schema pneumatică](aer/SCHEMA_PNEUMATICA.md), [timpi separați](control/SECVENTA.md) și verificarea că prima aripă nu se desface. F1 păstrează lama transversală. Transferul F1–F2 este activ, cu verificare de viteză liniară și deplasare diferențială.
+
+### Geometrie locală, în mm
+
+X0 este centrul, X global 700. Y crește în sensul transportului. Z0 este fața benzilor. Modelul LF separat are axele la −545 și 2460,64 pe planul local. La reintegrare corectați proiecția pe panta istorică, cu diferența de nivel 24,08961 pe 3005,64. Fiecare model reprezintă o poziție h5. [Rețetele](../R39/Retete.csv) folosesc g = W/3 minus 8, 10 sau 14 pentru h3, h5, h8. La h5 avem 156,67 și 223,33 între muchiile exterioare. Gabaritul final acceptabil și consumul în pliu rămân de măsurat.
+
+- Centrul câmpului Y770. Pentru W500, corp Y230…1310, perforări virtuale Y280…1260. Pentru W700, Y−20…1560 și Y30…1510. Ø20 × 1,5, ID17, capete închise geometric. Pozițiile virtuale Ø1,5 în STEP/DXF servesc calculului, fără desen de găurire aprobat. [Variante](Variante.csv) compară Ø20/22/25, coroane −2 și +12, unghiuri și axe diferite. Coroana sub bandă lasă jetul mic sub plan la intrarea în patul central în cazul 23°. Riscul de interceptare este mai mare. Ø20 păstrează spațiul cel mai mare, cu umplere mai rapidă în model.
+- 4T are 22 mm între suprafețele țevilor vecine, față de 13,33 pentru exemplul teoretic cu decalaje identice. Rămân 19,8 cu erorile de poziție și diametru asumate. Nu se introduce o bandă între ele. Rezerva la colier față de bandă este 3 mm după toleranțele ipotetice. Dreapta jetului mare lasă circa 3,23 mm față de țeava mică în calculul defavorabil la 21°. Conul jetului și tivul pot ocupa acest spațiu. Muchia șablonului mare rămâne la peste 31 mm de suprafața tubului mic în proiecție, fără garanție de contact textil.
+- [756 de secțiuni](Sectiuni.csv) variază abaterea până la ±20, rotația ±1°, h3/5/8 și surplus tiv 0/3/6. Intrarea șablonului la 22 mm coboară la 8. Până la 6 mm suplimentari de ridicare sau compresie pot fi necesari la tiv. Placa nominală 40 × 4, lungă de 2265, reprezintă forma de lucru. Două prinderi în amonte și capătul aval liber nu garantează menținerea cotei prin rigiditate. O consolă plană de 2 m din oțel cu E 200 GPa, 7850 kg/m³ ar da teoretic qL⁴/(8EI) de circa 578 mm sub greutatea proprie, în afara ipotezei de săgeată mică. **P0.** Verifică șablon flexibil sprijinit ca patină, curbură și presiune distribuită. Nu credita jocul de 8 mm pe toată lungimea fără acest calcul și probă.
+
+### Contact și retenție
+
+[Contact.csv](Contact.csv) cuprinde 2700 cazuri pe tangente și arce, cu și fără reazem exterior. Pentru 500 × 900, la ±20 mm, 1° și toleranțe, rezerva liberă la exteriorul tubului inactiv a trecut de la −1,99 mm la ±208 la +4,01 mm la ±202 pe traseul întins. Cu săgeată de 6 mm între bare rămân +2,30, cu 12 mm ajunge la −2,85. Este posibilă pierderea acoperirii complete a țevii inactive. Latura scurtă poate să nu atingă banda de la X227. Nu confunda această acoperire cu ratarea pliului.
+
+În [Tractiune.csv](Tractiune.csv) modelul explorează frecarea și pierderea de sarcină normală. La μ bandă 0,55, μ suprafețe 0,30, rezervă cerută 1,3 și 500 g/m², numai 252 mm centrali dau +0,008 N la W500 și −0,479 N la W700. Cu 304 mm centrali, DUO dă +0,224 și −0,143 N. Fracția de sarcină egală cu fracția de acoperire este doar ipoteză. Reazemul lateral la W700, masa șabloanelor, frecarea reală și suportul cozii sunt decisive. Măsoară forța la pornire și extracție cu material real. [Aripi](Aripi.csv) folosește braț la axa tubului. [Analiza rafinată](Comparatie_bare.csv) folosește prima întâlnire a jetului cu materialul.
+
+### Montaj, service și interferențe
+
+1. Reazeme transversale 30 × 20 × 2 și trei cale de 10 pe fiecare. S-au eliminat 16 interferențe inițiale de circa 427 mm³ între traverse și tuburi, prin coborârea profilului și separarea calelor. Conexiunile de capăt la obraji sunt suprafețe de interfață, fără tălpi și îmbinări finale. Paturile sub benzi cer finisaj, joc de rulare, prinderi și calcul de masă.
+2. Fante X ±1 la suporturi, cală Z de 1 în model, coliere pe fusuri Ø8 și oprire mecanică de proiectat. Capacele și piesele de racordare trebuie să fie demontabile pentru acces la șuruburi. Capăt progresiv de 125, cu palier 25 și rampă pe 100. Verifică fizic racordul transversal dintre suprafața plană și cea rotundă, muchiile, fixarea capacului și spațiul cheii. Elementul de contact de 0,5 este o rezervă de legătură.
+3. [Rigiditate](Rigiditate.csv) la E193 GPa, Ø20, racord cu 10 N ipotetici, fără reazem median, săgeți circa 0,59 și 2,08 mm. Se adaugă șa sub tub la Y734, la 36 de alimentare. Coloana cu reazem median presupune tronsoane egale și lipsa efortului furtunului. Nu acoperă abaterea reală de 36 mm, dilatarea, sudurile și găurile. Se verifică încărcarea furtunului și se reține axial fără blocarea dilatării.
+4. Intrare de jos la Y770 printr-un volum Ø20 cu liber 13, până la Z−135, între ramurile de retur. La ±2° și 63 mm până la retur, deplasarea teoretică este circa 2,2 mm. Spațiul nominal cel mai mic tub–bandă la 4T este 9 mm. Verifică gabaritul comercial complet, îndoirea, racordarea și traseul de demontare. [Calculul de aer](aer/CALCUL_AER.md) indică ID10 restrictiv. La W700 ipoteza ID13 cere Cv ≈6,15 pentru menținere, pe când tranzitoriul folosește intenționat Cv4. Nu sunt presiuni sau selecții aprobate.
+5. [ASAHI KFL004](https://www.asahiseiko.co.jp/system/download/caddata/bearings/KFL004.zip) are în STEP local găuri Ø10 la ±35,5 și gabarit 90 × 55, adâncime totală 23. În export sunt volume rezervate cu alezaj și găuri, fără copierea solidului producătorului. Fus Ø20, tambur între ±400, perete interior la ±430, lagăr la ±435. Distanța axială până la lagăr este 35 mm. Găurile Ø10,5 din pereți și M8 sunt de studiu. Filete, șuruburi de blocare, acces, tensionare, apărători și cuplu rămân deschise.
+
+| Model h5, fiecare format | Corpuri | Perechi examinate | Intersecții volumice calculate după filtrare | Suprapuneri peste 0,0001 mm³ | Reimport |
+|---|---:|---:|---:|---:|---|
+| 4T | 266 | 35.245 | 562 | 0 | 266 STEP și GLB, 189 entități DXF |
+| DUO | 196 | 19.110 | 508 | 0 | 196 STEP și GLB, 137 entități DXF |
+
+Se verifică topologia, volumul la reimport și perechile cu suprapunere pozitivă a cutiilor de încadrare. Contactele tangente, montabilitatea, toleranțele cumulate în 3D, strângerea, sculele, sarcinile și textilele nu sunt certificate de test. Fiecare director conține rezultate JSON, identificări și perechi CSV. DXF are proiecții și straturi suprapuse, exclusiv pentru studiu.

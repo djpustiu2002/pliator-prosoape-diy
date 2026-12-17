@@ -1,3 +1,15 @@
+# LF-AIR20 · transport comun și reglaje · 17.12.2026
+
+**[Dosar activ](LF-AIR20/README.md)** · [Variante cu 2 și 4 țevi rotunde](LF-AIR20/COMPARATIE_VARIANTE.md) · [Compactare și PLC](LF-AIR20/COMPACT.md) · [Mișcare locală](LF-AIR20/Miscare.html) · [Audit](LF-AIR20/AUDIT_TEHNIC.md)
+
+Pliere longitudinală pneumatică la oprire. Modele LF independente pentru 50 × 90 și 70 × 140 cm. Lungimea maximă solicitată de 1800 mm intră în studiul C380. Coada poate ieși în mers în ipoteza transportului controlat. F1 păstrează lama transversală. F1 și F2 alimentează sincron. Cutele strict estetice se înregistrează separat. Fără aprobare pentru execuție, achiziții sau probe sub presiune.
+
+## Istoric
+
+Toate direcțiile anterioare de mai jos se citesc în contextul reviziei lor. [Promptul de referință](LF-AIR20/../R39/PROMPT_CODEX_AUDIT_INDUSTRIAL.md) este completat de studiul noilor cerințe de compactare.
+
+---
+
 # Dosarul tehnic · R39-C · 16 decembrie 2026
 
 **Etapa activă este [plierea longitudinală fără role presoare](R39/README.md).** Șase benzi centrale, două racorduri scurte, două lame portante și șabloane libere la ieșire. F1 și F2 rămân suspendate. Nu se debitează și nu se comandă piese după această revizie.

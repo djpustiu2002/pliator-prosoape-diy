@@ -1,0 +1,11 @@
+ID;Nivel;Ipoteza sau defect;Baza;Masurare pe primul exemplar
+01;P0;Aderenta insuficienta si coada retinuta;Tractiune.csv si Contact.csv;masoara pornirea si extragerea in N, viteza si alunecarea pe ambele margini
+02;P0;Sablonul se lasa peste benzi;AUDIT_TEHNIC.md;profil liber si incarcat, apasare, frecare, tivuri
+03;P0;Bara inactiva ridica prosopul;Sectiuni.csv si Contact.csv;filmare la intrare, fata si coada la abateri
+04;P0;Jet slab sau prima aripa redeschisa;Comparatie_bare.csv si BREVETE.md;masoara debit presiune timp zgomot si filmeaza ambele capete
+05;P0;Energie reziduala si acces la puncte de strivire;aer/SCHEMA_PNEUMATICA.md;calificare independenta si verificarea protectiilor inaintea energizarii
+06;P0;Eliberare falsa sau transfer pasiv;Monitor_aval.csv;inregistreaza fotocelule front-coada si viteze reale corelate
+07;P1;Abatere de suprapunere la alunecare;Reglaje_compact.csv;masoara capetele dupa pliu si ajusteaza numai erorile sistematice
+08;P2;Cuta interioara fara efect asupra tranzitului;control/PLAN_TESTE.md;consemneaza aspect si centrare separat de gabarit
+09;P0;Retur tensionare si fixari comune neinchise;Bucla19.csv;remodelare inainte de construire, apoi masurare tensionare si abatere laterala
+10;P0;Lungime 1800 cu W900 incompatibila cu masa;Extensie1800.csv;largire si reverificare mecanica si pneumatica inainte de proba

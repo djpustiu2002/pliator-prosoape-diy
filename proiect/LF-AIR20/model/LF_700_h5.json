@@ -1,0 +1,12 @@
+{
+  "piese": 266,
+  "perechi": 35245,
+  "intersectii_testate": 562,
+  "maxim_mm3": 0.0,
+  "volum_total_mm3": 22045100.116,
+  "reimport_STEP": 266,
+  "valid_STEP": true,
+  "eroare_volum_mm3": 0.00029,
+  "reimport_GLB": 266,
+  "entitati_DXF": 189
+}

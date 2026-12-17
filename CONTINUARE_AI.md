@@ -1,10 +1,12 @@
-# Direcție activă Codex · LF-AIR20 · 16.12.2026
+# LF-AIR20 · transport comun și reglaje · 17.12.2026
 
-**Decizia utilizatorului:** înlocuiește lamele longitudinale R39-C cu patru profile pătrate 20×20 mm fixe, alimentate pneumatic la mijloc, perechi pentru W500/W700, benzi fixe pe toată lățimea utilă și șabloane reglabile. Jeturi secvențiale; profile fără ridicare. 
+**[Dosar activ](proiect/LF-AIR20/README.md)** · [Variante cu 2 și 4 țevi rotunde](proiect/LF-AIR20/COMPARATIE_VARIANTE.md) · [Compactare și PLC](proiect/LF-AIR20/COMPACT.md) · [Mișcare locală](proiect/LF-AIR20/Miscare.html) · [Audit](proiect/LF-AIR20/AUDIT_TEHNIC.md)
 
-**[Prompt de execuție actualizat](proiect/R39/PROMPT_CODEX_AUDIT_INDUSTRIAL.md)** · **[Audit consolidat actualizat, inclusiv toate sursele industriale](proiect/R39/AUDIT_SURSE_INDUSTRIALE_2026-12-16.md)** · [Audit funcțional](AUDIT_FUNCTIONAL_MECANIC_R39_C_2026-12-16.md).
+Pliere longitudinală pneumatică la oprire. Modele LF independente pentru 50 × 90 și 70 × 140 cm. Lungimea maximă solicitată de 1800 mm intră în studiul C380. Coada poate ieși în mers în ipoteza transportului controlat. F1 păstrează lama transversală. F1 și F2 alimentează sincron. Cutele strict estetice se înregistrează separat. Fără aprobare pentru execuție, achiziții sau probe sub presiune.
 
-CAD existent R39-C rămâne referință istorică. Proiectează o revizie nouă, verifică P0: profil inactiv, distribuția benzilor/rosturi, tracțiune și debit uniform al profilelor, siguranță pneumatică. F1/F2 rămân suspendate până la calificarea LF. Nu se comandă sau debitează piese pe baza studiului. Înregistrările de mai jos sunt istorice și nu prevalează asupra acestei decizii.
+## Istoric
+
+Toate direcțiile anterioare de mai jos se citesc în contextul reviziei lor. [Promptul de referință](proiect/LF-AIR20/../R39/PROMPT_CODEX_AUDIT_INDUSTRIAL.md) este completat de studiul noilor cerințe de compactare.
 
 ---
 
