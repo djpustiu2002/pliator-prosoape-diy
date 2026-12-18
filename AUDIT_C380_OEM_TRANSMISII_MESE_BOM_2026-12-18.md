@@ -1,0 +1,45 @@
+# ATF-01 C380 — Audit OEM, mese portante, transmisii și BOM candidat
+18.12.2026 | Destinatar Codex | P0 | Studiu, nu eliberare fabricație.
+Bază: bac44c31628e136612f9b965646c530e23543c83; [acționări](proiect/LF-AIR20/actionari/README.md), [Girbau](proiect/R39/Service_Girbau.md), [Electrolux](proiect/R39/Service_online.md), [repere OEM](proiect/R39/REPERE_LF_AIR20_INDUSTRIALE_2026-12-16.md), [lagăre](proiect/modules/Catalog/README.md). C=confirmat documentar; E=extras din audit anterior, original nereinspectat; P=propunere, nu comandă.
+
+## 1. Decizii proprietar
+Masa LF plană cu tablă sub ramurile active; 500×900 mm LF + F1 și ieșire directă după F1, fără al doilea pliu; 700×1400 LF+F1+F2. Frotir 500–600 g/m². Păstrează țevile rotunde fixe alimentate median și compară DUO/4 bare. Prioritizează motoare standard cu transmisii externe, nu NMRV ca soluție implicită. Nu modifica mecanica înainte de auditul comparativ. Țintă lungime 3,5–3,7 m, maxim 4 m; 600–800 buc/h țintă de studiu, nu performanță demonstrată.
+
+## 2. Matrice OEM
+- Girbau FT-M 1211A, 510a42.pdf, PDF 54–57: 2T06929 masă 2829×440×20, t2; 2T06926 2779×120×20, t2 (E). PDF58–59: ax Ø25 L1394, bucșe 10-0358 25×35×40, actuator 18-0024; PDF60–61/68–69 benzi elastice 88 mm la transversal (E). Nu confunda masa cu șablonul.
+- Chicago Express 3039-034: https://www.manualslib.com/manual/2483342/Chicago-Dryer-Air-Chicago-Express.html ; p17 role și benzi: 3204-059 rolă liberă 3,5 in ×34 in, 3209-670 rolă alimentare 3,5×6 in; 1003-430 bandă 4×215 in; 1003-431 bandă 2 in (C). p19 0401-825 lagăr piedestal 1 in; p21 mese 3401-078 centrală 14,5×84,5 in, 14 GA, 3401-079/080 laterale; p26 pinioane 1201-215 15T, 1201-203 13T, lanț 1204-330 #40 90 zale; p31 1201-285 22T, 1201-210 14T, 1204-028 #40 164 zale; p27/32 lagăre 0402-600 flanșă 2 șuruburi 1 in, 0402-026/027 tensionare cu arc. p46 main drive 0,75 kW, discharge 0,375 kW, conveyor 0,125 kW; total declarat 1,5 kW, viteză 49,1 m/min (C, verifică tabel original înainte de selecție). Aceste pinioane NU demonstrează raport motor/tambur; urmărește fiecare ax în explodat. Nu presupune absența tuturor reductoarelor. #40 ANSI pas 12,7 mm; 08B nu este automat interschimbabil.
+- Electrolux/Vega SN14945 https://tools.electroluxprofessional.com/Mirror/Doc/ELS/OM/OM_Towel_Folder_1.3_SN14945_GBFR.pdf?version=1675846515 ; PDF111–112 FLCTE15 912613, KH25 922932, cilindri Ø25×50 950132, valve 2/2 1/2 903680; PDF120 benzi 50×4309 951763 și 50×5120 951798 (E din audit anterior). PDF40–41 joc intrare 5–8 mm, deschidere aval +3 mm total (E). 
+- Jensen EP0505318B2 https://data.epo.org/publication-server/rest/v1.2/publication-dates/19990929/patents/EP0505318NWB2/document.pdf fig3 motor reversibil 20, curea27 și curea dințată28 sincronizează șuruburile 26/21 pentru reglaj șabloane, NU transmisie principală (E). Catalogul HPU anterior trebuie recuperat, identificat după model/serie și pagină; nu am acces la originalul integral în această verificare, nu inventa coduri motor.
+- Foltex https://foltex.nl/media/1360/22-tex-flexfold-180_230_en.pdf : două transversale cu inversare și aer, benzi elastice, susținere pe lățimea F2; https://www.acjsystems.com/images/pdf/docs/manuales/FOLTEX_Manual_Flexfold_AT230.pdf pentru service. Broșura nu este BOM și nu confirmă tip motor.
+
+## 3. Mese portante P0
+Modelează paturi segmentate demontabile sub alimentare, LF (toate 14 benzi A), porțiunile orizontale F1/F2 și evacuare 34 unde este necesar. Fante de pliu și traseul vertical/role mobile libere în toată cursa. Nu pune tablă peste retur sau între ramuri convergente. Verifică racord median, traverse, acces la șuruburi și curățare. Tablă zincată netedă 1,5–2 mm ori inox 1,2–1,5 mm ca studiu; muchii îndoite/debavurate, rigidizări, fără capete de șurub în traseu. Suportul trebuie să atingă dosul ramurii active fără prag la tambur; controlează golul dintre benzi și tablă, agățarea tivului, planeitate și deformare sub presoare. Compară pat metalic și fâșii UHMW-PE numai cu fișă de compatibilitate a benzii; măsoară frecare statică/dinamică, temperatură, scame. Calculează F_f=μN incluzând pretensionarea unde produce sarcină normală, presoare, greutate și traseu; nu echivala frecarea bandă-tambur cu bandă-pat. Păstrează referința Z a suprafeței benzilor. Livrează secțiuni YZ/XZ, cote, DXF și listă de interferențe pe cursă; nu elibera debitare.
+
+## 4. F1 ieșire mic
+Rețetă W500: F1 o singură dată, F2 fără impuls și fără pliu. Prioritate ieșire fizică directă după F1; compară traseu direct către 34/stivuitor cu trecere pasivă prin F2 numai dacă directul nu este posibil, cere decizie proprietar înainte de adoptarea alternativei. Verifică captură, orientare, cădere, spațiu, senzor confirmare, interblocări, pachet gros, transportor34 la toate pozițiile. W700 F1/F2 active. Treimi egale dau 166,7×450 și 233,3×350 mm; confirmă rețetele reale, nu impune 300×400. Simulează ambele secvențe și ocuparea traseului comun A; nu introduce piesă nouă dacă interferează cu inversarea B.
+
+## 5. Acționări
+A tambur frontal 180° păstrat; 19.1 5,77° inacceptabil ca antrenare principală fără reproiectare. B independent la 20.2, casetă mobilă; 34 independent reversibil. Inventariază și 28 și F2; nu presupune patru motoare fără hartă cinematică. Compară motor IEC B3/B14 + curea sincronă/lanț, două trepte dacă necesar, versus NMRV040 i20 existent ca martor. La D efectiv ≈59,4 mm, n motor 1400, i8: ~32,7 m/min; i6 ~43,5; i10 ~26,1. Motor 8 poli ~700 rpm permite i4 pentru ~32,7 m/min, dar verifică disponibilitate și cuplu. Nu obține i8 cu pinion mic sub limita fabricantului sau fulie gigantică fără gabarit. Pentru 30 m/min și D60 n≈159 rpm, i≈8,8. Exemplu două trepte 3×3=9, nu desen final. Calculează putere P=Fv/η, cuplu T=Fr, inerții reflectate, accelerație, reversări, regim termic, frânare VFD, tensiune curea/lanț, sarcini radiale și oboseală fusuri. La 0,5 m/s, a=0,8 m/s², latență 40ms, distanță oprire ~176 mm vs 22,4 mm la 0,16 m/s: recalculează senzori și encoder. Testează 10/20/30/40 m/min. B: motor și transmisie pe casetă ori compensare demonstrată. Lanț protejat de scame și ulei; curea sincronă preferată pentru inversări dacă dimensionată; apărători și acces. Nu comanda motoare înainte de măsurarea rezistenței pe pat.
+
+## 6. BOM candidat (P, cantități după CAD)
+| Grup | Candidat | Validare |
+|---|---|---|
+| A | IEC 3 faze 4 poli 0,37/0,55/0,75 kW B3 | cuplu, gabarit, VFD |
+| B/F2 | IEC 0,18/0,25/0,37 kW, inverter duty | reversări, frânare, inerție |
+| 34/evacuare | IEC 0,12–0,37 kW | sarcină, sincronizare |
+| VFD | 400V trifazat, vectorial, intrări encoder dacă necesar, STO după evaluare | curent nominal, rezistor frânare |
+| Curea transmisie | HTD 5M/8M, lățime 15/20/25 mm, fulii cu butuc Taper-Lock sau pană | calcul producător, alezaj și secțiune |
+| Lanț | ANSI #40 ori sistem metric complet 08B-1 | pinioane compatibile, uzură, întinzător |
+| Lagăre | ASAHI KFL004 Ø20 / KFL005 Ø25; UCFL204/205 sau UCP204/205 ca alternative | sarcini, gabarit, etanșare, axial |
+| Lagăr tensionare | UCT204/205 sau casetă glisantă cu șurub/arc | cursă, aliniere, acces |
+| Axe | Ø20/25 oțel C45, pană sau butuc de strângere | oboseală, săgeată, cuplu |
+| Benzi LF | 50/51 mm, dos compatibil slider-bed, față aderentă, antistatic după necesitate | lungime reală 6745,66/4999,38, tensionare și îmbinare |
+| Benzi F1/F2 | elastice textile 50–88 mm ca studiu OEM | alungire, revenire, grosime pachet |
+| Role | tub Ø55/60 existent; Ø89 OEM Chicago doar reper | săgeată, concentricitate, aderență |
+| Șabloane | inox neted, suport Ø25 + KH25 dacă reglaj justificat | joc, eliberare |
+| Pneumatic | valve 2/2 NC 24V debit mare, regulator, filtru, presostat, rezervor certificat | debit dinamic, siguranță |
+| Senzori | fotoelectrici front/coadă, encoder pe tambur, confirmare ieșire | scame, latență |
+| Mese | tablă 1,5–2 mm, traverse, prinderi demontabile | planeitate, frecare, acces |
+
+## 7. Prompt de execuție Codex
+Citește acest audit și documentele legate. Recuperează catalogul Jensen HPU și originalul Girbau dacă disponibile local; extrage tabel OEM cu model/serie, pagină, cod, cantitate, putere, rpm, diametru, pas, lățime, material, rol și statut C/E/P/N. Pentru Electrolux și Chicago parcurge toate planșele transmisii, role, lagăre, paturi și liste electrice; corelează fiecare motor cu axul și raportul real, fără deducții din aspect. Livrează matrice OEM→ATF cu echivalente comerciale, fișe și STEP, cost orientativ numai cu surse. Actualizează CAD parametric C380 cu paturi și variante transmisie, secțiuni și toleranțe; verifică jocul 1,42 mm, contact 19–21, tensionare benzi, traseu mic direct după F1. Calculează ciclul și sarcinile cu frecare măsurată sau intervale explicite. Rulează verificările existente și raportează ce nu este testat. Plan de probe LF, F1, F2, 34, apoi integrare, 100 cicluri/format inițial și anduranță după calificare. Evaluare risc, apărători, oprire sigură, izolare/depresurizare. Nu declara validare fizică din CAD. Păstrează istoricul și documentația veche; nu șterge variante. Nu autoriza achiziții/fabricație. 
