@@ -1,0 +1,34 @@
+{
+  "perechi_solide": 943,
+  "noduri_neconvertite": [],
+  "perechi_omise": 0,
+  "semnale": [],
+  "setari": {
+    "W": 700,
+    "L": 1400,
+    "B": 0,
+    "H21": -3,
+    "H22": 2,
+    "lama": 10,
+    "pozitie34": 47,
+    "decalajY": -380
+  },
+  "noduri": 703,
+  "grupe": {
+    "operator": 41,
+    "cadru": 5,
+    "aval": 114,
+    "LF": 138,
+    "comuna": 8,
+    "laterala": 6,
+    "montaj": 9,
+    "drive": 153,
+    "presor": 214,
+    "bpress": 15
+  },
+  "gabarit_m": [
+    1.6514999717473984,
+    1.2680000066757202,
+    4.801523923873901
+  ]
+}

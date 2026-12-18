@@ -2,6 +2,12 @@
 
 **Revizie de studiu.** Mecanism longitudinal cu jeturi, fără lame longitudinale sau presoare centrale. Prima lamă transversală F1 se păstrează. [Audit tehnic](AUDIT_TEHNIC.md) · [Comparația variantelor](COMPARATIE_VARIANTE.md) · [Date industriale](REGISTRU_SURSE.md) · [Brevete](BREVETE.md)
 
+## Montaj C380, 70 × 140 cm
+
+[Dosarul de integrare](ansamblu/README.md) · [GLB](ansamblu/C380_700.glb) · [Presoare scurte](aval/Simplificare.md) · [Antrenări](actionari/README.md) · [Șabloane](SABLOANE_REGLAJ.md)
+
+![Ansamblu C380](ansamblu/all.png)
+
 ## Calea compactă
 
 [Analiza LF și F1 cu benzi comune](COMPACT.md) · [Mișcare interactivă, deschide local în browser](Miscare.html) · [Reglaje PLC offline](Reglaje_compact.csv)

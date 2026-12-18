@@ -10,7 +10,7 @@ def test():
     distance=belt(380)[0]['segment_coborare']
     for lg,width in ((900,500),(1400,700),(1800,900)):
         for scenario,slip,defect in [('ideal',0,''),('retard',.1,''),('agatat',1,''),('pasiv',0,'motor'),('deriva',0,'v'),('celula',0,'senzor')]:
-            tail=F.blade_position(-12,0)[0]-380-lg/2-(10+2.5+width/2*sin(radians(1))+15)
+            tail=F.blade_position({500:-12,700:0,900:8}[width],0)[0]-380-lg/2-(10+2.5+width/2*sin(radians(1))+15)
             history=[];occ=False;clear=False;state='urmarire'
             for mm in range(-700,ceil(distance),2):
                 y=tail+(mm if mm<0 else mm*(1-slip))
@@ -35,7 +35,7 @@ def test():
 def motion():
     svg=(D/'Compact.svg').read_text(encoding='utf-8')
     data=svg.split('Mărire la ieșirea')[0].rsplit('<text',1)[0].replace('height="800" viewBox="0 0 1360 800"','height="300" viewBox="0 0 1360 300"')
-    data=data.replace('L = 1 800 mm','L reglabil')
+    data=data.replace('L = 1 800 mm','L reglabil').replace('B = −12','repere fixe la B minim')
     data+='<g id="marcaj"></g></svg>'
     ET.fromstring(data)
     html="""<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>LF + F1 • Ieșirea cozii</title>
@@ -54,10 +54,10 @@ const $=id=>document.getElementById(id);let timer;
 function show(){
 let l=+$('lg').value,w=({1800:900,1400:700,900:500})[l],d=+$('drum').value,
 err=$('ab').selectedIndex?0:27.5+w/2*Math.sin(Math.PI/180),
-sl=+$('sl').value/100,y=2446.8-l/2-err+d*(1-sl),x=t=>50+(t+580)*.303,
+sl=+$('sl').value/100,yf=({900:2446.8,1400:2452.8,1800:2456.8})[l],y=yf-l/2-err+d*(1-sl),x=t=>50+(t+580)*.303,
 r=Math.max(0,1678-y);
-$('marcaj').innerHTML='<line x1="'+x(1713)+'" x2="'+x(1713)+'" y1="140" y2="201" stroke="#196f64" stroke-width="2"/><circle cx="'+x(y)+'" cy="158" r="7" fill="#a13866"/><circle cx="'+x(2446.8+.095*d)+'" cy="'+(174+.301*d)+'" r="6" fill="#cc510d"/>';
-$('report').textContent='Avans '+d+' mm   •   rămas pe șablon '+r.toFixed(1)+' mm   •   decalaj ipotetic '+(sl*d).toFixed(1)+' mm   •   '+(y>=1713?'coada a trecut de martor':d>=260?'coada nu este confirmată la termen':r?'încă pe șablon':'înaintea martorului')}
+$('marcaj').innerHTML='<line x1="'+x(1713)+'" x2="'+x(1713)+'" y1="140" y2="201" stroke="#196f64" stroke-width="2"/><circle cx="'+x(y)+'" cy="158" r="7" fill="#a13866"/><circle cx="'+x(yf+.095*d)+'" cy="'+(174+.301*d)+'" r="6" fill="#cc510d"/>';
+$('report').textContent='Y pliu '+yf+' mm  •  Avans '+d+' mm   •   rămas pe șablon '+r.toFixed(1)+' mm   •   decalaj ipotetic '+(sl*d).toFixed(1)+' mm   •   '+(y>=1713?'coada a trecut de martor':d>=260?'coada nu este confirmată la termen':r?'încă pe șablon':'înaintea martorului')}
 function stop(){clearInterval(timer);timer=null;$('play').textContent='Pornește'}
 $('play').onclick=()=>{if(timer){stop();return}if(+$('drum').value===309)$('drum').value=0;
 $('play').textContent='Pauză';timer=setInterval(()=>{$('drum').value=+$('drum').value+1;show();if(+$('drum').value>=309)stop()},24)};

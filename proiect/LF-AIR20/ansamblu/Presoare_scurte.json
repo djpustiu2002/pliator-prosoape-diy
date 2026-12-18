@@ -1,0 +1,13 @@
+{
+  "piese": 214,
+  "perechi": 22791,
+  "intersectii_testate": 352,
+  "maxim_mm3": 0.0,
+  "volum_total_mm3": 3209653.937,
+  "reimport_STEP": 214,
+  "valid_STEP": true,
+  "eroare_volum_mm3": 0.27725,
+  "delta_maxim_piesa_mm3": 0.015515,
+  "delta_ppm": 0.08638,
+  "reimport_GLB": 214
+}

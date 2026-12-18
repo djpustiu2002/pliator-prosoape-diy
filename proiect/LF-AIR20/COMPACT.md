@@ -4,6 +4,8 @@
 
 ![Secțiune și ieșirea cozii](Compact.svg)
 
+[Montajul 3D C380](ansamblu/README.md) folosește B=0 și W700. Valorile la B=−12 din secțiunea SVG reprezintă cazul cu cea mai scurtă distanță. Calculul pe format folosește Y2446,8 / 2452,8 / 2456,8 pentru W500 / W700 / W900.
+
 ## Ce scurtăm
 
 Lungimea maximă solicitată este 1.800 mm. Pentru gabarit analizez inclusiv 900 × 1.800 din [rețetele vechi](../R39/Retete.csv), ca ipoteză. Lățimea maximă rămâne de confirmat. Păstrez planul mesei LF, funcțiile A/B din [F1](../modules/F1/README.md) și evacuarea activă. Aduc F1 și F2 împreună spre alimentare, fără a muta între ele lama, B sau jetul 40. Datele de mai jos sunt studiu de integrare local. Fișierele F1/F2 și ansamblurile STEP separate LF rămân nemodificate de acest studiu.
@@ -37,7 +39,7 @@ Majorarea exploratorie de 35,35 mm însumează 10 la centrare Y, 2,5 din lungime
 [Programul de calcul](plc_compact.py) are patru ipoteze de format și 180 de combinații. [Monitorul](miscare.py) verifică 18 scenarii. Sunt contracte de proces, fără legături la echipament. Valorile sunt ipoteze pentru verificări offline.
 
 1. Selectează în gol poziția șabloanelor, perechea sau zona pneumatică, ON, OFF, duratele pe aripi și pauza. Confirmă fizic pozițiile și starea ramurilor. Reglarea manuală pe lot cere confirmare independentă. Nu atribui PLC-ului o mișcare de șablon fără actuator.
-2. La 1.800 mm, coada este la −250 la oprirea LF. Bariera Y0 din varianta scurtă ar rata măsurarea. Propun Y−360 și resetarea distanței la front. Anticiparea = v × latență + v²/(2a). Cu 200 mm/s, 40 ms și 800 mm/s² rezultă 33 mm. În acest caz cer frânarea LF la 1877 mm de la intrare, apoi spre F1 la 1763,8 mm de la relansare. Corecția centrului LF și cea de pliu F1 sunt independente. Aceste praguri presupun viteza stabilizată și encoder calibrat.
+2. Originea de măsură este fotocelula R17 la X700 Y−700. Impulsurile R17 și A trebuie corelate la predare. Față de vechiul reper Y−360, diferența de 340 mm ar deplasa punctul de oprire. Anticiparea = v × latență + v²/(2a). Cu 160 mm/s, 40 ms și 800 mm/s² rezultă 22,4 mm. La 700 × 1400 fără corecție, pragurile de frânare sunt 2028,12 mm de la intrare la LF și 1780,4 mm de la relansare la F1. Calibrează ambele cu encoder și verifică alunecarea pe material.
 3. Cu A și B sincronizate la avans, poziționează mijlocul. La captură, B inversează și A alimentează în continuare. Urmărește materialul la cele două margini ale șabloanelor, cu memorie de trecere ocupat → liber încă dinainte de captură. Pentru articole scurte coada poate fi deja liberă. Nu retrage șabloanele în interiorul pachetului.
 4. Criteriul de studiu la 260 mm cere coada confirmată. Cu 33 mm frânare mai rămân 16,51 mm teoretici. Se refuză rețetele care depășesc distanța calculată. La pierderea preluării sau blocaj intervine oprirea de proces. Nu prelungi timpul în orb. Aceste distanțe nu dimensionează oprirea de siguranță.
 5. Pentru front constant prea lung, micșorează avansul de indexare aproximativ cu jumătate din diferența dintre capete, după verificarea sensului și a repetabilității. O eroare de transport repetabilă de −1% ar cere matematic un factor 1/0,99 pe transportul respectiv. Verifică apoi viteza la contact și integrala diferenței. Fără compensare din mers a unui tiv agățat. O cută interioară fără efect asupra pliului sau gabaritului se înregistrează P2.

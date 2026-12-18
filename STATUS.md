@@ -1,3 +1,9 @@
+# C380 - 18.12.2026
+
+[Montaj 3D 70 × 140 cm](proiect/LF-AIR20/ansamblu/README.md) | [GLB](proiect/LF-AIR20/ansamblu/C380_700.glb) | [Presoare F2](proiect/LF-AIR20/aval/Simplificare.md) | [Motoare](proiect/LF-AIR20/actionari/README.md) | [Reglaj șabloane](proiect/LF-AIR20/SABLOANE_REGLAJ.md)
+
+Studiu de integrare cu 3 presoare scurte, 6 tamburi, 18 KFL004. Joc minim calculat de 1,42 mm la banda 34. De verificat pe primul exemplar. Fără aprobare de fabricație.
+
 # LF-AIR20 · transport comun și reglaje · 17.12.2026
 
 **[Dosar activ](proiect/LF-AIR20/README.md)** · [Variante cu 2 și 4 țevi rotunde](proiect/LF-AIR20/COMPARATIE_VARIANTE.md) · [Compactare și PLC](proiect/LF-AIR20/COMPACT.md) · [Mișcare locală](proiect/LF-AIR20/Miscare.html) · [Audit](proiect/LF-AIR20/AUDIT_TEHNIC.md)

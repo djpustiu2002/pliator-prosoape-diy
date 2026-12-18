@@ -1,0 +1,13 @@
+{
+  "piese": 153,
+  "perechi": 11628,
+  "intersectii_testate": 161,
+  "maxim_mm3": 0.0,
+  "volum_total_mm3": 12285270.243,
+  "sha256_kfl004": "7e8714285cef06be4d679a18ce7d281e114c9fad65070e677c9d37a86dd1cddd",
+  "reimport_STEP": 153,
+  "valid_STEP": true,
+  "eroare_volum_mm3": 0.09392,
+  "delta_maxim_piesa_mm3": 0.015515,
+  "reimport_GLB": 153
+}

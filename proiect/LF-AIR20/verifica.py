@@ -21,6 +21,36 @@ def check():
             with (D/v/f'Interferente_{w}.csv').open(encoding='utf-8-sig') as f:
                 rows=list(csv.DictReader(f,delimiter=';'))
                 assert len(rows)==st['intersectii_testate'] and max(float(k['V_mm3']) for k in rows)<=.0001
+    # Reîncărcare independentă a livrabilelor C380 și a rapoartelor CAD.
+    folder=D/'ansamblu'
+    for name,n,nk in [('Actionari_Q',153,6),('Presoare_scurte',214,18),('C380_700',703,24)]:
+        base=folder/name
+        st=json.loads(base.with_suffix('.json').read_text(encoding='utf-8'))
+        b=base.with_suffix('.glb').read_bytes()
+        assert struct.unpack_from('<4sII',b)==(b'glTF',2,len(b))
+        size,kind=struct.unpack_from('<I4s',b,12)
+        assert kind==b'JSON'
+        model=json.loads(b[20:20+size])
+        parts=[x['name'] for x in model['nodes'] if 'mesh' in x]
+        assert len(parts)==n and sum(k.endswith('KFL004') for k in parts)==nk
+        if name=='C380_700':
+            assert st['noduri']==sum(st['grupe'].values())==n
+            assert not (st['semnale'] or st['noduri_neconvertite'] or st['perechi_omise'])
+            assert st['perechi_solide']>0 and st['setari']['B']==0
+            assert {'A_NMRV040','B_NMRV040','T34_NMRV040'}<=set(parts)
+            assert all(f'Banda_P{k}_{i}' in parts for k in ('31A','31B','32') for i in range(5))
+            continue
+        assert st['valid_STEP'] and st['reimport_STEP']==st['reimport_GLB']==st['piese']==n
+        assert st['maxim_mm3']<=.0001 and st['delta_maxim_piesa_mm3']<.02
+        if name=='Presoare_scurte':
+            assert st['eroare_volum_mm3']<1e-7*st['volum_total_mm3']
+        else:
+            assert st['eroare_volum_mm3']<.1
+        with zipfile.ZipFile(base.with_suffix('.zip')) as z:
+            assert z.namelist()==[name+'.step'] and z.testzip() is None
+        with (folder/('Interfete_P.csv' if name=='Presoare_scurte' else 'Interfete.csv')).open(encoding='utf-8-sig') as f:
+            rows=list(csv.DictReader(f,delimiter=';'))
+            assert len(rows)==st['intersectii_testate'] and max(float(k['V_mm3']) for k in rows)<=.0001
     ET.parse(D/'Compact.svg')
     missing=[]
     for path in D.rglob('*.md'):
@@ -28,5 +58,5 @@ def check():
             if not target.startswith(('https:','http:','#')) and not (path.parent/target.split('#')[0]).exists():
                 missing.append((path.name,target))
     assert not missing,missing
-    print('OK 4 modele, 5 SVG, arhive, rapoarte, trimiteri')
+    print('OK 4 modele LF, 2 subansamble și montaj C380, 5 SVG, arhive, rapoarte, trimiteri')
 if __name__=='__main__':check()

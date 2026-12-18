@@ -1,0 +1,39 @@
+# C380 · Antrenarea benzilor
+
+[Calcul reproductibil](calcul.py) · [Înfășurări și centre Y/Z](Role.csv) · [Viteze](Viteze.csv) · [Sarcini de studiu](Cupluri.csv)
+
+**A antrenează cele 14 benzi prin tamburul din față. B inversează separat prin 20.2.** Aceasta este selecția de studiu pentru C380. A nu poate inversa odată cu B, fiindcă ramurile de lucru trebuie să antreneze împreună mijlocul în jos. Transportorul 34 are propria comandă reversibilă. Nu se admite alimentarea altei piese înainte de eliberarea traseului comun.
+
+## Poziții și aderență
+
+| Arbore | Y / Z în mm | Arc de contact | Tensiune minimă pe ramura slabă la 10 N utili, μ = 0,30 |
+|---|---:|---:|---:|
+| A, tambur față | −545 / 898,71 | 180° | 6,38 N |
+| 19.1 | 2161,29 / 922,90 | 5,77° | 326,03 N |
+| 19.3 | 2438,93 / 591,86 | 167,81° | 7,10 N |
+| B, 20.2 | 3493,52 + B / 934,19 | 181,01° | 6,33 N |
+| 34.1 | 1663,98 / 561,35 | 164,26° | 7,34 N |
+| 28, tambur D | −808 / 789 | 198,91° | 5,45 N |
+
+Se folosește limita de aderență Euler–Eytelwein, Tslabă ≥ ΔT / (exp(μθ) − 1), cu θ în radiani. La aceeași forță pe bandă, 19.1 ar cere peste 51 ori tensiunea din față. 19.3 poate trage direct doar grupul central. Avantajul față de acesta al axului frontal este contactul cu ambele grupuri și evitarea unei transmisii suplimentare. Dezavantajul este traseul lung al ramurii superioare care iese de pe tambur. Verifică menținerea tensiunii, urmărirea laterală și alunecarea pe fiecare bandă la accelerare. La B, 20.3 are contact mare pe dosul benzii. Se păstrează 20.2 pe ramura exterioară, cu ax și prindere existente în caseta care se deplasează. La 34.1 axa este fixă în toate cele trei poziții ale lui 35. Profilul real al lui 34 și compensarea cer confirmare la mișcare.
+
+## Cote din catalog și prinderi
+
+[Motovario VSF IEC Standard, rev. 0/2023, p. 60](https://motovario.com.pl/wp-content/uploads/2023/12/TECHNICAL-CATALOGUE_VSF_IEC_STD_EN_rev0_2023-1.pdf#page=62) și [p. 76](https://motovario.com.pl/wp-content/uploads/2023/12/TECHNICAL-CATALOGUE_VSF_IEC_STD_EN_rev0_2023-1.pdf#page=78) identifică următoarele interfețe. Paginile tipărite sunt cu două înaintea indexului PDF. Amprenta SHA-256 a copiei verificate este `EEA47EAA8B327FBAAC879000F69018935A85D7FBDDBA22F33BF11D6633901905`.
+
+- NMRV040 cu montaj pe corp. Centrare Ø60 h8, 4 M6 cu adâncime indicată 11 pe Ø75 la 45°, centre la ±26,517 în Y și Z. Șurubul trebuie să angajeze suficient filet fără să atingă fundul găurii. Alezaj Ø18 H8, pană de 6, t = 20,8, T = 26 pe fiecare capăt. G1 = 78, N1 = 36,5, H = 50, R = 71,5, I = 40 între axe, G = 70 la flanșa motorului. A nu se combina aceste găuri cu placa veche pentru FA. [FA, p. 81](https://motovario.com.pl/wp-content/uploads/2023/12/TECHNICAL-CATALOGUE_VSF_IEC_STD_EN_rev0_2023-1.pdf#page=83) are fante de 9, KM minim 80, KN 60 H8 și KA 67.
+- Motor IEC 63 B14. Corp Ø121, LB 188 de la fața de montaj, ax Ø11 j6 × 23. Flanșă Ø90, pilot Ø60 × 2,5, patru M5 pe Ø75. Cutie de borne X = 80, Y = 74, V = 69, AD = 104 față de ax. Alege poziția cutiei după accesul la borne, cablu și cheia de strângere. Aceste cote definesc un gabarit. Nervurile, dopul de aerisire și ieșirea cablului trebuie verificate pe configurația cumpărată.
+- A cu două [Ondrives P26-5M-15F](https://shop.ondrives.com/htd-5m-pulley-5mm-pitch-15mm-belt-width/p26-5m-15f). Ø primitiv 41,38, la vârf 40,24, flancuri 44, butuc 30, față 20,5, total 28. **Alezajul livrat este Ø6.** În model am ales Ø18 la ambele fulii. Rămân 3,2 mm radial sub un canal adânc de 2,8 mm. Alezarea, canalul de pană și retenția sunt operații de proiect de confirmat cu producătorul. La Ø20 și canal cu adâncime 2,8, peretele butucului ar rămâne doar 2,2 mm. Nu se comandă sau prelucrează fără verificarea acestei secțiuni sau selectarea unui butuc mai mare. Pentru 600-5M-15 rezultă 120 dinți, interax nominal (600 − 26 × 5)/2 = 235 mm și 13 dinți în contact pe fiecare fulie. Se cere reglaj de montaj și tensionare în direcția interaxului.
+- B și reductorul se mută împreună. Un fus Ø18 cu pană trebuie să rămână angajat la toate reglajele. La antrenare directă, alinierea celor două lagăre și a alezajului reductorului este critică. Controlează coaxialitatea și dilatarea axială. Dacă ies din limitele producătorului, folosește un cuplaj elastic la arbore. La 34 păstrează [ROTEX 24, 18/25](../../modules/Transport34/M34_Montaj.md) și confirmă alinierea, intervalul dintre butuci și cuplul la inversare. Gaura veche Ø62 este de trecere și nu centrează pilotul de 60.
+
+## Cupluri și verificări necesare
+
+[Motovario, p. 105](https://motovario.com.pl/wp-content/uploads/2023/12/TECHNICAL-CATALOGUE_VSF_IEC_STD_EN_rev0_2023-1.pdf#page=107) dă pentru NMRV040 i20 / 63B / 4 poli, 0,18 kW, 68,5 rot/min, 20 Nm, fs 2,1 și Fr2 = 1824 N. La x = 41,75 mm presupus de la umărul arborelui până la centrul curelei (X174 la X215,75), [formula p. 54](https://motovario.com.pl/wp-content/uploads/2023/12/TECHNICAL-CATALOGUE_VSF_IEC_STD_EN_rev0_2023-1.pdf#page=56) dă Frx = 1824 × 84 / (64 + x) = 1448,85 N. Se recalculează dacă umărul comercial diferă de planul luat în calcul. Acest plafon privește reductorul. Curelei îi trebuie tabelul producătorului la turația aleasă și regimul de porniri. La tot cuplul de catalog, ΔT ar fi 966,64 N pe HTD. Evită transferul întregului cuplu într-un blocaj.
+
+[Calculul](calcul.py) atribuie fiecărui grup o rezistență totală de 20, 50 sau 100 N, inclusiv frecări, paturi și presoare. Ipoteze de sensibilitate preluate parțial din [primul calcul A1](../../R37/Prim_exemplar/actionari.py) cu role tubulare de oțel 7850 kg/m³, benzi 1,8 kg/m², articol limită 0,9 × 1,8 × 0,6 kg/m² echivalent în întregime pe fiecare grup separat, accelerație 0,8 m/s², aderență μ = 0,15…0,35. Geometriile secțiunilor axelor, grosimile țevilor și lungimile fusurilor sunt ipoteze explicite în cod. S-au folosit mase reduse la bandă ΣJ/r² și forță F = Fres + ma. Intervale exploratorii. Lipsesc inerțiile motoarelor și transmisiilor, vârfurile la șoc, încălzirea și eforturile de urmărire laterală. Nu se adună cerințele ramurilor la un singur motor.
+
+La 50 N și μ = 0,25 rezultă A 2,02 Nm la tambur și 2,13 Nm la reductor cu randament presupus 95%, B 1,77 Nm, 34 în 47 circa 1,84 Nm și 28 circa 1,65 Nm la tambur. La A cu 100 N sunt necesari 3,69 Nm și ΔT HTD ≈ 178,39 N. Modelul simplu de redistribuire simetrică ar cere T0 > 89,20 N pe ramură pentru a menține tensiune pozitivă. Aceasta este o limită teoretică. Tensiunea de instalare se alege după fișa curelei și se măsoară pe ramura liberă. Compară sarcina radială totală, aproximativ T1 + T2 pentru axe paralele și raport unitar, cu limita corectată, apoi verifică separat fusul, pana, lagărele, distanțierele și peretele. Măsoară cuplul la mers în gol și cu pachet, tranzitoriul la inversare, viteza și deriva pe fiecare buclă. Calculează limita de cuplu din elementul cel mai slab.
+
+La 200 mm/s A și B cer 64,31 rot/min, iar 34 cere 64,34. i20 acoperă nominal ambele viteze. Reglează pe viteza reală la contact. Datele în Hz sunt proporționale, fără compensare de alunecare electrică. La [R17](../../modules/Alimentare/R17_Alimentare_atelier.md) motorul existent de 700 rot/min, fulii Ø50/150 și bandă de 2,6 ar cere aproximativ 9,05…15,08 Hz pentru 120…200 mm/s la diametrele neutre estimate. Verifică răcirea și cuplul la turație joasă înainte de alegere. Dacă regimul este inadmisibil, un reductor ori o antrenare sincronă dedicată devin necesare. Nu porni 28 la frecvența nominală în regimul compact.
+
+Din rădăcina proiectului rulează `python -B proiect/LF-AIR20/actionari/calcul.py`. Testul acoperă 54 de poziții, 45 de scenarii de sarcină și 30 de combinații de viteză. Coeficientul bandă–tambur este distinct de [aderența frotirului](../AUDIT_TEHNIC.md). O rezervă la motor nu asigură tracțiunea textilelor și nu califică utilajul pentru lucru.

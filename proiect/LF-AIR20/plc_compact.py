@@ -1,6 +1,6 @@
 """Parametri de studiu pentru transport comun LF–19. Niciun I/O real."""
 from dataclasses import dataclass, replace, fields
-from math import isfinite, radians, sin
+from math import isfinite, radians, sin, hypot
 from geometrie import save
 from control.secventa import Timpi
 from compact import F,belt
@@ -13,7 +13,7 @@ class Program:
     velocity:float=200.  # mm/s
     decel:float=800.     # mm/s²
     latency_ms:float=40.
-    sensor_y:float=-360.
+    sensor_y:float=-700.
     center_y:float=650.
     center_offset:float=0.
     fold_offset:float=0.   # positive if front advances further
@@ -35,7 +35,7 @@ class Program:
         if not (abs(self.center_offset)<=10 and abs(self.fold_offset)<=15 and
                 0.97<=self.gain_a<=1.03 and 0.97<=self.gain_b<=1.03):
             raise ValueError('În afara domeniului simulat')
-        if self.center_y!=650 or self.beam_y!=1713 or self.sensor_y!=-360:
+        if self.center_y!=650 or self.beam_y!=1713 or self.sensor_y!=-700:
             raise ValueError('Reverifică mecanica la mutarea unui reper fix')
         if self.brake_lf<self.length+5 or self.brake_f1<=0:
             raise ValueError('Nu se poate măsura coada înainte de frânare')
@@ -47,10 +47,14 @@ class Program:
         return v*self.latency_ms*.001+v*v/(2*self.decel)
     @property
     def brake_lf(self):
-        return self.center_y+self.length/2+self.center_offset-self.sensor_y-self.stop_distance
+        # R17 projected + inclined feed + LF. Ignore local roller wrap until calibrated.
+        slope=(922.897983-898.71221)/(2161.289442+545)
+        a=(-625-self.sensor_y)*hypot(1,38.5/355)
+        b=(self.center_y+545+self.length/2+self.center_offset)*hypot(1,slope)
+        return a+80+b-self.stop_distance
     @property
     def knife_y(self):
-        return F.blade_position(-12,0)[0]-380
+        return F.blade_position({500:-12,700:0,900:8}[self.w],0)[0]-380
     @property
     def brake_f1(self):
         return self.knife_y-self.center_y-self.center_offset+self.fold_offset-self.stop_distance
@@ -71,13 +75,14 @@ def run():
                 for slip in (0,.05,.1,.2,.4):
                     p=Program(w,l,velocity=v,fold_offset=correction)
                     d=p.release(slip)
-                    data.append(dict(W=w,L=l,v=v,corectie_F1=correction,slip=slip,anticipare=p.stop_distance,
+                    data.append(dict(W=w,L=l,v=v,corectie_F1=correction,slip=slip,Y_senzor=p.sensor_y,Y_lama=p.knife_y,anticipare=p.stop_distance,
                         prag_LF_de_la_intrare=p.brake_lf,prag_F1_de_la_restart=p.brake_f1,drum_martor=d,
                         rezerva_martor=p.witness_limit-d,rezerva_oprire=LIMIT-p.witness_limit-p.stop_distance,
                         decalaj_din_alunecare=d*slip,trece_martor=d<=p.witness_limit))
     save('Reglaje_compact',data)
     assert len(data)==180 and all(r['rezerva_oprire']>0 for r in data)
     p=Program(900,1800)
+    assert [round(Program(w,l).knife_y,1) for w,l in [(500,900),(700,1400),(900,1800)]]==[2446.8,2452.8,2456.8]
     assert abs(p.stop_distance-33)<1.e-6 and p.release(.1)<p.witness_limit<p.release(.4)
     q=replace(p,gain_a=1/.99)
     assert p.drift(.99,1.,260)>p.travel_tol and q.drift(.99,1.,260)<1e-6
