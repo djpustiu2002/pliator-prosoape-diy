@@ -1,0 +1,199 @@
+{
+  "sha256": "772a2bad52f137cac158e74e3a5c4359cf0a8195cf81e37424f676a5b1daf43b",
+  "unitati": "mm, kg, N, N·m, W, s",
+  "A": {
+    "cot_DUO_mm": 35.089172,
+    "fereastra_cot": 26.5,
+    "perechi_OCC_cu_DUO": 32,
+    "reglaj": [
+      {
+        "dz": -3,
+        "service_fara_capace": false,
+        "rigide_mobile": 13,
+        "L": 5771.823642,
+        "delta_L": 1.942387,
+        "contact_drive_deg": 139.251578,
+        "garde_min_pe_retur": {
+          "DUO": 36.613368
+        },
+        "candidati_OCC": 39,
+        "Vmax": 0
+      },
+      {
+        "dz": 3,
+        "service_fara_capace": false,
+        "rigide_mobile": 13,
+        "L": 5767.978971,
+        "delta_L": -1.902284,
+        "contact_drive_deg": 141.060551,
+        "garde_min_pe_retur": {
+          "DUO": 33.356654
+        },
+        "candidati_OCC": 39,
+        "Vmax": 0
+      },
+      {
+        "dz": 38,
+        "service_fara_capace": true,
+        "rigide_mobile": 13,
+        "L": 5749.280759,
+        "delta_L": -20.600495,
+        "contact_drive_deg": 153.639942,
+        "garde_min_pe_retur": {
+          "DUO": 14.184534
+        },
+        "candidati_OCC": 37,
+        "Vmax": 0
+      }
+    ],
+    "n": 13,
+    "L_neutra": 5769.881254,
+    "contacte_tamburi": 65,
+    "arce_cilindrice_pe_banda": 10,
+    "canale_inchise": [
+      13,
+      13,
+      13
+    ],
+    "joc_cant": 0.75,
+    "joc_fata": 4.0,
+    "joc_bolt": 0.2
+  },
+  "B": {
+    "sub_cilindru": 20.0,
+    "sub_suport_cilindru": 11.0,
+    "sub_traversa_forta": 11.0,
+    "reglaj": [
+      {
+        "dz": -3,
+        "service_fara_capace": false,
+        "rigide_mobile": 13,
+        "L": 1938.709727,
+        "delta_L": 2.091854,
+        "contact_drive_deg": 135.624112,
+        "garde_min_pe_retur": {
+          "G": 12.652875,
+          "efort": 11.84109,
+          "cilindru": 21.165804
+        },
+        "candidati_OCC": 29,
+        "Vmax": 0
+      },
+      {
+        "dz": 3,
+        "service_fara_capace": false,
+        "rigide_mobile": 13,
+        "L": 1934.571705,
+        "delta_L": -2.046168,
+        "contact_drive_deg": 137.177984,
+        "garde_min_pe_retur": {
+          "G": 9.152483,
+          "efort": 9.996233,
+          "cilindru": 18.217387
+        },
+        "candidati_OCC": 29,
+        "Vmax": 0
+      },
+      {
+        "dz": 12,
+        "service_fara_capace": true,
+        "rigide_mobile": 13,
+        "L": 1928.719053,
+        "delta_L": -7.89882,
+        "contact_drive_deg": 139.664151,
+        "garde_min_pe_retur": {
+          "G": 3.611047,
+          "efort": 6.98302,
+          "cilindru": 12.87043
+        },
+        "candidati_OCC": 28,
+        "Vmax": 0
+      }
+    ],
+    "n": 9,
+    "L_neutra": 1936.617873,
+    "contacte_tamburi": 45,
+    "arce_cilindrice_pe_banda": 10,
+    "canale_inchise": [
+      9
+    ],
+    "joc_cant": 0.75,
+    "joc_fata": 4.0,
+    "joc_bolt": 0.2
+  },
+  "solide": 308,
+  "translatie_B": 119,
+  "fixe_A": 165,
+  "fixe_ghidaj": 24,
+  "limite": [
+    143.0,
+    45.0,
+    680.0,
+    1139.0,
+    3645.0,
+    968.5
+  ],
+  "buget_eur_fara_oferta": 2485.71,
+  "reazem_LFM": {
+    "plan_z": 950,
+    "contact_pe_fiecare_mm2": 800,
+    "intervale_X": [
+      [
+        265,
+        285
+      ],
+      [
+        1115,
+        1135
+      ]
+    ],
+    "Y": [
+      330,
+      370
+    ]
+  },
+  "cursa_B": {
+    "interval": [
+      0,
+      24
+    ],
+    "sens": "-Y",
+    "perechi_mobil_fix": 22491,
+    "dupa_filtru": 37,
+    "volum_comun_max_mm3": 0.0,
+    "metoda": "Anvelopă continuă: prisme conservatoare pe fixe extinse cu 24; cilindri pe bare și cursă tijă. Contacte geometrice permise.",
+    "fanta_F1": [
+      34,
+      10
+    ],
+    "axe_fanta": [
+      2810,
+      2798
+    ],
+    "pozitii_masurate_fanta": 25,
+    "contacte_opritoare_per_capat": 4,
+    "rezerve_piston": [
+      3,
+      3
+    ],
+    "distanta_grupuri_A_B_min": 10.0,
+    "garda_retur_ghidaj": 58.5
+  },
+  "E": {
+    "limita_Y": 45.0,
+    "garda_buza": 1.184094,
+    "Z_la_Y79": 945.633927
+  },
+  "inspect": {
+    "perechi": 47278,
+    "contacte": 708,
+    "interferente": 0,
+    "izolate": 0,
+    "erori_distanta": 0,
+    "prag_contact": 0.001,
+    "componente_conexe": [
+      "A",
+      "B+G"
+    ]
+  }
+}

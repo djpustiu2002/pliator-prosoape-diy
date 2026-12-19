@@ -1,0 +1,495 @@
+{
+  "sha256": "772a2bad52f137cac158e74e3a5c4359cf0a8195cf81e37424f676a5b1daf43b",
+  "ipoteze": {
+    "T0_N": 30.0,
+    "alungire": 0.003,
+    "k_1_procent_N_mm": 1.9607843137254901,
+    "masa_kg_m2": 1.8,
+    "prosop_kg": 0.588,
+    "raport": 8,
+    "eta": 0.8,
+    "diametru_neutru_mm": 61.5,
+    "mu_textil": 0.3
+  },
+  "rpm": 186.32773825392624,
+  "A": {
+    "m_benzi_kg": 6.885776288658523,
+    "m_echiv_kg": 16.26092511490387,
+    "L_de_repaus_mm": 5752.623383961174,
+    "scenarii": {
+      "mediu": {
+        "F_N": 81.12035638204304,
+        "C_N": 229.93315971989486,
+        "rezerva_N": 148.81280333785182,
+        "M2_Nm": 2.4944509587478234,
+        "P_la_06_W": 60.84026728653228,
+        "radiala_N": 731.7474637160163,
+        "sageata_indicativa_tub_mm": 0.6550506228443356,
+        "T_ramura_slaba_N": 26.879986292998346,
+        "rezerva_9_piste": 78.06413880865341
+      },
+      "sever": {
+        "F_N": 177.31118548312975,
+        "C_N": 140.62429357653645,
+        "rezerva_N": -36.6868919065933,
+        "M2_Nm": 5.452318953606239,
+        "P_la_06_W": 132.9833891123473,
+        "radiala_N": 733.8034084512489,
+        "sageata_indicativa_tub_mm": 0.6568302758249143,
+        "T_ramura_slaba_N": 23.180339019879625,
+        "rezerva_9_piste": -79.95590531475835
+      }
+    },
+    "reglaj": {
+      "-3": {
+        "L": 5771.823641516199,
+        "T_pe_banda_N": 33.37652454105999,
+        "joc_service_mm": 0
+      },
+      "0": {
+        "L": 5769.881254113057,
+        "T_pe_banda_N": 29.999999999998916,
+        "joc_service_mm": 0
+      },
+      "3": {
+        "L": 5767.978970539413,
+        "T_pe_banda_N": 26.693189443014465,
+        "joc_service_mm": 0
+      },
+      "38": {
+        "L": 5749.280759239232,
+        "T_pe_banda_N": 0,
+        "joc_service_mm": 3.3426247219422294
+      }
+    },
+    "pas_max_mm": 685,
+    "sageata_sub_coarda_dupa_reazem_mm": 1.760684698125,
+    "sageata_fara_ghid_mm": 21.640417182731248,
+    "reactie_initiala_T1_N": 733.2952476461589,
+    "reactie_initiala_T2_N": 551.543289325507,
+    "reactie_initiala_T3_N": 688.1486472626472,
+    "reactie_initiala_T5_N": 226.9299457866671,
+    "reactie_initiala_T4_N": 265.8534930738325
+  },
+  "B": {
+    "m_benzi_kg": 1.6000336866927263,
+    "m_echiv_kg": 10.975182512938074,
+    "L_de_repaus_mm": 1930.8253968338588,
+    "scenarii": {
+      "mediu": {
+        "F_N": 58.672864700014685,
+        "C_N": 155.27330812068243,
+        "rezerva_N": 96.60044342066774,
+        "M2_Nm": 1.8041905895254515,
+        "P_la_06_W": 44.00464852501101,
+        "radiala_N": 500.50374187913195,
+        "sageata_indicativa_tub_mm": 0.45488299588689945,
+        "T_ramura_slaba_N": 26.74039640555474,
+        "rezerva_9_piste": 96.60044342066774
+      },
+      "sever": {
+        "F_N": 138.170261515573,
+        "C_N": 94.87241168298907,
+        "rezerva_N": -43.297849832583935,
+        "M2_Nm": 4.24873554160387,
+        "P_la_06_W": 103.62769613667975,
+        "radiala_N": 502.72828818764947,
+        "sageata_indicativa_tub_mm": 0.4568085926213569,
+        "T_ramura_slaba_N": 22.323874360245945,
+        "rezerva_9_piste": -43.297849832583935
+      }
+    },
+    "reglaj": {
+      "-3": {
+        "L": 1938.7097268857228,
+        "T_pe_banda_N": 40.833987706980764,
+        "joc_service_mm": 0
+      },
+      "0": {
+        "L": 1936.6178730243603,
+        "T_pe_banda_N": 29.999999999998916,
+        "joc_service_mm": 0
+      },
+      "3": {
+        "L": 1934.5717054478573,
+        "T_pe_banda_N": 19.40262760238065,
+        "joc_service_mm": 0
+      },
+      "12": {
+        "L": 1928.7190527184084,
+        "T_pe_banda_N": 0,
+        "joc_service_mm": 2.1063441154503835
+      }
+    },
+    "pas_max_mm": 444.0,
+    "sageata_sub_coarda_dupa_reazem_mm": 0.7397183412,
+    "sageata_fara_ghid_mm": 1.15372830583125,
+    "reactie_initiala_T2_N": 501.3666207591716,
+    "reactie_initiala_T1_N": 381.8376618407356,
+    "reactie_initiala_T4_N": 536.2667589530399,
+    "reactie_initiala_T5_N": 334.3761971417363,
+    "reactie_initiala_T3_N": 200.57794392337615
+  },
+  "verticala": [
+    {
+      "g": 10,
+      "b": 24,
+      "grosime": 8,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 10,
+      "b": 24,
+      "grosime": 10,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 10,
+      "b": 24,
+      "grosime": 16,
+      "abatere_pe_fata": 3.0,
+      "plus_lungime": 0.09806643862020792,
+      "comprimare_la_nip_necesara_mm": 6.0,
+      "A": {
+        "T": 30.1704725515208,
+        "Q_N_pe_banda": 1.9719470778810586
+      },
+      "B": {
+        "T": 30.507899050742836,
+        "Q_N_pe_banda": 1.9940013296997625
+      },
+      "aderenta_3_piste_N": 3.5693535668227385,
+      "aderenta_5_piste_N": 5.9489226113712315
+    },
+    {
+      "g": 10,
+      "b": 24,
+      "grosime": 20,
+      "abatere_pe_fata": 5.0,
+      "plus_lungime": 0.2722775611163968,
+      "comprimare_la_nip_necesara_mm": 10.0,
+      "A": {
+        "T": 30.47331024985145,
+        "Q_N_pe_banda": 3.3164208066928995
+      },
+      "B": {
+        "T": 31.410161486185512,
+        "Q_N_pe_banda": 3.418378648078687
+      },
+      "aderenta_3_piste_N": 6.061319509294427,
+      "aderenta_5_piste_N": 10.10219918215738
+    },
+    {
+      "g": 10,
+      "b": 24,
+      "grosime": 28,
+      "abatere_pe_fata": 9.0,
+      "plus_lungime": 0.8807202502474354,
+      "comprimare_la_nip_necesara_mm": 18.0,
+      "A": {
+        "T": 31.530988892307747,
+        "Q_N_pe_banda": 6.156368185255288
+      },
+      "B": {
+        "T": 34.56136661394463,
+        "Q_N_pe_banda": 6.748043919197875
+      },
+      "aderenta_3_piste_N": 11.613970894007846,
+      "aderenta_5_piste_N": 19.356618156679744
+    },
+    {
+      "g": 12,
+      "b": 22,
+      "grosime": 8,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 12,
+      "b": 22,
+      "grosime": 10,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 12,
+      "b": 22,
+      "grosime": 16,
+      "abatere_pe_fata": 2.0,
+      "plus_lungime": 0.04359155252464575,
+      "comprimare_la_nip_necesara_mm": 4.0,
+      "A": {
+        "T": 30.075776823225006,
+        "Q_N_pe_banda": 1.3108941181253162
+      },
+      "B": {
+        "T": 30.22576641365981,
+        "Q_N_pe_banda": 1.317431620815161
+      },
+      "aderenta_3_piste_N": 2.3654931650464293,
+      "aderenta_5_piste_N": 3.9424886084107156
+    },
+    {
+      "g": 12,
+      "b": 22,
+      "grosime": 20,
+      "abatere_pe_fata": 4.0,
+      "plus_lungime": 0.17430413642514964,
+      "comprimare_la_nip_necesara_mm": 8.0,
+      "A": {
+        "T": 30.302999387916,
+        "Q_N_pe_banda": 2.6397159498507334
+      },
+      "B": {
+        "T": 30.902744166877913,
+        "Q_N_pe_banda": 2.6919601464927587
+      },
+      "aderenta_3_piste_N": 4.798508486709142,
+      "aderenta_5_piste_N": 7.997514144515238
+    },
+    {
+      "g": 12,
+      "b": 22,
+      "grosime": 28,
+      "abatere_pe_fata": 8.0,
+      "plus_lungime": 0.6962268886092033,
+      "comprimare_la_nip_necesara_mm": 16.0,
+      "A": {
+        "T": 31.210277193793612,
+        "Q_N_pe_banda": 5.422091902052731
+      },
+      "B": {
+        "T": 33.605851102595125,
+        "Q_N_pe_banda": 5.83826961848341
+      },
+      "aderenta_3_piste_N": 10.134325368482525,
+      "aderenta_5_piste_N": 16.890542280804212
+    },
+    {
+      "g": 16,
+      "b": 18,
+      "grosime": 8,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 16,
+      "b": 18,
+      "grosime": 10,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 16,
+      "b": 18,
+      "grosime": 16,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 16,
+      "b": 18,
+      "grosime": 20,
+      "abatere_pe_fata": 2.0,
+      "plus_lungime": 0.04359155252464575,
+      "comprimare_la_nip_necesara_mm": 4.0,
+      "A": {
+        "T": 30.075776823225006,
+        "Q_N_pe_banda": 1.3108941181253162
+      },
+      "B": {
+        "T": 30.22576641365981,
+        "Q_N_pe_banda": 1.317431620815161
+      },
+      "aderenta_3_piste_N": 2.3654931650464293,
+      "aderenta_5_piste_N": 3.9424886084107156
+    },
+    {
+      "g": 16,
+      "b": 18,
+      "grosime": 28,
+      "abatere_pe_fata": 6.0,
+      "plus_lungime": 0.39195197180328023,
+      "comprimare_la_nip_necesara_mm": 12.0,
+      "A": {
+        "T": 30.681344745939874,
+        "Q_N_pe_banda": 4.004265907272898
+      },
+      "B": {
+        "T": 32.02997108099986,
+        "Q_N_pe_banda": 4.180277046936054
+      },
+      "aderenta_3_piste_N": 7.3660886587880565,
+      "aderenta_5_piste_N": 12.27681443131343
+    },
+    {
+      "g": 20,
+      "b": 14,
+      "grosime": 8,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 20,
+      "b": 14,
+      "grosime": 10,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 20,
+      "b": 14,
+      "grosime": 16,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 20,
+      "b": 14,
+      "grosime": 20,
+      "abatere_pe_fata": 0,
+      "plus_lungime": 0.0,
+      "comprimare_la_nip_necesara_mm": 0,
+      "A": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "B": {
+        "T": 30.0,
+        "Q_N_pe_banda": 0.0
+      },
+      "aderenta_3_piste_N": 0.0,
+      "aderenta_5_piste_N": 0.0
+    },
+    {
+      "g": 20,
+      "b": 14,
+      "grosime": 28,
+      "abatere_pe_fata": 4.0,
+      "plus_lungime": 0.17430413642514964,
+      "comprimare_la_nip_necesara_mm": 8.0,
+      "A": {
+        "T": 30.302999387916,
+        "Q_N_pe_banda": 2.6397159498507334
+      },
+      "B": {
+        "T": 30.902744166877913,
+        "Q_N_pe_banda": 2.6919601464927587
+      },
+      "aderenta_3_piste_N": 4.798508486709142,
+      "aderenta_5_piste_N": 7.997514144515238
+    }
+  ]
+}

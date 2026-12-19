@@ -1,0 +1,95 @@
+{
+  "solide": 339,
+  "pastrate": 184,
+  "retrase": 42,
+  "noi": 155,
+  "min_max_XYZ": [
+    267.0,
+    25.0,
+    400.0,
+    1250.0,
+    3473.0,
+    674.0
+  ],
+  "sha256": {
+    "C.csv": "540fd17993223587a9e4e94396b4d0f408cd0fce951ba6e02229e6dd836bf230",
+    "C.step": "31bd172b285229e0815545b2c8eb261f5458a1eeb2457172919d5923b513ae8c",
+    "miscare.json": "f19b94799589e795c3f3ac3bc6cfcab7d32b4fa6cb678002c7e6fcb9a275b0cd"
+  },
+  "static": {
+    "perechi": 57291,
+    "AABB": 659,
+    "contacte": 491,
+    "booleene": 499,
+    "noduri_conectate": 339,
+    "suprapuneri": 0
+  },
+  "J40": {
+    "duze": 23,
+    "joc_sonda_D1": 0.1,
+    "distanta_ax_D1.2": [
+      4.56969,
+      "C_Covor_440"
+    ],
+    "Z_la_2800": 608.4433962264151,
+    "snop_complet_fara_tub": [
+      4.4,
+      "C_Covor_440"
+    ]
+  },
+  "aterizare": [
+    15.0,
+    "C_J40_Tub"
+  ],
+  "MP_L_mm": 1380.0,
+  "cursa": {
+    "31": {
+      "mobile": 53,
+      "pozitii_masurate": 57,
+      "Zmax": 674.5500000999999,
+      "masa_kg": 2.4556,
+      "masa_caseta_kg": 1.9441,
+      "N_min_max": [
+        21.5806,
+        21.5806
+      ],
+      "garda_J40": 25.89003,
+      "garda_tub": 79.54556,
+      "garda_aterizare": 30.2,
+      "Y_lim": 2763.1500000998567,
+      "lungime_banda_mm": 406.24320118895287,
+      "perechi": 141480,
+      "AABB": 251,
+      "booleene": 250,
+      "suprapuneri": 0,
+      "pozitii_BRep": 9
+    },
+    "32": {
+      "mobile": 53,
+      "pozitii_masurate": 57,
+      "Zmax": 674.5500000999999,
+      "masa_kg": 2.4556,
+      "masa_caseta_kg": 1.9441,
+      "N_min_max": [
+        21.5806,
+        21.5806
+      ],
+      "garda_J40": 17.53523,
+      "garda_tub": 8.78523,
+      "garda_aterizare": 41.2,
+      "Y_lim": 2867.8499999001433,
+      "lungime_banda_mm": 406.24320118895287,
+      "perechi": 141480,
+      "AABB": 251,
+      "booleene": 250,
+      "suprapuneri": 0,
+      "pozitii_BRep": 9
+    }
+  },
+  "distanta_Y_min": 104.6999998002866,
+  "unghi_rampa": 34.09406924322053,
+  "Z_tangente_ext": [
+    553.7470196948884,
+    603.9406767715656
+  ]
+}

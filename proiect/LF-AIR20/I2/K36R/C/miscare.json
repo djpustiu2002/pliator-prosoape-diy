@@ -1,0 +1,303 @@
+{
+  "mm_XYZ": "K36 - pozitie goala, unicul covor inferior",
+  "C": {
+    "banda": "C_Covor_440",
+    "X": [
+      480,
+      920
+    ],
+    "Z": 550,
+    "D": 60,
+    "t": 1.5,
+    "axe_YZ": [
+      [
+        95,
+        518.5
+      ],
+      [
+        3400,
+        518.5
+      ]
+    ],
+    "prefixe_rotatie": [
+      "C_Nas_rot_",
+      "C_Motor_rot_"
+    ],
+    "rot_X_rad_per_mm_Y": -0.032520325203252036,
+    "reglaj_nas_Y_mm": [
+      -6,
+      6
+    ],
+    "destindere_numai_service_Y_mm": [
+      6,
+      18
+    ]
+  },
+  "31": {
+    "prefix_osc": "C_31_a_",
+    "prefix_osc_sus": "C_31_b_",
+    "prefix_translatie": "C_31_mob_",
+    "prefix_rot_fix": "C_31_fixrot_",
+    "prefix_rot_mobil": "C_31_mob_rot_",
+    "pivot_YZ": [
+      2493.0,
+      599.8
+    ],
+    "pivot_sus_YZ": [
+      2493.0,
+      630.8
+    ],
+    "centru_YZ": [
+      2670.808886167143,
+      571.8
+    ],
+    "centru_sus_YZ": [
+      2670.808886167143,
+      602.8
+    ],
+    "semn_osc_X": 1,
+    "R": 21.4,
+    "R_ext": 21.8,
+    "h_mm": [
+      0,
+      56.0
+    ],
+    "opritor_YZ": [
+      2588.3059985030395,
+      662.0052343259682
+    ],
+    "banda": "C_31_mob_Banda",
+    "nasuri": [
+      {
+        "prefix": "C_31_mob_A_rot_",
+        "centru_YZ": [
+          2588.808886167143,
+          610.4
+        ],
+        "R": 7.4
+      },
+      {
+        "prefix": "C_31_mob_B_rot_",
+        "centru_YZ": [
+          2752.808886167143,
+          610.4
+        ],
+        "R": 7.4
+      }
+    ],
+    "arce_fibra_YZ": [
+      [
+        [
+          2658.81304601765,
+          554.0782670399363
+        ],
+        [
+          2670.808886167143,
+          550.4
+        ],
+        [
+          2682.8047263166363,
+          554.0782670399363
+        ]
+      ],
+      [
+        [
+          2756.9569804244447,
+          604.2719241166135
+        ],
+        [
+          2759.8837628988276,
+          612.5693591753027
+        ],
+        [
+          2752.808886167143,
+          617.8
+        ]
+      ],
+      [
+        [
+          2588.808886167143,
+          617.8
+        ],
+        [
+          2581.7340094354586,
+          612.5693591753027
+        ],
+        [
+          2584.6607919098415,
+          604.2719241166135
+        ]
+      ]
+    ]
+  },
+  "32": {
+    "prefix_osc": "C_32_a_",
+    "prefix_osc_sus": "C_32_b_",
+    "prefix_translatie": "C_32_mob_",
+    "prefix_rot_fix": "C_32_fixrot_",
+    "prefix_rot_mobil": "C_32_mob_rot_",
+    "pivot_YZ": [
+      3138.0,
+      599.8
+    ],
+    "pivot_sus_YZ": [
+      3138.0,
+      630.8
+    ],
+    "centru_YZ": [
+      2960.191113832857,
+      571.8
+    ],
+    "centru_sus_YZ": [
+      2960.191113832857,
+      602.8
+    ],
+    "semn_osc_X": -1,
+    "R": 21.4,
+    "R_ext": 21.8,
+    "h_mm": [
+      0,
+      56.0
+    ],
+    "opritor_YZ": [
+      3042.6940014969605,
+      662.0052343259682
+    ],
+    "banda": "C_32_mob_Banda",
+    "nasuri": [
+      {
+        "prefix": "C_32_mob_A_rot_",
+        "centru_YZ": [
+          2878.191113832857,
+          610.4
+        ],
+        "R": 7.4
+      },
+      {
+        "prefix": "C_32_mob_B_rot_",
+        "centru_YZ": [
+          3042.191113832857,
+          610.4
+        ],
+        "R": 7.4
+      }
+    ],
+    "arce_fibra_YZ": [
+      [
+        [
+          2948.1952736833637,
+          554.0782670399363
+        ],
+        [
+          2960.191113832857,
+          550.4
+        ],
+        [
+          2972.18695398235,
+          554.0782670399363
+        ]
+      ],
+      [
+        [
+          3046.3392080901585,
+          604.2719241166135
+        ],
+        [
+          3049.2659905645414,
+          612.5693591753027
+        ],
+        [
+          3042.191113832857,
+          617.8
+        ]
+      ],
+      [
+        [
+          2878.191113832857,
+          617.8
+        ],
+        [
+          2871.1162371011724,
+          612.5693591753027
+        ],
+        [
+          2874.0430195755553,
+          604.2719241166135
+        ]
+      ]
+    ]
+  },
+  "lege_osc_X_rad": "semn_osc_X * (asin((h-28)/180)+asin(28/180))",
+  "J40": {
+    "axa_YZ": [
+      2851,
+      658
+    ],
+    "tinta_YZ": [
+      2745,
+      555
+    ],
+    "X": [
+      568,
+      832
+    ],
+    "duze": 23
+  },
+  "optic_YZ": {
+    "coada": [
+      145,
+      557
+    ],
+    "degajare": [
+      55,
+      557
+    ]
+  },
+  "retur": {
+    "prefixe_rotatie": [
+      "C_Retur1_rot_",
+      "C_Retur2_rot_"
+    ],
+    "axe_YZ": [
+      [
+        1100,
+        467
+      ],
+      [
+        2600,
+        467
+      ]
+    ],
+    "rot_X_rad_per_mm_Y": 0.05
+  },
+  "proces": {
+    "X": 700,
+    "Y_nominal": 2800,
+    "cadere_Z": [
+      735,
+      550
+    ],
+    "W500": "C -Y, numai 31, fara J40",
+    "W700": "C +Y, 32; 350 dupa contact, stop, C -Y si J40 la 31, iesire. Nu e validare textila."
+  },
+  "translatie_YZ": [
+    "semn_osc_X*(sqrt(180**2-(h-28)**2)-sqrt(180**2-28**2))",
+    "h"
+  ],
+  "grupe": "a_ rotire pivot_YZ; b_ rotire pivot_sus_YZ; mob_ numai translație, apoi rotiri proprii la centrele translatate. A și B sunt nasuri spre -Y și +Y. Arcele sunt început/mijloc/final, în sens +X, unite tangent în ordine ciclică.",
+  "s": "mm semnați ai covorului C spre +Y, h31 și h32 independente; radiani +X. Revenire numai prin gravitație, fără impact modelat.",
+  "MP": {
+    "pivot_YZ": [
+      3138.0,
+      599.8
+    ],
+    "prefix": "C_MP_rot_",
+    "rot_X_rad_per_mm_Y": 0.04672897196261683,
+    "rot_fus_si_tambur": "s/21.4, absolut; nasuri s/7.4; benzile de jos +s față de casetă, sus -s. Fără compensare ΔY la ridicare.",
+    "R_pitch": 14.32394487827058,
+    "banda": "C_MP_Curea",
+    "curele_brat": "C_31_a_Curea, C_32_a_Curea",
+    "drum_comun_mm": "R_pitch*s/21.4",
+    "drum_pe_brat_mm": "R_pitch*(s/21.4-osc_X_rad)"
+  }
+}

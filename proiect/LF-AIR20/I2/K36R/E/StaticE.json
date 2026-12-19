@@ -1,0 +1,3918 @@
+{
+  "ok": true,
+  "truncated": false,
+  "solidCount": 103,
+  "marginMm": 2.0,
+  "attachTolMm": 0.001,
+  "bodies": [
+    {
+      "index": 0,
+      "occurrenceId": "o1.1",
+      "label": "E_Banda_01",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        324.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        375.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 1,
+      "occurrenceId": "o1.2",
+      "label": "E_Banda_02",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        378.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        429.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 2,
+      "occurrenceId": "o1.3",
+      "label": "E_Banda_03",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        432.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        483.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 3,
+      "occurrenceId": "o1.4",
+      "label": "E_Banda_04",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        512.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        563.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 4,
+      "occurrenceId": "o1.5",
+      "label": "E_Banda_05",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        566.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        617.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 5,
+      "occurrenceId": "o1.6",
+      "label": "E_Banda_06",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        620.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        671.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 6,
+      "occurrenceId": "o1.7",
+      "label": "E_Banda_07",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        674.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        725.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 7,
+      "occurrenceId": "o1.8",
+      "label": "E_Banda_08",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        728.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        779.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 8,
+      "occurrenceId": "o1.9",
+      "label": "E_Banda_09",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        782.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        833.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 9,
+      "occurrenceId": "o1.10",
+      "label": "E_Banda_10",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        836.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        887.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 10,
+      "occurrenceId": "o1.11",
+      "label": "E_Banda_11",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        916.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        967.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 11,
+      "occurrenceId": "o1.12",
+      "label": "E_Banda_12",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        970.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        1021.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 12,
+      "occurrenceId": "o1.13",
+      "label": "E_Banda_13",
+      "volumeMm3": 148349.408,
+      "bboxMinMm": [
+        1024.5,
+        -876.5,
+        887.0
+      ],
+      "bboxMaxMm": [
+        1075.5,
+        59.5,
+        950.0
+      ]
+    },
+    {
+      "index": 13,
+      "occurrenceId": "o1.14",
+      "label": "E_T1_Tambur",
+      "volumeMm3": 438365.273,
+      "bboxMinMm": [
+        292.0,
+        -875.0,
+        888.5
+      ],
+      "bboxMaxMm": [
+        1108.0,
+        -815.0,
+        948.5
+      ]
+    },
+    {
+      "index": 14,
+      "occurrenceId": "o1.15",
+      "label": "E_T1_S_Pana",
+      "volumeMm3": 2114.262,
+      "bboxMinMm": [
+        168.0,
+        -848.0,
+        924.0
+      ],
+      "bboxMaxMm": [
+        228.0,
+        -842.0,
+        930.0
+      ]
+    },
+    {
+      "index": 15,
+      "occurrenceId": "o1.16",
+      "label": "E_T1_S_Fus",
+      "volumeMm3": 91385.078,
+      "bboxMinMm": [
+        147.0,
+        -872.0,
+        891.5
+      ],
+      "bboxMaxMm": [
+        315.0,
+        -818.0,
+        945.5
+      ]
+    },
+    {
+      "index": 16,
+      "occurrenceId": "o1.17",
+      "label": "E_T1_S_Opritor",
+      "volumeMm3": 1865.289,
+      "bboxMinMm": [
+        143.0,
+        -858.0,
+        905.5
+      ],
+      "bboxMaxMm": [
+        147.0,
+        -832.0,
+        931.5
+      ]
+    },
+    {
+      "index": 17,
+      "occurrenceId": "o1.18",
+      "label": "E_T1_S_Surub",
+      "volumeMm3": 529.46,
+      "bboxMinMm": [
+        143.3,
+        -851.0,
+        912.5
+      ],
+      "bboxMaxMm": [
+        159.3,
+        -839.0,
+        924.5
+      ]
+    },
+    {
+      "index": 18,
+      "occurrenceId": "o1.19",
+      "label": "E_T1_S_Rulment",
+      "volumeMm3": 12389.876,
+      "bboxMinMm": [
+        266.0,
+        -867.73,
+        895.77
+      ],
+      "bboxMaxMm": [
+        278.0,
+        -822.27,
+        941.23
+      ]
+    },
+    {
+      "index": 19,
+      "occurrenceId": "o1.20",
+      "label": "E_T1_D_Fus",
+      "volumeMm3": 62809.513,
+      "bboxMinMm": [
+        1085.0,
+        -872.0,
+        891.5
+      ],
+      "bboxMaxMm": [
+        1134.0,
+        -818.0,
+        945.5
+      ]
+    },
+    {
+      "index": 20,
+      "occurrenceId": "o1.21",
+      "label": "E_T1_D_Opritor",
+      "volumeMm3": 1705.068,
+      "bboxMinMm": [
+        1134.0,
+        -857.5,
+        906.0
+      ],
+      "bboxMaxMm": [
+        1138.0,
+        -832.5,
+        931.0
+      ]
+    },
+    {
+      "index": 21,
+      "occurrenceId": "o1.22",
+      "label": "E_T1_D_Surub",
+      "volumeMm3": 529.46,
+      "bboxMinMm": [
+        1121.7,
+        -851.0,
+        912.5
+      ],
+      "bboxMaxMm": [
+        1137.7,
+        -839.0,
+        924.5
+      ]
+    },
+    {
+      "index": 22,
+      "occurrenceId": "o1.23",
+      "label": "E_T1_D_Rulment",
+      "volumeMm3": 12389.876,
+      "bboxMinMm": [
+        1122.0,
+        -867.73,
+        895.77
+      ],
+      "bboxMaxMm": [
+        1134.0,
+        -822.27,
+        941.23
+      ]
+    },
+    {
+      "index": 23,
+      "occurrenceId": "o1.24",
+      "label": "E_T2_Tambur",
+      "volumeMm3": 438365.273,
+      "bboxMinMm": [
+        292.0,
+        -2.0,
+        888.5
+      ],
+      "bboxMaxMm": [
+        1108.0,
+        58.0,
+        948.5
+      ]
+    },
+    {
+      "index": 24,
+      "occurrenceId": "o1.25",
+      "label": "E_T2_S_Fus",
+      "volumeMm3": 56456.776,
+      "bboxMinMm": [
+        273.0,
+        1.0,
+        891.5
+      ],
+      "bboxMaxMm": [
+        315.0,
+        55.0,
+        945.5
+      ]
+    },
+    {
+      "index": 25,
+      "occurrenceId": "o1.26",
+      "label": "E_T2_S_Opritor",
+      "volumeMm3": 875.688,
+      "bboxMinMm": [
+        269.0,
+        18.5,
+        909.0
+      ],
+      "bboxMaxMm": [
+        273.0,
+        37.5,
+        928.0
+      ]
+    },
+    {
+      "index": 26,
+      "occurrenceId": "o1.27",
+      "label": "E_T2_S_Surub",
+      "volumeMm3": 529.46,
+      "bboxMinMm": [
+        269.3,
+        22.0,
+        912.5
+      ],
+      "bboxMaxMm": [
+        285.3,
+        34.0,
+        924.5
+      ]
+    },
+    {
+      "index": 27,
+      "occurrenceId": "o1.28",
+      "label": "E_T2_S_Rulment",
+      "volumeMm3": 3073.263,
+      "bboxMinMm": [
+        273.0,
+        14.0,
+        904.5
+      ],
+      "bboxMaxMm": [
+        280.0,
+        42.0,
+        932.5
+      ]
+    },
+    {
+      "index": 28,
+      "occurrenceId": "o1.29",
+      "label": "E_T2_D_Fus",
+      "volumeMm3": 56456.776,
+      "bboxMinMm": [
+        1085.0,
+        1.0,
+        891.5
+      ],
+      "bboxMaxMm": [
+        1127.0,
+        55.0,
+        945.5
+      ]
+    },
+    {
+      "index": 29,
+      "occurrenceId": "o1.30",
+      "label": "E_T2_D_Opritor",
+      "volumeMm3": 875.688,
+      "bboxMinMm": [
+        1127.0,
+        18.5,
+        909.0
+      ],
+      "bboxMaxMm": [
+        1131.0,
+        37.5,
+        928.0
+      ]
+    },
+    {
+      "index": 30,
+      "occurrenceId": "o1.31",
+      "label": "E_T2_D_Surub",
+      "volumeMm3": 529.46,
+      "bboxMinMm": [
+        1114.7,
+        22.0,
+        912.5
+      ],
+      "bboxMaxMm": [
+        1130.7,
+        34.0,
+        924.5
+      ]
+    },
+    {
+      "index": 31,
+      "occurrenceId": "o1.32",
+      "label": "E_T2_D_Rulment",
+      "volumeMm3": 3073.263,
+      "bboxMinMm": [
+        1120.0,
+        14.0,
+        904.5
+      ],
+      "bboxMaxMm": [
+        1127.0,
+        42.0,
+        932.5
+      ]
+    },
+    {
+      "index": 32,
+      "occurrenceId": "o1.33",
+      "label": "E_Motor_rezerva",
+      "volumeMm3": 1454518.353,
+      "bboxMinMm": [
+        147.0,
+        -892.0,
+        756.0
+      ],
+      "bboxMaxMm": [
+        255.0,
+        -798.0,
+        964.0
+      ]
+    },
+    {
+      "index": 33,
+      "occurrenceId": "o1.34",
+      "label": "E_T1_S_Distantier",
+      "volumeMm3": 5174.297,
+      "bboxMinMm": [
+        243.0,
+        -857.5,
+        906.0
+      ],
+      "bboxMaxMm": [
+        266.0,
+        -832.5,
+        931.0
+      ]
+    },
+    {
+      "index": 34,
+      "occurrenceId": "o1.35",
+      "label": "E_Bolt_reactie",
+      "volumeMm3": 3571.991,
+      "bboxMinMm": [
+        241.0,
+        -853.0,
+        829.0
+      ],
+      "bboxMaxMm": [
+        275.0,
+        -837.0,
+        845.0
+      ]
+    },
+    {
+      "index": 35,
+      "occurrenceId": "o1.36",
+      "label": "E_S_Blocaj_805",
+      "volumeMm3": 1816.988,
+      "bboxMinMm": [
+        263.0,
+        -851.5,
+        798.5
+      ],
+      "bboxMaxMm": [
+        289.0,
+        -838.5,
+        811.5
+      ]
+    },
+    {
+      "index": 36,
+      "occurrenceId": "o1.37",
+      "label": "E_S_Blocaj_880",
+      "volumeMm3": 1816.988,
+      "bboxMinMm": [
+        263.0,
+        -851.5,
+        873.5
+      ],
+      "bboxMaxMm": [
+        289.0,
+        -838.5,
+        886.5
+      ]
+    },
+    {
+      "index": 37,
+      "occurrenceId": "o1.38",
+      "label": "E_S_Sanie",
+      "volumeMm3": 130166.942,
+      "bboxMinMm": [
+        262.0,
+        -879.0,
+        793.0
+      ],
+      "bboxMaxMm": [
+        278.0,
+        -811.0,
+        946.0
+      ]
+    },
+    {
+      "index": 38,
+      "occurrenceId": "o1.39",
+      "label": "E_S_Tachet",
+      "volumeMm3": 5851.752,
+      "bboxMinMm": [
+        262.0,
+        -779.0,
+        840.0
+      ],
+      "bboxMaxMm": [
+        278.0,
+        -763.0,
+        866.0
+      ]
+    },
+    {
+      "index": 39,
+      "occurrenceId": "o1.40",
+      "label": "E_S_Tensionare",
+      "volumeMm3": 4933.448,
+      "bboxMinMm": [
+        263.5,
+        -811.0,
+        846.5
+      ],
+      "bboxMaxMm": [
+        276.5,
+        -723.0,
+        859.5
+      ]
+    },
+    {
+      "index": 40,
+      "occurrenceId": "o1.41",
+      "label": "E_S_Contra",
+      "volumeMm3": 624.603,
+      "bboxMinMm": [
+        263.5,
+        -763.0,
+        845.494
+      ],
+      "bboxMaxMm": [
+        276.5,
+        -756.5,
+        860.506
+      ]
+    },
+    {
+      "index": 41,
+      "occurrenceId": "o1.42",
+      "label": "E_S_Fix_884",
+      "volumeMm3": 1816.988,
+      "bboxMinMm": [
+        263.0,
+        -25.5,
+        877.5
+      ],
+      "bboxMaxMm": [
+        289.0,
+        -12.5,
+        890.5
+      ]
+    },
+    {
+      "index": 42,
+      "occurrenceId": "o1.43",
+      "label": "E_S_Fix_923",
+      "volumeMm3": 1816.988,
+      "bboxMinMm": [
+        263.0,
+        -25.5,
+        916.5
+      ],
+      "bboxMaxMm": [
+        289.0,
+        -12.5,
+        929.5
+      ]
+    },
+    {
+      "index": 43,
+      "occurrenceId": "o1.44",
+      "label": "E_S_Palier",
+      "volumeMm3": 105610.392,
+      "bboxMinMm": [
+        262.0,
+        -46.0,
+        870.0
+      ],
+      "bboxMaxMm": [
+        280.0,
+        44.5,
+        943.0
+      ]
+    },
+    {
+      "index": 44,
+      "occurrenceId": "o1.45",
+      "label": "E_S_Ghid_407",
+      "volumeMm3": 1100.155,
+      "bboxMinMm": [
+        272.0,
+        -412.0,
+        893.0
+      ],
+      "bboxMaxMm": [
+        303.0,
+        -402.0,
+        903.0
+      ]
+    },
+    {
+      "index": 45,
+      "occurrenceId": "o1.46",
+      "label": "E_S_Ghid_393",
+      "volumeMm3": 1100.155,
+      "bboxMinMm": [
+        272.0,
+        -398.0,
+        893.0
+      ],
+      "bboxMaxMm": [
+        303.0,
+        -388.0,
+        903.0
+      ]
+    },
+    {
+      "index": 46,
+      "occurrenceId": "o1.47",
+      "label": "E_S_Obraz",
+      "volumeMm3": 1319096.864,
+      "bboxMinMm": [
+        278.0,
+        -905.0,
+        780.0
+      ],
+      "bboxMaxMm": [
+        290.0,
+        42.0,
+        945.0
+      ]
+    },
+    {
+      "index": 47,
+      "occurrenceId": "o1.48",
+      "label": "E_S_Lonjeron",
+      "volumeMm3": 408480.0,
+      "bboxMinMm": [
+        250.0,
+        -905.0,
+        740.0
+      ],
+      "bboxMaxMm": [
+        290.0,
+        15.0,
+        780.0
+      ]
+    },
+    {
+      "index": 48,
+      "occurrenceId": "o1.49",
+      "label": "E_S_Picior_1",
+      "volumeMm3": 324120.0,
+      "bboxMinMm": [
+        250.0,
+        -755.0,
+        10.0
+      ],
+      "bboxMaxMm": [
+        290.0,
+        -715.0,
+        740.0
+      ]
+    },
+    {
+      "index": 49,
+      "occurrenceId": "o1.50",
+      "label": "E_S_Talpa_1",
+      "volumeMm3": 81345.354,
+      "bboxMinMm": [
+        210.0,
+        -770.0,
+        -0.0
+      ],
+      "bboxMaxMm": [
+        330.0,
+        -700.0,
+        10.0
+      ]
+    },
+    {
+      "index": 50,
+      "occurrenceId": "o1.51",
+      "label": "E_S_Picior_2",
+      "volumeMm3": 324120.0,
+      "bboxMinMm": [
+        250.0,
+        -145.0,
+        10.0
+      ],
+      "bboxMaxMm": [
+        290.0,
+        -105.0,
+        740.0
+      ]
+    },
+    {
+      "index": 51,
+      "occurrenceId": "o1.52",
+      "label": "E_S_Talpa_2",
+      "volumeMm3": 81345.354,
+      "bboxMinMm": [
+        210.0,
+        -160.0,
+        -0.0
+      ],
+      "bboxMaxMm": [
+        330.0,
+        -90.0,
+        10.0
+      ]
+    },
+    {
+      "index": 52,
+      "occurrenceId": "o1.53",
+      "label": "E_S_Prezenta_Suport",
+      "volumeMm3": 7020.177,
+      "bboxMinMm": [
+        253.0,
+        -113.0,
+        945.0
+      ],
+      "bboxMaxMm": [
+        290.0,
+        -97.0,
+        960.0
+      ]
+    },
+    {
+      "index": 53,
+      "occurrenceId": "o1.54",
+      "label": "E_PE_Prezenta_S",
+      "volumeMm3": 2613.805,
+      "bboxMinMm": [
+        238.0,
+        -109.0,
+        948.0
+      ],
+      "bboxMaxMm": [
+        290.0,
+        -101.0,
+        956.0
+      ]
+    },
+    {
+      "index": 54,
+      "occurrenceId": "o1.55",
+      "label": "E_S_Prezenta_Piulita",
+      "volumeMm3": 480.464,
+      "bboxMinMm": [
+        248.0,
+        -111.5,
+        944.494
+      ],
+      "bboxMaxMm": [
+        253.0,
+        -98.5,
+        959.506
+      ]
+    },
+    {
+      "index": 55,
+      "occurrenceId": "o1.56",
+      "label": "E_S_Garda_Suport",
+      "volumeMm3": 7020.177,
+      "bboxMinMm": [
+        253.0,
+        -46.0,
+        945.0
+      ],
+      "bboxMaxMm": [
+        290.0,
+        -30.0,
+        960.0
+      ]
+    },
+    {
+      "index": 56,
+      "occurrenceId": "o1.57",
+      "label": "E_PE_Garda_S",
+      "volumeMm3": 2613.805,
+      "bboxMinMm": [
+        238.0,
+        -42.0,
+        948.0
+      ],
+      "bboxMaxMm": [
+        290.0,
+        -34.0,
+        956.0
+      ]
+    },
+    {
+      "index": 57,
+      "occurrenceId": "o1.58",
+      "label": "E_S_Garda_Piulita",
+      "volumeMm3": 480.464,
+      "bboxMinMm": [
+        248.0,
+        -44.5,
+        944.494
+      ],
+      "bboxMaxMm": [
+        253.0,
+        -31.5,
+        959.506
+      ]
+    },
+    {
+      "index": 58,
+      "occurrenceId": "o1.59",
+      "label": "E_D_Blocaj_805",
+      "volumeMm3": 1816.988,
+      "bboxMinMm": [
+        1111.0,
+        -851.5,
+        798.5
+      ],
+      "bboxMaxMm": [
+        1137.0,
+        -838.5,
+        811.5
+      ]
+    },
+    {
+      "index": 59,
+      "occurrenceId": "o1.60",
+      "label": "E_D_Blocaj_880",
+      "volumeMm3": 1816.988,
+      "bboxMinMm": [
+        1111.0,
+        -851.5,
+        873.5
+      ],
+      "bboxMaxMm": [
+        1137.0,
+        -838.5,
+        886.5
+      ]
+    },
+    {
+      "index": 60,
+      "occurrenceId": "o1.61",
+      "label": "E_D_Sanie",
+      "volumeMm3": 131576.732,
+      "bboxMinMm": [
+        1122.0,
+        -879.0,
+        793.0
+      ],
+      "bboxMaxMm": [
+        1138.0,
+        -811.0,
+        946.0
+      ]
+    },
+    {
+      "index": 61,
+      "occurrenceId": "o1.62",
+      "label": "E_D_Tachet",
+      "volumeMm3": 5851.752,
+      "bboxMinMm": [
+        1122.0,
+        -779.0,
+        840.0
+      ],
+      "bboxMaxMm": [
+        1138.0,
+        -763.0,
+        866.0
+      ]
+    },
+    {
+      "index": 62,
+      "occurrenceId": "o1.63",
+      "label": "E_D_Tensionare",
+      "volumeMm3": 4933.448,
+      "bboxMinMm": [
+        1123.5,
+        -811.0,
+        846.5
+      ],
+      "bboxMaxMm": [
+        1136.5,
+        -723.0,
+        859.5
+      ]
+    },
+    {
+      "index": 63,
+      "occurrenceId": "o1.64",
+      "label": "E_D_Contra",
+      "volumeMm3": 624.603,
+      "bboxMinMm": [
+        1123.5,
+        -763.0,
+        845.494
+      ],
+      "bboxMaxMm": [
+        1136.5,
+        -756.5,
+        860.506
+      ]
+    },
+    {
+      "index": 64,
+      "occurrenceId": "o1.65",
+      "label": "E_D_Fix_884",
+      "volumeMm3": 1816.988,
+      "bboxMinMm": [
+        1111.0,
+        -25.5,
+        877.5
+      ],
+      "bboxMaxMm": [
+        1137.0,
+        -12.5,
+        890.5
+      ]
+    },
+    {
+      "index": 65,
+      "occurrenceId": "o1.66",
+      "label": "E_D_Fix_923",
+      "volumeMm3": 1816.988,
+      "bboxMinMm": [
+        1111.0,
+        -25.5,
+        916.5
+      ],
+      "bboxMaxMm": [
+        1137.0,
+        -12.5,
+        929.5
+      ]
+    },
+    {
+      "index": 66,
+      "occurrenceId": "o1.67",
+      "label": "E_D_Palier",
+      "volumeMm3": 105710.53,
+      "bboxMinMm": [
+        1120.0,
+        -46.0,
+        870.0
+      ],
+      "bboxMaxMm": [
+        1138.0,
+        44.5,
+        943.0
+      ]
+    },
+    {
+      "index": 67,
+      "occurrenceId": "o1.68",
+      "label": "E_D_Ghid_407",
+      "volumeMm3": 1100.155,
+      "bboxMinMm": [
+        1097.0,
+        -412.0,
+        893.0
+      ],
+      "bboxMaxMm": [
+        1128.0,
+        -402.0,
+        903.0
+      ]
+    },
+    {
+      "index": 68,
+      "occurrenceId": "o1.69",
+      "label": "E_D_Ghid_393",
+      "volumeMm3": 1100.155,
+      "bboxMinMm": [
+        1097.0,
+        -398.0,
+        893.0
+      ],
+      "bboxMaxMm": [
+        1128.0,
+        -388.0,
+        903.0
+      ]
+    },
+    {
+      "index": 69,
+      "occurrenceId": "o1.70",
+      "label": "E_D_Obraz",
+      "volumeMm3": 1319096.864,
+      "bboxMinMm": [
+        1110.0,
+        -905.0,
+        780.0
+      ],
+      "bboxMaxMm": [
+        1122.0,
+        42.0,
+        945.0
+      ]
+    },
+    {
+      "index": 70,
+      "occurrenceId": "o1.71",
+      "label": "E_D_Lonjeron",
+      "volumeMm3": 408480.0,
+      "bboxMinMm": [
+        1110.0,
+        -905.0,
+        740.0
+      ],
+      "bboxMaxMm": [
+        1150.0,
+        15.0,
+        780.0
+      ]
+    },
+    {
+      "index": 71,
+      "occurrenceId": "o1.72",
+      "label": "E_D_Picior_1",
+      "volumeMm3": 324120.0,
+      "bboxMinMm": [
+        1110.0,
+        -755.0,
+        10.0
+      ],
+      "bboxMaxMm": [
+        1150.0,
+        -715.0,
+        740.0
+      ]
+    },
+    {
+      "index": 72,
+      "occurrenceId": "o1.73",
+      "label": "E_D_Talpa_1",
+      "volumeMm3": 81345.354,
+      "bboxMinMm": [
+        1070.0,
+        -770.0,
+        -0.0
+      ],
+      "bboxMaxMm": [
+        1190.0,
+        -700.0,
+        10.0
+      ]
+    },
+    {
+      "index": 73,
+      "occurrenceId": "o1.74",
+      "label": "E_D_Picior_2",
+      "volumeMm3": 324120.0,
+      "bboxMinMm": [
+        1110.0,
+        -145.0,
+        10.0
+      ],
+      "bboxMaxMm": [
+        1150.0,
+        -105.0,
+        740.0
+      ]
+    },
+    {
+      "index": 74,
+      "occurrenceId": "o1.75",
+      "label": "E_D_Talpa_2",
+      "volumeMm3": 81345.354,
+      "bboxMinMm": [
+        1070.0,
+        -160.0,
+        -0.0
+      ],
+      "bboxMaxMm": [
+        1190.0,
+        -90.0,
+        10.0
+      ]
+    },
+    {
+      "index": 75,
+      "occurrenceId": "o1.76",
+      "label": "E_D_Prezenta_Suport",
+      "volumeMm3": 7020.177,
+      "bboxMinMm": [
+        1110.0,
+        -113.0,
+        945.0
+      ],
+      "bboxMaxMm": [
+        1147.0,
+        -97.0,
+        960.0
+      ]
+    },
+    {
+      "index": 76,
+      "occurrenceId": "o1.77",
+      "label": "E_PE_Prezenta_D",
+      "volumeMm3": 2613.805,
+      "bboxMinMm": [
+        1110.0,
+        -109.0,
+        948.0
+      ],
+      "bboxMaxMm": [
+        1162.0,
+        -101.0,
+        956.0
+      ]
+    },
+    {
+      "index": 77,
+      "occurrenceId": "o1.78",
+      "label": "E_D_Prezenta_Piulita",
+      "volumeMm3": 480.464,
+      "bboxMinMm": [
+        1147.0,
+        -111.5,
+        944.494
+      ],
+      "bboxMaxMm": [
+        1152.0,
+        -98.5,
+        959.506
+      ]
+    },
+    {
+      "index": 78,
+      "occurrenceId": "o1.79",
+      "label": "E_D_Garda_Suport",
+      "volumeMm3": 7020.177,
+      "bboxMinMm": [
+        1110.0,
+        -46.0,
+        945.0
+      ],
+      "bboxMaxMm": [
+        1147.0,
+        -30.0,
+        960.0
+      ]
+    },
+    {
+      "index": 79,
+      "occurrenceId": "o1.80",
+      "label": "E_PE_Garda_D",
+      "volumeMm3": 2613.805,
+      "bboxMinMm": [
+        1110.0,
+        -42.0,
+        948.0
+      ],
+      "bboxMaxMm": [
+        1162.0,
+        -34.0,
+        956.0
+      ]
+    },
+    {
+      "index": 80,
+      "occurrenceId": "o1.81",
+      "label": "E_D_Garda_Piulita",
+      "volumeMm3": 480.464,
+      "bboxMinMm": [
+        1147.0,
+        -44.5,
+        944.494
+      ],
+      "bboxMaxMm": [
+        1152.0,
+        -31.5,
+        959.506
+      ]
+    },
+    {
+      "index": 81,
+      "occurrenceId": "o1.82",
+      "label": "E_Traversa_1",
+      "volumeMm3": 351409.908,
+      "bboxMinMm": [
+        290.0,
+        -724.0,
+        803.0
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -684.0,
+        843.0
+      ]
+    },
+    {
+      "index": 82,
+      "occurrenceId": "o1.83",
+      "label": "E_Traversa_2",
+      "volumeMm3": 351409.908,
+      "bboxMinMm": [
+        290.0,
+        -188.0,
+        803.0
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -148.0,
+        843.0
+      ]
+    },
+    {
+      "index": 83,
+      "occurrenceId": "o1.84",
+      "label": "E_Traversa_3",
+      "volumeMm3": 351409.908,
+      "bboxMinMm": [
+        290.0,
+        -88.0,
+        835.0
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -48.0,
+        875.0
+      ]
+    },
+    {
+      "index": 84,
+      "occurrenceId": "o1.85",
+      "label": "E_Pat",
+      "volumeMm3": 1919880.368,
+      "bboxMinMm": [
+        290.0,
+        -795.0,
+        945.5
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -14.0,
+        948.5
+      ]
+    },
+    {
+      "index": 85,
+      "occurrenceId": "o1.86",
+      "label": "E_Pat_RHS_1",
+      "volumeMm3": 210848.848,
+      "bboxMinMm": [
+        290.0,
+        -787.5,
+        910.5
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -752.5,
+        945.5
+      ]
+    },
+    {
+      "index": 86,
+      "occurrenceId": "o1.87",
+      "label": "E_Pat_RHS_2",
+      "volumeMm3": 210848.848,
+      "bboxMinMm": [
+        290.0,
+        -641.5,
+        910.5
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -606.5,
+        945.5
+      ]
+    },
+    {
+      "index": 87,
+      "occurrenceId": "o1.88",
+      "label": "E_Pat_RHS_3",
+      "volumeMm3": 210848.848,
+      "bboxMinMm": [
+        290.0,
+        -495.5,
+        910.5
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -460.5,
+        945.5
+      ]
+    },
+    {
+      "index": 88,
+      "occurrenceId": "o1.89",
+      "label": "E_Pat_RHS_4",
+      "volumeMm3": 210848.848,
+      "bboxMinMm": [
+        290.0,
+        -349.5,
+        910.5
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -314.5,
+        945.5
+      ]
+    },
+    {
+      "index": 89,
+      "occurrenceId": "o1.90",
+      "label": "E_Pat_RHS_5",
+      "volumeMm3": 210848.848,
+      "bboxMinMm": [
+        290.0,
+        -203.5,
+        910.5
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -168.5,
+        945.5
+      ]
+    },
+    {
+      "index": 90,
+      "occurrenceId": "o1.91",
+      "label": "E_Pat_RHS_6",
+      "volumeMm3": 210848.848,
+      "bboxMinMm": [
+        290.0,
+        -57.5,
+        910.5
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -22.5,
+        945.5
+      ]
+    },
+    {
+      "index": 91,
+      "occurrenceId": "o1.92",
+      "label": "E_Pieptene_M6_306",
+      "volumeMm3": 1241.527,
+      "bboxMinMm": [
+        301.0,
+        -405.0,
+        865.0
+      ],
+      "bboxMaxMm": [
+        311.0,
+        -395.0,
+        901.0
+      ]
+    },
+    {
+      "index": 92,
+      "occurrenceId": "o1.93",
+      "label": "E_Pieptene_M6_498",
+      "volumeMm3": 1241.527,
+      "bboxMinMm": [
+        493.0,
+        -405.0,
+        865.0
+      ],
+      "bboxMaxMm": [
+        503.0,
+        -395.0,
+        901.0
+      ]
+    },
+    {
+      "index": 93,
+      "occurrenceId": "o1.94",
+      "label": "E_Pieptene_M6_902",
+      "volumeMm3": 1241.527,
+      "bboxMinMm": [
+        897.0,
+        -405.0,
+        865.0
+      ],
+      "bboxMaxMm": [
+        907.0,
+        -395.0,
+        901.0
+      ]
+    },
+    {
+      "index": 94,
+      "occurrenceId": "o1.95",
+      "label": "E_Pieptene_M6_1094",
+      "volumeMm3": 1241.527,
+      "bboxMinMm": [
+        1089.0,
+        -405.0,
+        865.0
+      ],
+      "bboxMaxMm": [
+        1099.0,
+        -395.0,
+        901.0
+      ]
+    },
+    {
+      "index": 95,
+      "occurrenceId": "o1.96",
+      "label": "E_Pieptene_Sus",
+      "volumeMm3": 387391.504,
+      "bboxMinMm": [
+        290.0,
+        -415.0,
+        890.0
+      ],
+      "bboxMaxMm": [
+        1110.0,
+        -385.0,
+        906.0
+      ]
+    },
+    {
+      "index": 96,
+      "occurrenceId": "o1.97",
+      "label": "E_Pieptene_Jos",
+      "volumeMm3": 344062.29,
+      "bboxMinMm": [
+        293.0,
+        -415.0,
+        871.0
+      ],
+      "bboxMaxMm": [
+        1107.0,
+        -385.0,
+        890.0
+      ]
+    },
+    {
+      "index": 97,
+      "occurrenceId": "o1.98",
+      "label": "E_Punte_Brat_330",
+      "volumeMm3": 28662.0,
+      "bboxMinMm": [
+        313.0,
+        -48.0,
+        835.0
+      ],
+      "bboxMaxMm": [
+        347.0,
+        22.25,
+        875.0
+      ]
+    },
+    {
+      "index": 98,
+      "occurrenceId": "o1.99",
+      "label": "E_Punte_Brat_700",
+      "volumeMm3": 28662.0,
+      "bboxMinMm": [
+        683.0,
+        -48.0,
+        835.0
+      ],
+      "bboxMaxMm": [
+        717.0,
+        22.25,
+        875.0
+      ]
+    },
+    {
+      "index": 99,
+      "occurrenceId": "o1.100",
+      "label": "E_Punte_Brat_1070",
+      "volumeMm3": 28662.0,
+      "bboxMinMm": [
+        1053.0,
+        -48.0,
+        835.0
+      ],
+      "bboxMaxMm": [
+        1087.0,
+        22.25,
+        875.0
+      ]
+    },
+    {
+      "index": 100,
+      "occurrenceId": "o1.101",
+      "label": "E_Punte_Rigla",
+      "volumeMm3": 355200.0,
+      "bboxMinMm": [
+        300.0,
+        22.25,
+        835.0
+      ],
+      "bboxMaxMm": [
+        1100.0,
+        62.25,
+        875.0
+      ]
+    },
+    {
+      "index": 101,
+      "occurrenceId": "o1.102",
+      "label": "E_Punte_Inima",
+      "volumeMm3": 86520.0,
+      "bboxMinMm": [
+        300.0,
+        60.75,
+        875.0
+      ],
+      "bboxMaxMm": [
+        1100.0,
+        62.25,
+        947.1
+      ]
+    },
+    {
+      "index": 102,
+      "occurrenceId": "o1.103",
+      "label": "E_Punte_Buza",
+      "volumeMm3": 68720.973,
+      "bboxMinMm": [
+        300.0,
+        44.0,
+        947.1
+      ],
+      "bboxMaxMm": [
+        1100.0,
+        79.0,
+        949.6
+      ]
+    }
+  ],
+  "interferences": [],
+  "contacts": [
+    {
+      "a": "o1.1",
+      "b": "o1.14",
+      "aIndex": 0,
+      "bIndex": 13,
+      "partA": "E_Banda_01",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.1",
+      "b": "o1.24",
+      "aIndex": 0,
+      "bIndex": 23,
+      "partA": "E_Banda_01",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.1",
+      "b": "o1.85",
+      "aIndex": 0,
+      "bIndex": 84,
+      "partA": "E_Banda_01",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.2",
+      "b": "o1.14",
+      "aIndex": 1,
+      "bIndex": 13,
+      "partA": "E_Banda_02",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.2",
+      "b": "o1.24",
+      "aIndex": 1,
+      "bIndex": 23,
+      "partA": "E_Banda_02",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.2",
+      "b": "o1.85",
+      "aIndex": 1,
+      "bIndex": 84,
+      "partA": "E_Banda_02",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.3",
+      "b": "o1.14",
+      "aIndex": 2,
+      "bIndex": 13,
+      "partA": "E_Banda_03",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.3",
+      "b": "o1.24",
+      "aIndex": 2,
+      "bIndex": 23,
+      "partA": "E_Banda_03",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.3",
+      "b": "o1.85",
+      "aIndex": 2,
+      "bIndex": 84,
+      "partA": "E_Banda_03",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.4",
+      "b": "o1.14",
+      "aIndex": 3,
+      "bIndex": 13,
+      "partA": "E_Banda_04",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.4",
+      "b": "o1.24",
+      "aIndex": 3,
+      "bIndex": 23,
+      "partA": "E_Banda_04",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.4",
+      "b": "o1.85",
+      "aIndex": 3,
+      "bIndex": 84,
+      "partA": "E_Banda_04",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.5",
+      "b": "o1.14",
+      "aIndex": 4,
+      "bIndex": 13,
+      "partA": "E_Banda_05",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.5",
+      "b": "o1.24",
+      "aIndex": 4,
+      "bIndex": 23,
+      "partA": "E_Banda_05",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.5",
+      "b": "o1.85",
+      "aIndex": 4,
+      "bIndex": 84,
+      "partA": "E_Banda_05",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.6",
+      "b": "o1.14",
+      "aIndex": 5,
+      "bIndex": 13,
+      "partA": "E_Banda_06",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.6",
+      "b": "o1.24",
+      "aIndex": 5,
+      "bIndex": 23,
+      "partA": "E_Banda_06",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.6",
+      "b": "o1.85",
+      "aIndex": 5,
+      "bIndex": 84,
+      "partA": "E_Banda_06",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.7",
+      "b": "o1.14",
+      "aIndex": 6,
+      "bIndex": 13,
+      "partA": "E_Banda_07",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.7",
+      "b": "o1.24",
+      "aIndex": 6,
+      "bIndex": 23,
+      "partA": "E_Banda_07",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.7",
+      "b": "o1.85",
+      "aIndex": 6,
+      "bIndex": 84,
+      "partA": "E_Banda_07",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.8",
+      "b": "o1.14",
+      "aIndex": 7,
+      "bIndex": 13,
+      "partA": "E_Banda_08",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.8",
+      "b": "o1.24",
+      "aIndex": 7,
+      "bIndex": 23,
+      "partA": "E_Banda_08",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.8",
+      "b": "o1.85",
+      "aIndex": 7,
+      "bIndex": 84,
+      "partA": "E_Banda_08",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.9",
+      "b": "o1.14",
+      "aIndex": 8,
+      "bIndex": 13,
+      "partA": "E_Banda_09",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.9",
+      "b": "o1.24",
+      "aIndex": 8,
+      "bIndex": 23,
+      "partA": "E_Banda_09",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.9",
+      "b": "o1.85",
+      "aIndex": 8,
+      "bIndex": 84,
+      "partA": "E_Banda_09",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.10",
+      "b": "o1.14",
+      "aIndex": 9,
+      "bIndex": 13,
+      "partA": "E_Banda_10",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.10",
+      "b": "o1.24",
+      "aIndex": 9,
+      "bIndex": 23,
+      "partA": "E_Banda_10",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.10",
+      "b": "o1.85",
+      "aIndex": 9,
+      "bIndex": 84,
+      "partA": "E_Banda_10",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.11",
+      "b": "o1.14",
+      "aIndex": 10,
+      "bIndex": 13,
+      "partA": "E_Banda_11",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.11",
+      "b": "o1.24",
+      "aIndex": 10,
+      "bIndex": 23,
+      "partA": "E_Banda_11",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.11",
+      "b": "o1.85",
+      "aIndex": 10,
+      "bIndex": 84,
+      "partA": "E_Banda_11",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.12",
+      "b": "o1.14",
+      "aIndex": 11,
+      "bIndex": 13,
+      "partA": "E_Banda_12",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.12",
+      "b": "o1.24",
+      "aIndex": 11,
+      "bIndex": 23,
+      "partA": "E_Banda_12",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.12",
+      "b": "o1.85",
+      "aIndex": 11,
+      "bIndex": 84,
+      "partA": "E_Banda_12",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.13",
+      "b": "o1.14",
+      "aIndex": 12,
+      "bIndex": 13,
+      "partA": "E_Banda_13",
+      "partB": "E_T1_Tambur"
+    },
+    {
+      "a": "o1.13",
+      "b": "o1.24",
+      "aIndex": 12,
+      "bIndex": 23,
+      "partA": "E_Banda_13",
+      "partB": "E_T2_Tambur"
+    },
+    {
+      "a": "o1.13",
+      "b": "o1.85",
+      "aIndex": 12,
+      "bIndex": 84,
+      "partA": "E_Banda_13",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.14",
+      "b": "o1.16",
+      "aIndex": 13,
+      "bIndex": 15,
+      "partA": "E_T1_Tambur",
+      "partB": "E_T1_S_Fus"
+    },
+    {
+      "a": "o1.14",
+      "b": "o1.20",
+      "aIndex": 13,
+      "bIndex": 19,
+      "partA": "E_T1_Tambur",
+      "partB": "E_T1_D_Fus"
+    },
+    {
+      "a": "o1.15",
+      "b": "o1.16",
+      "aIndex": 14,
+      "bIndex": 15,
+      "partA": "E_T1_S_Pana",
+      "partB": "E_T1_S_Fus"
+    },
+    {
+      "a": "o1.15",
+      "b": "o1.33",
+      "aIndex": 14,
+      "bIndex": 32,
+      "partA": "E_T1_S_Pana",
+      "partB": "E_Motor_rezerva"
+    },
+    {
+      "a": "o1.16",
+      "b": "o1.17",
+      "aIndex": 15,
+      "bIndex": 16,
+      "partA": "E_T1_S_Fus",
+      "partB": "E_T1_S_Opritor"
+    },
+    {
+      "a": "o1.16",
+      "b": "o1.18",
+      "aIndex": 15,
+      "bIndex": 17,
+      "partA": "E_T1_S_Fus",
+      "partB": "E_T1_S_Surub"
+    },
+    {
+      "a": "o1.16",
+      "b": "o1.19",
+      "aIndex": 15,
+      "bIndex": 18,
+      "partA": "E_T1_S_Fus",
+      "partB": "E_T1_S_Rulment"
+    },
+    {
+      "a": "o1.16",
+      "b": "o1.33",
+      "aIndex": 15,
+      "bIndex": 32,
+      "partA": "E_T1_S_Fus",
+      "partB": "E_Motor_rezerva"
+    },
+    {
+      "a": "o1.16",
+      "b": "o1.34",
+      "aIndex": 15,
+      "bIndex": 33,
+      "partA": "E_T1_S_Fus",
+      "partB": "E_T1_S_Distantier"
+    },
+    {
+      "a": "o1.17",
+      "b": "o1.18",
+      "aIndex": 16,
+      "bIndex": 17,
+      "partA": "E_T1_S_Opritor",
+      "partB": "E_T1_S_Surub"
+    },
+    {
+      "a": "o1.17",
+      "b": "o1.33",
+      "aIndex": 16,
+      "bIndex": 32,
+      "partA": "E_T1_S_Opritor",
+      "partB": "E_Motor_rezerva"
+    },
+    {
+      "a": "o1.19",
+      "b": "o1.34",
+      "aIndex": 18,
+      "bIndex": 33,
+      "partA": "E_T1_S_Rulment",
+      "partB": "E_T1_S_Distantier"
+    },
+    {
+      "a": "o1.19",
+      "b": "o1.38",
+      "aIndex": 18,
+      "bIndex": 37,
+      "partA": "E_T1_S_Rulment",
+      "partB": "E_S_Sanie"
+    },
+    {
+      "a": "o1.19",
+      "b": "o1.47",
+      "aIndex": 18,
+      "bIndex": 46,
+      "partA": "E_T1_S_Rulment",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.20",
+      "b": "o1.21",
+      "aIndex": 19,
+      "bIndex": 20,
+      "partA": "E_T1_D_Fus",
+      "partB": "E_T1_D_Opritor"
+    },
+    {
+      "a": "o1.20",
+      "b": "o1.22",
+      "aIndex": 19,
+      "bIndex": 21,
+      "partA": "E_T1_D_Fus",
+      "partB": "E_T1_D_Surub"
+    },
+    {
+      "a": "o1.20",
+      "b": "o1.23",
+      "aIndex": 19,
+      "bIndex": 22,
+      "partA": "E_T1_D_Fus",
+      "partB": "E_T1_D_Rulment"
+    },
+    {
+      "a": "o1.21",
+      "b": "o1.22",
+      "aIndex": 20,
+      "bIndex": 21,
+      "partA": "E_T1_D_Opritor",
+      "partB": "E_T1_D_Surub"
+    },
+    {
+      "a": "o1.21",
+      "b": "o1.23",
+      "aIndex": 20,
+      "bIndex": 22,
+      "partA": "E_T1_D_Opritor",
+      "partB": "E_T1_D_Rulment"
+    },
+    {
+      "a": "o1.23",
+      "b": "o1.61",
+      "aIndex": 22,
+      "bIndex": 60,
+      "partA": "E_T1_D_Rulment",
+      "partB": "E_D_Sanie"
+    },
+    {
+      "a": "o1.23",
+      "b": "o1.70",
+      "aIndex": 22,
+      "bIndex": 69,
+      "partA": "E_T1_D_Rulment",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.24",
+      "b": "o1.25",
+      "aIndex": 23,
+      "bIndex": 24,
+      "partA": "E_T2_Tambur",
+      "partB": "E_T2_S_Fus"
+    },
+    {
+      "a": "o1.24",
+      "b": "o1.29",
+      "aIndex": 23,
+      "bIndex": 28,
+      "partA": "E_T2_Tambur",
+      "partB": "E_T2_D_Fus"
+    },
+    {
+      "a": "o1.25",
+      "b": "o1.26",
+      "aIndex": 24,
+      "bIndex": 25,
+      "partA": "E_T2_S_Fus",
+      "partB": "E_T2_S_Opritor"
+    },
+    {
+      "a": "o1.25",
+      "b": "o1.27",
+      "aIndex": 24,
+      "bIndex": 26,
+      "partA": "E_T2_S_Fus",
+      "partB": "E_T2_S_Surub"
+    },
+    {
+      "a": "o1.25",
+      "b": "o1.28",
+      "aIndex": 24,
+      "bIndex": 27,
+      "partA": "E_T2_S_Fus",
+      "partB": "E_T2_S_Rulment"
+    },
+    {
+      "a": "o1.26",
+      "b": "o1.27",
+      "aIndex": 25,
+      "bIndex": 26,
+      "partA": "E_T2_S_Opritor",
+      "partB": "E_T2_S_Surub"
+    },
+    {
+      "a": "o1.26",
+      "b": "o1.28",
+      "aIndex": 25,
+      "bIndex": 27,
+      "partA": "E_T2_S_Opritor",
+      "partB": "E_T2_S_Rulment"
+    },
+    {
+      "a": "o1.28",
+      "b": "o1.44",
+      "aIndex": 27,
+      "bIndex": 43,
+      "partA": "E_T2_S_Rulment",
+      "partB": "E_S_Palier"
+    },
+    {
+      "a": "o1.28",
+      "b": "o1.47",
+      "aIndex": 27,
+      "bIndex": 46,
+      "partA": "E_T2_S_Rulment",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.29",
+      "b": "o1.30",
+      "aIndex": 28,
+      "bIndex": 29,
+      "partA": "E_T2_D_Fus",
+      "partB": "E_T2_D_Opritor"
+    },
+    {
+      "a": "o1.29",
+      "b": "o1.31",
+      "aIndex": 28,
+      "bIndex": 30,
+      "partA": "E_T2_D_Fus",
+      "partB": "E_T2_D_Surub"
+    },
+    {
+      "a": "o1.29",
+      "b": "o1.32",
+      "aIndex": 28,
+      "bIndex": 31,
+      "partA": "E_T2_D_Fus",
+      "partB": "E_T2_D_Rulment"
+    },
+    {
+      "a": "o1.30",
+      "b": "o1.31",
+      "aIndex": 29,
+      "bIndex": 30,
+      "partA": "E_T2_D_Opritor",
+      "partB": "E_T2_D_Surub"
+    },
+    {
+      "a": "o1.30",
+      "b": "o1.32",
+      "aIndex": 29,
+      "bIndex": 31,
+      "partA": "E_T2_D_Opritor",
+      "partB": "E_T2_D_Rulment"
+    },
+    {
+      "a": "o1.32",
+      "b": "o1.67",
+      "aIndex": 31,
+      "bIndex": 66,
+      "partA": "E_T2_D_Rulment",
+      "partB": "E_D_Palier"
+    },
+    {
+      "a": "o1.32",
+      "b": "o1.70",
+      "aIndex": 31,
+      "bIndex": 69,
+      "partA": "E_T2_D_Rulment",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.33",
+      "b": "o1.34",
+      "aIndex": 32,
+      "bIndex": 33,
+      "partA": "E_Motor_rezerva",
+      "partB": "E_T1_S_Distantier"
+    },
+    {
+      "a": "o1.35",
+      "b": "o1.38",
+      "aIndex": 34,
+      "bIndex": 37,
+      "partA": "E_Bolt_reactie",
+      "partB": "E_S_Sanie"
+    },
+    {
+      "a": "o1.36",
+      "b": "o1.38",
+      "aIndex": 35,
+      "bIndex": 37,
+      "partA": "E_S_Blocaj_805",
+      "partB": "E_S_Sanie"
+    },
+    {
+      "a": "o1.36",
+      "b": "o1.47",
+      "aIndex": 35,
+      "bIndex": 46,
+      "partA": "E_S_Blocaj_805",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.37",
+      "b": "o1.38",
+      "aIndex": 36,
+      "bIndex": 37,
+      "partA": "E_S_Blocaj_880",
+      "partB": "E_S_Sanie"
+    },
+    {
+      "a": "o1.37",
+      "b": "o1.47",
+      "aIndex": 36,
+      "bIndex": 46,
+      "partA": "E_S_Blocaj_880",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.38",
+      "b": "o1.40",
+      "aIndex": 37,
+      "bIndex": 39,
+      "partA": "E_S_Sanie",
+      "partB": "E_S_Tensionare"
+    },
+    {
+      "a": "o1.38",
+      "b": "o1.47",
+      "aIndex": 37,
+      "bIndex": 46,
+      "partA": "E_S_Sanie",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.39",
+      "b": "o1.40",
+      "aIndex": 38,
+      "bIndex": 39,
+      "partA": "E_S_Tachet",
+      "partB": "E_S_Tensionare"
+    },
+    {
+      "a": "o1.39",
+      "b": "o1.41",
+      "aIndex": 38,
+      "bIndex": 40,
+      "partA": "E_S_Tachet",
+      "partB": "E_S_Contra"
+    },
+    {
+      "a": "o1.39",
+      "b": "o1.47",
+      "aIndex": 38,
+      "bIndex": 46,
+      "partA": "E_S_Tachet",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.40",
+      "b": "o1.41",
+      "aIndex": 39,
+      "bIndex": 40,
+      "partA": "E_S_Tensionare",
+      "partB": "E_S_Contra"
+    },
+    {
+      "a": "o1.42",
+      "b": "o1.44",
+      "aIndex": 41,
+      "bIndex": 43,
+      "partA": "E_S_Fix_884",
+      "partB": "E_S_Palier"
+    },
+    {
+      "a": "o1.42",
+      "b": "o1.47",
+      "aIndex": 41,
+      "bIndex": 46,
+      "partA": "E_S_Fix_884",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.43",
+      "b": "o1.44",
+      "aIndex": 42,
+      "bIndex": 43,
+      "partA": "E_S_Fix_923",
+      "partB": "E_S_Palier"
+    },
+    {
+      "a": "o1.43",
+      "b": "o1.47",
+      "aIndex": 42,
+      "bIndex": 46,
+      "partA": "E_S_Fix_923",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.44",
+      "b": "o1.47",
+      "aIndex": 43,
+      "bIndex": 46,
+      "partA": "E_S_Palier",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.45",
+      "b": "o1.47",
+      "aIndex": 44,
+      "bIndex": 46,
+      "partA": "E_S_Ghid_407",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.45",
+      "b": "o1.96",
+      "aIndex": 44,
+      "bIndex": 95,
+      "partA": "E_S_Ghid_407",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.46",
+      "b": "o1.47",
+      "aIndex": 45,
+      "bIndex": 46,
+      "partA": "E_S_Ghid_393",
+      "partB": "E_S_Obraz"
+    },
+    {
+      "a": "o1.46",
+      "b": "o1.96",
+      "aIndex": 45,
+      "bIndex": 95,
+      "partA": "E_S_Ghid_393",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.48",
+      "aIndex": 46,
+      "bIndex": 47,
+      "partA": "E_S_Obraz",
+      "partB": "E_S_Lonjeron"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.53",
+      "aIndex": 46,
+      "bIndex": 52,
+      "partA": "E_S_Obraz",
+      "partB": "E_S_Prezenta_Suport"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.56",
+      "aIndex": 46,
+      "bIndex": 55,
+      "partA": "E_S_Obraz",
+      "partB": "E_S_Garda_Suport"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.82",
+      "aIndex": 46,
+      "bIndex": 81,
+      "partA": "E_S_Obraz",
+      "partB": "E_Traversa_1"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.83",
+      "aIndex": 46,
+      "bIndex": 82,
+      "partA": "E_S_Obraz",
+      "partB": "E_Traversa_2"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.84",
+      "aIndex": 46,
+      "bIndex": 83,
+      "partA": "E_S_Obraz",
+      "partB": "E_Traversa_3"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.86",
+      "aIndex": 46,
+      "bIndex": 85,
+      "partA": "E_S_Obraz",
+      "partB": "E_Pat_RHS_1"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.87",
+      "aIndex": 46,
+      "bIndex": 86,
+      "partA": "E_S_Obraz",
+      "partB": "E_Pat_RHS_2"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.88",
+      "aIndex": 46,
+      "bIndex": 87,
+      "partA": "E_S_Obraz",
+      "partB": "E_Pat_RHS_3"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.89",
+      "aIndex": 46,
+      "bIndex": 88,
+      "partA": "E_S_Obraz",
+      "partB": "E_Pat_RHS_4"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.90",
+      "aIndex": 46,
+      "bIndex": 89,
+      "partA": "E_S_Obraz",
+      "partB": "E_Pat_RHS_5"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.91",
+      "aIndex": 46,
+      "bIndex": 90,
+      "partA": "E_S_Obraz",
+      "partB": "E_Pat_RHS_6"
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.96",
+      "aIndex": 46,
+      "bIndex": 95,
+      "partA": "E_S_Obraz",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.48",
+      "b": "o1.49",
+      "aIndex": 47,
+      "bIndex": 48,
+      "partA": "E_S_Lonjeron",
+      "partB": "E_S_Picior_1"
+    },
+    {
+      "a": "o1.48",
+      "b": "o1.51",
+      "aIndex": 47,
+      "bIndex": 50,
+      "partA": "E_S_Lonjeron",
+      "partB": "E_S_Picior_2"
+    },
+    {
+      "a": "o1.49",
+      "b": "o1.50",
+      "aIndex": 48,
+      "bIndex": 49,
+      "partA": "E_S_Picior_1",
+      "partB": "E_S_Talpa_1"
+    },
+    {
+      "a": "o1.51",
+      "b": "o1.52",
+      "aIndex": 50,
+      "bIndex": 51,
+      "partA": "E_S_Picior_2",
+      "partB": "E_S_Talpa_2"
+    },
+    {
+      "a": "o1.53",
+      "b": "o1.54",
+      "aIndex": 52,
+      "bIndex": 53,
+      "partA": "E_S_Prezenta_Suport",
+      "partB": "E_PE_Prezenta_S"
+    },
+    {
+      "a": "o1.53",
+      "b": "o1.55",
+      "aIndex": 52,
+      "bIndex": 54,
+      "partA": "E_S_Prezenta_Suport",
+      "partB": "E_S_Prezenta_Piulita"
+    },
+    {
+      "a": "o1.53",
+      "b": "o1.85",
+      "aIndex": 52,
+      "bIndex": 84,
+      "partA": "E_S_Prezenta_Suport",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.54",
+      "b": "o1.55",
+      "aIndex": 53,
+      "bIndex": 54,
+      "partA": "E_PE_Prezenta_S",
+      "partB": "E_S_Prezenta_Piulita"
+    },
+    {
+      "a": "o1.54",
+      "b": "o1.85",
+      "aIndex": 53,
+      "bIndex": 84,
+      "partA": "E_PE_Prezenta_S",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.56",
+      "b": "o1.57",
+      "aIndex": 55,
+      "bIndex": 56,
+      "partA": "E_S_Garda_Suport",
+      "partB": "E_PE_Garda_S"
+    },
+    {
+      "a": "o1.56",
+      "b": "o1.58",
+      "aIndex": 55,
+      "bIndex": 57,
+      "partA": "E_S_Garda_Suport",
+      "partB": "E_S_Garda_Piulita"
+    },
+    {
+      "a": "o1.56",
+      "b": "o1.85",
+      "aIndex": 55,
+      "bIndex": 84,
+      "partA": "E_S_Garda_Suport",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.56",
+      "b": "o1.91",
+      "aIndex": 55,
+      "bIndex": 90,
+      "partA": "E_S_Garda_Suport",
+      "partB": "E_Pat_RHS_6"
+    },
+    {
+      "a": "o1.57",
+      "b": "o1.58",
+      "aIndex": 56,
+      "bIndex": 57,
+      "partA": "E_PE_Garda_S",
+      "partB": "E_S_Garda_Piulita"
+    },
+    {
+      "a": "o1.57",
+      "b": "o1.85",
+      "aIndex": 56,
+      "bIndex": 84,
+      "partA": "E_PE_Garda_S",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.59",
+      "b": "o1.61",
+      "aIndex": 58,
+      "bIndex": 60,
+      "partA": "E_D_Blocaj_805",
+      "partB": "E_D_Sanie"
+    },
+    {
+      "a": "o1.59",
+      "b": "o1.70",
+      "aIndex": 58,
+      "bIndex": 69,
+      "partA": "E_D_Blocaj_805",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.60",
+      "b": "o1.61",
+      "aIndex": 59,
+      "bIndex": 60,
+      "partA": "E_D_Blocaj_880",
+      "partB": "E_D_Sanie"
+    },
+    {
+      "a": "o1.60",
+      "b": "o1.70",
+      "aIndex": 59,
+      "bIndex": 69,
+      "partA": "E_D_Blocaj_880",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.61",
+      "b": "o1.63",
+      "aIndex": 60,
+      "bIndex": 62,
+      "partA": "E_D_Sanie",
+      "partB": "E_D_Tensionare"
+    },
+    {
+      "a": "o1.61",
+      "b": "o1.70",
+      "aIndex": 60,
+      "bIndex": 69,
+      "partA": "E_D_Sanie",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.62",
+      "b": "o1.63",
+      "aIndex": 61,
+      "bIndex": 62,
+      "partA": "E_D_Tachet",
+      "partB": "E_D_Tensionare"
+    },
+    {
+      "a": "o1.62",
+      "b": "o1.64",
+      "aIndex": 61,
+      "bIndex": 63,
+      "partA": "E_D_Tachet",
+      "partB": "E_D_Contra"
+    },
+    {
+      "a": "o1.62",
+      "b": "o1.70",
+      "aIndex": 61,
+      "bIndex": 69,
+      "partA": "E_D_Tachet",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.63",
+      "b": "o1.64",
+      "aIndex": 62,
+      "bIndex": 63,
+      "partA": "E_D_Tensionare",
+      "partB": "E_D_Contra"
+    },
+    {
+      "a": "o1.65",
+      "b": "o1.67",
+      "aIndex": 64,
+      "bIndex": 66,
+      "partA": "E_D_Fix_884",
+      "partB": "E_D_Palier"
+    },
+    {
+      "a": "o1.65",
+      "b": "o1.70",
+      "aIndex": 64,
+      "bIndex": 69,
+      "partA": "E_D_Fix_884",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.66",
+      "b": "o1.67",
+      "aIndex": 65,
+      "bIndex": 66,
+      "partA": "E_D_Fix_923",
+      "partB": "E_D_Palier"
+    },
+    {
+      "a": "o1.66",
+      "b": "o1.70",
+      "aIndex": 65,
+      "bIndex": 69,
+      "partA": "E_D_Fix_923",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.67",
+      "b": "o1.70",
+      "aIndex": 66,
+      "bIndex": 69,
+      "partA": "E_D_Palier",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.68",
+      "b": "o1.70",
+      "aIndex": 67,
+      "bIndex": 69,
+      "partA": "E_D_Ghid_407",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.68",
+      "b": "o1.96",
+      "aIndex": 67,
+      "bIndex": 95,
+      "partA": "E_D_Ghid_407",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.69",
+      "b": "o1.70",
+      "aIndex": 68,
+      "bIndex": 69,
+      "partA": "E_D_Ghid_393",
+      "partB": "E_D_Obraz"
+    },
+    {
+      "a": "o1.69",
+      "b": "o1.96",
+      "aIndex": 68,
+      "bIndex": 95,
+      "partA": "E_D_Ghid_393",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.71",
+      "aIndex": 69,
+      "bIndex": 70,
+      "partA": "E_D_Obraz",
+      "partB": "E_D_Lonjeron"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.76",
+      "aIndex": 69,
+      "bIndex": 75,
+      "partA": "E_D_Obraz",
+      "partB": "E_D_Prezenta_Suport"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.79",
+      "aIndex": 69,
+      "bIndex": 78,
+      "partA": "E_D_Obraz",
+      "partB": "E_D_Garda_Suport"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.82",
+      "aIndex": 69,
+      "bIndex": 81,
+      "partA": "E_D_Obraz",
+      "partB": "E_Traversa_1"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.83",
+      "aIndex": 69,
+      "bIndex": 82,
+      "partA": "E_D_Obraz",
+      "partB": "E_Traversa_2"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.84",
+      "aIndex": 69,
+      "bIndex": 83,
+      "partA": "E_D_Obraz",
+      "partB": "E_Traversa_3"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.86",
+      "aIndex": 69,
+      "bIndex": 85,
+      "partA": "E_D_Obraz",
+      "partB": "E_Pat_RHS_1"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.87",
+      "aIndex": 69,
+      "bIndex": 86,
+      "partA": "E_D_Obraz",
+      "partB": "E_Pat_RHS_2"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.88",
+      "aIndex": 69,
+      "bIndex": 87,
+      "partA": "E_D_Obraz",
+      "partB": "E_Pat_RHS_3"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.89",
+      "aIndex": 69,
+      "bIndex": 88,
+      "partA": "E_D_Obraz",
+      "partB": "E_Pat_RHS_4"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.90",
+      "aIndex": 69,
+      "bIndex": 89,
+      "partA": "E_D_Obraz",
+      "partB": "E_Pat_RHS_5"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.91",
+      "aIndex": 69,
+      "bIndex": 90,
+      "partA": "E_D_Obraz",
+      "partB": "E_Pat_RHS_6"
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.96",
+      "aIndex": 69,
+      "bIndex": 95,
+      "partA": "E_D_Obraz",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.71",
+      "b": "o1.72",
+      "aIndex": 70,
+      "bIndex": 71,
+      "partA": "E_D_Lonjeron",
+      "partB": "E_D_Picior_1"
+    },
+    {
+      "a": "o1.71",
+      "b": "o1.74",
+      "aIndex": 70,
+      "bIndex": 73,
+      "partA": "E_D_Lonjeron",
+      "partB": "E_D_Picior_2"
+    },
+    {
+      "a": "o1.72",
+      "b": "o1.73",
+      "aIndex": 71,
+      "bIndex": 72,
+      "partA": "E_D_Picior_1",
+      "partB": "E_D_Talpa_1"
+    },
+    {
+      "a": "o1.74",
+      "b": "o1.75",
+      "aIndex": 73,
+      "bIndex": 74,
+      "partA": "E_D_Picior_2",
+      "partB": "E_D_Talpa_2"
+    },
+    {
+      "a": "o1.76",
+      "b": "o1.77",
+      "aIndex": 75,
+      "bIndex": 76,
+      "partA": "E_D_Prezenta_Suport",
+      "partB": "E_PE_Prezenta_D"
+    },
+    {
+      "a": "o1.76",
+      "b": "o1.78",
+      "aIndex": 75,
+      "bIndex": 77,
+      "partA": "E_D_Prezenta_Suport",
+      "partB": "E_D_Prezenta_Piulita"
+    },
+    {
+      "a": "o1.76",
+      "b": "o1.85",
+      "aIndex": 75,
+      "bIndex": 84,
+      "partA": "E_D_Prezenta_Suport",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.77",
+      "b": "o1.78",
+      "aIndex": 76,
+      "bIndex": 77,
+      "partA": "E_PE_Prezenta_D",
+      "partB": "E_D_Prezenta_Piulita"
+    },
+    {
+      "a": "o1.77",
+      "b": "o1.85",
+      "aIndex": 76,
+      "bIndex": 84,
+      "partA": "E_PE_Prezenta_D",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.79",
+      "b": "o1.80",
+      "aIndex": 78,
+      "bIndex": 79,
+      "partA": "E_D_Garda_Suport",
+      "partB": "E_PE_Garda_D"
+    },
+    {
+      "a": "o1.79",
+      "b": "o1.81",
+      "aIndex": 78,
+      "bIndex": 80,
+      "partA": "E_D_Garda_Suport",
+      "partB": "E_D_Garda_Piulita"
+    },
+    {
+      "a": "o1.79",
+      "b": "o1.85",
+      "aIndex": 78,
+      "bIndex": 84,
+      "partA": "E_D_Garda_Suport",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.79",
+      "b": "o1.91",
+      "aIndex": 78,
+      "bIndex": 90,
+      "partA": "E_D_Garda_Suport",
+      "partB": "E_Pat_RHS_6"
+    },
+    {
+      "a": "o1.80",
+      "b": "o1.81",
+      "aIndex": 79,
+      "bIndex": 80,
+      "partA": "E_PE_Garda_D",
+      "partB": "E_D_Garda_Piulita"
+    },
+    {
+      "a": "o1.80",
+      "b": "o1.85",
+      "aIndex": 79,
+      "bIndex": 84,
+      "partA": "E_PE_Garda_D",
+      "partB": "E_Pat"
+    },
+    {
+      "a": "o1.84",
+      "b": "o1.98",
+      "aIndex": 83,
+      "bIndex": 97,
+      "partA": "E_Traversa_3",
+      "partB": "E_Punte_Brat_330"
+    },
+    {
+      "a": "o1.84",
+      "b": "o1.99",
+      "aIndex": 83,
+      "bIndex": 98,
+      "partA": "E_Traversa_3",
+      "partB": "E_Punte_Brat_700"
+    },
+    {
+      "a": "o1.84",
+      "b": "o1.100",
+      "aIndex": 83,
+      "bIndex": 99,
+      "partA": "E_Traversa_3",
+      "partB": "E_Punte_Brat_1070"
+    },
+    {
+      "a": "o1.85",
+      "b": "o1.86",
+      "aIndex": 84,
+      "bIndex": 85,
+      "partA": "E_Pat",
+      "partB": "E_Pat_RHS_1"
+    },
+    {
+      "a": "o1.85",
+      "b": "o1.87",
+      "aIndex": 84,
+      "bIndex": 86,
+      "partA": "E_Pat",
+      "partB": "E_Pat_RHS_2"
+    },
+    {
+      "a": "o1.85",
+      "b": "o1.88",
+      "aIndex": 84,
+      "bIndex": 87,
+      "partA": "E_Pat",
+      "partB": "E_Pat_RHS_3"
+    },
+    {
+      "a": "o1.85",
+      "b": "o1.89",
+      "aIndex": 84,
+      "bIndex": 88,
+      "partA": "E_Pat",
+      "partB": "E_Pat_RHS_4"
+    },
+    {
+      "a": "o1.85",
+      "b": "o1.90",
+      "aIndex": 84,
+      "bIndex": 89,
+      "partA": "E_Pat",
+      "partB": "E_Pat_RHS_5"
+    },
+    {
+      "a": "o1.85",
+      "b": "o1.91",
+      "aIndex": 84,
+      "bIndex": 90,
+      "partA": "E_Pat",
+      "partB": "E_Pat_RHS_6"
+    },
+    {
+      "a": "o1.92",
+      "b": "o1.96",
+      "aIndex": 91,
+      "bIndex": 95,
+      "partA": "E_Pieptene_M6_306",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.92",
+      "b": "o1.97",
+      "aIndex": 91,
+      "bIndex": 96,
+      "partA": "E_Pieptene_M6_306",
+      "partB": "E_Pieptene_Jos"
+    },
+    {
+      "a": "o1.93",
+      "b": "o1.96",
+      "aIndex": 92,
+      "bIndex": 95,
+      "partA": "E_Pieptene_M6_498",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.93",
+      "b": "o1.97",
+      "aIndex": 92,
+      "bIndex": 96,
+      "partA": "E_Pieptene_M6_498",
+      "partB": "E_Pieptene_Jos"
+    },
+    {
+      "a": "o1.94",
+      "b": "o1.96",
+      "aIndex": 93,
+      "bIndex": 95,
+      "partA": "E_Pieptene_M6_902",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.94",
+      "b": "o1.97",
+      "aIndex": 93,
+      "bIndex": 96,
+      "partA": "E_Pieptene_M6_902",
+      "partB": "E_Pieptene_Jos"
+    },
+    {
+      "a": "o1.95",
+      "b": "o1.96",
+      "aIndex": 94,
+      "bIndex": 95,
+      "partA": "E_Pieptene_M6_1094",
+      "partB": "E_Pieptene_Sus"
+    },
+    {
+      "a": "o1.95",
+      "b": "o1.97",
+      "aIndex": 94,
+      "bIndex": 96,
+      "partA": "E_Pieptene_M6_1094",
+      "partB": "E_Pieptene_Jos"
+    },
+    {
+      "a": "o1.96",
+      "b": "o1.97",
+      "aIndex": 95,
+      "bIndex": 96,
+      "partA": "E_Pieptene_Sus",
+      "partB": "E_Pieptene_Jos"
+    },
+    {
+      "a": "o1.98",
+      "b": "o1.101",
+      "aIndex": 97,
+      "bIndex": 100,
+      "partA": "E_Punte_Brat_330",
+      "partB": "E_Punte_Rigla"
+    },
+    {
+      "a": "o1.99",
+      "b": "o1.101",
+      "aIndex": 98,
+      "bIndex": 100,
+      "partA": "E_Punte_Brat_700",
+      "partB": "E_Punte_Rigla"
+    },
+    {
+      "a": "o1.100",
+      "b": "o1.101",
+      "aIndex": 99,
+      "bIndex": 100,
+      "partA": "E_Punte_Brat_1070",
+      "partB": "E_Punte_Rigla"
+    },
+    {
+      "a": "o1.101",
+      "b": "o1.102",
+      "aIndex": 100,
+      "bIndex": 101,
+      "partA": "E_Punte_Rigla",
+      "partB": "E_Punte_Inima"
+    },
+    {
+      "a": "o1.102",
+      "b": "o1.103",
+      "aIndex": 101,
+      "bIndex": 102,
+      "partA": "E_Punte_Inima",
+      "partB": "E_Punte_Buza"
+    }
+  ],
+  "clearancesUnderMarginMm": [
+    {
+      "a": "o1.1",
+      "b": "o1.96",
+      "aIndex": 0,
+      "bIndex": 95,
+      "partA": "E_Banda_01",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.1",
+      "b": "o1.97",
+      "aIndex": 0,
+      "bIndex": 96,
+      "partA": "E_Banda_01",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.6999999999999886
+    },
+    {
+      "a": "o1.1",
+      "b": "o1.102",
+      "aIndex": 0,
+      "bIndex": 101,
+      "partA": "E_Banda_01",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.1",
+      "b": "o1.103",
+      "aIndex": 0,
+      "bIndex": 102,
+      "partA": "E_Banda_01",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058119212
+    },
+    {
+      "a": "o1.2",
+      "b": "o1.96",
+      "aIndex": 1,
+      "bIndex": 95,
+      "partA": "E_Banda_02",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.2",
+      "b": "o1.97",
+      "aIndex": 1,
+      "bIndex": 96,
+      "partA": "E_Banda_02",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.6999999999999886
+    },
+    {
+      "a": "o1.2",
+      "b": "o1.102",
+      "aIndex": 1,
+      "bIndex": 101,
+      "partA": "E_Banda_02",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.2",
+      "b": "o1.103",
+      "aIndex": 1,
+      "bIndex": 102,
+      "partA": "E_Banda_02",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058118872
+    },
+    {
+      "a": "o1.3",
+      "b": "o1.96",
+      "aIndex": 2,
+      "bIndex": 95,
+      "partA": "E_Banda_03",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.3",
+      "b": "o1.97",
+      "aIndex": 2,
+      "bIndex": 96,
+      "partA": "E_Banda_03",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.6999999999999886
+    },
+    {
+      "a": "o1.3",
+      "b": "o1.102",
+      "aIndex": 2,
+      "bIndex": 101,
+      "partA": "E_Banda_03",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.3",
+      "b": "o1.103",
+      "aIndex": 2,
+      "bIndex": 102,
+      "partA": "E_Banda_03",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.470516105811904
+    },
+    {
+      "a": "o1.4",
+      "b": "o1.96",
+      "aIndex": 3,
+      "bIndex": 95,
+      "partA": "E_Banda_04",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.4",
+      "b": "o1.97",
+      "aIndex": 3,
+      "bIndex": 96,
+      "partA": "E_Banda_04",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.6999999999999886
+    },
+    {
+      "a": "o1.4",
+      "b": "o1.102",
+      "aIndex": 3,
+      "bIndex": 101,
+      "partA": "E_Banda_04",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.4",
+      "b": "o1.103",
+      "aIndex": 3,
+      "bIndex": 102,
+      "partA": "E_Banda_04",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058119183
+    },
+    {
+      "a": "o1.5",
+      "b": "o1.96",
+      "aIndex": 4,
+      "bIndex": 95,
+      "partA": "E_Banda_05",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.5",
+      "b": "o1.97",
+      "aIndex": 4,
+      "bIndex": 96,
+      "partA": "E_Banda_05",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.7000000000000455
+    },
+    {
+      "a": "o1.5",
+      "b": "o1.102",
+      "aIndex": 4,
+      "bIndex": 101,
+      "partA": "E_Banda_05",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.5",
+      "b": "o1.103",
+      "aIndex": 4,
+      "bIndex": 102,
+      "partA": "E_Banda_05",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058119012
+    },
+    {
+      "a": "o1.6",
+      "b": "o1.96",
+      "aIndex": 5,
+      "bIndex": 95,
+      "partA": "E_Banda_06",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.6",
+      "b": "o1.97",
+      "aIndex": 5,
+      "bIndex": 96,
+      "partA": "E_Banda_06",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.7000000000000455
+    },
+    {
+      "a": "o1.6",
+      "b": "o1.102",
+      "aIndex": 5,
+      "bIndex": 101,
+      "partA": "E_Banda_06",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.6",
+      "b": "o1.103",
+      "aIndex": 5,
+      "bIndex": 102,
+      "partA": "E_Banda_06",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058118803
+    },
+    {
+      "a": "o1.7",
+      "b": "o1.96",
+      "aIndex": 6,
+      "bIndex": 95,
+      "partA": "E_Banda_07",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.7",
+      "b": "o1.97",
+      "aIndex": 6,
+      "bIndex": 96,
+      "partA": "E_Banda_07",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.7000000000000455
+    },
+    {
+      "a": "o1.7",
+      "b": "o1.102",
+      "aIndex": 6,
+      "bIndex": 101,
+      "partA": "E_Banda_07",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.7",
+      "b": "o1.103",
+      "aIndex": 6,
+      "bIndex": 102,
+      "partA": "E_Banda_07",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058119098
+    },
+    {
+      "a": "o1.8",
+      "b": "o1.96",
+      "aIndex": 7,
+      "bIndex": 95,
+      "partA": "E_Banda_08",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.8",
+      "b": "o1.97",
+      "aIndex": 7,
+      "bIndex": 96,
+      "partA": "E_Banda_08",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.7000000000000455
+    },
+    {
+      "a": "o1.8",
+      "b": "o1.102",
+      "aIndex": 7,
+      "bIndex": 101,
+      "partA": "E_Banda_08",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.8",
+      "b": "o1.103",
+      "aIndex": 7,
+      "bIndex": 102,
+      "partA": "E_Banda_08",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058119196
+    },
+    {
+      "a": "o1.9",
+      "b": "o1.96",
+      "aIndex": 8,
+      "bIndex": 95,
+      "partA": "E_Banda_09",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.9",
+      "b": "o1.97",
+      "aIndex": 8,
+      "bIndex": 96,
+      "partA": "E_Banda_09",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.7000000000000455
+    },
+    {
+      "a": "o1.9",
+      "b": "o1.102",
+      "aIndex": 8,
+      "bIndex": 101,
+      "partA": "E_Banda_09",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.9",
+      "b": "o1.103",
+      "aIndex": 8,
+      "bIndex": 102,
+      "partA": "E_Banda_09",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058119538
+    },
+    {
+      "a": "o1.10",
+      "b": "o1.96",
+      "aIndex": 9,
+      "bIndex": 95,
+      "partA": "E_Banda_10",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.10",
+      "b": "o1.97",
+      "aIndex": 9,
+      "bIndex": 96,
+      "partA": "E_Banda_10",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.7000000000000455
+    },
+    {
+      "a": "o1.10",
+      "b": "o1.102",
+      "aIndex": 9,
+      "bIndex": 101,
+      "partA": "E_Banda_10",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.10",
+      "b": "o1.103",
+      "aIndex": 9,
+      "bIndex": 102,
+      "partA": "E_Banda_10",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058119327
+    },
+    {
+      "a": "o1.11",
+      "b": "o1.96",
+      "aIndex": 10,
+      "bIndex": 95,
+      "partA": "E_Banda_11",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.11",
+      "b": "o1.97",
+      "aIndex": 10,
+      "bIndex": 96,
+      "partA": "E_Banda_11",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.7000000000000455
+    },
+    {
+      "a": "o1.11",
+      "b": "o1.102",
+      "aIndex": 10,
+      "bIndex": 101,
+      "partA": "E_Banda_11",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.11",
+      "b": "o1.103",
+      "aIndex": 10,
+      "bIndex": 102,
+      "partA": "E_Banda_11",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.470516105811907
+    },
+    {
+      "a": "o1.12",
+      "b": "o1.96",
+      "aIndex": 11,
+      "bIndex": 95,
+      "partA": "E_Banda_12",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.12",
+      "b": "o1.97",
+      "aIndex": 11,
+      "bIndex": 96,
+      "partA": "E_Banda_12",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.7000000000000455
+    },
+    {
+      "a": "o1.12",
+      "b": "o1.102",
+      "aIndex": 11,
+      "bIndex": 101,
+      "partA": "E_Banda_12",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.12",
+      "b": "o1.103",
+      "aIndex": 11,
+      "bIndex": 102,
+      "partA": "E_Banda_12",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.470516105811955
+    },
+    {
+      "a": "o1.13",
+      "b": "o1.96",
+      "aIndex": 12,
+      "bIndex": 95,
+      "partA": "E_Banda_13",
+      "partB": "E_Pieptene_Sus",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.13",
+      "b": "o1.97",
+      "aIndex": 12,
+      "bIndex": 96,
+      "partA": "E_Banda_13",
+      "partB": "E_Pieptene_Jos",
+      "distanceMm": 0.7000000000000455
+    },
+    {
+      "a": "o1.13",
+      "b": "o1.102",
+      "aIndex": 12,
+      "bIndex": 101,
+      "partA": "E_Banda_13",
+      "partB": "E_Punte_Inima",
+      "distanceMm": 1.25
+    },
+    {
+      "a": "o1.13",
+      "b": "o1.103",
+      "aIndex": 12,
+      "bIndex": 102,
+      "partA": "E_Banda_13",
+      "partB": "E_Punte_Buza",
+      "distanceMm": 1.4705161058119183
+    },
+    {
+      "a": "o1.14",
+      "b": "o1.47",
+      "aIndex": 13,
+      "bIndex": 46,
+      "partA": "E_T1_Tambur",
+      "partB": "E_S_Obraz",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.14",
+      "b": "o1.70",
+      "aIndex": 13,
+      "bIndex": 69,
+      "partA": "E_T1_Tambur",
+      "partB": "E_D_Obraz",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.16",
+      "b": "o1.47",
+      "aIndex": 15,
+      "bIndex": 46,
+      "partA": "E_T1_S_Fus",
+      "partB": "E_S_Obraz",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.20",
+      "b": "o1.70",
+      "aIndex": 19,
+      "bIndex": 69,
+      "partA": "E_T1_D_Fus",
+      "partB": "E_D_Obraz",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.24",
+      "b": "o1.47",
+      "aIndex": 23,
+      "bIndex": 46,
+      "partA": "E_T2_Tambur",
+      "partB": "E_S_Obraz",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.24",
+      "b": "o1.70",
+      "aIndex": 23,
+      "bIndex": 69,
+      "partA": "E_T2_Tambur",
+      "partB": "E_D_Obraz",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.25",
+      "b": "o1.47",
+      "aIndex": 24,
+      "bIndex": 46,
+      "partA": "E_T2_S_Fus",
+      "partB": "E_S_Obraz",
+      "distanceMm": 1.4999999999999194
+    },
+    {
+      "a": "o1.26",
+      "b": "o1.44",
+      "aIndex": 25,
+      "bIndex": 43,
+      "partA": "E_T2_S_Opritor",
+      "partB": "E_S_Palier",
+      "distanceMm": 1.9999999999998919
+    },
+    {
+      "a": "o1.29",
+      "b": "o1.70",
+      "aIndex": 28,
+      "bIndex": 69,
+      "partA": "E_T2_D_Fus",
+      "partB": "E_D_Obraz",
+      "distanceMm": 1.4999999999999194
+    },
+    {
+      "a": "o1.30",
+      "b": "o1.67",
+      "aIndex": 29,
+      "bIndex": 66,
+      "partA": "E_T2_D_Opritor",
+      "partB": "E_D_Palier",
+      "distanceMm": 1.9999999999998919
+    },
+    {
+      "a": "o1.33",
+      "b": "o1.35",
+      "aIndex": 32,
+      "bIndex": 34,
+      "partA": "E_Motor_rezerva",
+      "partB": "E_Bolt_reactie",
+      "distanceMm": 0.24999999999990308
+    },
+    {
+      "a": "o1.40",
+      "b": "o1.47",
+      "aIndex": 39,
+      "bIndex": 46,
+      "partA": "E_S_Tensionare",
+      "partB": "E_S_Obraz",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.41",
+      "b": "o1.47",
+      "aIndex": 40,
+      "bIndex": 46,
+      "partA": "E_S_Contra",
+      "partB": "E_S_Obraz",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.43",
+      "b": "o1.91",
+      "aIndex": 42,
+      "bIndex": 90,
+      "partA": "E_S_Fix_923",
+      "partB": "E_Pat_RHS_6",
+      "distanceMm": 1.0
+    },
+    {
+      "a": "o1.44",
+      "b": "o1.56",
+      "aIndex": 43,
+      "bIndex": 55,
+      "partA": "E_S_Palier",
+      "partB": "E_S_Garda_Suport",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.45",
+      "b": "o1.92",
+      "aIndex": 44,
+      "bIndex": 91,
+      "partA": "E_S_Ghid_407",
+      "partB": "E_Pieptene_M6_306",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.46",
+      "b": "o1.92",
+      "aIndex": 45,
+      "bIndex": 91,
+      "partA": "E_S_Ghid_393",
+      "partB": "E_Pieptene_M6_306",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.47",
+      "b": "o1.85",
+      "aIndex": 46,
+      "bIndex": 84,
+      "partA": "E_S_Obraz",
+      "partB": "E_Pat",
+      "distanceMm": 0.5
+    },
+    {
+      "a": "o1.63",
+      "b": "o1.70",
+      "aIndex": 62,
+      "bIndex": 69,
+      "partA": "E_D_Tensionare",
+      "partB": "E_D_Obraz",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.64",
+      "b": "o1.70",
+      "aIndex": 63,
+      "bIndex": 69,
+      "partA": "E_D_Contra",
+      "partB": "E_D_Obraz",
+      "distanceMm": 1.5
+    },
+    {
+      "a": "o1.66",
+      "b": "o1.91",
+      "aIndex": 65,
+      "bIndex": 90,
+      "partA": "E_D_Fix_923",
+      "partB": "E_Pat_RHS_6",
+      "distanceMm": 1.0
+    },
+    {
+      "a": "o1.67",
+      "b": "o1.79",
+      "aIndex": 66,
+      "bIndex": 78,
+      "partA": "E_D_Palier",
+      "partB": "E_D_Garda_Suport",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.68",
+      "b": "o1.95",
+      "aIndex": 67,
+      "bIndex": 94,
+      "partA": "E_D_Ghid_407",
+      "partB": "E_Pieptene_M6_1094",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.69",
+      "b": "o1.95",
+      "aIndex": 68,
+      "bIndex": 94,
+      "partA": "E_D_Ghid_393",
+      "partB": "E_Pieptene_M6_1094",
+      "distanceMm": 2.0
+    },
+    {
+      "a": "o1.70",
+      "b": "o1.85",
+      "aIndex": 69,
+      "bIndex": 84,
+      "partA": "E_D_Obraz",
+      "partB": "E_Pat",
+      "distanceMm": 0.5
+    }
+  ],
+  "distanceFailures": [],
+  "floatingSuspects": [],
+  "note": "interferences = overlapping solids (a defect unless an intended, named press-fit); floatingSuspects touch nothing within attachTolMm and are likely unattached; distanceFailures = pairs whose distance solve failed with no volumetric overlap \u2014 fit unproven, so they fail the report too"
+}

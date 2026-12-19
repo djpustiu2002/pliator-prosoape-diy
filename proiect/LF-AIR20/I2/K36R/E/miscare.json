@@ -1,0 +1,77 @@
+{
+  "unitati": "mm, s, rad",
+  "benzi": [
+    "E_Banda_01",
+    "E_Banda_02",
+    "E_Banda_03",
+    "E_Banda_04",
+    "E_Banda_05",
+    "E_Banda_06",
+    "E_Banda_07",
+    "E_Banda_08",
+    "E_Banda_09",
+    "E_Banda_10",
+    "E_Banda_11",
+    "E_Banda_12",
+    "E_Banda_13"
+  ],
+  "x": [
+    350,
+    404,
+    458,
+    538,
+    592,
+    646,
+    700,
+    754,
+    808,
+    862,
+    942,
+    996,
+    1050
+  ],
+  "z": 918.5,
+  "axe_y": [
+    -845,
+    28
+  ],
+  "R": 30,
+  "R_neutru": 30.75,
+  "R_exterior": 31.5,
+  "L": 1939.2079481957724,
+  "rotire": {
+    "E_T1": [
+      "E_T1_Tambur",
+      "E_T1_S_Pana",
+      "E_T1_S_Fus",
+      "E_T1_S_Opritor",
+      "E_T1_S_Surub",
+      "E_T1_D_Fus",
+      "E_T1_D_Opritor",
+      "E_T1_D_Surub",
+      "E_T1_S_Distantier"
+    ],
+    "E_T2": [
+      "E_T2_Tambur",
+      "E_T2_S_Fus",
+      "E_T2_S_Opritor",
+      "E_T2_S_Surub",
+      "E_T2_D_Fus",
+      "E_T2_D_Opritor",
+      "E_T2_D_Surub"
+    ]
+  },
+  "axa": [
+    1,
+    0,
+    0
+  ],
+  "lege": "s = integrare vE; viteza liniară pe fibra neutră, ramura de sus +Y; unghi în jurul +X = -s/30.75; benzi fixe geometric, faza UV = s/L modulo 1.",
+  "senzori_y": {
+    "prezenta": -105,
+    "garda": -38
+  },
+  "z_fascicul": 952,
+  "pregatire": "Front la Y-105; gardă liberă; vE=0",
+  "transfer": "Permisiune LF, interblocări și E prezent. vE=vA de la lansarea comună până la ieșirea cozii de pe E. Format nou numai după golire."
+}
