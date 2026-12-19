@@ -2,22 +2,30 @@
 """F1 K36 | control pe STEP reimportat. Nu corectează datele și nu trimite comenzi.
 python -B verifica.py; procedura inspect stroke este separată.
 """
-import os,sys,json,csv,hashlib,itertools,math,subprocess
+import os,sys,json,csv,hashlib,math,lzma
 os.environ['OPENBLAS_NUM_THREADS']='1';sys.dont_write_bytecode=True
 from model import D,I,b,P,X,Y,Z,cub,RHO
 from pathlib import Path
 from math import sqrt,hypot,pi,asin,sin,cos,atan2,degrees
 from itertools import product,combinations
 
-AB=D.parent/'Transport'/'AB.step'; STEP=D/'F1.step'; T=D/'.control'; T.mkdir(exist_ok=True)
+BASE='--contract' in sys.argv
+AB=D.parent/('Transport' if BASE else 'K36')/'AB.step';CADRU=D.parent/'K36'/'Cadru.step'; STEP=D/'F1.step'; T=D/'.control'; T.mkdir(exist_ok=True)
 EPS=2e-5;A='F1_21_mob_';B='F1_22_mob_';V='F1_Z_';TIP=V+'Limba';R=31;L=hypot(140,30)
 
+def restored(path):
+    if path.is_file():return path
+    if not Path(str(path)+'.xz').is_file():raise FileNotFoundError(path)
+    t=T/(path.parent.name+'_'+path.name)
+    t.write_bytes(lzma.decompress(Path(str(path)+'.xz').read_bytes()))
+    return t
+
 def read(path):
-    o=b.import_step(path); Q={s.label:s for s in o.children}
+    o=b.import_step(restored(path)); Q={s.label:s for s in o.children}
     assert len(Q)==len(o.children)==len(o.solids()) and all(k and len(q.solids())==1 for k,q in Q.items())
     return Q
 
-def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def sha(p):return hashlib.sha256(restored(p).read_bytes()).hexdigest()
 def save(n,r): (D/n).write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 def delta(h):return asin((h-30)/L)-atan2(-30,140)
 def yreach(h):return sqrt(L*L-(h-30)**2)
@@ -37,7 +45,7 @@ def static(F,U):
     for i,q in enumerate([540,2808,1010,860,2812,1190]):must(Q[TIP][i],q)
     for g,y in [(A,2730),(B,2890)]:
         for i,q in enumerate([525,y-31,950,875,y+31,1012]):must(Q[g+'rot_Mantaua'][i],q)
-    assert all(p.is_valid and p.volume>0 for p in F.values())
+    assert all(k.isascii() and p.color is not None and p.is_valid and p.volume>0 for k,p in F.items())
     con=[];minsep=1e5
     for k,l in combinations(F,2):
         if gap(Q[k],Q[l])>.51:continue
@@ -92,6 +100,9 @@ def positions(F,Q):
             raise RuntimeError((k,l,E[k],E[l]))
     structural=min(p[2] for k,p in E.items() if group(k) in [A,B] and 'rot_Mantaua' not in k)
     assert structural>=951-EPS
+    arm_z=min(p[2] for k,p in E.items() if '_Brat_' in k)
+    assert arm_z>=965-EPS
+    y_min=min(p[1] for p in E.values());y_max=max(p[4] for p in E.values())
     for k,p in E.items():assert p[1]>=2540-EPS and p[4]<=3100+EPS,k
     # Măsurători independente pe BRep, inclusiv în poziții intermediare.
     md=[]
@@ -107,14 +118,16 @@ def positions(F,Q):
             if i%4==0:
                 blade=P(0,0,-140)*F[TIP];d=skin.distance_to(blade)
                 must(d,abs(yp-2810)-yreach(h)-33);md.append(d)
-    return E,{'joc_invelis_limba':fmt(min(md)),'interval_h':[0,15],'unghi_max_abs_grade':fmt(degrees(delta(15))),'deriva_pana_la_h15':fmt(yreach(15)-140),'esantioane_h_pe_rola':61,'h_limita_talon':fmt(-1.25*140/31.5),'rezerva_Z_fara_strat_PU':fmt(structural-950),'perechi_neexcluse_din_anvelope':cand}
+    return E,{'joc_invelis_limba':fmt(min(md)),'interval_h':[0,15],'unghi_max_abs_grade':fmt(degrees(delta(15))),'deriva_pana_la_h15':fmt(yreach(15)-140),'esantioane_h_pe_rola':61,'h_limita_talon':fmt(-1.25*140/31.5),'rezerva_Z_brate':fmt(arm_z-950),'Y_dinamic':[fmt(y_min),fmt(y_max)],'rezerva_Z_fara_strat_PU':fmt(structural-950),'perechi_neexcluse_din_anvelope':cand}
 
 def transport(F,U,Q,D2,E):
     # Coordonate reale: toate benzile în registru, A fix, B mișcat inclusiv motoarele.
     assert all(x[5]<=950+EPS for x in D2.values())
-    for g,n,edge in [('A',15,2793),('B',9,2827)]:
-        for i in range(n):
-            x=D2[f'{g}_Banda_{i+1:02}'];must(x[0],700+54*(i-n//2)-25.5);must(x[3]-x[0],51);must(x[5],950);must(x[4 if g=='A' else 1],edge)
+    centres=list(range(322,1079,54)) if BASE else [350,404,458,*range(538,863,54),942,996,1050]
+    ac='A_Banda_08' if BASE else 'A_Banda_07'
+    for g,xc,edge in [('A',centres,2793),('B',range(484,917,54),2827)]:
+        for i,centre in enumerate(xc):
+            x=D2[f'{g}_Banda_{i+1:02}'];must(x[0],centre-25.5);must(x[3]-x[0],51);must(x[5],950);must(x[4 if g=='A' else 1],edge)
     W={k:(sweep(q,[0,-24,0]) if k.startswith('B_') else q) for k,q in D2.items()}
     holds=[]; min_other=1e5
     for k,v in product(E,W):
@@ -133,15 +146,21 @@ def transport(F,U,Q,D2,E):
     lo=P(0,0,-140)*F[TIP];dmin=[]
     for a in [0,5,7,10,14,15,18,24]:
         bt=P(0,-a,0)*U['B_Banda_05'];d=lo.distance_to(bt)
-        must(d,max(15-a,0));must(lo.distance_to(U['A_Banda_08']),15)
+        must(d,max(15-a,0));must(lo.distance_to(U[ac]),15)
         ov=lo.intersect(bt);ov=0 if not ov else sum(s.volume for s in ov.solids());dmin.append([a,fmt(d),fmt(ov)])
     assert dmin[6][2]>0
-    for k,v in [(A,'A_Banda_08'),(B,'B_Banda_05')]:
+    for k,v in [(A,ac),(B,'B_Banda_05')]:
         yp,zp=I[k[3:5]]['pivot_YZ'];s=1 if k==A else -1
         for h,a in product(range(16),[0,12,24]):
             skin=F[k+'rot_Mantaua'].rotate(b.Axis((700,yp,zp),(1,0,0)),s*degrees(delta(h)))
             must(skin.distance_to(P(0,-a if k==B else 0,0)*U[v]),h)
-    return {'corpuri_AB':len(U),'perechi_F1_AB':len(W)*len(E),'contacte_manta_benzi':holds,'joc_min_rest_fara_limba_si_contacte':fmt(min_other),'joc_sub_limba_parcata':60,'limba_jos_b_joc_B_suprapunere_mm3_pe_1_banda':dmin}
+    # Măsurăm reazemul plan, nu doar capătul rotunjit. La B cazul limită este b=0.
+    rA=D2['A_Pat'][4]-1.15-(2590+yreach(15))
+    rB=(3030-yreach(15))-(D2['B_Pat'][1]+1.15)
+    assert min(rA,rB)>4
+    r= D2['B_Contrapat'][5]-1.95-(870+1.95)
+    assert r>20
+    return {'margine_de_pat_plan_AB':[fmt(rA),fmt(rB)],'suprapunere_verticala_rigida_la_preprindere':fmt(r),'corpuri_AB':len(U),'perechi_F1_AB':len(W)*len(E),'contacte_manta_benzi':holds,'joc_min_rest_fara_limba_si_contacte':fmt(min_other),'joc_sub_limba_parcata':60,'limba_jos_b_joc_B_suprapunere_mm3_pe_1_banda':dmin}
 
 def maintenance(F,U,Q,D2):
     # Mișcări separate, fără material, B deschisă, portal susținut. Mostre și scule nu se exportă.
@@ -182,6 +201,7 @@ def maintenance(F,U,Q,D2):
 
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Fără -O')
+    initial=[sha(STEP),sha(AB)]+([] if BASE else [sha(CADRU)])
     F,U=read(STEP),read(AB)
     with (D/'piese.csv').open(encoding='utf-8') as f:rows=list(csv.DictReader(f,delimiter=';'))
     assert list(rows[0])=='id familie tip material cod statut eur observatii'.split() and list(F)==[r['id'] for r in rows]
@@ -190,4 +210,14 @@ if __name__=='__main__':
     n=transport(F,U,Q,D2,E);print(n,flush=True)
     su=maintenance(F,U,Q,D2);print(su,flush=True)
     rep={'STEP_SHA256':sha(STEP),'AB_SHA256':sha(AB),'static':a,'dinamic':po,'vecini':n,'service':su}
-    save('control.json',rep)
+    if not BASE:
+        frame=read(CADRU);fc=[]
+        for n,x in frame.items():
+            box=bbox(x)
+            for k,q in E.items():
+                if gap(q,box)>EPS:continue
+                assert k.startswith('F1_Picior_') and n=='R_'+k.split('_')[2]+'_Lonjeron',(k,n)
+                must(F[k].distance_to(x),0);must(box[5],680);must(q[2],680);fc.append([k,n])
+        assert len(fc)==4;rep.update(Cadru_SHA256=sha(CADRU),reazeme=fc)
+    assert initial==[sha(STEP),sha(AB)]+([] if BASE else [sha(CADRU)]),'Repere modificate între timp'
+    save('control_contract.json' if BASE else 'control.json',rep)

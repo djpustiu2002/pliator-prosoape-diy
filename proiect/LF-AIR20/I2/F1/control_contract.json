@@ -1,0 +1,221 @@
+{
+  "STEP_SHA256": "d5ede5d7ad2bb742c78f95ac171d8843ea8dade515be03a2883ba9fde1379e81",
+  "AB_SHA256": "7f5e50ea077cb9d803069be1bbd9db179cfa4c462df13c242c6375b90d084f4b",
+  "static": {
+    "nr_solide": 77,
+    "validitate": true,
+    "perechi_F1": 2926,
+    "contacte_F1": 103,
+    "intersectii_volumice_F1": 0,
+    "coerenta_retea_contact": true,
+    "joc_min_departajat": 0.1
+  },
+  "dinamic": {
+    "joc_invelis_limba": 44.60969,
+    "interval_h": [
+      0,
+      15
+    ],
+    "unghi_max_abs_grade": 6.08116,
+    "deriva_pana_la_h15": 2.39031,
+    "esantioane_h_pe_rola": 61,
+    "h_limita_talon": -5.55556,
+    "rezerva_Z_brate": 15,
+    "Y_dinamic": [
+      2541.96218,
+      3078.03782
+    ],
+    "rezerva_Z_fara_strat_PU": 1.0,
+    "perechi_neexcluse_din_anvelope": [
+      [
+        "F1_21_mob_Brat_S",
+        "F1_21_Pivot_S"
+      ],
+      [
+        "F1_21_mob_Bucsa_S",
+        "F1_21_Pivot_S"
+      ],
+      [
+        "F1_21_mob_Brat_D",
+        "F1_21_Pivot_D"
+      ],
+      [
+        "F1_21_mob_Bucsa_D",
+        "F1_21_Pivot_D"
+      ],
+      [
+        "F1_22_mob_Brat_S",
+        "F1_22_Pivot_S"
+      ],
+      [
+        "F1_22_mob_Bucsa_S",
+        "F1_22_Pivot_S"
+      ],
+      [
+        "F1_22_mob_Brat_D",
+        "F1_22_Pivot_D"
+      ],
+      [
+        "F1_22_mob_Bucsa_D",
+        "F1_22_Pivot_D"
+      ],
+      [
+        "F1_Z_Tija",
+        "F1_SMC_Corp"
+      ],
+      [
+        "F1_Z_Ghidaj_0",
+        "F1_SMC_Corp"
+      ],
+      [
+        "F1_Z_Ghidaj_1",
+        "F1_SMC_Corp"
+      ]
+    ]
+  },
+  "vecini": {
+    "margine_de_pat_plan_AB": [
+      4.95969,
+      4.95969
+    ],
+    "suprapunere_verticala_rigida_la_preprindere": 22.1,
+    "corpuri_AB": 261,
+    "perechi_F1_AB": 20097,
+    "contacte_manta_benzi": [
+      [
+        "F1_21_mob_rot_Mantaua",
+        "A_Banda_05"
+      ],
+      [
+        "F1_21_mob_rot_Mantaua",
+        "A_Banda_06"
+      ],
+      [
+        "F1_21_mob_rot_Mantaua",
+        "A_Banda_07"
+      ],
+      [
+        "F1_21_mob_rot_Mantaua",
+        "A_Banda_08"
+      ],
+      [
+        "F1_21_mob_rot_Mantaua",
+        "A_Banda_09"
+      ],
+      [
+        "F1_21_mob_rot_Mantaua",
+        "A_Banda_10"
+      ],
+      [
+        "F1_21_mob_rot_Mantaua",
+        "A_Banda_11"
+      ],
+      [
+        "F1_22_mob_rot_Mantaua",
+        "B_Banda_02"
+      ],
+      [
+        "F1_22_mob_rot_Mantaua",
+        "B_Banda_03"
+      ],
+      [
+        "F1_22_mob_rot_Mantaua",
+        "B_Banda_04"
+      ],
+      [
+        "F1_22_mob_rot_Mantaua",
+        "B_Banda_05"
+      ],
+      [
+        "F1_22_mob_rot_Mantaua",
+        "B_Banda_06"
+      ],
+      [
+        "F1_22_mob_rot_Mantaua",
+        "B_Banda_07"
+      ],
+      [
+        "F1_22_mob_rot_Mantaua",
+        "B_Banda_08"
+      ]
+    ],
+    "joc_min_rest_fara_limba_si_contacte": 1.0,
+    "joc_sub_limba_parcata": 60,
+    "limba_jos_b_joc_B_suprapunere_mm3_pe_1_banda": [
+      [
+        0,
+        15.0,
+        0
+      ],
+      [
+        5,
+        10.0,
+        0
+      ],
+      [
+        7,
+        8.0,
+        0
+      ],
+      [
+        10,
+        5.0,
+        0
+      ],
+      [
+        14,
+        1.0,
+        0
+      ],
+      [
+        15,
+        0.0,
+        0
+      ],
+      [
+        18,
+        0.0,
+        4607.84521
+      ],
+      [
+        24,
+        0.0,
+        513.59052
+      ]
+    ]
+  },
+  "service": {
+    "joc_iesire_21": 0.25,
+    "joc_iesire_22": 0.25,
+    "iesire_limba": {
+      "incremente_XYZ": [
+        [
+          0,
+          0,
+          -28
+        ],
+        [
+          0,
+          -32,
+          0
+        ],
+        [
+          0,
+          0,
+          66
+        ],
+        [
+          670,
+          0,
+          0
+        ]
+      ],
+      "joc_min_inclusiv_capete": [
+        6.0,
+        2.0,
+        9.0,
+        9.0
+      ]
+    }
+  }
+}

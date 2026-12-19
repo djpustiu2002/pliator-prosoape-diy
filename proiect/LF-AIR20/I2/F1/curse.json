@@ -1,0 +1,58 @@
+{
+  "sha256": "d5ede5d7ad2bb742c78f95ac171d8843ea8dade515be03a2883ba9fde1379e81",
+  "static": {
+    "bodies": 77,
+    "interferences": 0,
+    "contacts": 103,
+    "distanceFailures": 0,
+    "floatingSuspects": 0
+  },
+  "Z": {
+    "passed": true,
+    "translationMm": [
+      0.0,
+      0.0,
+      -141.5
+    ],
+    "minClearanceMm": 0.2,
+    "precision": "standard",
+    "mobile": 14,
+    "obstacole": 62
+  },
+  "Z_fara_culise": {
+    "passed": true,
+    "translationMm": [
+      0.0,
+      0.0,
+      -141.5
+    ],
+    "minClearanceMm": 0.2,
+    "precision": "standard",
+    "mobile": 11,
+    "obstacole": 1
+  },
+  "iesire_21": {
+    "passed": true,
+    "translationMm": [
+      0.0,
+      -300.0,
+      0.0
+    ],
+    "minClearanceMm": 0.12,
+    "precision": "standard",
+    "mobile": 15,
+    "obstacole": 60
+  },
+  "iesire_22": {
+    "passed": true,
+    "translationMm": [
+      0.0,
+      300.0,
+      0.0
+    ],
+    "minClearanceMm": 0.12,
+    "precision": "standard",
+    "mobile": 15,
+    "obstacole": 60
+  }
+}

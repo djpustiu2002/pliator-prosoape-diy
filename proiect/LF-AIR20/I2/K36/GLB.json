@@ -1,0 +1,24 @@
+{
+  "sha_step": "db8bece69a7aced9922287a8ec0479e8c1ce499a18a8c9177d98dc7595980486",
+  "sha_glb": "f8b5c14faf7f134a3983c7ef99fbbf3547901572fe239c3c15862b6373d912ec",
+  "format_baza": 700,
+  "triunghiuri": 1518948,
+  "piese": 791,
+  "fara_volum_mesh": [],
+  "eroare_max_rel_volum": [
+    0.0047216695200000824,
+    "LFM_I2_P875_NSK_6001DDUCM_1_Bila_8"
+  ],
+  "limite_m": [
+    [
+      0.14300000667572021,
+      0.0,
+      -3.6700000762939453
+    ],
+    [
+      1.25,
+      1.4275000095367432,
+      -0.019999999552965164
+    ]
+  ]
+}

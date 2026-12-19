@@ -1,0 +1,82 @@
+{
+  "500": {
+    "sha256": "d5c275b4709cb69d0b8165b371c4680b8baa0587355ee8cc9e0aeb0dc7517817",
+    "limite": [
+      143.0,
+      20.0,
+      0.0,
+      1250.0,
+      3670.0,
+      1427.5
+    ],
+    "solide": 791,
+    "perechi": 312445,
+    "interferente": 0,
+    "izolate": 0,
+    "retea_conexa": 791,
+    "contacte": 1563,
+    "intre_module": 58,
+    "detaliu": {
+      "Cadru / Cadru": 32,
+      "Cadru / F1": 4,
+      "Cadru / AB": 16,
+      "Cadru / C": 10,
+      "AB / AB": 682,
+      "AB / F1": 14,
+      "AB / LF": 2,
+      "AB / DUO": 12,
+      "DUO / DUO": 14,
+      "LF / LF": 315,
+      "F1 / F1": 103,
+      "C / C": 359
+    },
+    "jocuri_sub_1_1": 165,
+    "tipuri": {
+      "PROPRIU": 380,
+      "COMERCIAL": 129,
+      "STANDARD": 282
+    },
+    "cost_partial": 6352.96,
+    "fara_pret_separat": 174
+  },
+  "700": {
+    "sha256": "db8bece69a7aced9922287a8ec0479e8c1ce499a18a8c9177d98dc7595980486",
+    "limite": [
+      143.0,
+      20.0,
+      0.0,
+      1250.0,
+      3670.0,
+      1427.5
+    ],
+    "solide": 791,
+    "perechi": 312445,
+    "interferente": 0,
+    "izolate": 0,
+    "retea_conexa": 791,
+    "contacte": 1563,
+    "intre_module": 58,
+    "detaliu": {
+      "Cadru / Cadru": 32,
+      "Cadru / F1": 4,
+      "Cadru / AB": 16,
+      "Cadru / C": 10,
+      "AB / AB": 682,
+      "AB / F1": 14,
+      "AB / LF": 2,
+      "AB / DUO": 12,
+      "DUO / DUO": 14,
+      "LF / LF": 315,
+      "F1 / F1": 103,
+      "C / C": 359
+    },
+    "jocuri_sub_1_1": 165,
+    "tipuri": {
+      "PROPRIU": 380,
+      "COMERCIAL": 129,
+      "STANDARD": 282
+    },
+    "cost_partial": 6352.96,
+    "fara_pret_separat": 174
+  }
+}

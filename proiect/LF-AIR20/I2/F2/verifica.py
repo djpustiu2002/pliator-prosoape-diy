@@ -34,11 +34,12 @@ def sweep(A,G=None):
         if not close(bb[m],bb[n]):continue
         q['aproape_AABB']+=1
         a,c=A[m],A[n];d=a.distance_to(c);assert math.isfinite(d)
-        if d>1e-5:continue
-        g[m].add(n);g[n].add(m);q['contacte']+=1
+        if d<=1e-5:
+            g[m].add(n);g[n].add(m);q['contacte']+=1
         if close(bb[m],bb[n],-1e-6):
             q['volume_comune_testate']+=1;v=common(a,c)
             if v>.0001:overlaps.append((m,n,v))
+    q['interferențe_peste_0.0001_mm3']=len(overlaps)
     assert not overlaps,overlaps
     if G is None:
         assert not set(A)-set(g),set(A)-set(g)
@@ -103,6 +104,14 @@ def main():
     R['canal_iesire']=probe(A,box(480,920,-10,55,460,660),limit=30)
     assert R['canal_iesire'][1]>0
     for name,(y,z) in I['optic_YZ'].items():
+        # Poziția dedusă din cele două axe M3 și planul median al carcasei întoarse.
+        for suff,x,face in [('L',450,453),('D',950,947)]:
+            part=A['C_PE_'+name+'_'+suff];bb=size(part);pos=[]
+            for f in part.faces():
+                if f.geom_type!=b.GeomType.CYLINDER or abs(f.radius-1.5)>1e-6:continue
+                xx,j,h=f.axis_of_rotation.position;fit(xx,x);pos.append(j)
+            fit(min(pos),y-12.7);fit(max(pos),y+12.7);fit((bb[2]+bb[5])/2,z)
+            fit(bb[3 if suff=='L' else 0],face);fit(abs(x-face),3)
         R[name+'_optic_D12']=probe(A,cx(453.01,946.99,y,z,6),exclude=['C_PE_'+name+'_L','C_PE_'+name+'_D'])
         assert R[name+'_optic_D12'][1]>0
         R[name+'_optic_D8']=probe(A,cx(453.01,946.99,y,z,4),exclude=['C_PE_'+name+'_L','C_PE_'+name+'_D'])
@@ -133,6 +142,7 @@ def main():
                 y=M if n.startswith('C_Motor_rot_') else F;P[n]=p.rotate(b.Axis((700,y,Z),(1,0,0)),ang);g[n]=y
         R['rotation_MC'][ang]=sweep(P,g);print('Rotație',ang,flush=True)
     R['reglaj_Y_mm']={}
+    gate=box(480,920,-10,55,460,660)
     for delta in [-6,-3,3,6,10.174289,12,16.923403,18]:
         P=dict(A);g={}
         for n,p in A.items():
@@ -145,6 +155,7 @@ def main():
             fit(P['C_Intinzator_Impinge_'+side].distance_to(P['C_Nas_Lagar_'+side]),0)
         info['fus_console_min_mm']=round(min(P['C_Nas_rot_Arbore'].distance_to(P[n]) for n in P if '_Console_' in n),4)
         info['pat_nas_mm']=round(P['C_Pat'].distance_to(P['C_Nas_rot_Manta']),4)
+        info['liber_pana_la_Y55_mm']=fit(P['C_Covor_440'].distance_to(gate),8.5+delta)
         R['reglaj_Y_mm'][delta]=info;print('Tensionare',delta,info,flush=True)
     # Grupuri independente. Pentru toate h31 și h32 rulăm aceeași grilă, nu presupunem sincronism mecanic.
     # Corpurile din grupuri diferite sunt separate pe Y pe tot intervalul (maxim 2749 și minim 2889).
@@ -192,6 +203,7 @@ def main():
         mu=force/(W+force*slope);ramp=80/h;framp=140*F0/(31+140*ramp);muramp=framp/(W+framp*ramp)
         row=[w,g,h,'geometric',y31,y32 if w==700 else None,a,b32 if w==700 else None,350-b32 if w==700 else None,overlap,overlap-loss if w==700 else None,f1,f1-loss,force,mu,muramp]
         trans.append(['' if v is None else round(v,3) if isinstance(v,float) else v for v in row])
+    R['limita_independenta_mm']={'dist_axe_Y_max':round(k(32,56)[0]-k(31,56)[0],5),'suprapunere_min_350':round(350-(k(32,56)[0]-k(31,56)[0]),5)}
     R['J40']['degajare_min_rola31_mm']=min(r[7] for r in detail if r[0]=='31')
     R['J40']['degajare_min_rola32_mm']=min(r[7] for r in detail if r[0]=='32')
     def save(name,header,data):
@@ -200,7 +212,9 @@ def main():
         check(name,stream.getvalue())
     def check(name,txt):
         p=D/name
-        if '--check' in sys.argv:assert p.read_text()==txt,name
+        if '--check' in sys.argv:
+            if name.endswith('.json'): assert json.loads(p.read_text())==json.loads(txt),name
+            else: assert p.read_text()==txt,name
         else:p.write_text(txt,encoding='utf-8')
     save('Cursa.csv','linie;ridicare_mm;rot_X_grade;Y_mm;Z_mm;Z_varf_mm;joc_opritor_mm;joc_raza_J40_D1.2_mm;N_static_aprox',detail)
     save('Transfer.csv','format;h6_mm;h31_mm;stare;Y31;Y32;preluare_31_mm;preluare_32_mm;pierdere_32_la_r_mm;suprapunere_32_31_mm;suprapunere_dupa_erori_mm;rezerva_F1_31_mm;rezerva_F1_31_dupa_erori_mm;F_orizontal_treapta_N;mu_min_treapta;mu_min_rampa80',trans)

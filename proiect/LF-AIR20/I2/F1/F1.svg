@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="884" viewBox="0 0 1360 884">
+<title>K36 — F1. Secțiune YZ și pozițiile de prindere</title>
+<desc>Poziția de referință a rolelor. Lama apare în cele două poziții extreme. A și B sunt repere externe.</desc>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#162f3d} .label{font-size:18px}.fine{font-size:16px;fill:#395665}.v{font-weight:bold;font-size:19px}.tag{font-size:16px;fill:#146964;font-weight:bold;letter-spacing:1px}.hair{stroke:#90a7ac;stroke-width:1.3;fill:none}.dim{stroke:#446476;stroke-width:1.4;fill:none;marker-start:url(#d);marker-end:url(#d)}.topic{font-weight:bold;font-size:22px}.accent{fill:#9a410f}.n{font-size:19px;text-anchor:end;font-variant-numeric:tabular-nums}.sub{font-size:17px;fill:#304f5f}</style>
+<defs><marker id="d" orient="auto-start-reverse" markerWidth="9" markerHeight="7" refX="7.5" refY="3.5"><path d="M0 0L8 3.5 0 7Z" fill="#446476"/></marker>
+<marker id="a" orient="auto" markerWidth="8" markerHeight="7" refX="7.5" refY="3.5"><path d="M0 0L8 3.5 0 7Z" fill="#0f726e"/></marker></defs>
+<rect width="1360" height="884" fill="#ffffff"/>
+<text x="38" y="40" class="tag">ATF-01    /    C380-I2    /    K36</text>
+<text x="38" y="88" font-size="37" font-weight="bold">F1 · Prinderea începe pe partea B</text>
+<text x="1320" y="41" text-anchor="end" class="fine">STUDIU DE FUNCȚIONARE   /   mm</text>
+<text x="1320" y="83" text-anchor="end" class="v accent">Nu se execută după această schemă.</text>
+<path d="M38 113H1322" stroke="#173848" stroke-width="2"/>
+<text x="38" y="153" class="topic">Secțiune YZ la X700 · canal deschis</text>
+<text x="38" y="182" class="fine">Brațe proiectate din lateral. Role în gol. A și B apar doar ca referințe.</text>
+<path d="M835 132V664" class="hair"/>
+<!-- 1,25 px/mm. (Y2810,Z950)=(425,350). A și B pe fețele active. -->
+<g transform="translate(425 350) scale(1.25 -1.25)">
+<path d="M-304 0H-48.5A31.5 31.5 0 0 0-17 -31.5V-215M304 0H48.5A31.5 31.5 0 0 1 17 -31.5V-215" fill="none" stroke="#217d78" stroke-width="3"/>
+<path d="M-304 -4H-71.5M304 -4H71.5M-20.5 -54V-193M20.5 -54V-193" fill="none" stroke="#8299a1" stroke-width="4"/>
+<g fill="#dce9ec" stroke="#345366" stroke-width="1.7"><circle cx="-48.5" cy="-31.5" r="30"/><circle cx="48.5" cy="-31.5" r="30"/><circle cx="-48.5" cy="-215" r="30"/><circle cx="48.5" cy="-215" r="30"/></g>
+<g stroke="#2a5062" stroke-width="1.2"><path d="M-56 -31.5H-41 M-48.5 -24V-39M41 -31.5H56 M48.5 -24V-39M-56 -215H-41 M-48.5 -208V-222M41 -215H56 M48.5 -208V-222"/></g>
+<path d="M-251.5 67.75L-80 31M251.5 67.75L80 31" fill="none" stroke-width="22" stroke-linecap="round" stroke="#b5d8d4"/>
+<path d="M-251.5 67.75L-80 31M251.5 67.75L80 31" fill="none" stroke-width="1.1" stroke-dasharray="6 3" stroke="#2d6866"/>
+<g fill="#344d62" stroke="#142f40" stroke-width="1.5"><circle cx="-80" cy="31" r="31"/><circle cx="80" cy="31" r="31"/></g>
+<g fill="#f4fbfc" stroke="#2f5e6a" stroke-width="2"><circle cx="-220" cy="61" r="6"/><circle cx="220" cy="61" r="6"/></g>
+<path d="M0 111V-78" stroke="#e58a25" stroke-width="4" stroke-linecap="round"/>
+<path d="M-4 110V60H4V110" fill="none" stroke="#9a410f" stroke-width="1.4" stroke-dasharray="4 2"/>
+<path d="M0 -84V-224" stroke="#7998a3" stroke-width="1.2" stroke-dasharray="4 4"/>
+</g>
+<g class="v" text-anchor="middle"><text x="325" y="318" style="fill:#fff">21</text><text x="525" y="318" style="fill:#fff">22</text></g>
+<text x="149" y="240" text-anchor="middle" class="fine">pivot Y2590</text><text x="699" y="240" text-anchor="middle" class="fine">pivot Y3030</text>
+<text x="413" y="231" text-anchor="end" class="v accent">Z1010</text><text x="438" y="231" class="fine">Y2810</text>
+<path d="M415 275H374L352 258H280" class="hair"/><text x="272" y="263" text-anchor="end" class="fine">retrasă</text>
+<text x="48" y="388" class="v">A  ·  Z950</text><text x="802" y="388" text-anchor="end" class="v">B  ·  Z950</text>
+<path d="M175 377H281M674 377H569M386 458V533M464 458V533" stroke="#0f726e" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<path d="M425 450H311L278 471H100" stroke="#b65b12" stroke-width="1.5" fill="none"/>
+<text x="98" y="456" class="v accent">Z870 · inserată</text>
+<text x="98" y="501" class="label">Cursă verticală 140</text><text x="98" y="529" class="label">Limbă 320 × 4 · R1,95</text>
+<path d="M404 561H446" class="dim"/><path d="M449 561H548L570 538H792" class="hair"/>
+<text x="566" y="501" class="v">Rost 34</text><text x="566" y="526" class="label">Y2793 … 2827</text>
+<path d="M316 619H88" class="hair"/><text x="88" y="606" class="v">Z735</text><text x="88" y="644" class="fine">Ultima tangentă verticală</text>
+<text x="563" y="599" class="label">Rola 21 · Y2730</text><text x="563" y="627" class="label">Rola 22 · Y2890</text><text x="563" y="655" class="fine">Ambele Ø62 × 350</text>
+<!-- Fereastră nominală -->
+<text x="868" y="153" class="topic">Prindere · ipoteze fără tiv</text>
+<text x="868" y="182" class="fine">b = deplasarea lui B spre −Y, cu efort limitat.</text>
+<rect x="863" y="208" width="460" height="44" fill="#daeae9"/>
+<g class="v"><text x="877" y="237">Parametru</text><text x="1205" y="237" text-anchor="end">W500</text><text x="1310" y="237" text-anchor="end">W700</text></g>
+<g class="label"><text x="877" y="286">Ramură T3</text><text x="877" y="330">b la preprindere</text><text x="877" y="374">Rost cu limba jos</text><text x="877" y="418">Revenire minimă T6*</text><text x="877" y="462">b după retragere</text><text x="877" y="506">Rost de lucru T6</text><text x="877" y="550">Mediană Y finală</text></g>
+<g class="n"><text x="1205" y="286">8</text><text x="1310" y="286">10</text><text x="1205" y="330">7</text><text x="1310" y="330">5</text><text x="1205" y="374">27</text><text x="1310" y="374">29</text><text x="1205" y="418">30</text><text x="1310" y="418">32</text><text x="1205" y="462">18</text><text x="1310" y="462">14</text><text x="1205" y="506">16</text><text x="1310" y="506">20</text><text x="1205" y="550">2801</text><text x="1310" y="550">2803</text></g>
+<path d="M863 300H1323 M863 344H1323M863 388H1323M863 432H1323M863 476H1323M863 520H1323M863 564H1323" class="hair"/>
+<text x="868" y="596" class="fine">* Ipoteză pentru lot. Se măsoară în mers.</text>
+<text x="868" y="625" class="fine">La preprindere, spațiul liber pe A rămâne 15.</text>
+<text x="868" y="653" class="fine">Efortul pe B nu dovedește reținerea pe A.</text>
+<path d="M38 692H1322" stroke="#173848" stroke-width="2"/>
+<text x="38" y="735" class="topic">01   Introducere</text><text x="486" y="735" class="topic">02   Reținere</text><text x="920" y="735" class="topic">03   Coborâre</text>
+<g class="sub"><text x="38" y="775">A și B spre +Y la transfer. B inversează</text><text x="38" y="802">la inserție. Ambele fețe trag în jos.</text><text x="38" y="829">Lama coboară numai cu b = 0.</text>
+<text x="486" y="775">B strânge o ramură pe lamă. Se verifică</text><text x="486" y="802">bucla, efortul și ambele role înainte</text><text x="486" y="829">ca lama să urce la Y fix.</text>
+<text x="920" y="775">Cu lama sus, B urmărește grosimea.</text><text x="920" y="802">Fără prindere confirmată pe ambele</text><text x="920" y="829">părți, nu se validează transferul.</text></g>
+</svg>

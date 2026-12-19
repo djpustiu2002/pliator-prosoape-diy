@@ -1,0 +1,271 @@
+{
+  "grupuri": {
+    "Z": [
+      "F1_Z_Tija",
+      "F1_Z_Ghidaj_0",
+      "F1_Z_Ghidaj_1",
+      "F1_Z_M6_0",
+      "F1_Z_M6_1",
+      "F1_Z_M6_2",
+      "F1_Z_M6_3",
+      "F1_Z_Placa",
+      "F1_Z_Fix_limba_0",
+      "F1_Z_Fix_limba_1",
+      "F1_Z_Fix_limba_2",
+      "F1_Z_Fix_limba_3",
+      "F1_Z_Suport",
+      "F1_Z_Limba"
+    ],
+    "21": [
+      "F1_21_mob_Brat_S",
+      "F1_21_mob_Bucsa_S",
+      "F1_21_mob_Surub_S",
+      "F1_21_mob_Distantier_S",
+      "F1_21_mob_NSK_S",
+      "F1_21_mob_rot_Butuc_S",
+      "F1_21_mob_Brat_D",
+      "F1_21_mob_Bucsa_D",
+      "F1_21_mob_Surub_D",
+      "F1_21_mob_Distantier_D",
+      "F1_21_mob_NSK_D",
+      "F1_21_mob_rot_Butuc_D",
+      "F1_21_mob_Ax",
+      "F1_21_mob_rot_Tub",
+      "F1_21_mob_rot_Mantaua"
+    ],
+    "22": [
+      "F1_22_mob_Brat_S",
+      "F1_22_mob_Bucsa_S",
+      "F1_22_mob_Surub_S",
+      "F1_22_mob_Distantier_S",
+      "F1_22_mob_NSK_S",
+      "F1_22_mob_rot_Butuc_S",
+      "F1_22_mob_Brat_D",
+      "F1_22_mob_Bucsa_D",
+      "F1_22_mob_Surub_D",
+      "F1_22_mob_Distantier_D",
+      "F1_22_mob_NSK_D",
+      "F1_22_mob_rot_Butuc_D",
+      "F1_22_mob_Ax",
+      "F1_22_mob_rot_Tub",
+      "F1_22_mob_rot_Mantaua"
+    ],
+    "fix": [
+      "F1_Picior_S_21",
+      "F1_Talpa_S_21",
+      "F1_Portal_S_21",
+      "F1_Picior_S_22",
+      "F1_Talpa_S_22",
+      "F1_Portal_S_22",
+      "F1_Grinda_S",
+      "F1_Stalp_S",
+      "F1_Picior_D_21",
+      "F1_Talpa_D_21",
+      "F1_Portal_D_21",
+      "F1_Picior_D_22",
+      "F1_Talpa_D_22",
+      "F1_Portal_D_22",
+      "F1_Grinda_D",
+      "F1_Stalp_D",
+      "F1_Traversa",
+      "F1_Punte_21",
+      "F1_Ureche_21_S",
+      "F1_Ureche_21_D",
+      "F1_Punte_22",
+      "F1_Ureche_22_S",
+      "F1_Ureche_22_D",
+      "F1_21_Pivot_S",
+      "F1_21_Pivot_D",
+      "F1_22_Pivot_S",
+      "F1_22_Pivot_D",
+      "F1_Vertical_M5_0",
+      "F1_Vertical_M5_1",
+      "F1_Vertical_M5_2",
+      "F1_Vertical_M5_3",
+      "F1_Suport_SMC",
+      "F1_SMC_Corp"
+    ],
+    "rot_21": [
+      "F1_21_mob_rot_Butuc_S",
+      "F1_21_mob_rot_Butuc_D",
+      "F1_21_mob_rot_Tub",
+      "F1_21_mob_rot_Mantaua"
+    ],
+    "rot_22": [
+      "F1_22_mob_rot_Butuc_S",
+      "F1_22_mob_rot_Butuc_D",
+      "F1_22_mob_rot_Tub",
+      "F1_22_mob_rot_Mantaua"
+    ]
+  },
+  "nota": "rot_21 și rot_22 sunt submulțimi ale grupurilor 21 și 22; mișcare compusă conform interfata.json. p=0 la Z950, p=400 la contactul ideal pe C. Unități mm și s.",
+  "sha256_cicluri": "8393fb16e23eb99f1ca4e70bfc96c481e4925835188cfe2e7f8dea8036ce459e",
+  "W500": {
+    "extreme_verificate": 87,
+    "capete_faze": [
+      {
+        "faza": "APROPIERE",
+        "t": 7.621666667,
+        "z": 950.0,
+        "b": 0,
+        "A": 3165.0,
+        "B": 1505.0,
+        "rost": 34,
+        "mediana": 2810.0
+      },
+      {
+        "faza": "INSERTIE",
+        "t": 8.155,
+        "z": 870.0,
+        "b": 0,
+        "A": 3220.763269601,
+        "B": 1449.236730399,
+        "rost": 34,
+        "mediana": 2810.0
+      },
+      {
+        "faza": "PREPRINDERE",
+        "t": 8.371666667,
+        "z": 870.0,
+        "b": 7.0,
+        "A": 3220.763269601,
+        "B": 1449.236730399,
+        "rost": 27.0,
+        "mediana": 2806.5
+      },
+      {
+        "faza": "DOVADA",
+        "t": 8.451666667,
+        "z": 870.0,
+        "b": 7.0,
+        "A": 3220.763269601,
+        "B": 1449.236730399,
+        "rost": 27.0,
+        "mediana": 2806.5
+      },
+      {
+        "faza": "RETRAGERE",
+        "t": 8.961666667,
+        "z": 1010.0,
+        "b": 7.0,
+        "A": 3220.763269601,
+        "B": 1449.236730399,
+        "rost": 27.0,
+        "mediana": 2806.5
+      },
+      {
+        "faza": "URMARIRE",
+        "t": 9.245,
+        "z": 1010.0,
+        "b": 18.0,
+        "A": 3220.763269601,
+        "B": 1449.236730399,
+        "rost": 16.0,
+        "mediana": 2801.0
+      },
+      {
+        "faza": "PRINS",
+        "t": 9.305,
+        "z": 1010.0,
+        "b": 18.0,
+        "A": 3220.763269601,
+        "B": 1449.236730399,
+        "rost": 16.0,
+        "mediana": 2801.0
+      }
+    ],
+    "aport_pe_ramura": 55.76327,
+    "p_pierdere_21": 395.71464,
+    "p_pierdere_22_interval": [
+      377.71464,
+      395.71464
+    ],
+    "p_contact_C": 400,
+    "p_inversare_C": null,
+    "observatie": "Pierderea rolelor este estimată la grosime constantă. Nu este un semnal de confirmare a prinderii în canal."
+  },
+  "W700": {
+    "extreme_verificate": 99,
+    "capete_faze": [
+      {
+        "faza": "APROPIERE",
+        "t": 8.121666667,
+        "z": 950.0,
+        "b": 0,
+        "A": 3415.0,
+        "B": 1505.0,
+        "rost": 34,
+        "mediana": 2810.0
+      },
+      {
+        "faza": "INSERTIE",
+        "t": 8.655,
+        "z": 870.0,
+        "b": 0,
+        "A": 3472.334065928,
+        "B": 1447.665934072,
+        "rost": 34,
+        "mediana": 2810.0
+      },
+      {
+        "faza": "PREPRINDERE",
+        "t": 8.837574186,
+        "z": 870.0,
+        "b": 5.0,
+        "A": 3472.334065928,
+        "B": 1447.665934072,
+        "rost": 29.0,
+        "mediana": 2807.5
+      },
+      {
+        "faza": "DOVADA",
+        "t": 8.917574186,
+        "z": 870.0,
+        "b": 5.0,
+        "A": 3472.334065928,
+        "B": 1447.665934072,
+        "rost": 29.0,
+        "mediana": 2807.5
+      },
+      {
+        "faza": "RETRAGERE",
+        "t": 9.427574186,
+        "z": 1010.0,
+        "b": 5.0,
+        "A": 3472.334065928,
+        "B": 1447.665934072,
+        "rost": 29.0,
+        "mediana": 2807.5
+      },
+      {
+        "faza": "URMARIRE",
+        "t": 9.677574186,
+        "z": 1010.0,
+        "b": 14.0,
+        "A": 3472.334065928,
+        "B": 1447.665934072,
+        "rost": 20.0,
+        "mediana": 2803.0
+      },
+      {
+        "faza": "PRINS",
+        "t": 9.737574186,
+        "z": 1010.0,
+        "b": 14.0,
+        "A": 3472.334065928,
+        "B": 1447.665934072,
+        "rost": 20.0,
+        "mediana": 2803.0
+      }
+    ],
+    "aport_pe_ramura": 57.33407,
+    "p_pierdere_21": 644.4404,
+    "p_pierdere_22_interval": [
+      630.4404,
+      644.4404
+    ],
+    "p_contact_C": 400,
+    "p_inversare_C": 750,
+    "observatie": "Pierderea rolelor este estimată la grosime constantă. Nu este un semnal de confirmare a prinderii în canal."
+  }
+}

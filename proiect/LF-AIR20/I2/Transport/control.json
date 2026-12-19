@@ -88,6 +88,25 @@
       "perechi_OCC": 31,
       "interferente_extreme_fara_benzi": 0,
       "garda_min_pat_manta": 5.063879
+    },
+    "service": {
+      "motor_delta_X": -120,
+      "rezerva_pana_la_fus": 12,
+      "cerinte": "Modul separat. Opritor motor scos. La tamburi: fără benzi, motor, bolț și blocajele din pereche. La canal se scoate și contrapatul.",
+      "perechi_tamburi": {
+        "Reglaj": {
+          "delta_Y": -100,
+          "perechi_OCC": 4,
+          "interferente": 0,
+          "volum_interzis_cu_contrapat_la_30_mm3": 0
+        },
+        "Canal": {
+          "delta_Y": 100,
+          "perechi_OCC": 5,
+          "interferente": 0,
+          "volum_interzis_cu_contrapat_la_30_mm3": 9824.528104
+        }
+      }
     }
   },
   "B": {
@@ -136,6 +155,25 @@
       "perechi_OCC": 31,
       "interferente_extreme_fara_benzi": 0,
       "garda_min_pat_manta": 5.063879
+    },
+    "service": {
+      "motor_delta_X": -120,
+      "rezerva_pana_la_fus": 12,
+      "cerinte": "Modul separat. Opritor motor scos. La tamburi: fără benzi, motor, bolț și blocajele din pereche. La canal se scoate și contrapatul.",
+      "perechi_tamburi": {
+        "Canal": {
+          "delta_Y": -100,
+          "perechi_OCC": 5,
+          "interferente": 0,
+          "volum_interzis_cu_contrapat_la_30_mm3": 9824.528104
+        },
+        "Reglaj": {
+          "delta_Y": 100,
+          "perechi_OCC": 4,
+          "interferente": 0,
+          "volum_interzis_cu_contrapat_la_30_mm3": 0
+        }
+      }
     }
   },
   "cursa_B": {

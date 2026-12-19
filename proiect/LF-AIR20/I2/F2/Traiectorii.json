@@ -1,0 +1,27 @@
+{
+  "31": {
+    "piese_mobile": 15,
+    "piese_fixe": 196,
+    "separate_din_X": 2246,
+    "prin_coarda": 681,
+    "exceptii_contact": 3,
+    "coaxiale_cilindrice": 10,
+    "subintervale_certificate": 719,
+    "distante_BRep": 38,
+    "adancime_max": 3,
+    "min_derivata_dist_opritor_mm_rad": 69.646717
+  },
+  "32": {
+    "piese_mobile": 15,
+    "piese_fixe": 196,
+    "separate_din_X": 2246,
+    "prin_coarda": 681,
+    "exceptii_contact": 3,
+    "coaxiale_cilindrice": 10,
+    "subintervale_certificate": 701,
+    "distante_BRep": 21,
+    "adancime_max": 3,
+    "min_derivata_dist_opritor_mm_rad": 69.646717
+  },
+  "separare_intergrup_Y_min_mm": 81.124887
+}

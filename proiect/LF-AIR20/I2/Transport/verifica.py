@@ -108,7 +108,7 @@ def transport(k,start,end,N):
               garda_contrapat_manta=min(P[k+'_Contrapat'].distance_to(d) for d in drums),
               rost=3,pas=54,joc_deget_lateral=(3-1.5)/2,muchie_pat=min(round(f.radius,4) for f in P[k+'_Pat'].faces() if f.geom_type==b.GeomType.CYLINDER))
 
-def stroke():
+def stroke(central='A_Banda_08'):
     # În reperul casetei: măturăm fiecare fix +24. Majorăm fixele prin prisme,
     # cu excepția barelor și a pistoanelor, măturate exact prin cilindri coaxiali.
     ntest=nocc=0;worst=0.;tight=[]
@@ -133,7 +133,7 @@ def stroke():
             for t in (0,12,24):
                 close(put(-t,shoe).distance_to(P[pre+'Fata']),24-t);close(put(-t,shoe).distance_to(P[pre+'Spate']),t)
     for t in range(25):
-        x=put(-t,P['B_Banda_05']);close(P['A_Banda_08'].distance_to(x),34-t)
+        x=put(-t,P['B_Banda_05']);close(P[central].distance_to(x),34-t)
     R['cursa_B']=dict(interval=[0,24],sens='-Y',perechi_mobil_fix=ntest,dupa_filtru=nocc,
         volum_comun_max_mm3=worst,metoda='Anvelopă continuă: prisme conservatoare pe fixe extinse cu 24; cilindri pe bare și cursă tijă. Contacte geometrice permise.',
         fanta_F1=[34,10],axe_fanta=[2810,2798],pozitii_masurate_fanta=25,contacte_opritoare_per_capat=4,
@@ -156,9 +156,49 @@ def takeup(k):
                 num+=1;v=common(q,P[j]);assert v<1.e-5,(n,j,t,v)
     R[k]['reglaj']=dict(extreme_Y=[-10,10],variatie_perimetru_mm=[-20,20],solide_deplasate=len(mv),perechi_OCC=num,interferente_extreme_fara_benzi=0,garda_min_pat_manta=min(gap))
 
+def service(k):
+    # Motorul se deplasează -X după demontarea șurubului și a opritorului său axial.
+    # În reperul motorului, tot ce poate intra în locașurile lui se deplasează +X.
+    def shaft(x,X,y,z,r):return b.Solid.make_cylinder(r,X-x,b.Plane((x,y,z),z_dir=(1,0,0)))
+    drive='A_T4_S_' if k=='A' else 'B_T3_S_'; y=95 if k=='A' else 3595
+    name=k+'_Motor_rezerva';motor=P[name]; peers=F if k=='A' else M+G
+    obs=[]
+    for n in peers:
+        if n in [name,drive+'Surub',drive+'Opritor']:continue
+        x0,y0,z0,x1,y1,z1=L[n]
+        if overlap(L[name],(x0,y0,z0,x1+120,y1,z1)):obs.append(n)
+    assert set(obs)=={drive+'Fus',drive+'Pana',k+'_Bolt_reactie'},obs
+    for s in (shaft(147,386,y,735,9),box(168,y-3,740.5,348,y+3,746.5),shaft(241,381,y,824,6)):
+        close(common(motor,s),0)
+    close(147-(L[name][3]-120),12)
+    # Modul separat, fără benzi. Pachetele se scot spre capetele deschise pe Y.
+    # Înfășurătoare continue: cutii peste portlagăre și capsule pentru tub/fusuri.
+    result={}
+    for h,u in [(1,-1),(2,1)]:
+        end=(k=='A')==(u<0);kind='Reglaj' if end else 'Canal'
+        d=P[f'{k}_T{h}_Tambur']; y=d.bounding_box().center().Y
+        a=y+min(100*u,0);c=y+max(100*u,0)
+        movers=[n for n in peers if n.startswith((f'{k}_T{h}_',f'{k}_T{5-h}_')) or (n.startswith(k+'_'+kind+'_') and n.endswith('_Palier'))]
+        others=[n for n in peers if n not in movers and not n.endswith(('_Motor_rezerva','_Bolt_reactie')) and '_Banda_' not in n and not (n.startswith(k+'_'+kind+'_') and '_Blocare_' in n)]
+        if not end:
+            plate=k+'_Contrapat';others.remove(plate)
+            collision=common(put(30*u,d),P[plate]);assert collision>1
+        envelopes=[box(147 if end else 262,a-30,707,278,c+30,946),box(1122,a-30,707,1138,c+30,946)]
+        for z in (735,918.5):
+            for x,X,r in ((278,292,12.5),(292,1108,30),(1108,1122,12.5)):
+                envelopes.append(box(x,a,z-r,X,c,z+r)+shaft(x,X,a,z,r)+shaft(x,X,c,z,r))
+        tests=0
+        for s in envelopes:
+            bb=bbox(s)
+            for n in others:
+                if not overlap(bb,L[n]):continue
+                v=common(s,P[n]);tests+=1;assert v<1.e-5,(k,h,n,v)
+        result[kind]=dict(delta_Y=100*u,perechi_OCC=tests,interferente=0,volum_interzis_cu_contrapat_la_30_mm3=0 if end else collision)
+    R[k]['service']=dict(motor_delta_X=-120,rezerva_pana_la_fus=12,cerinte='Modul separat. Opritor motor scos. La tamburi: fără benzi, motor, bolț și blocajele din pereche. La canal se scoate și contrapatul.',perechi_tamburi=result)
+
 if __name__=='__main__':
     read();mounting();print('STEP / liste / reazeme OK',flush=True)
     for k,a,c,n in [('A',95,2761.5,15),('B',2858.5,3595,9)]:
-        transport(k,a,c,n);takeup(k);print(k,R[k],flush=True)
+        transport(k,a,c,n);takeup(k);service(k);print(k,R[k],flush=True)
     stroke();print('Cursă',R['cursa_B'],flush=True)
     (D/'control.json').write_text(json.dumps(cast(R),ensure_ascii=False,indent=2)+'\n')

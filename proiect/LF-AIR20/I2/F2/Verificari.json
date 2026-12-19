@@ -1,0 +1,219 @@
+{
+  "identitate": {
+    "solide": 226,
+    "tip": {
+      "STANDARD": 87,
+      "PROPRIU": 120,
+      "COMERCIAL": 19
+    },
+    "eur_ipotetic": 2030.72
+  },
+  "minXYZ_maxXYZ": [
+    347.0,
+    25.0,
+    400.0,
+    1250.0,
+    3473.0,
+    674.0
+  ],
+  "lungime_neutra_mm": 6803.20795,
+  "static": {
+    "perechi": 25425,
+    "aproape_AABB": 483,
+    "contacte": 359,
+    "volume_comune_testate": 333,
+    "interferențe_peste_0.0001_mm3": 0,
+    "în_rețeaua_de_contact": 226
+  },
+  "gabarit_cadere": [
+    "C_J40_Tub",
+    15.0
+  ],
+  "canal_iesire": [
+    "C_Covor_440",
+    8.5
+  ],
+  "coada_optic_D12": [
+    "C_Covor_440",
+    1.0
+  ],
+  "coada_optic_D8": [
+    "C_PE_coada_Console_S",
+    2.44951
+  ],
+  "degajare_optic_D12": [
+    "C_PE_degajare_Console_S",
+    2.01
+  ],
+  "degajare_optic_D8": [
+    "C_PE_degajare_Console_S",
+    2.44951
+  ],
+  "J40": {
+    "gauri": 23,
+    "joc_calibru_D1": 0.1,
+    "unghi_sub_minus_Y": 44.17763,
+    "Z_la_Y2800": 608.443,
+    "liber_la_tinta": [
+      "C_Covor_440",
+      4.56969
+    ],
+    "degajare_min_rola31_mm": 5.88367,
+    "degajare_min_rola32_mm": 60.29604
+  },
+  "rotation_MC": {
+    "37": {
+      "perechi": 3016,
+      "aproape_AABB": 41,
+      "contacte": 10,
+      "volume_comune_testate": 37,
+      "interferențe_peste_0.0001_mm3": 0
+    },
+    "119": {
+      "perechi": 3016,
+      "aproape_AABB": 41,
+      "contacte": 10,
+      "volume_comune_testate": 37,
+      "interferențe_peste_0.0001_mm3": 0
+    },
+    "241": {
+      "perechi": 3016,
+      "aproape_AABB": 41,
+      "contacte": 10,
+      "volume_comune_testate": 37,
+      "interferențe_peste_0.0001_mm3": 0
+    }
+  },
+  "reglaj_Y_mm": {
+    "-6": {
+      "perechi": 3179,
+      "aproape_AABB": 36,
+      "volume_comune_testate": 30,
+      "contacte": 21,
+      "interferențe_peste_0.0001_mm3": 0,
+      "L_mm": 6815.20795,
+      "fus_console_min_mm": 6.0,
+      "pat_nas_mm": 34.5229,
+      "liber_pana_la_Y55_mm": 2.5
+    },
+    "-3": {
+      "perechi": 3179,
+      "aproape_AABB": 36,
+      "volume_comune_testate": 30,
+      "contacte": 21,
+      "interferențe_peste_0.0001_mm3": 0,
+      "L_mm": 6809.20795,
+      "fus_console_min_mm": 9.0,
+      "pat_nas_mm": 31.8351,
+      "liber_pana_la_Y55_mm": 5.5
+    },
+    "3": {
+      "perechi": 3179,
+      "aproape_AABB": 36,
+      "volume_comune_testate": 30,
+      "contacte": 21,
+      "interferențe_peste_0.0001_mm3": 0,
+      "L_mm": 6797.20795,
+      "fus_console_min_mm": 15.0,
+      "pat_nas_mm": 26.5522,
+      "liber_pana_la_Y55_mm": 11.5
+    },
+    "6": {
+      "perechi": 3179,
+      "aproape_AABB": 36,
+      "volume_comune_testate": 30,
+      "contacte": 21,
+      "interferențe_peste_0.0001_mm3": 0,
+      "L_mm": 6791.20795,
+      "fus_console_min_mm": 16.0,
+      "pat_nas_mm": 23.9659,
+      "liber_pana_la_Y55_mm": 14.5
+    },
+    "10.174289": {
+      "perechi": 3179,
+      "aproape_AABB": 36,
+      "volume_comune_testate": 30,
+      "contacte": 21,
+      "interferențe_peste_0.0001_mm3": 0,
+      "L_mm": 6782.85937,
+      "fus_console_min_mm": 11.8257,
+      "pat_nas_mm": 20.4421,
+      "liber_pana_la_Y55_mm": 18.67429
+    },
+    "12": {
+      "perechi": 3179,
+      "aproape_AABB": 36,
+      "volume_comune_testate": 30,
+      "contacte": 21,
+      "interferențe_peste_0.0001_mm3": 0,
+      "L_mm": 6779.20795,
+      "fus_console_min_mm": 10.0,
+      "pat_nas_mm": 18.9325,
+      "liber_pana_la_Y55_mm": 20.5
+    },
+    "16.923403": {
+      "perechi": 3179,
+      "aproape_AABB": 36,
+      "volume_comune_testate": 30,
+      "contacte": 21,
+      "interferențe_peste_0.0001_mm3": 0,
+      "L_mm": 6769.36114,
+      "fus_console_min_mm": 5.0766,
+      "pat_nas_mm": 14.9758,
+      "liber_pana_la_Y55_mm": 25.4234
+    },
+    "18": {
+      "perechi": 3179,
+      "aproape_AABB": 38,
+      "volume_comune_testate": 30,
+      "contacte": 21,
+      "interferențe_peste_0.0001_mm3": 0,
+      "L_mm": 6767.20795,
+      "fus_console_min_mm": 4.0,
+      "pat_nas_mm": 14.1359,
+      "liber_pana_la_Y55_mm": 26.5
+    }
+  },
+  "cursa": {
+    "31": {
+      "piese_mobile": 15,
+      "posturi": 57,
+      "Z_max": 668.0,
+      "perechi": 180405,
+      "aproape_AABB": 307,
+      "volume_comune_testate": 306,
+      "contacte": 3,
+      "interferențe_peste_0.0001_mm3": 0
+    },
+    "32": {
+      "piese_mobile": 15,
+      "posturi": 57,
+      "Z_max": 668.0,
+      "perechi": 180405,
+      "aproape_AABB": 307,
+      "volume_comune_testate": 306,
+      "contacte": 3,
+      "interferențe_peste_0.0001_mm3": 0
+    }
+  },
+  "gravitate": {
+    "31": {
+      "masa_aprox_kg": 2.1624,
+      "apasare_statica_min_max_N": [
+        18.4972,
+        18.4972
+      ]
+    },
+    "32": {
+      "masa_aprox_kg": 2.1624,
+      "apasare_statica_min_max_N": [
+        18.4972,
+        18.4972
+      ]
+    }
+  },
+  "limita_independenta_mm": {
+    "dist_axe_Y_max": 254.03509,
+    "suprapunere_min_350": 95.96491
+  }
+}

@@ -263,6 +263,119 @@ def controls():
     dumpcsv("Jocuri_statice", checks)
 
 
+def accessChecks():
+    # Preiau numai pozițiile axelor și gabaritele publicate. Probe pe toate componentele I1, nu doar pe nodul din tabelul de origine.
+    records = [
+        x
+        for x in src("I1/Comerciale/Acces.csv")
+        if x["configurație"] == "C380-M"
+        and x["reper"] in ["A", "B"]
+        and x["ΔY_obraz_B"] == "0"
+    ]
+    assert len(records) == 100
+    keys = list(solids)
+    bb = np.array([box(solids[k]) for k in keys])
+    z = []
+    for q in records:
+        x, y, h, d, t = map(
+            float, (q[k] for k in ["X_start", "Y_start", "Z_start", "Ø_mm", "L_mm"])
+        )
+        tube = mf.Manifold.cylinder(t, d / 2, d / 2, 128).translate([x, y, h])
+        b = box(tube)
+        close = np.flatnonzero(
+            (np.minimum(bb[:, 3:], b[3:]) - np.maximum(bb[:, :3], b[:3]) > 0).all(
+                axis=1
+            )
+        )
+        hits = {}
+        for j in close:
+            k = keys[j]
+            u = tube ^ solids[k]
+            assert u.status() == mf.Error.NoError
+            if u.volume() > 0.01:
+                hits[k] = round(u.volume(), 4)
+        z.append(
+            dict(
+                modul=q["reper"],
+                X=x,
+                Y=y,
+                Z=h,
+                tip=q["sondă"],
+                D=d,
+                L=t,
+                AABB=len(close),
+                obstacole=" ".join(hits),
+                V_mm3=" ".join(map(str, hits.values())),
+                liber=int(not hits),
+                istoric_liber=int(q["obstacol"] == "—"),
+            )
+        )
+    dumpcsv("Acces_F1", z)
+    print("Acces", Counter((q["modul"], q["tip"], q["D"], q["liber"]) for q in z))
+    print("Delta acces:", [q for q in z if q["liber"] != q["istoric_liber"]][:3])
+    assert all(q["liber"] == q["istoric_liber"] for q in z)
+    # Nu deduc tracțiunea tridimensională din proiecția unidimensională.
+    bands = {
+        "19": [242, 243, 244, 248, 249, 250, 254, 255],
+        "20": [43],
+        "21": [44],
+        "22": [45],
+        "31A": list(range(645, 650)),
+        "31B": list(range(650, 655)),
+        "32": list(range(655, 660)),
+        "34": [88],
+        "E50": [118],
+    }
+    intervals = {
+        k: [(b[0], b[3]) for sub, b in zip(keys, bb) if key(sub) in v]
+        for k, v in bands.items()
+    }
+    hist = {
+        (q["pereche"], int(q["W"]), int(q["decentrare_mm"])): float(q["suprapunere_mm"])
+        for q in src("I1/Comerciale/Prindere.csv")
+    }
+    check = 0
+    out = []
+    for p in "19/21 20/22 19/20 34/32 34/31A 34/31B 34/E50".split():
+        a, b = p.split("/")
+        for w in [500, 700]:
+            g = w / 3 - 10
+            for dx in [-20, -10, 0, 10, 20]:
+                lo = 700 + dx - g / 2
+                hi = lo + g
+                regions = sorted(
+                    (max(x, l, lo), min(y, h, hi))
+                    for x, y in intervals[a]
+                    for l, h in intervals[b]
+                    if min(y, h, hi) > max(x, l, lo)
+                )
+                total = sum(y - x for x, y in regions)
+                blind = max(
+                    x - y
+                    for x, y in zip(
+                        [x for x, _ in regions] + [hi], [lo] + [y for _, y in regions]
+                    )
+                )
+                r = hist.get((p, w, dx))
+                check += int(r is not None)
+                assert r is None or abs(r - total) < 0.006, (p, w, dx, r, total)
+                out.append(
+                    dict(
+                        pereche=p,
+                        W=w,
+                        dx=dx,
+                        g=round(g, 5),
+                        proiectie_bilaterala_X_mm=round(total, 4),
+                        procent=round(total / g * 100, 2),
+                        max_lipsa_X_mm=round(blind, 4),
+                        zone=len(regions),
+                        istoric_mm=r,
+                    )
+                )
+    assert check == len(hist)
+    dumpcsv("Proiectii_X", out)
+
+
 def blade():
     # Date geometrice comune M și I1. Nu se folosește secțiunea sau algoritmul 2D al lui P01.
     def bvh(nodes, dy=0, dz=0):
@@ -367,4 +480,5 @@ if __name__ == "__main__":
             if k.volume() > 0:
                 solids[f"{i}:{j}"] = k
     controls()
+    accessChecks()
     blade()

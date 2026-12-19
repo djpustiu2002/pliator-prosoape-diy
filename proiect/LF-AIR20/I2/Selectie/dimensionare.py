@@ -8,7 +8,8 @@ D=Path(__file__).resolve().parent
 P=D.parent
 G=9.81; R=.03075; PI=m.pi; Jmotor=5.9e-5; Jred=2e-5; eta=.96
 # Geometrie [nr. benzi, lățime unitară, distanță Y, înălțime, deschidere rulmenți, nr. role]
-geo={'A':(15,.051,2.6665,.1835,.856,4),'B':(9,.051,.7365,.1835,.856,4),'C':(1,.440,3.305,0,.626,2)}
+Acentres=[350,404,458,538,592,646,700,754,808,862,942,996,1050]
+geo={'A':(13,.051,2.6665,.1835,.856,4),'A15':(15,.051,2.6665,.1835,.856,4),'B':(9,.051,.7365,.1835,.856,4),'C':(1,.440,3.305,0,.626,2)}
 # mu pat, presiune normală locală F1 [N], rezistență de proces suplim. [N], sarcină presoare [N], mu tambur
 cases={'baza':(.15,100,10,25,.15),'greu':(.25,250,30,50,.10),'aderent':(.25,250,30,50,.35),'liber':(.12,0,0,0,.15)}
 
@@ -77,7 +78,9 @@ def beam(k,eps,relaxed):
     T=belt(k,eps)['T_relaxat_N' if relaxed else 'T_static_N'];
     df=abs(calc(k,.9,2.5,'greu')['F_cerut_N']);Rforce=m.hypot(T+df/2,T-df/2) if k!='C' else 2*T
     # încărcare simetrică pe lățime, inclusiv greutatea repartizată echivalent. Integrăm numai jumătatea stângă.
-    strips=[(L/2+.054*(j-(n-1)/2)-b/2,b,Rforce/n) for j in range(n)]+[(0,L,W)]
+    xc=[(x-700)*.001 for x in Acentres] if k=='A' else [.054*(j-(n-1)/2) for j in range(n)]
+    assert len(xc)==n and abs(sum(xc))<1e-8
+    strips=[(L/2+x-b/2,b,Rforce/n) for x in xc]+[(0,L,W)]
     reac=(Rforce+W)/2
     def moment(x):return reac*x-sum(f/2/u*(max(0,x-z)**2-max(0,x-z-u)**2) for z,u,f in strips)
     def sec(d,b=0):return PI/64*(d**4-b**4)
@@ -113,7 +116,8 @@ def cycle(plan,k,case,gsm):
     dt_run=sumtm=summo=work=reg=top=pk=p2=starts=rev=0; s=0;crit='';rows=[]
     for phase in plan['phases']:
         for seg in phase['keys']:
-            dt=seg['t1']-seg['t0'];v=seg['v0'].get(k,0)/1000;a=seg['a'].get(k,0)/1000;vf=v+a*dt
+            tag='A' if k=='A15' else k
+            dt=seg['t1']-seg['t0'];v=seg['v0'].get(tag,0)/1000;a=seg['a'].get(tag,0)/1000;vf=v+a*dt
             if abs(v)+abs(a)<1e-8:continue
             vs=(v+vf)/2; assert v*vf>=-1e-7
             q=calc(k,vs,a,case,plan['W'],gsm,process=phase['group'] in ('F1','F2','predare','direct'))
@@ -140,14 +144,16 @@ def air():
                    consum_NL_ciclu_ideal=(a+ar)*s*1e-6*(1+p/1.01325),Q_avans_NL_min_ideal=60*a*v*.001*(1+p/1.01325),
                    Q_retragere_NL_min_ideal=60*ar*v*.001*(1+p/1.01325)))
     table('Cilindri.csv',rows)
-    jets=[]
+    jets=[]; duo=[]
     for p in (1,2,3,4,6):
         A=23*PI*(.0012/2)**2; P=101325+p*1e5; T=293.15;gamma=1.4; r=287.05; rhoN=101325/(r*273.15)
         assert 101325/P<(2/(1+gamma))**(gamma/(gamma-1))
         mdot=.70*A*P*m.sqrt(gamma/(r*T))*(2/(gamma+1))**((gamma+1)/(2*(gamma-1)))
         Q=mdot*60000/rhoN
         jets.append(dict(p_tub_rel_bar=p,N=23,A_mm2=1e6*A,kg_s=mdot,Q_NL_min_ideal=Q,impuls_100ms_NL=Q/600))
-    table('Jet_J40.csv',jets)
+        q2=Q*32*1.5**2/(23*1.2**2)
+        duo.append(dict(p_tub_rel_bar=p,N_pe_tub=32,A_mm2=32*PI*1.5**2/4,Q_NL_min_pe_tub=q2,S_160ms_NL=q2*.16/60,D_220ms_NL=q2*.22/60))
+    table('Jet_J40.csv',jets);table('Jet_DUO.csv',duo)
 
 def main():
     def records(path):
@@ -160,6 +166,12 @@ def main():
         assert codes[ref]==n,(ref,n,codes[ref])
     io=Counter()
     for row in records(P/'Control/io.csv'):io[row['tip']]+=int(row['nr'])
+    sourceAB=records(P/'K36/AB.csv')
+    assert [int(r['observatii'].rsplit('X',1)[1].strip('. ')) for r in sourceAB if r['id'].startswith('A_Banda_')]==Acentres
+    assert sum(r['id'].startswith('B_Banda_') for r in sourceAB)==9
+    assert sum(r['id'].startswith('A_Banda_') for r in rows)==15
+    assert sum('32 ieșiri' in r['observatii'] for r in records(P/'K36/DUO.csv'))==2
+    assert io['DI']==26 and io['DO']==8
     print('I/O:',io)
     table('Bucle.csv',[properties(k) for k in geo]);table('Tensionare.csv',[belt(k,e) for k in geo for e in (.3,.5)])
     table('Arbori.csv',[beam(k,e,r) for k in geo for e in (.3,.5) for r in (False,True)])
@@ -182,7 +194,26 @@ def main():
     assert abs(properties('A')['L_mont_mm']-5893.208)<.01
     assert abs(properties('B')['L_mont_mm']-2033.208)<.01
     assert abs(properties('C')['L_mont_mm']-6803.208)<.01
-    assert len(duty)==48 and len(envelope)==288
+    assert len(duty)==64 and len(envelope)==384
+    # Vârf de desprindere, cuplaj opțional BOS II 28: inerție supraestimată cu inele concentrice la raza maximă.
+    out=[]
+    for k in geo:
+        for mu in (.25,.35,.50):
+            for a in (1.5,2.5):
+                n,b,y,h,L,num=geo[k]; base=calc(k,.6,a,'greu')
+                normal=G*(.588+n*b*1.6*y*(1 if k=='C' else 2))+(100 if k=='C' else 300)
+                f=base['F_cerut_N']+(mu-.25)*normal
+                Jc=(.380*2+.070)*(.067/2)**2
+                T2=R*f+Jc*a/R;T1=T2/(10*eta)+(Jred+Jmotor)*10*a/R
+                z=9 if k in ('A','A15') else n
+                cap=base['F_aderenta_N'];x=cap*z/n
+                assert 0<f<z*2*6*b*1000*.30
+                mucrit=2*m.atanh(f/(z*2*6*b*1000*.30))/m.radians(properties(k)['infasurare_grade'])
+                out.append(dict(axa=k,mu_start=mu,a_m_s2=a,N_pat_N=normal,F_start_N=f,
+                           cap_010_N=cap,efective=z,cap_010_central_N=x,mu_tambur_min_central=mucrit,
+                           M2_cu_BOS_limita_Nm=T2,M1_cu_BOS_limita_Nm=T1,M2_marja_1_5_Nm=T2*1.5,
+                           M1_marja_1_5_Nm=T1*1.5,F_tangential_pana_D18_N=T2/.009))
+    table('Pornire.csv',out)
     print('OK',len(duty),'cicluri/axe,',len(seq),'tronsoane în mișcare,',len(envelope),'puncte de calcul.')
 
 if __name__=='__main__':main()
