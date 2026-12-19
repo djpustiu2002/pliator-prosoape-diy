@@ -1,0 +1,79 @@
+{
+  "tip": "Calcule ipotetice, mm/s, mm, N; nu măsurări. Pragul 1,25 este o țintă propusă.",
+  "A": {
+    "beta_rad": 2.4303985246977002,
+    "T_N": 30,
+    "mu": 0.15,
+    "F_sever": 177.31118548312975,
+    "capacitate": 140.6242937234187,
+    "deficit": 36.686891759711045,
+    "deficit_acc_1_5": 20.425966644807175,
+    "deficit_fara_acc": -3.9654210275486435,
+    "mu_min": 0.19039161694221426,
+    "mu_la_125": 0.2404491173490645,
+    "T_daca_mu_015": 37.82657621702276,
+    "mu_125_pe_9_piste": 0.3589068382945164
+  },
+  "B": {
+    "beta_rad": 2.367087299493552,
+    "T_N": 30,
+    "mu": 0.15,
+    "F_sever": 138.170261515573,
+    "capacitate": 94.87241144582467,
+    "deficit": 43.297850069748335,
+    "deficit_acc_1_5": 32.32266755681026,
+    "deficit_fara_acc": 15.859893787403152,
+    "mu_min": 0.22110292126177875,
+    "mu_la_125": 0.2800634104193143,
+    "T_daca_mu_015": 43.69139333866501,
+    "mu_125_pe_9_piste": 0.2800634104193143
+  },
+  "E": {
+    "sageata_libera": 9.762682862925,
+    "sageata_la_650": 1.5853573125,
+    "cursa_din_repaus_la_03": 5.11347150777011,
+    "alungire_max_destindere": 0.005883723592319669,
+    "front_admis_inainte_garda": 67
+  },
+  "500": {
+    "marja_LF": 265,
+    "deplasare_40_fara_corectie": 225,
+    "timp_echivalent_la_500_mm_s": 0.53,
+    "rost_imediat_dupa_lama": 27,
+    "exces_revenire": 3,
+    "rezerva_A_in_preprindere": 7,
+    "urmarire_s": 0.2833333333333332,
+    "max_abs_Ydot_mm_s": {
+      "31": 31.610478589453333,
+      "32": 0.0
+    },
+    "max_abs_hdot_mm_s": {
+      "31": 224.46901763226282,
+      "32": 0.0
+    },
+    "ambele_s": [],
+    "rezerva_coada_dupa_LF_la_centrare": 340.0
+  },
+  "700": {
+    "marja_LF": 15,
+    "deplasare_40_fara_corectie": -25,
+    "timp_echivalent_la_500_mm_s": 0.03,
+    "rost_imediat_dupa_lama": 29,
+    "exces_revenire": 3,
+    "rezerva_A_in_preprindere": 5,
+    "urmarire_s": 0.25,
+    "max_abs_Ydot_mm_s": {
+      "31": 31.365099999994285,
+      "32": 33.01810000002731
+    },
+    "max_abs_hdot_mm_s": {
+      "31": 224.30100000000482,
+      "32": 225.4200000000048
+    },
+    "ambele_s": [
+      "12.950908",
+      "13.480908"
+    ],
+    "rezerva_coada_dupa_LF_la_centrare": 90.0
+  }
+}

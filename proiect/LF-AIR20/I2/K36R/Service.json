@@ -1,0 +1,257 @@
+{
+  "500": {
+    "step": "2734ea376917bd06af8d902c8e6715330b74e5bbafd665dad91172471bb85796",
+    "B_extern_perechi": 80920,
+    "separare_AABB_min_B": [
+      15.0,
+      "B_D_Sanie_1",
+      "R_D_Lonjeron"
+    ],
+    "presa_31": {
+      "cutie": [
+        404.0,
+        2469.776,
+        550,
+        996.0,
+        2769.63,
+        674.551
+      ],
+      "min_sep_AABB": [
+        28.948999999999955,
+        "A_Banda_01"
+      ]
+    },
+    "presa_32": {
+      "cutie": [
+        404.0,
+        2861.37,
+        550,
+        996.0,
+        3161.224,
+        674.551
+      ],
+      "min_sep_AABB": [
+        28.77599999999984,
+        "G_D_Punte"
+      ]
+    },
+    "fascicul_-105": [
+      0.009999999999990905,
+      "E_D_Prezenta_Suport"
+    ],
+    "fascicul_-38": [
+      0.009999999999990905,
+      "E_D_Garda_Suport"
+    ],
+    "M6": [
+      "E_Pieptene_M6_306",
+      "E_Pieptene_M6_498",
+      "E_Pieptene_M6_902",
+      "E_Pieptene_M6_1094",
+      "E_Pieptene2_M6_306",
+      "E_Pieptene2_M6_498",
+      "E_Pieptene2_M6_902",
+      "E_Pieptene2_M6_1094",
+      "A_Retur_1_Fix_306",
+      "A_Retur_1_Fix_1094",
+      "A_Retur_2_Fix_306",
+      "A_Retur_2_Fix_1094",
+      "A_Retur_3_Fix_306",
+      "A_Retur_3_Fix_1094",
+      "B_Retur_1_Fix_306",
+      "B_Retur_1_Fix_1094"
+    ],
+    "deschidere": "Aceleași module E și AB ca W700, vecini verificați în ambele ansambluri."
+  },
+  "700": {
+    "step": "60a098540d6482778d521d1d71083a9fd78877277cc8a5f0a9778f6ffe381ce7",
+    "B_extern_perechi": 80920,
+    "separare_AABB_min_B": [
+      15.0,
+      "B_D_Sanie_1",
+      "R_D_Lonjeron"
+    ],
+    "presa_31": {
+      "cutie": [
+        404.0,
+        2469.776,
+        550,
+        996.0,
+        2769.63,
+        674.551
+      ],
+      "min_sep_AABB": [
+        28.948999999999955,
+        "A_Banda_01"
+      ]
+    },
+    "presa_32": {
+      "cutie": [
+        404.0,
+        2861.37,
+        550,
+        996.0,
+        3161.224,
+        674.551
+      ],
+      "min_sep_AABB": [
+        28.77599999999984,
+        "G_D_Punte"
+      ]
+    },
+    "fascicul_-105": [
+      0.009999999999990905,
+      "E_D_Prezenta_Suport"
+    ],
+    "fascicul_-38": [
+      0.009999999999990905,
+      "E_D_Garda_Suport"
+    ],
+    "M6": [
+      "E_Pieptene_M6_306",
+      "E_Pieptene_M6_498",
+      "E_Pieptene_M6_902",
+      "E_Pieptene_M6_1094",
+      "E_Pieptene2_M6_306",
+      "E_Pieptene2_M6_498",
+      "E_Pieptene2_M6_902",
+      "E_Pieptene2_M6_1094",
+      "A_Retur_1_Fix_306",
+      "A_Retur_1_Fix_1094",
+      "A_Retur_2_Fix_306",
+      "A_Retur_2_Fix_1094",
+      "A_Retur_3_Fix_306",
+      "A_Retur_3_Fix_1094",
+      "B_Retur_1_Fix_306",
+      "B_Retur_1_Fix_1094"
+    ],
+    "deschidere": {
+      "E_Pieptene_Jos": {
+        "vecini": 13,
+        "dz_Vmax": [
+          [
+            -1,
+            0.0
+          ],
+          [
+            -5,
+            0.0
+          ],
+          [
+            -9,
+            0.0
+          ],
+          [
+            -12,
+            0.0
+          ]
+        ]
+      },
+      "E_Pieptene2_Jos": {
+        "vecini": 13,
+        "dz_Vmax": [
+          [
+            -1,
+            0.0
+          ],
+          [
+            -5,
+            0.0
+          ],
+          [
+            -9,
+            0.0
+          ],
+          [
+            -12,
+            0.0
+          ]
+        ]
+      },
+      "A_Retur_1_Pieptene": {
+        "vecini": 14,
+        "dz_Vmax": [
+          [
+            1,
+            0.0
+          ],
+          [
+            5,
+            0.0
+          ],
+          [
+            9,
+            0.0
+          ],
+          [
+            12,
+            0.0
+          ]
+        ]
+      },
+      "A_Retur_2_Pieptene": {
+        "vecini": 14,
+        "dz_Vmax": [
+          [
+            1,
+            0.0
+          ],
+          [
+            5,
+            0.0
+          ],
+          [
+            9,
+            0.0
+          ],
+          [
+            12,
+            0.0
+          ]
+        ]
+      },
+      "A_Retur_3_Pieptene": {
+        "vecini": 14,
+        "dz_Vmax": [
+          [
+            1,
+            0.0
+          ],
+          [
+            5,
+            0.0
+          ],
+          [
+            9,
+            0.0
+          ],
+          [
+            12,
+            0.0
+          ]
+        ]
+      },
+      "B_Retur_1_Pieptene": {
+        "vecini": 10,
+        "dz_Vmax": [
+          [
+            1,
+            0.0
+          ],
+          [
+            5,
+            0.0
+          ],
+          [
+            9,
+            0.0
+          ],
+          [
+            12,
+            0.0
+          ]
+        ]
+      }
+    }
+  }
+}

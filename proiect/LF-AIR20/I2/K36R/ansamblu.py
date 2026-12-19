@@ -41,7 +41,7 @@ def make(w):
     q=b.import_step(file(w));actual={s.label:s for m in q.children for s in m.children}
     assert set(actual)==seen and len(q.solids())==len(seen) and all(s.is_valid and s.volume>0 for s in actual.values())
     assert all(abs(actual[r['id']].volume-r['V_mm3'])<max(.001,r['V_mm3']*1e-5) for r in bom)
-    bounds=bbox(q);assert bounds[1]<-845 and bounds[4]>=3670
+    bounds=bbox(q);assert bounds==[143,-1645,0,1250,3670,1427.5] and len(seen)==1065 and info['E']['solide']==119
     out=dict(format=w,step=file(w).name,sha256=sha(file(w)),solide=len(seen),limite=bounds,module=info)
     (D/f'Export{w}.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n');print('STEP',w,len(actual),bounds,flush=True)
     table(D/f'BOM{w}.csv',bom)

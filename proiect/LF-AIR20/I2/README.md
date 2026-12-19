@@ -1,5 +1,9 @@
 # ATF-01 · C380-I2 · proiect în lucru
 
+**P11 · [K36R, varianta curentă](K36R/README.md)** | [Audit funcțional și blocaje](K36R/Audit.md) · [STEP 500](K36R/ATF-01_C380-I2R_W500.step.xz) · [STEP 700](K36R/ATF-01_C380-I2R_W700.step.xz) · [BOM](K36R/BOM_grupat.csv) · [Simulare](K36R/Control/Raport.json) · [F1 și F2](K36R/Vederi/01_F1_F2.svg) · [E și ghidaje](K36R/Vederi/02_E_AB.svg). Studiu, **fabricație blocată**. Pentru vizualizatorul curent rulați din I2 `python -B K36R/despacheteaza.py --doar-viewer`, apoi deschideți `K36R/ATF-01-K36R.html`. Cele două STEP P11 au câte 1.065 de solide. Lungime 5.315 mm după prelungirea alimentării. P10, cu masa E scurtă, rămâne în istoric. Limita inițială de 4 m și instrucțiunile de mai jos descriu etapele anterioare.
+
+## Arhivă tehnică P01 până la P09
+
 **P09 · referință anterioară corecțiilor cerute pentru [K36R](K36R/Cerinte.txt).** [STEP W700](K36/ATF-01_C380-I2_W700.step.xz) · [STEP W500](K36/ATF-01_C380-I2_W500.step.xz) · [GLB](K36/C380-I2.glb.xz) · [vizualizator](K36/ATF-01.html.xz) · [secțiunea F1/C](K36/Vederi/01_F1_C.svg) · [secțiunea LF/A/B](K36/Vederi/02_LF_AB.svg) · [audit geometric](K36/Sinteza.json) · [BOM](K36/BOM_grupat.csv).
 
 P09 păstrează buclele dreptunghiulare, contrapaturile verticale, masa comună și rolele libere, exclusiv pentru comparație. [Verificarea service A](K36/service.py) pe [STEP recitit](K36/Interfete.json) acoperă deplasarea rigidă −10…+18 mm, fără benzi: 25 corpuri mobile, 18.825 perechi, 16 controale detaliate. Față de tambur: pat 5,68 mm, prima traversă 9,85 mm. La alungire ipotetică 0,5%, [retragerea necesară](Selectie/Tensionare.csv) 14,66 mm lasă 3,34 mm. Traversa nouă B are 4 × Ø6,6 pe pătrat 38, rezerve 3/3 la cursă utilă 24 din 30. Nu reprezintă un cilindru OEM calificat. Controlul static a fost repetat pe ambele STEP, fără interferențe la repaus. Rezultatele nu se transferă variantei K36R.

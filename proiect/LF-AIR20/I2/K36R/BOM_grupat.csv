@@ -1,0 +1,455 @@
+modul;tip;familie;material;cod;statut;unitar_EUR;cant;suma_EUR;X;Y;Z;volum;id
+AB;COMERCIAL;Bandă continuă;textil / PU;51x1.5 Lm1936.618;REZERVARE;;9;;51.0;799.5;246.5;148151.2673;B_Banda_01 | B_Banda_02 | B_Banda_03 | B_Banda_04 | B_Banda_05 | B_Banda_06 | B_Banda_07 | B_Banda_08 | B_Banda_09
+AB;COMERCIAL;Bandă continuă;textil / PU;51x1.5 Lm5769.881;REZERVARE;;13;;51.0;2729.5;246.5;441395.9159;A_Banda_01 | A_Banda_02 | A_Banda_03 | A_Banda_04 | A_Banda_05 | A_Banda_06 | A_Banda_07 | A_Banda_08 | A_Banda_09 | A_Banda_10 | A_Banda_11 | A_Banda_12 | A_Banda_13
+AB;COMERCIAL;Cilindru dublu efect;ansamblu;D40-C30 TG38;REZERVARE;98;1;98.0;62.0;90.0;62.0;270629.0091;G_Cilindru_rezerva
+AB;COMERCIAL;Motoreductor cu encoder;ansamblu;MR-A D18 i8;REZERVARE;375;1;375.0;108.0;100.0;258.0;1886475.5211;A_Motor_rezerva
+AB;COMERCIAL;Motoreductor cu encoder;ansamblu;MR-B D18 i8;REZERVARE;375;1;375.0;108.0;100.0;258.0;1886475.5211;B_Motor_rezerva
+AB;COMERCIAL;Rulment radial;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG / NU CAD OEM;9.8;20;196.0;12.0;42.0;42.0;12389.8765;A_T1_S_Rulment | A_T1_D_Rulment | A_T2_S_Rulment | A_T2_D_Rulment | A_T3_S_Rulment | A_T3_D_Rulment | A_T5_S_Rulment | A_T5_D_Rulment | A_T4_S_Rulment | A_T4_D_Rulment | B_T2_S_Rulment | B_T2_D_Rulment | B_T1_S_Rulment | B_T1_D_Rulment | B_T4_S_Rulment | B_T4_D_Rulment | B_T5_S_Rulment | B_T5_D_Rulment | B_T3_S_Rulment | B_T3_D_Rulment
+AB;COMERCIAL;Tijă și piston;C45;D12 M10x1,25 D40;REZERVARE;;1;;40.0;119.0;40.0;40812.4302;B_Tija
+AB;PROPRIU;Bolț anticuplu;C45;D12-M10 L34;PROIECT;7;2;14.0;34.0;16.0;16.0;3484.0263;A_Bolt_reactie | B_Bolt_reactie
+AB;PROPRIU;Bucșă de ghidare;bronz;D22x16x44 D;PROIECT;11;2;22.0;22.0;44.0;22.0;7527.1144;B_D_Bucsa_1 | B_D_Bucsa_2
+AB;PROPRIU;Bucșă de ghidare;bronz;D22x16x44 S;PROIECT;11;2;22.0;22.0;44.0;22.0;7879.1144;B_S_Bucsa_1 | B_S_Bucsa_2
+AB;PROPRIU;Consolă filetată;Al;16x26x16 M8;PROIECT;;4;;16.0;26.0;16.0;5851.7523;A_Reglaj_S_Tachet | A_Reglaj_D_Tachet | B_Reglaj_S_Tachet | B_Reglaj_D_Tachet
+AB;PROPRIU;Fus liber;C45;D54-25-20 L49;PROIECT;14;18;252.0;49.0;54.0;54.0;62809.5128;A_T1_D_Fus | A_T2_S_Fus | A_T2_D_Fus | A_T3_S_Fus | A_T3_D_Fus | A_T5_S_Fus | A_T5_D_Fus | A_T4_S_Fus | A_T4_D_Fus | B_T2_D_Fus | B_T1_S_Fus | B_T1_D_Fus | B_T4_S_Fus | B_T4_D_Fus | B_T5_S_Fus | B_T5_D_Fus | B_T3_S_Fus | B_T3_D_Fus
+AB;PROPRIU;Fus motor;C45;D54-25-20-18 L168;PROIECT;35;2;70.0;168.0;54.0;54.0;91385.0782;A_T1_S_Fus | B_T2_S_Fus
+AB;PROPRIU;Ghidaj rectificat;C45;D16x114;PROIECT;9;4;36.0;16.0;114.0;16.0;22921.06;G_S_Ghidaj_1_Bara | G_S_Ghidaj_2_Bara | G_D_Ghidaj_1_Bara | G_D_Ghidaj_2_Bara
+AB;PROPRIU;Manta tambur;Al;60x3 L816;PROIECT;24;10;240.0;816.0;60.0;60.0;438365.2725;A_T1_Tambur | A_T2_Tambur | A_T3_Tambur | A_T5_Tambur | A_T4_Tambur | B_T2_Tambur | B_T1_Tambur | B_T4_Tambur | B_T5_Tambur | B_T3_Tambur
+AB;PROPRIU;Nervură longitudinală;Al;RHS 30×30×2 L2574;"Studiu; toleranțe deschise";17;7;119.0;30.0;2574.0;30.0;576576.0;A_NervPat_340 | A_NervPat_453 | A_NervPat_542 | A_NervPat_700 | A_NervPat_858 | A_NervPat_947 | A_NervPat_1060
+AB;PROPRIU;Obraz lateral;Al;10x2746.5x253;PROIECT;;2;;10.0;2746.5;253.0;4625822.7534;A_S_Obraz | A_D_Obraz
+AB;PROPRIU;Obraz lateral;Al;10x816.5x238;PROIECT;;2;;10.0;816.5;238.0;1458760.3914;B_S_Obraz | B_D_Obraz
+AB;PROPRIU;Opritor axial;C45;D25x4;PROIECT;2.5;18;45.0;4.0;25.0;25.0;1705.068;A_T1_D_Opritor | A_T2_S_Opritor | A_T2_D_Opritor | A_T3_S_Opritor | A_T3_D_Opritor | A_T5_S_Opritor | A_T5_D_Opritor | A_T4_S_Opritor | A_T4_D_Opritor | B_T2_D_Opritor | B_T1_S_Opritor | B_T1_D_Opritor | B_T4_S_Opritor | B_T4_D_Opritor | B_T5_S_Opritor | B_T5_D_Opritor | B_T3_S_Opritor | B_T3_D_Opritor
+AB;PROPRIU;Opritor axial;C45;D26x4;PROIECT;2.5;2;5.0;4.0;26.0;26.0;1865.2892;A_T1_S_Opritor | B_T2_S_Opritor
+AB;PROPRIU;Pat de alunecare;Al;2.5x822x2603.5;PROIECT;90;1;90.0;822.0;2603.5;2.5;5157839.2472;A_Pat
+AB;PROPRIU;Pat de alunecare;Al;2.5x822x682.5;PROIECT;25;1;25.0;822.0;682.5;2.5;1401604.3297;B_Pat
+AB;PROPRIU;Patină B;Al;28x54x67;PROIECT;16;4;64.0;28.0;54.0;67.0;55301.3484;B_S_Sanie_1 | B_S_Sanie_2 | B_D_Sanie_1 | B_D_Sanie_2
+AB;PROPRIU;Pieptene superior detașabil;Al anodizat dur / PTFE;13x 52.5x9.5 L822;PROIECT;;3;;822.0;24.0;25.5;345480.6936;A_Retur_1_Pieptene | A_Retur_2_Pieptene | A_Retur_3_Pieptene
+AB;PROPRIU;Pieptene superior detașabil;Al anodizat dur / PTFE;9x 52.5x9.5 L822;PROIECT;;1;;822.0;24.0;25.5;393200.9716;B_Retur_1_Pieptene
+AB;PROPRIU;Portlagăr Contre;Al;16x60x62 Ø42 D;PROIECT;;2;;16.0;60.0;62.0;33736.4775;A_Contre_D_Palier | B_Contre_D_Palier
+AB;PROPRIU;Portlagăr Contre;Al;16x60x62 Ø42 S;PROIECT;;2;;16.0;60.0;62.0;33427.3897;A_Contre_S_Palier | B_Contre_S_Palier
+AB;PROPRIU;Portlagăr Motrice;Al;16x60x139 Ø42 D;PROIECT;;2;;16.0;60.0;139.0;107650.7555;A_Motrice_D_Palier | B_Motrice_D_Palier
+AB;PROPRIU;Portlagăr Motrice;Al;16x60x139 Ø42 S;PROIECT;;2;;16.0;60.0;139.0;106240.9658;A_Motrice_S_Palier | B_Motrice_S_Palier
+AB;PROPRIU;Portlagăr Reglaj;Al;16x90x65 Ø42 D;PROIECT;;1;;16.0;90.0;65.0;61042.7555;B_Reglaj_D_Palier
+AB;PROPRIU;Portlagăr Reglaj;Al;16x90x65 Ø42 S;PROIECT;;1;;16.0;90.0;65.0;60732.5232;B_Reglaj_S_Palier
+AB;PROPRIU;Portlagăr Reglaj;Al;16x90x71 Ø42 D;PROIECT;;1;;16.0;90.0;71.0;58684.7555;A_Reglaj_D_Palier
+AB;PROPRIU;Portlagăr Reglaj;Al;16x90x71 Ø42 S;PROIECT;;1;;16.0;90.0;71.0;58374.5232;A_Reglaj_S_Palier
+AB;PROPRIU;Portlagăre dublu;Al;16x60x239 FD;PROIECT;26;2;52.0;16.0;60.0;239.0;182504.8545;A_Canal_D_Palier | B_Canal_D_Palier
+AB;PROPRIU;Portlagăre dublu;Al;16x60x239 FS;PROIECT;26;2;52.0;16.0;60.0;239.0;181884.39;A_Canal_S_Palier | B_Canal_S_Palier
+AB;PROPRIU;Prag fix de ghidare;Al;824x28x22 R2.8;PROIECT;;4;;824.0;28.0;22.0;500533.2257;A_Retur_1_Traversa | A_Retur_2_Traversa | A_Retur_3_Traversa | B_Retur_1_Traversa
+AB;PROPRIU;Reazem bară;S235;28x18x35;PROIECT;5;8;40.0;28.0;18.0;35.0;14020.8853;G_S_Ghidaj_1_Fata | G_S_Ghidaj_1_Spate | G_S_Ghidaj_2_Fata | G_S_Ghidaj_2_Spate | G_D_Ghidaj_1_Fata | G_D_Ghidaj_1_Spate | G_D_Ghidaj_2_Fata | G_D_Ghidaj_2_Spate
+AB;PROPRIU;Reazem superior LFM;Al;23x54x5;PROIECT;3;2;6.0;23.0;54.0;5.0;6210.0;A_S_Umar_LFM | A_D_Umar_LFM
+AB;PROPRIU;Soclu ghidaj;S235;28x12x610;PROIECT;12;2;24.0;28.0;610.0;12.0;204960.0;G_S_Baza | G_D_Baza
+AB;PROPRIU;Stâlp actuator;S235;RHS 40x40x3 L177;PROIECT;5;2;10.0;40.0;40.0;177.0;75853.1142;G_S_Stalp | G_D_Stalp
+AB;PROPRIU;Talpă A;S235;L 28x52x69;PROIECT;8;12;96.0;28.0;52.0;69.0;60156.5148;A_S_Talpa_1 | A_S_Talpa_2 | A_S_Talpa_3 | A_S_Talpa_4 | A_S_Talpa_5 | A_S_Talpa_6 | A_D_Talpa_1 | A_D_Talpa_2 | A_D_Talpa_3 | A_D_Talpa_4 | A_D_Talpa_5 | A_D_Talpa_6
+AB;PROPRIU;Talpă consolă;S235;12x110x131;PROIECT;6;2;12.0;131.0;110.0;12.0;172920.0;G_S_Punte | G_D_Punte
+AB;PROPRIU;Traversă actuator;S235;80x12x700;PROIECT;12;1;12.0;700.0;12.0;80.0;670357.8267;G_Traversa_cilindru
+AB;PROPRIU;Traversă de forță;Al;RHS 30x80x4 L824;PROIECT;11;1;11.0;824.0;30.0;80.0;646906.3737;B_Traversa_forta
+AB;PROPRIU;Traversă pat;Al;RHS 25x30x2 L824;PROIECT;5.5;3;16.5;824.0;25.0;30.0;161684.7788;A_Traversa_03 | A_Traversa_06 | A_Traversa_10
+AB;PROPRIU;Traversă pat;Al;RHS 25x30x2 L824;PROIECT;5.5;16;88.0;824.0;25.0;30.0;162437.3788;A_Traversa_01 | A_Traversa_02 | A_Traversa_04 | A_Traversa_05 | A_Traversa_07 | A_Traversa_08 | A_Traversa_09 | A_Traversa_11 | A_Traversa_12 | A_Traversa_13 | A_Traversa_14 | B_Traversa_01 | B_Traversa_02 | B_Traversa_03 | B_Traversa_04 | B_Traversa_05
+AB;STANDARD;Contrapiuliță;oțel;M8;NOMINAL;;4;;15.0111;13.0;6.5;624.6033;A_Reglaj_S_Contra | A_Reglaj_D_Contra | B_Reglaj_S_Contra | B_Reglaj_D_Contra
+AB;STANDARD;Pană paralelă;C45;6x6x60;NOMINAL;1.2;2;2.4;60.0;6.0;6.0;2114.262;A_T1_S_Pana | B_T2_S_Pana
+AB;STANDARD;Piuliță tijă;oțel;M10x1,25;NOMINAL;0.25;1;0.25;17.0;8.0;19.6299;1373.9322;B_Piulita_tija
+AB;STANDARD;Șaibă tijă;oțel;10.5x20x2;NOMINAL;0.12;1;0.12;20.0;2.0;20.0;455.1382;B_Saiba_tija
+AB;STANDARD;Șurub CHC;8.8;ISO 4762 M6x35;NOMINAL;;8;;10.0;10.0;41.0;1382.8983;A_Retur_1_Fix_306 | A_Retur_1_Fix_1094 | A_Retur_2_Fix_306 | A_Retur_2_Fix_1094 | A_Retur_3_Fix_306 | A_Retur_3_Fix_1094 | B_Retur_1_Fix_306 | B_Retur_1_Fix_1094
+AB;STANDARD;Șurub CHC;8.8;ISO 4762 M8x16;NOMINAL;0.18;24;4.32;24.0;13.0;13.0;1716.4568;A_Motrice_S_Blocare_1 | A_Motrice_S_Blocare_2 | A_Contre_S_Blocare_1 | A_Contre_S_Blocare_2 | A_Reglaj_S_Blocare_1 | A_Reglaj_S_Blocare_2 | A_Motrice_D_Blocare_1 | A_Motrice_D_Blocare_2 | A_Contre_D_Blocare_1 | A_Contre_D_Blocare_2 | A_Reglaj_D_Blocare_1 | A_Reglaj_D_Blocare_2 | B_Motrice_S_Blocare_1 | B_Motrice_S_Blocare_2 | B_Contre_S_Blocare_1 | B_Contre_S_Blocare_2 | B_Reglaj_S_Blocare_1 | B_Reglaj_S_Blocare_2 | B_Motrice_D_Blocare_1 | B_Motrice_D_Blocare_2 | B_Contre_D_Blocare_1 | B_Contre_D_Blocare_2 | B_Reglaj_D_Blocare_1 | B_Reglaj_D_Blocare_2
+AB;STANDARD;Șurub CHC;8.8;ISO 4762 M8x80;NOMINAL;;4;;13.0;13.0;88.0;4933.4477;A_Reglaj_S_Impingere | A_Reglaj_D_Impingere | B_Reglaj_S_Impingere | B_Reglaj_D_Impingere
+AB;STANDARD;Șurub CHC;8.8;M6x20;NOMINAL;0.18;4;0.72;10.0;26.0;10.0;958.7833;G_Surub_1 | G_Surub_2 | G_Surub_3 | G_Surub_4
+AB;STANDARD;Șurub CHC;8.8;M8x16;NOMINAL;0.18;40;7.2;24.0;13.0;13.0;1716.4568;A_Canal_S_Blocare_1 | A_Canal_S_Blocare_2 | A_S_Picior_1_1 | A_S_Picior_1_2 | A_S_Picior_2_1 | A_S_Picior_2_2 | A_S_Picior_3_1 | A_S_Picior_3_2 | A_S_Picior_4_1 | A_S_Picior_4_2 | A_S_Picior_5_1 | A_S_Picior_5_2 | A_S_Picior_6_1 | A_S_Picior_6_2 | A_Canal_D_Blocare_1 | A_Canal_D_Blocare_2 | A_D_Picior_1_1 | A_D_Picior_1_2 | A_D_Picior_2_1 | A_D_Picior_2_2 | A_D_Picior_3_1 | A_D_Picior_3_2 | A_D_Picior_4_1 | A_D_Picior_4_2 | A_D_Picior_5_1 | A_D_Picior_5_2 | A_D_Picior_6_1 | A_D_Picior_6_2 | B_Canal_S_Blocare_1 | B_Canal_S_Blocare_2 | B_S_Patina_1_1 | B_S_Patina_1_2 | B_S_Patina_2_1 | B_S_Patina_2_2 | B_Canal_D_Blocare_1 | B_Canal_D_Blocare_2 | B_D_Patina_1_1 | B_D_Patina_1_2 | B_D_Patina_2_1 | B_D_Patina_2_2
+AB;STANDARD;Șurub înecat;8.8;M6x16;NOMINAL;0.16;20;3.2;16.0;12.0;12.0;529.46;A_T1_S_Surub | A_T1_D_Surub | A_T2_S_Surub | A_T2_D_Surub | A_T3_S_Surub | A_T3_D_Surub | A_T5_S_Surub | A_T5_D_Surub | A_T4_S_Surub | A_T4_D_Surub | B_T2_S_Surub | B_T2_D_Surub | B_T1_S_Surub | B_T1_D_Surub | B_T4_S_Surub | B_T4_D_Surub | B_T5_S_Surub | B_T5_D_Surub | B_T3_S_Surub | B_T3_D_Surub
+C;COMERCIAL;Bandă C continuă;PU / țesătură;C440-1.5;de selectat și probat;195;1;195.0;440.0;3368.0;63.0;4490117.2458;C_Covor_440
+C;COMERCIAL;Bandă scurtă bidirecțională;PU armat;;"specificație de selecție; fără OEM";;2;;440.0;179.6;68.2;142997.6068;C_31_mob_Banda | C_32_mob_Banda
+C;COMERCIAL;Curea sincronă;PU armat;;"rezervare, dinți echivalați; fără OEM";;2;;16.0;208.2568;58.4479;12960.0;C_31_a_Curea | C_32_a_Curea
+C;COMERCIAL;Curea sincronă;PU armat;;"rezervare, dinți echivalați; fără OEM";;1;;20.0;675.4479;30.4479;49680.0;C_MP_Curea
+C;COMERCIAL;Emițător;PBT;Omron E3Z-T81-L 2M;interfață nominală;35;2;70.0;20.0;33.1;10.8;6338.985;C_PE_coada_L | C_PE_degajare_L
+C;COMERCIAL;Ieșire rezervată MC;oțel;MC-ieșire;inclusă în rezervare;0;1;0.0;54.0;36.0;36.0;40261.841;C_Motor_rot_Iesire
+C;COMERCIAL;Ieșire tubulară MP;C45;;intern grup MP, nu achiziție în plus;;1;;34.0;24.0;24.0;10147.3443;C_MP_rot_Cuplaj
+C;COMERCIAL;Receptor;PBT;Omron E3Z-T81-D 2M;interfață nominală;35;2;70.0;20.0;33.1;10.8;6338.985;C_PE_coada_D | C_PE_degajare_D
+C;COMERCIAL;Rezervare MP;mixt;;interfață propusă, NU OEM;;1;;80.0;100.0;100.0;583415.7469;C_MP_Rezerva
+C;COMERCIAL;Rezervare motor C;mixt;MC-reversibil;rezervare nevalidată;290;1;290.0;208.0;112.0;112.0;1958593.7386;C_Motor_REZERVA
+C;COMERCIAL;Rulment liber;oțel / elastomer;NSK 6001DDUCM;interfață nominală;5.9;4;23.6;8.0;28.0;28.0;3825.2538;C_Retur1_6001_S | C_Retur1_6001_D | C_Retur2_6001_S | C_Retur2_6001_D
+C;COMERCIAL;Rulment tambur;oțel / elastomer;SKF 6204-2RSH;interfață nominală;7.2;4;28.8;14.0;47.0;47.0;19365.9972;C_Nas_6204_S | C_Nas_6204_D | C_Motor_6204_S | C_Motor_6204_D
+C;PROPRIU;Adaptor admisie;1.4301;C_J40_Admisie;studiu;7.4;1;7.4;31.0;20.0;23.094;5621.256;C_J40_Admisie
+C;PROPRIU;Adaptor demontabil;S235JR;C_Motor_Placa;studiu;13;1;13.0;8.0;146.0;120.0;115275.5074;C_Motor_Placa
+C;PROPRIU;Arbore Motor;C45;C_Motor_rot_Arbore;studiu;73;1;73.0;718.0;26.0;26.0;354043.5413;C_Motor_rot_Arbore
+C;PROPRIU;Arbore Nas;C45;C_Nas_rot_Arbore;studiu;55;1;55.0;656.0;26.0;26.0;338761.4911;C_Nas_rot_Arbore
+C;PROPRIU;Arbore sincron;C45;C_31_fixrot_Fus;prototip dimensional;;1;;101.0;14.0;14.0;15547.742;C_31_fixrot_Fus
+C;PROPRIU;Arbore sincron;C45;C_32_fixrot_Fus;prototip dimensional;;1;;137.0;14.0;14.0;21089.5115;C_32_fixrot_Fus
+C;PROPRIU;Ax retur;C45;C_Retur1_Ax;studiu;23;1;23.0;592.0;15.0;15.0;92736.9329;C_Retur1_Ax
+C;PROPRIU;Ax retur;C45;C_Retur2_Ax;studiu;23;1;23.0;592.0;15.0;15.0;92736.9329;C_Retur2_Ax
+C;PROPRIU;Bielă paralelogram;Al 6082;C_31_a_Brat_D;prototip dimensional;;1;;10.0;199.8089;50.0;38311.947;C_31_a_Brat_D
+C;PROPRIU;Bielă paralelogram;Al 6082;C_31_a_Brat_S;prototip dimensional;;1;;10.0;199.8089;50.0;38311.947;C_31_a_Brat_S
+C;PROPRIU;Bielă paralelogram;Al 6082;C_31_b_Brat_D;prototip dimensional;;1;;10.0;199.8089;50.0;38311.947;C_31_b_Brat_D
+C;PROPRIU;Bielă paralelogram;Al 6082;C_31_b_Brat_S;prototip dimensional;;1;;10.0;199.8089;50.0;38311.947;C_31_b_Brat_S
+C;PROPRIU;Bielă paralelogram;Al 6082;C_32_a_Brat_D;prototip dimensional;;1;;10.0;199.8089;50.0;38311.947;C_32_a_Brat_D
+C;PROPRIU;Bielă paralelogram;Al 6082;C_32_a_Brat_S;prototip dimensional;;1;;10.0;199.8089;50.0;38311.947;C_32_a_Brat_S
+C;PROPRIU;Bielă paralelogram;Al 6082;C_32_b_Brat_D;prototip dimensional;;1;;10.0;199.8089;50.0;38311.947;C_32_b_Brat_D
+C;PROPRIU;Bielă paralelogram;Al 6082;C_32_b_Brat_S;prototip dimensional;;1;;10.0;199.8089;50.0;38311.947;C_32_b_Brat_S
+C;PROPRIU;Bolț mobil;C45;C_31_mob_Pivot_D;prototip dimensional;;1;;71.0;18.0;18.0;7381.5816;C_31_mob_Pivot_D
+C;PROPRIU;Bolț mobil;C45;C_31_mob_Pivot_S;prototip dimensional;;1;;71.0;18.0;18.0;7381.5816;C_31_mob_Pivot_S
+C;PROPRIU;Bolț mobil;C45;C_32_mob_Pivot_D;prototip dimensional;;1;;71.0;18.0;18.0;7381.5816;C_32_mob_Pivot_D
+C;PROPRIU;Bolț mobil;C45;C_32_mob_Pivot_S;prototip dimensional;;1;;71.0;18.0;18.0;7381.5816;C_32_mob_Pivot_S
+C;PROPRIU;Bolț superior;C45;C_31_PivotSus_D;prototip dimensional;;1;;34.0;18.0;18.0;4279.7664;C_31_PivotSus_D
+C;PROPRIU;Bolț superior;C45;C_31_PivotSus_S;prototip dimensional;;1;;34.0;18.0;18.0;4279.7664;C_31_PivotSus_S
+C;PROPRIU;Bolț superior;C45;C_32_PivotSus_D;prototip dimensional;;1;;34.0;18.0;18.0;4279.7664;C_32_PivotSus_D
+C;PROPRIU;Bolț superior;C45;C_32_PivotSus_S;prototip dimensional;;1;;34.0;18.0;18.0;4279.7664;C_32_PivotSus_S
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_31_a_BucsaM_D;prototip dimensional;;1;;10.0;18.0;18.0;1005.3096;C_31_a_BucsaM_D
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_31_a_BucsaM_S;prototip dimensional;;1;;10.0;18.0;18.0;1005.3096;C_31_a_BucsaM_S
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_31_a_BucsaP_D;prototip dimensional;;1;;10.0;18.0;18.0;1005.3096;C_31_a_BucsaP_D
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_31_a_BucsaP_S;prototip dimensional;;1;;10.0;18.0;18.0;1005.3096;C_31_a_BucsaP_S
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_31_b_BucsaM_D;prototip dimensional;;1;;10.0;18.0;18.0;1413.7167;C_31_b_BucsaM_D
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_31_b_BucsaM_S;prototip dimensional;;1;;10.0;18.0;18.0;1413.7167;C_31_b_BucsaM_S
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_31_b_BucsaP_D;prototip dimensional;;1;;10.0;18.0;18.0;1413.7167;C_31_b_BucsaP_D
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_31_b_BucsaP_S;prototip dimensional;;1;;10.0;18.0;18.0;1413.7167;C_31_b_BucsaP_S
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_32_a_BucsaM_D;prototip dimensional;;1;;10.0;18.0;18.0;1005.3096;C_32_a_BucsaM_D
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_32_a_BucsaM_S;prototip dimensional;;1;;10.0;18.0;18.0;1005.3096;C_32_a_BucsaM_S
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_32_a_BucsaP_D;prototip dimensional;;1;;10.0;18.0;18.0;1005.3096;C_32_a_BucsaP_D
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_32_a_BucsaP_S;prototip dimensional;;1;;10.0;18.0;18.0;1005.3096;C_32_a_BucsaP_S
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_32_b_BucsaM_D;prototip dimensional;;1;;10.0;18.0;18.0;1413.7167;C_32_b_BucsaM_D
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_32_b_BucsaM_S;prototip dimensional;;1;;10.0;18.0;18.0;1413.7167;C_32_b_BucsaM_S
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_32_b_BucsaP_D;prototip dimensional;;1;;10.0;18.0;18.0;1413.7167;C_32_b_BucsaP_D
+C;PROPRIU;Bucșă braț;bronz sinterizat;C_32_b_BucsaP_S;prototip dimensional;;1;;10.0;18.0;18.0;1413.7167;C_32_b_BucsaP_S
+C;PROPRIU;Butuc tambur;C45;C_Motor_rot_Butuc_D;studiu;5.5;1;5.5;16.0;54.0;54.0;28148.6702;C_Motor_rot_Butuc_D
+C;PROPRIU;Butuc tambur;C45;C_Motor_rot_Butuc_S;studiu;5.5;1;5.5;16.0;54.0;54.0;28148.6702;C_Motor_rot_Butuc_S
+C;PROPRIU;Butuc tambur;C45;C_Nas_rot_Butuc_D;studiu;5.5;1;5.5;16.0;54.0;54.0;28148.6702;C_Nas_rot_Butuc_D
+C;PROPRIU;Butuc tambur;C45;C_Nas_rot_Butuc_S;studiu;5.5;1;5.5;16.0;54.0;54.0;28148.6702;C_Nas_rot_Butuc_S
+C;PROPRIU;Capac palier;C45;C_Motor_Capac_D;studiu;8;1;8.0;5.5;49.0;49.0;3387.9733;C_Motor_Capac_D
+C;PROPRIU;Capac palier;C45;C_Motor_Capac_S;studiu;8;1;8.0;6.0;49.0;49.0;3702.5252;C_Motor_Capac_S
+C;PROPRIU;Capac palier;C45;C_Nas_Capac_D;studiu;8;1;8.0;5.5;49.0;49.0;3387.9733;C_Nas_Capac_D
+C;PROPRIU;Capac palier;C45;C_Nas_Capac_S;studiu;8;1;8.0;6.0;49.0;49.0;3702.5252;C_Nas_Capac_S
+C;PROPRIU;Cilindru presor;Al 6082;C_31_mob_rot_Tambur;prototip dimensional;;1;;474.0;42.0;42.0;119129.1934;C_31_mob_rot_Tambur
+C;PROPRIU;Cilindru presor;Al 6082;C_32_mob_rot_Tambur;prototip dimensional;;1;;474.0;42.0;42.0;119129.1934;C_32_mob_rot_Tambur
+C;PROPRIU;Consolă MP;S355;C_MP_Consola;prototip dimensional;;1;;33.0;40.0;11.0;14520.0;C_MP_Consola
+C;PROPRIU;Consolă optică;S235JR;C_PE_coada_Console_D;studiu;4.2;1;4.2;54.0;38.0;41.6;13327.3664;C_PE_coada_Console_D
+C;PROPRIU;Consolă optică;S235JR;C_PE_coada_Console_S;studiu;4.2;1;4.2;54.0;38.0;41.6;13327.3664;C_PE_coada_Console_S
+C;PROPRIU;Consolă optică;S235JR;C_PE_degajare_Console_D;studiu;4.2;1;4.2;54.0;38.0;41.6;13327.3664;C_PE_degajare_Console_D
+C;PROPRIU;Consolă optică;S235JR;C_PE_degajare_Console_S;studiu;4.2;1;4.2;54.0;38.0;41.6;13327.3664;C_PE_degajare_Console_S
+C;PROPRIU;Distanțier bolț;Al 6082;C_31_mob_Distantier_D;prototip dimensional;;1;;33.9;16.0;16.0;2917.8335;C_31_mob_Distantier_D
+C;PROPRIU;Distanțier bolț;Al 6082;C_31_mob_Distantier_S;prototip dimensional;;1;;33.9;16.0;16.0;2917.8335;C_31_mob_Distantier_S
+C;PROPRIU;Distanțier bolț;Al 6082;C_32_mob_Distantier_D;prototip dimensional;;1;;33.9;16.0;16.0;2917.8335;C_32_mob_Distantier_D
+C;PROPRIU;Distanțier bolț;Al 6082;C_32_mob_Distantier_S;prototip dimensional;;1;;33.9;16.0;16.0;2917.8335;C_32_mob_Distantier_S
+C;PROPRIU;Distanțier fix;C45;C_Retur1_Dist_S;studiu;2.4;1;2.4;78.0;15.0;15.0;4814.5064;C_Retur1_Dist_S
+C;PROPRIU;Distanțier fix;C45;C_Retur2_Dist_S;studiu;2.4;1;2.4;78.0;15.0;15.0;4814.5064;C_Retur2_Dist_S
+C;PROPRIU;Distanțier limitator;C45;C_Retur1_Dist_D;studiu;2.4;1;2.4;77.5;15.0;15.0;4930.337;C_Retur1_Dist_D
+C;PROPRIU;Distanțier limitator;C45;C_Retur2_Dist_D;studiu;2.4;1;2.4;77.5;15.0;15.0;4930.337;C_Retur2_Dist_D
+C;PROPRIU;Distribuitor aer;1.4301;C_J40_Tub;studiu;39;1;39.0;664.0;18.0;18.0;66700.3667;C_J40_Tub
+C;PROPRIU;Dop cu fus de presare;Al 6082;C_31_mob_rot_Fus_D;prototip dimensional;;1;;76.0;38.0;38.0;28362.2985;C_31_mob_rot_Fus_D
+C;PROPRIU;Dop cu fus de presare;Al 6082;C_31_mob_rot_Fus_S;prototip dimensional;;1;;76.0;38.0;38.0;28362.2985;C_31_mob_rot_Fus_S
+C;PROPRIU;Dop cu fus de presare;Al 6082;C_32_mob_rot_Fus_D;prototip dimensional;;1;;76.0;38.0;38.0;28362.2985;C_32_mob_rot_Fus_D
+C;PROPRIU;Dop cu fus de presare;Al 6082;C_32_mob_rot_Fus_S;prototip dimensional;;1;;76.0;38.0;38.0;28362.2985;C_32_mob_rot_Fus_S
+C;PROPRIU;Dop jet;1.4301;C_J40_Capat;studiu;3.2;1;3.2;13.0;20.0;20.0;2642.0794;C_J40_Capat
+C;PROPRIU;Dop rolă;C45;C_31_mob_A_rot_Dop_D;prototip dimensional;;1;;25.0;10.0;10.0;1595.9291;C_31_mob_A_rot_Dop_D
+C;PROPRIU;Dop rolă;C45;C_31_mob_A_rot_Dop_S;prototip dimensional;;1;;25.0;10.0;10.0;1595.9291;C_31_mob_A_rot_Dop_S
+C;PROPRIU;Dop rolă;C45;C_31_mob_B_rot_Dop_D;prototip dimensional;;1;;25.0;10.0;10.0;1595.9291;C_31_mob_B_rot_Dop_D
+C;PROPRIU;Dop rolă;C45;C_31_mob_B_rot_Dop_S;prototip dimensional;;1;;25.0;10.0;10.0;1595.9291;C_31_mob_B_rot_Dop_S
+C;PROPRIU;Dop rolă;C45;C_32_mob_A_rot_Dop_D;prototip dimensional;;1;;25.0;10.0;10.0;1595.9291;C_32_mob_A_rot_Dop_D
+C;PROPRIU;Dop rolă;C45;C_32_mob_A_rot_Dop_S;prototip dimensional;;1;;25.0;10.0;10.0;1595.9291;C_32_mob_A_rot_Dop_S
+C;PROPRIU;Dop rolă;C45;C_32_mob_B_rot_Dop_D;prototip dimensional;;1;;25.0;10.0;10.0;1595.9291;C_32_mob_B_rot_Dop_D
+C;PROPRIU;Dop rolă;C45;C_32_mob_B_rot_Dop_S;prototip dimensional;;1;;25.0;10.0;10.0;1595.9291;C_32_mob_B_rot_Dop_S
+C;PROPRIU;Dop rolă retur;Al 6082;C_Retur1_rot_Dop_D;studiu;5.6;1;5.6;14.0;36.0;36.0;6379.0039;C_Retur1_rot_Dop_D
+C;PROPRIU;Dop rolă retur;Al 6082;C_Retur1_rot_Dop_S;studiu;5.6;1;5.6;14.0;36.0;36.0;6379.0039;C_Retur1_rot_Dop_S
+C;PROPRIU;Dop rolă retur;Al 6082;C_Retur2_rot_Dop_D;studiu;5.6;1;5.6;14.0;36.0;36.0;6379.0039;C_Retur2_rot_Dop_D
+C;PROPRIU;Dop rolă retur;Al 6082;C_Retur2_rot_Dop_S;studiu;5.6;1;5.6;14.0;36.0;36.0;6379.0039;C_Retur2_rot_Dop_S
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_1100_D;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_1100_D
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_1100_S;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_1100_S
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_1900_D;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_1900_D
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_1900_S;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_1900_S
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_2600_D;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_2600_D
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_2600_S;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_2600_S
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_300_D;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_300_D
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_300_S;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_300_S
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_3300_D;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_3300_D
+C;PROPRIU;Flanșă grindă;1.4301;C_Flansa_3300_S;studiu;2.5;1;2.5;10.0;40.0;29.0;11034.5133;C_Flansa_3300_S
+C;PROPRIU;Fulie cu flanșe;Al 6082;C_31_fixrot_Comun;prototip dimensional;;1;;26.0;32.0;32.0;11669.2904;C_31_fixrot_Comun
+C;PROPRIU;Fulie cu flanșe;Al 6082;C_31_fixrot_Plecare;prototip dimensional;;1;;22.0;32.0;32.0;10020.5538;C_31_fixrot_Plecare
+C;PROPRIU;Fulie cu flanșe;Al 6082;C_31_mob_rot_Sosire;prototip dimensional;;1;;22.0;32.0;32.0;10020.5538;C_31_mob_rot_Sosire
+C;PROPRIU;Fulie cu flanșe;Al 6082;C_32_fixrot_Comun;prototip dimensional;;1;;26.0;32.0;32.0;11669.2904;C_32_fixrot_Comun
+C;PROPRIU;Fulie cu flanșe;Al 6082;C_32_fixrot_Plecare;prototip dimensional;;1;;22.0;32.0;32.0;10020.5538;C_32_fixrot_Plecare
+C;PROPRIU;Fulie cu flanșe;Al 6082;C_32_mob_rot_Sosire;prototip dimensional;;1;;22.0;32.0;32.0;10020.5538;C_32_mob_rot_Sosire
+C;PROPRIU;Fus interior dreapta;C45;C_31_PivotD;prototip dimensional;;1;;48.0;14.0;14.0;7389.0259;C_31_PivotD
+C;PROPRIU;Fus interior dreapta;C45;C_32_PivotD;prototip dimensional;;1;;48.0;14.0;14.0;7389.0259;C_32_PivotD
+C;PROPRIU;Ghidaj rotativ;Al 6082;C_31_mob_A_rot_Flansa_D;prototip dimensional;;1;;3.0;16.3;16.3;160.7252;C_31_mob_A_rot_Flansa_D
+C;PROPRIU;Ghidaj rotativ;Al 6082;C_31_mob_A_rot_Flansa_S;prototip dimensional;;1;;3.0;16.3;16.3;160.7252;C_31_mob_A_rot_Flansa_S
+C;PROPRIU;Ghidaj rotativ;Al 6082;C_31_mob_B_rot_Flansa_D;prototip dimensional;;1;;3.0;16.3;16.3;160.7252;C_31_mob_B_rot_Flansa_D
+C;PROPRIU;Ghidaj rotativ;Al 6082;C_31_mob_B_rot_Flansa_S;prototip dimensional;;1;;3.0;16.3;16.3;160.7252;C_31_mob_B_rot_Flansa_S
+C;PROPRIU;Ghidaj rotativ;Al 6082;C_32_mob_A_rot_Flansa_D;prototip dimensional;;1;;3.0;16.3;16.3;160.7252;C_32_mob_A_rot_Flansa_D
+C;PROPRIU;Ghidaj rotativ;Al 6082;C_32_mob_A_rot_Flansa_S;prototip dimensional;;1;;3.0;16.3;16.3;160.7252;C_32_mob_A_rot_Flansa_S
+C;PROPRIU;Ghidaj rotativ;Al 6082;C_32_mob_B_rot_Flansa_D;prototip dimensional;;1;;3.0;16.3;16.3;160.7252;C_32_mob_B_rot_Flansa_D
+C;PROPRIU;Ghidaj rotativ;Al 6082;C_32_mob_B_rot_Flansa_S;prototip dimensional;;1;;3.0;16.3;16.3;160.7252;C_32_mob_B_rot_Flansa_S
+C;PROPRIU;Grindă internă pat;1.4301;C_Grinda_1100;studiu;13;1;13.0;572.0;34.0;25.0;125840.0;C_Grinda_1100
+C;PROPRIU;Grindă internă pat;1.4301;C_Grinda_1900;studiu;13;1;13.0;572.0;34.0;25.0;125840.0;C_Grinda_1900
+C;PROPRIU;Grindă internă pat;1.4301;C_Grinda_2600;studiu;13;1;13.0;572.0;34.0;25.0;125840.0;C_Grinda_2600
+C;PROPRIU;Grindă internă pat;1.4301;C_Grinda_300;studiu;13;1;13.0;572.0;34.0;25.0;125840.0;C_Grinda_300
+C;PROPRIU;Grindă internă pat;1.4301;C_Grinda_3300;studiu;13;1;13.0;572.0;34.0;25.0;125840.0;C_Grinda_3300
+C;PROPRIU;Inel de reținere;C45;C_31_ColierD0;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_31_ColierD0
+C;PROPRIU;Inel de reținere;C45;C_31_ColierD1;prototip dimensional;;1;;1.8;19.0;19.0;233.2633;C_31_ColierD1
+C;PROPRIU;Inel de reținere;C45;C_31_ColierD2;prototip dimensional;;1;;5.9;19.0;19.0;764.5851;C_31_ColierD2
+C;PROPRIU;Inel de reținere;C45;C_31_fixrot_Inel0;prototip dimensional;;1;;2.9;19.0;19.0;375.813;C_31_fixrot_Inel0
+C;PROPRIU;Inel de reținere;C45;C_31_fixrot_Inel1;prototip dimensional;;1;;1.8;19.0;19.0;233.2633;C_31_fixrot_Inel1
+C;PROPRIU;Inel de reținere;C45;C_31_fixrot_Inel2;prototip dimensional;;1;;6.85;19.0;19.0;887.6963;C_31_fixrot_Inel2
+C;PROPRIU;Inel de reținere;C45;C_32_ColierD0;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_32_ColierD0
+C;PROPRIU;Inel de reținere;C45;C_32_ColierD1;prototip dimensional;;1;;1.8;19.0;19.0;233.2633;C_32_ColierD1
+C;PROPRIU;Inel de reținere;C45;C_32_ColierD2;prototip dimensional;;1;;5.9;19.0;19.0;764.5851;C_32_ColierD2
+C;PROPRIU;Inel de reținere;C45;C_32_fixrot_Inel0;prototip dimensional;;1;;2.9;19.0;19.0;375.813;C_32_fixrot_Inel0
+C;PROPRIU;Inel de reținere;C45;C_32_fixrot_Inel1;prototip dimensional;;1;;1.8;19.0;19.0;233.2633;C_32_fixrot_Inel1
+C;PROPRIU;Inel de reținere;C45;C_32_fixrot_Inel2;prototip dimensional;;1;;6.85;19.0;19.0;887.6963;C_32_fixrot_Inel2
+C;PROPRIU;Inel filetat fus;C45;C_Motor_rot_Piulita_D;studiu;3.8;1;3.8;7.0;25.7767;26.0;1457.2774;C_Motor_rot_Piulita_D
+C;PROPRIU;Inel filetat fus;C45;C_Motor_rot_Piulita_S;studiu;3.8;1;3.8;7.0;25.7767;26.0;1457.2774;C_Motor_rot_Piulita_S
+C;PROPRIU;Inel filetat fus;C45;C_Nas_rot_Piulita_D;studiu;3.8;1;3.8;7.0;25.7767;26.0;1457.2774;C_Nas_rot_Piulita_D
+C;PROPRIU;Inel filetat fus;C45;C_Nas_rot_Piulita_S;studiu;3.8;1;3.8;7.0;25.7767;26.0;1457.2774;C_Nas_rot_Piulita_S
+C;PROPRIU;Inel limitator;C45;C_31_mob_A_rot_Inel_D;prototip dimensional;;1;;3.8;11.2;11.2;183.3685;C_31_mob_A_rot_Inel_D
+C;PROPRIU;Inel limitator;C45;C_31_mob_A_rot_Inel_S;prototip dimensional;;1;;3.8;11.2;11.2;183.3685;C_31_mob_A_rot_Inel_S
+C;PROPRIU;Inel limitator;C45;C_31_mob_B_rot_Inel_D;prototip dimensional;;1;;3.8;11.2;11.2;183.3685;C_31_mob_B_rot_Inel_D
+C;PROPRIU;Inel limitator;C45;C_31_mob_B_rot_Inel_S;prototip dimensional;;1;;3.8;11.2;11.2;183.3685;C_31_mob_B_rot_Inel_S
+C;PROPRIU;Inel limitator;C45;C_31_mob_rot_Inel0_D;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_31_mob_rot_Inel0_D
+C;PROPRIU;Inel limitator;C45;C_31_mob_rot_Inel0_S;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_31_mob_rot_Inel0_S
+C;PROPRIU;Inel limitator;C45;C_31_mob_rot_Inel1_D;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_31_mob_rot_Inel1_D
+C;PROPRIU;Inel limitator;C45;C_31_mob_rot_Inel1_S;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_31_mob_rot_Inel1_S
+C;PROPRIU;Inel limitator;C45;C_31_mob_rot_Inel2_D;prototip dimensional;;1;;2.85;19.0;19.0;369.3335;C_31_mob_rot_Inel2_D
+C;PROPRIU;Inel limitator;C45;C_31_mob_rot_Inel2_S;prototip dimensional;;1;;2.85;19.0;19.0;369.3335;C_31_mob_rot_Inel2_S
+C;PROPRIU;Inel limitator;C45;C_31_mob_rot_Inel3_D;prototip dimensional;;1;;0.85;19.0;19.0;110.1521;C_31_mob_rot_Inel3_D
+C;PROPRIU;Inel limitator;C45;C_31_mob_rot_Inel3_S;prototip dimensional;;1;;0.85;19.0;19.0;110.1521;C_31_mob_rot_Inel3_S
+C;PROPRIU;Inel limitator;C45;C_32_mob_A_rot_Inel_D;prototip dimensional;;1;;3.8;11.2;11.2;183.3685;C_32_mob_A_rot_Inel_D
+C;PROPRIU;Inel limitator;C45;C_32_mob_A_rot_Inel_S;prototip dimensional;;1;;3.8;11.2;11.2;183.3685;C_32_mob_A_rot_Inel_S
+C;PROPRIU;Inel limitator;C45;C_32_mob_B_rot_Inel_D;prototip dimensional;;1;;3.8;11.2;11.2;183.3685;C_32_mob_B_rot_Inel_D
+C;PROPRIU;Inel limitator;C45;C_32_mob_B_rot_Inel_S;prototip dimensional;;1;;3.8;11.2;11.2;183.3685;C_32_mob_B_rot_Inel_S
+C;PROPRIU;Inel limitator;C45;C_32_mob_rot_Inel0_D;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_32_mob_rot_Inel0_D
+C;PROPRIU;Inel limitator;C45;C_32_mob_rot_Inel0_S;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_32_mob_rot_Inel0_S
+C;PROPRIU;Inel limitator;C45;C_32_mob_rot_Inel1_D;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_32_mob_rot_Inel1_D
+C;PROPRIU;Inel limitator;C45;C_32_mob_rot_Inel1_S;prototip dimensional;;1;;5.85;19.0;19.0;758.1056;C_32_mob_rot_Inel1_S
+C;PROPRIU;Inel limitator;C45;C_32_mob_rot_Inel2_D;prototip dimensional;;1;;2.85;19.0;19.0;369.3335;C_32_mob_rot_Inel2_D
+C;PROPRIU;Inel limitator;C45;C_32_mob_rot_Inel2_S;prototip dimensional;;1;;2.85;19.0;19.0;369.3335;C_32_mob_rot_Inel2_S
+C;PROPRIU;Inel limitator;C45;C_32_mob_rot_Inel3_D;prototip dimensional;;1;;0.85;19.0;19.0;110.1521;C_32_mob_rot_Inel3_D
+C;PROPRIU;Inel limitator;C45;C_32_mob_rot_Inel3_S;prototip dimensional;;1;;0.85;19.0;19.0;110.1521;C_32_mob_rot_Inel3_S
+C;PROPRIU;Lagăr de atac;bronz sinterizat;C_31_mob_GhidA_D;prototip dimensional;;1;;8.0;11.0;11.0;358.1416;C_31_mob_GhidA_D
+C;PROPRIU;Lagăr de atac;bronz sinterizat;C_31_mob_GhidA_S;prototip dimensional;;1;;8.0;11.0;11.0;358.1416;C_31_mob_GhidA_S
+C;PROPRIU;Lagăr de atac;bronz sinterizat;C_31_mob_GhidB_D;prototip dimensional;;1;;8.0;11.0;11.0;358.1416;C_31_mob_GhidB_D
+C;PROPRIU;Lagăr de atac;bronz sinterizat;C_31_mob_GhidB_S;prototip dimensional;;1;;8.0;11.0;11.0;358.1416;C_31_mob_GhidB_S
+C;PROPRIU;Lagăr de atac;bronz sinterizat;C_32_mob_GhidA_D;prototip dimensional;;1;;8.0;11.0;11.0;358.1416;C_32_mob_GhidA_D
+C;PROPRIU;Lagăr de atac;bronz sinterizat;C_32_mob_GhidA_S;prototip dimensional;;1;;8.0;11.0;11.0;358.1416;C_32_mob_GhidA_S
+C;PROPRIU;Lagăr de atac;bronz sinterizat;C_32_mob_GhidB_D;prototip dimensional;;1;;8.0;11.0;11.0;358.1416;C_32_mob_GhidB_D
+C;PROPRIU;Lagăr de atac;bronz sinterizat;C_32_mob_GhidB_S;prototip dimensional;;1;;8.0;11.0;11.0;358.1416;C_32_mob_GhidB_S
+C;PROPRIU;Lagăr radial fix;bronz sinterizat;C_31_BucsaFix_D;prototip dimensional;;1;;24.0;20.0;20.0;3845.3094;C_31_BucsaFix_D
+C;PROPRIU;Lagăr radial fix;bronz sinterizat;C_31_BucsaFix_S;prototip dimensional;;1;;24.0;20.0;20.0;3845.3094;C_31_BucsaFix_S
+C;PROPRIU;Lagăr radial fix;bronz sinterizat;C_32_BucsaFix_D;prototip dimensional;;1;;24.0;20.0;20.0;3845.3094;C_32_BucsaFix_D
+C;PROPRIU;Lagăr radial fix;bronz sinterizat;C_32_BucsaFix_S;prototip dimensional;;1;;24.0;20.0;20.0;3845.3094;C_32_BucsaFix_S
+C;PROPRIU;Limitator;C45;C_31_Opritor_D;prototip dimensional;;1;;29.0;10.0;10.0;1939.4857;C_31_Opritor_D
+C;PROPRIU;Limitator;C45;C_31_Opritor_S;prototip dimensional;;1;;29.0;10.0;10.0;1939.4857;C_31_Opritor_S
+C;PROPRIU;Limitator;C45;C_32_Opritor_D;prototip dimensional;;1;;29.0;10.0;10.0;1939.4857;C_32_Opritor_D
+C;PROPRIU;Limitator;C45;C_32_Opritor_S;prototip dimensional;;1;;29.0;10.0;10.0;1939.4857;C_32_Opritor_S
+C;PROPRIU;Montant jet;S235JR;C_J40_Suport_D;studiu;6.5;1;6.5;8.0;50.0;134.0;51248.4725;C_J40_Suport_D
+C;PROPRIU;Montant jet;S235JR;C_J40_Suport_S;studiu;6.5;1;6.5;8.0;50.0;134.0;51248.3395;C_J40_Suport_S
+C;PROPRIU;Montant limită;S355;C_31_SuportStop_D;prototip dimensional;;1;;12.0;24.0;131.0052;37126.3217;C_31_SuportStop_D
+C;PROPRIU;Montant limită;S355;C_31_SuportStop_S;prototip dimensional;;1;;12.0;24.0;131.0052;37126.3217;C_31_SuportStop_S
+C;PROPRIU;Montant limită;S355;C_32_SuportStop_D;prototip dimensional;;1;;12.0;24.0;131.0052;37126.3217;C_32_SuportStop_D
+C;PROPRIU;Montant limită;S355;C_32_SuportStop_S;prototip dimensional;;1;;12.0;24.0;131.0052;37126.3217;C_32_SuportStop_S
+C;PROPRIU;Montant reductor;S235JR;C_Motor_Suport_0;studiu;5;1;5.0;36.0;12.0;80.0;33711.77;C_Motor_Suport_0
+C;PROPRIU;Montant reductor;S235JR;C_Motor_Suport_1;studiu;5;1;5.0;36.0;12.0;80.0;33711.77;C_Motor_Suport_1
+C;PROPRIU;Obraz portant;S235JR;C_Obraz_D;studiu;68;1;68.0;6.0;3445.0;112.0;2296603.6087;C_Obraz_D
+C;PROPRIU;Obraz portant;S235JR;C_Obraz_S;studiu;68;1;68.0;6.0;3445.0;112.0;2296603.6087;C_Obraz_S
+C;PROPRIU;Palier Motor;S235JR;C_Motor_Lagar_D;studiu;26;1;26.0;24.0;104.0;62.0;110344.0516;C_Motor_Lagar_D
+C;PROPRIU;Palier Motor;S235JR;C_Motor_Lagar_S;studiu;26;1;26.0;24.0;104.0;62.0;110507.8072;C_Motor_Lagar_S
+C;PROPRIU;Palier Nas;S235JR;C_Nas_Lagar_D;studiu;26;1;26.0;24.0;132.0;62.0;135534.4516;C_Nas_Lagar_D
+C;PROPRIU;Palier Nas;S235JR;C_Nas_Lagar_S;studiu;26;1;26.0;24.0;132.0;62.0;135698.2072;C_Nas_Lagar_S
+C;PROPRIU;Palier portbandă;bronz sinterizat;C_31_mob_Palier_D;prototip dimensional;;1;;8.0;20.0;20.0;1281.7698;C_31_mob_Palier_D
+C;PROPRIU;Palier portbandă;bronz sinterizat;C_31_mob_Palier_S;prototip dimensional;;1;;8.0;20.0;20.0;1281.7698;C_31_mob_Palier_S
+C;PROPRIU;Palier portbandă;bronz sinterizat;C_32_mob_Palier_D;prototip dimensional;;1;;8.0;20.0;20.0;1281.7698;C_32_mob_Palier_D
+C;PROPRIU;Palier portbandă;bronz sinterizat;C_32_mob_Palier_S;prototip dimensional;;1;;8.0;20.0;20.0;1281.7698;C_32_mob_Palier_S
+C;PROPRIU;Pat de glisare;1.4301;C_Pat;studiu;102;1;102.0;468.0;3201.0;2.5;3744768.2654;C_Pat
+C;PROPRIU;Piedestal;S355;C_31_Turn_D;prototip dimensional;;1;;24.0;44.0;107.8;104412.022;C_31_Turn_D
+C;PROPRIU;Piedestal;S355;C_31_Turn_S;prototip dimensional;;1;;24.0;44.0;107.8;104412.022;C_31_Turn_S
+C;PROPRIU;Piedestal;S355;C_32_Turn_D;prototip dimensional;;1;;24.0;44.0;107.8;104412.022;C_32_Turn_D
+C;PROPRIU;Piedestal;S355;C_32_Turn_S;prototip dimensional;;1;;24.0;44.0;107.8;104412.022;C_32_Turn_S
+C;PROPRIU;Placă adaptor;S355;C_MP_Placa;prototip dimensional;;1;;8.0;102.0;102.0;70947.8701;C_MP_Placa
+C;PROPRIU;Placă oscilantă;Al 6082;C_31_mob_Portbanda_D;prototip dimensional;;1;;8.0;179.4;57.3;48370.0109;C_31_mob_Portbanda_D
+C;PROPRIU;Placă oscilantă;Al 6082;C_31_mob_Portbanda_S;prototip dimensional;;1;;8.0;179.4;57.3;48370.0109;C_31_mob_Portbanda_S
+C;PROPRIU;Placă oscilantă;Al 6082;C_32_mob_Portbanda_D;prototip dimensional;;1;;8.0;179.4;57.3;48370.0109;C_32_mob_Portbanda_D
+C;PROPRIU;Placă oscilantă;Al 6082;C_32_mob_Portbanda_S;prototip dimensional;;1;;8.0;179.4;57.3;48370.0109;C_32_mob_Portbanda_S
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_1100_D;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_1100_D
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_1100_S;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_1100_S
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_1900_D;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_1900_D
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_1900_S;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_1900_S
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_2600_D;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_2600_D
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_2600_S;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_2600_S
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_300_D;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_300_D
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_300_S;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_300_S
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_3300_D;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_3300_D
+C;PROPRIU;Placă pe traversă;S235JR;C_Ancora_3300_S;studiu;3.5;1;3.5;70.0;36.0;20.0;48992.5665;C_Ancora_3300_S
+C;PROPRIU;Reazem reglaj;S235JR;C_Intinzator_Baza_D;studiu;4;1;4.0;24.0;18.0;28.0;11191.2213;C_Intinzator_Baza_D
+C;PROPRIU;Reazem reglaj;S235JR;C_Intinzator_Baza_S;studiu;4;1;4.0;24.0;18.0;28.0;11191.2213;C_Intinzator_Baza_S
+C;PROPRIU;Rigidizare pat;1.4301;C_Nervura_D;studiu;39;1;39.0;30.0;3201.0;20.0;588984.0;C_Nervura_D
+C;PROPRIU;Rigidizare pat;1.4301;C_Nervura_S;studiu;39;1;39.0;30.0;3201.0;20.0;588984.0;C_Nervura_S
+C;PROPRIU;Rolă de intrare;C45;C_31_mob_A_rot_Tub;prototip dimensional;;1;;474.0;14.0;14.0;35738.758;C_31_mob_A_rot_Tub
+C;PROPRIU;Rolă de intrare;C45;C_31_mob_B_rot_Tub;prototip dimensional;;1;;474.0;14.0;14.0;35738.758;C_31_mob_B_rot_Tub
+C;PROPRIU;Rolă de intrare;C45;C_32_mob_A_rot_Tub;prototip dimensional;;1;;474.0;14.0;14.0;35738.758;C_32_mob_A_rot_Tub
+C;PROPRIU;Rolă de intrare;C45;C_32_mob_B_rot_Tub;prototip dimensional;;1;;474.0;14.0;14.0;35738.758;C_32_mob_B_rot_Tub
+C;PROPRIU;Rolă pe retur;Al 6082;C_Retur1_rot_Tub;studiu;12;1;12.0;436.0;40.0;40.0;104099.8142;C_Retur1_rot_Tub
+C;PROPRIU;Rolă pe retur;Al 6082;C_Retur2_rot_Tub;studiu;12;1;12.0;436.0;40.0;40.0;104099.8142;C_Retur2_rot_Tub
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_1100_D;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_1100_D
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_1100_S;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_1100_S
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_1900_D;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_1900_D
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_1900_S;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_1900_S
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_2600_D;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_2600_D
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_2600_S;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_2600_S
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_300_D;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_300_D
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_300_S;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_300_S
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_3300_D;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_3300_D
+C;PROPRIU;Talpă demontabilă;S235JR;C_Talpa_3300_S;studiu;2.2;1;2.2;70.0;36.0;8.0;19142.124;C_Talpa_3300_S
+C;PROPRIU;Tambur Ø60;S235JR;C_Motor_rot_Manta;studiu;28;1;28.0;460.0;60.0;60.0;247117.6781;C_Motor_rot_Manta
+C;PROPRIU;Tambur Ø60;S235JR;C_Nas_rot_Manta;studiu;28;1;28.0;460.0;60.0;60.0;247117.6781;C_Nas_rot_Manta
+C;PROPRIU;Traversă de casetă;Al 6082;C_31_mob_Tirant;prototip dimensional;;1;;476.0;14.0;14.0;71766.5426;C_31_mob_Tirant
+C;PROPRIU;Traversă de casetă;Al 6082;C_32_mob_Tirant;prototip dimensional;;1;;476.0;14.0;14.0;71766.5426;C_32_mob_Tirant
+C;STANDARD;Blocare;oțel;M8 AF13;interfață nominală;0.18;2;0.36;13.0;6.5;15.0111;624.6033;C_Intinzator_Blocare_S | C_Intinzator_Blocare_D
+C;STANDARD;Blocare orientare;oțel;M5×16 vârf plat;interfață nominală;0.21;2;0.42;5.0;16.0;5.0;297.9213;C_J40_Blocare_S | C_J40_Blocare_D
+C;STANDARD;Pană paralelă;C45;6×6×24 formă A;interfață nominală;1.1;1;1.1;24.0;6.0;6.0;817.646;C_Motor_rot_Pana
+C;STANDARD;Împingător;8.8;ISO 4762 M8x80;interfață nominală;0.52;2;1.04;13.0;88.0;13.0;4948.4126;C_Intinzator_Impinge_S | C_Intinzator_Impinge_D
+C;STANDARD;Șurub CHC;8.8;ISO 4762 M3x10;interfață nominală;0.16;8;1.28;5.5;5.5;13.0;133.1922;C_PE_coada_M3_0_S | C_PE_coada_M3_0_D | C_PE_coada_M3_1_S | C_PE_coada_M3_1_D | C_PE_degajare_M3_0_S | C_PE_degajare_M3_0_D | C_PE_degajare_M3_1_S | C_PE_degajare_M3_1_D
+C;STANDARD;Șurub CHC;8.8;ISO 4762 M6x16;interfață nominală;0.16;24;3.84;22.0;10.0;10.0;853.4802;C_Grinda_M6_290_S | C_Grinda_M6_290_D | C_Grinda_M6_310_S | C_Grinda_M6_310_D | C_Grinda_M6_1090_S | C_Grinda_M6_1090_D | C_Grinda_M6_1110_S | C_Grinda_M6_1110_D | C_Grinda_M6_1890_S | C_Grinda_M6_1890_D | C_Grinda_M6_1910_S | C_Grinda_M6_1910_D | C_Grinda_M6_2590_S | C_Grinda_M6_2590_D | C_Grinda_M6_2610_S | C_Grinda_M6_2610_D | C_Grinda_M6_3290_S | C_Grinda_M6_3290_D | C_Grinda_M6_3310_S | C_Grinda_M6_3310_D | C_Motor_Pilot_M6_0_0 | C_Motor_Pilot_M6_0_1 | C_Motor_Pilot_M6_1_0 | C_Motor_Pilot_M6_1_1
+C;STANDARD;Șurub CHC;8.8;ISO 4762 M6x20;interfață nominală;0.16;8;1.28;26.0;10.0;10.0;966.5775;C_Motor_Talpa_M6_0_0 | C_Motor_Talpa_M6_0_1 | C_Motor_Talpa_M6_1_0 | C_Motor_Talpa_M6_1_1 | C_Retur1_Ax_M6_S | C_Retur1_Ax_M6_D | C_Retur2_Ax_M6_S | C_Retur2_Ax_M6_D
+C;STANDARD;Șurub CHC;8.8;ISO 4762 M6x30;interfață nominală;0.16;16;2.56;36.0;10.0;10.0;1249.3209;C_Nas_M6_0_0_S | C_Nas_M6_0_0_D | C_Nas_M6_0_1_S | C_Nas_M6_0_1_D | C_Nas_M6_1_0_S | C_Nas_M6_1_0_D | C_Nas_M6_1_1_S | C_Nas_M6_1_1_D | C_Motor_M6_0_0_S | C_Motor_M6_0_0_D | C_Motor_M6_0_1_S | C_Motor_M6_0_1_D | C_Motor_M6_1_0_S | C_Motor_M6_1_0_D | C_Motor_M6_1_1_S | C_Motor_M6_1_1_D
+C;STANDARD;Șurub CHC;8.8;ISO 4762 M8x20;interfață nominală;0.29;20;5.8;13.0;13.0;28.0;1932.4837;C_Picior_M8_300_377_S | C_Picior_M8_300_377_D | C_Picior_M8_300_425_S | C_Picior_M8_300_425_D | C_Picior_M8_1100_377_S | C_Picior_M8_1100_377_D | C_Picior_M8_1100_425_S | C_Picior_M8_1100_425_D | C_Picior_M8_1900_377_S | C_Picior_M8_1900_377_D | C_Picior_M8_1900_425_S | C_Picior_M8_1900_425_D | C_Picior_M8_2600_377_S | C_Picior_M8_2600_377_D | C_Picior_M8_2600_425_S | C_Picior_M8_2600_425_D | C_Picior_M8_3300_377_S | C_Picior_M8_3300_377_D | C_Picior_M8_3300_425_S | C_Picior_M8_3300_425_D
+C;STANDARD;Șurub CHC;8.8;M6x18;interfață de studiu;;4;;24.0;10.0;10.0;915.225;C_MP_Vis0 | C_MP_Vis1 | C_MP_Vis2 | C_MP_Vis3
+Cadru;PROPRIU;Placă sol;S235JR;80×40×10;"Studiu; toleranțe deschise";2;10;20.0;80.0;40.0;10.0;32000.0;R_Talpa_S_300 | R_Talpa_S_1100 | R_Talpa_S_1900 | R_Talpa_S_2600 | R_Talpa_S_3300 | R_Talpa_D_300 | R_Talpa_D_1100 | R_Talpa_D_1900 | R_Talpa_D_2600 | R_Talpa_D_3300
+Cadru;PROPRIU;Platbandă de montaj;S235JR;30×10 L3440;"Studiu; toleranțe deschise";27;2;54.0;30.0;3440.0;10.0;1032000.0;R_Reazem_S | R_Reazem_D
+Cadru;PROPRIU;Profil șasiu;S235JR;RHS 40×40×3 L3650;"Studiu; toleranțe deschise";29.2;2;58.4;40.0;3650.0;40.0;1536003.956;R_S_Lonjeron | R_D_Lonjeron
+Cadru;PROPRIU;Profil șasiu;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;10;50.4;40.0;40.0;630.0;265118.491;R_S_Stalp_300 | R_S_Stalp_1100 | R_S_Stalp_1900 | R_S_Stalp_2600 | R_S_Stalp_3300 | R_D_Stalp_300 | R_D_Stalp_1100 | R_D_Stalp_1900 | R_D_Stalp_2600 | R_D_Stalp_3300
+Cadru;PROPRIU;Profil șasiu;S235JR;RHS 40×40×3 L880;"Studiu; toleranțe deschise";7.04;5;35.2;880.0;40.0;40.0;370324.2414;R_Traversa_300 | R_Traversa_1100 | R_Traversa_1900 | R_Traversa_2600 | R_Traversa_3300
+DUO;COMERCIAL;Racord de alimentare;Inox;ID13 OD17 bloc 24;REZERVARE;20;2;40.0;305.0;24.0;24.0;36991.6245;D_Cot_498 | D_Cot_902
+DUO;PROPRIU;Șa de tub;Inox;22×20×22 R10;"Studiu; toleranțe deschise";6;6;36.0;22.0;20.0;22.0;6626.722;D_Seaua_498_2 | D_Seaua_498_5 | D_Seaua_498_9 | D_Seaua_902_2 | D_Seaua_902_5 | D_Seaua_902_9
+DUO;PROPRIU;Țeavă perforată cu derivație;Inox 304;Ø20×1,5 L1580;"Studiu; toleranțe deschise";57;1;57.0;20.0;1580.0;95.0;145926.601;D_Bara_498
+DUO;PROPRIU;Țeavă perforată cu derivație;Inox 304;Ø20×1,5 L1580;"Studiu; toleranțe deschise";57;1;57.0;20.0;1580.0;95.0;145926.9627;D_Bara_902
+DUO;STANDARD;Șurub CHC;A2;ISO 4762 M6×12;Nominal;0.3;6;1.8;10.0;10.0;18.0;732.5886;D_CHC_498_2 | D_CHC_498_5 | D_CHC_498_9 | D_CHC_902_2 | D_CHC_902_5 | D_CHC_902_9
+E;COMERCIAL;Bandă fără sfârșit;textil / PU;51x1.5 L3419.208;REZERVARE;;13;;51.0;1676.0;63.0;261569.408;E_Banda_01 | E_Banda_02 | E_Banda_03 | E_Banda_04 | E_Banda_05 | E_Banda_06 | E_Banda_07 | E_Banda_08 | E_Banda_09 | E_Banda_10 | E_Banda_11 | E_Banda_12 | E_Banda_13
+E;COMERCIAL;Barieră optică proces;ansamblu;M8x1 L52;REZERVARE;;4;;52.0;8.0;8.0;2613.8051;E_PE_Prezenta_S | E_PE_Garda_S | E_PE_Prezenta_D | E_PE_Garda_D
+E;COMERCIAL;Motoreductor cu encoder;ansamblu;E-MR D18;REZERVARE;;1;;108.0;94.0;208.0;1454518.3526;E_Motor_rezerva
+E;COMERCIAL;Rulment radial;oțel / NBR;20x42x12;REZERVARE;;2;;12.0;42.0;42.0;12389.8765;E_T1_S_Rulment | E_T1_D_Rulment
+E;COMERCIAL;Rulment radial compact;oțel;15x28x7;REZERVARE;;2;;7.0;28.0;28.0;3073.263;E_T2_S_Rulment | E_T2_D_Rulment
+E;PROPRIU;Bolț reacție;C45;12-M10 L34;PROIECT;;1;;34.0;16.0;16.0;3571.9908;E_Bolt_reactie
+E;PROPRIU;Bucșă axială;C45;25x18.4 L23;PROIECT;;1;;23.0;25.0;25.0;5174.2973;E_T1_S_Distantier
+E;PROPRIU;Consolă de punte;inox 304;34x40x3 L70.25;PROIECT;;3;;34.0;70.25;40.0;28662.0;E_Punte_Brat_330 | E_Punte_Brat_700 | E_Punte_Brat_1070
+E;PROPRIU;Fus liber;C45;54-18-15 L42;PROIECT;;2;;42.0;54.0;54.0;56456.7762;E_T2_S_Fus | E_T2_D_Fus
+E;PROPRIU;Fus liber;C45;D54-25-20 L49;PROIECT;;1;;49.0;54.0;54.0;62809.5128;E_T1_D_Fus
+E;PROPRIU;Fus motor;C45;D54-25-20-18 L168;PROIECT;;1;;168.0;54.0;54.0;91385.0782;E_T1_S_Fus
+E;PROPRIU;Ghid demontabil;Al anodizat dur;814x30x19;PROIECT;;2;;814.0;30.0;19.0;344062.2896;E_Pieptene_Jos | E_Pieptene2_Jos
+E;PROPRIU;Inimă portantă;inox 304;800x72.1x1.5;PROIECT;;1;;800.0;1.5;72.1;86520.0;E_Punte_Inima
+E;PROPRIU;Lagăr terminal;S355;18x90.5x73;PROIECT;;1;;18.0;90.5;73.0;105610.3916;E_S_Palier
+E;PROPRIU;Lagăr terminal;S355;18x90.5x73;PROIECT;;1;;18.0;90.5;73.0;105710.5299;E_D_Palier
+E;PROPRIU;Lonjeron;S235JR;RHS40x40x3 L1660;PROIECT;;2;;40.0;1660.0;40.0;737040.0;E_S_Lonjeron | E_D_Lonjeron
+E;PROPRIU;Manta tambur;Al;60x3 L816;PROIECT;;2;;816.0;60.0;60.0;438365.2725;E_T1_Tambur | E_T2_Tambur
+E;PROPRIU;Obraz frezat;S235JR;12x1687x165;PROIECT;;2;;12.0;1687.0;165.0;2350713.7259;E_S_Obraz | E_D_Obraz
+E;PROPRIU;Opritor axial;C45;19x4;PROIECT;;2;;4.0;19.0;19.0;875.6875;E_T2_S_Opritor | E_T2_D_Opritor
+E;PROPRIU;Opritor axial;C45;D25x4;PROIECT;;1;;4.0;25.0;25.0;1705.068;E_T1_D_Opritor
+E;PROPRIU;Opritor axial;C45;D26x4;PROIECT;;1;;4.0;26.0;26.0;1865.2892;E_T1_S_Opritor
+E;PROPRIU;Opritor filetat;S235JR;M8 16x16x26;PROIECT;;2;;16.0;16.0;26.0;5851.7523;E_S_Tachet | E_D_Tachet
+E;PROPRIU;Pat plan inox;inox 304;820x1521x3;PROIECT;;1;;820.0;1521.0;3.0;3740280.3677;E_Pat
+E;PROPRIU;Rigla pat;inox 304;RHS35x35x2 L820;PROIECT;;11;;820.0;35.0;35.0;210848.8478;E_Pat_RHS_1 | E_Pat_RHS_2 | E_Pat_RHS_3 | E_Pat_RHS_4 | E_Pat_RHS_5 | E_Pat_RHS_6 | E_Pat_RHS_7 | E_Pat_RHS_8 | E_Pat_RHS_9 | E_Pat_RHS_10 | E_Pat_RHS_11
+E;PROPRIU;Rigla punții;inox 304;40x40x3 L800;PROIECT;;1;;800.0;40.0;40.0;355200.0;E_Punte_Rigla
+E;PROPRIU;Sanie de tensionare;S355;16x68x153;PROIECT;;1;;16.0;68.0;153.0;130166.9424;E_S_Sanie
+E;PROPRIU;Sanie de tensionare;S355;16x68x153;PROIECT;;1;;16.0;68.0;153.0;131576.7321;E_D_Sanie
+E;PROPRIU;Soclu optic;S235JR;M8x1 37x16x15;PROIECT;;4;;37.0;16.0;15.0;7020.1771;E_S_Prezenta_Suport | E_S_Garda_Suport | E_D_Prezenta_Suport | E_D_Garda_Suport
+E;PROPRIU;Stâlp;S235JR;RHS40x40x3 L730;PROIECT;;4;;40.0;40.0;730.0;324120.0;E_S_Picior_1 | E_S_Picior_2 | E_D_Picior_1 | E_D_Picior_2
+E;PROPRIU;Taler continuu lustruit;inox 304;800x35x2.5;PROIECT;;1;;800.0;35.0;2.5;68720.9731;E_Punte_Buza
+E;PROPRIU;Talpă ancorabilă;S235;120x70x10;PROIECT;;4;;120.0;70.0;10.0;81345.3542;E_S_Talpa_1 | E_S_Talpa_2 | E_D_Talpa_1 | E_D_Talpa_2
+E;PROPRIU;Traversă structură;S235JR;RHS40x40x3 L820;PROIECT;;4;;820.0;40.0;40.0;351409.9076;E_Traversa_1 | E_Traversa_2 | E_Traversa_3 | E_Traversa_4
+E;PROPRIU;Închidere superioară;inox 304;820x30x16;PROIECT;;2;;820.0;30.0;16.0;387391.5038;E_Pieptene_Sus | E_Pieptene2_Sus
+E;STANDARD;Contrapiuliță;oțel;M8;NOMINAL;;2;;13.0;6.5;15.0111;624.6033;E_S_Contra | E_D_Contra
+E;STANDARD;Pană paralelă;C45;6x6x60;NOMINAL;;1;;60.0;6.0;6.0;2114.262;E_T1_S_Pana
+E;STANDARD;Piuliță blocare;inox;M8x1;NOMINAL;;4;;5.0;13.0;15.0111;480.4641;E_S_Prezenta_Piulita | E_S_Garda_Piulita | E_D_Prezenta_Piulita | E_D_Garda_Piulita
+E;STANDARD;Șurub CHC;8.8;M6x25;NOMINAL;;8;;31.0;10.0;10.0;1100.155;E_S_Ghid_1057 | E_S_Ghid_1043 | E_S_Ghid_407 | E_S_Ghid_393 | E_D_Ghid_1057 | E_D_Ghid_1043 | E_D_Ghid_407 | E_D_Ghid_393
+E;STANDARD;Șurub CHC;8.8;M6x30;NOMINAL;;8;;10.0;10.0;36.0;1241.5266;E_Pieptene_M6_306 | E_Pieptene_M6_498 | E_Pieptene_M6_902 | E_Pieptene_M6_1094 | E_Pieptene2_M6_306 | E_Pieptene2_M6_498 | E_Pieptene2_M6_902 | E_Pieptene2_M6_1094
+E;STANDARD;Șurub CHC;8.8;M8x18;NOMINAL;;8;;26.0;13.0;13.0;1816.9878;E_S_Blocaj_805 | E_S_Blocaj_880 | E_S_Fix_884 | E_S_Fix_923 | E_D_Blocaj_805 | E_D_Blocaj_880 | E_D_Fix_884 | E_D_Fix_923
+E;STANDARD;Șurub CHC;8.8;M8x80;NOMINAL;;2;;13.0;88.0;13.0;4933.4477;E_S_Tensionare | E_D_Tensionare
+E;STANDARD;Șurub înecat;8.8;M6x16;NOMINAL;;4;;16.0;12.0;12.0;529.46;E_T1_S_Surub | E_T1_D_Surub | E_T2_S_Surub | E_T2_D_Surub
+F1;COMERCIAL;Cilindru ghidat;Al + oțel;SMC MGPM25-140Z;"Reconstrucție dimensională de montaj p.432–434,449; nu OEM";186.00;1;186.0;93.0;42.0;187.5;635278.3367;F1_SMC_Corp
+F1;COMERCIAL;Placă mobilă;Oțel;SMC MGPM25-140Z;Reconstituit după desen p.449;;1;;91.0;38.0;9.0;30104.124;F1_Z_Placa
+F1;COMERCIAL;Rulment de rolă;Oțel + elastomer;NSK 6001DDUCM;Reconstituit: interfețe nominale, nu STEP OEM;5.60;4;22.4;8.0;28.0;28.0;3879.078;F1_21_mob_NSK_S | F1_21_mob_NSK_D | F1_22_mob_NSK_S | F1_22_mob_NSK_D
+F1;COMERCIAL;Tijă actuator;Oțel;SMC MGPM25-140Z;Tijă Ø10 după catalog;;1;;10.0;10.0;160.0;12566.3706;F1_Z_Tija
+F1;COMERCIAL;Tijă ghidaj;Oțel;SMC MGPM25-140Z;Reconstituit după desen p.449;;2;;16.0;16.0;218.5;43932.0317;F1_Z_Ghidaj_0 | F1_Z_Ghidaj_1
+F1;PROPRIU;Ax mort;C45;R04;"Proiect; de probat";14.00;2;28.0;379.6;15.0;15.0;63331.6805;F1_21_mob_Ax | F1_22_mob_Ax
+F1;PROPRIU;Bară de antrenare;EN AW-6082;L01;"Proiect; de probat";19.00;1;19.0;320.0;38.0;30.0;225705.9828;F1_Z_Suport
+F1;PROPRIU;Braț oscilant;S235JR;R01;"Proiect; de probat";5.80;4;23.2;6.0;203.5;68.75;37089.3582;F1_21_mob_Brat_S | F1_21_mob_Brat_D | F1_22_mob_Brat_S | F1_22_mob_Brat_D
+F1;PROPRIU;Bucșă pivot;POM-C;R02;"Proiect; de probat";2.30;4;9.2;7.75;21.0;21.0;921.329;F1_21_mob_Bucsa_S | F1_21_mob_Bucsa_D | F1_22_mob_Bucsa_S | F1_22_mob_Bucsa_D
+F1;PROPRIU;Butuc de rolă;EN AW-6082;R06D;"Proiect; de probat";7.40;2;14.8;18.0;56.0;56.0;34802.5634;F1_21_mob_rot_Butuc_D | F1_22_mob_rot_Butuc_D
+F1;PROPRIU;Butuc de rolă;EN AW-6082;R06S;"Proiect; de probat";7.40;2;14.8;18.0;56.0;56.0;34884.2448;F1_21_mob_rot_Butuc_S | F1_22_mob_rot_Butuc_S
+F1;PROPRIU;Corp rolă;EN AW-6082;R07;"Proiect; de probat";9.00;2;18.0;350.0;60.0;60.0;127548.6617;F1_21_mob_rot_Tub | F1_22_mob_rot_Tub
+F1;PROPRIU;Distanțier;C45;R05;"Proiect; de probat";1.95;4;7.8;15.0;15.0;15.0;897.2389;F1_21_mob_Distantier_S | F1_21_mob_Distantier_D | F1_22_mob_Distantier_S | F1_22_mob_Distantier_D
+F1;PROPRIU;Grindă laterală;S235JR;P02;"Proiect; de probat";7.50;2;15.0;30.0;532.0;40.0;202379.4825;F1_Grinda_S | F1_Grinda_D
+F1;PROPRIU;Limbă de pliere;EN AW-6082;L02;"Proiect; de probat";14.00;1;14.0;320.0;4.0;180.0;228813.6402;F1_Z_Limba
+F1;PROPRIU;Picior;S235JR;P01;"Proiect; de probat";4.90;4;19.6;30.0;40.0;305.0;117120.0;F1_Picior_S_21 | F1_Picior_S_22 | F1_Picior_D_21 | F1_Picior_D_22
+F1;PROPRIU;Pivot demontabil;C45;R03;"Proiect; de probat";6.50;4;26.0;30.0;16.0;16.0;3580.7476;F1_21_Pivot_S | F1_21_Pivot_D | F1_22_Pivot_S | F1_22_Pivot_D
+F1;PROPRIU;Placă de bază actuator;S235JR;P07;"Proiect; de probat";8.50;1;8.5;120.0;12.0;180.0;258257.5222;F1_Suport_SMC
+F1;PROPRIU;Reazem filetat;S235JR;P08;"Proiect; de probat";1.80;4;7.2;30.0;40.0;10.0;11497.3452;F1_Talpa_S_21 | F1_Talpa_S_22 | F1_Talpa_D_21 | F1_Talpa_D_22
+F1;PROPRIU;Stâlp;S235JR;P03;"Proiect; de probat";3.90;2;7.8;30.0;40.0;220.0;84480.0;F1_Stalp_S | F1_Stalp_D
+F1;PROPRIU;Traversă pivot;S235JR;P04;"Proiect; de probat";18.00;2;36.0;960.0;80.0;40.0;653586.3719;F1_Punte_21 | F1_Punte_22
+F1;PROPRIU;Traversă portal;S235JR;P05;"Proiect; de probat";18.00;1;18.0;960.0;40.0;80.0;656640.0;F1_Traversa
+F1;PROPRIU;Ureche pivot;S235JR;P06;"Proiect; de probat";2.50;4;10.0;12.0;36.0;42.0;17201.5222;F1_Ureche_21_S | F1_Ureche_21_D | F1_Ureche_22_S | F1_Ureche_22_D
+F1;PROPRIU;Înveliș rolă;PU non-marcant;R08;"Proiect; de probat";13.00;2;26.0;350.0;62.0;62.0;67037.8477;F1_21_mob_rot_Mantaua | F1_22_mob_rot_Mantaua
+F1;STANDARD;Șurub CHC;Oțel 8.8;ISO 4762 M5×20;Cote nominale, fără elice;0.35;4;1.4;8.5;25.0;8.5;641.7832;F1_Z_Fix_limba_0 | F1_Z_Fix_limba_1 | F1_Z_Fix_limba_2 | F1_Z_Fix_limba_3
+F1;STANDARD;Șurub CHC;Oțel 8.8;ISO 4762 M5×45;Cote nominale, fără elice;0.35;4;1.4;8.5;50.0;8.5;1132.657;F1_Vertical_M5_0 | F1_Vertical_M5_1 | F1_Vertical_M5_2 | F1_Vertical_M5_3
+F1;STANDARD;Șurub CHC;Oțel 8.8;ISO 4762 M6×18;Cote nominale, fără elice;0.35;4;1.4;24.0;10.0;10.0;915.225;F1_21_mob_Surub_S | F1_21_mob_Surub_D | F1_22_mob_Surub_S | F1_22_mob_Surub_D
+F1;STANDARD;Șurub CHC;Oțel 8.8;ISO 4762 M6×40;Cote nominale, fără elice;0.35;4;1.4;10.0;10.0;46.0;1537.2603;F1_Z_M6_0 | F1_Z_M6_1 | F1_Z_M6_2 | F1_Z_M6_3
+F1;STANDARD;Șurub CHC;Oțel 8.8;ISO 4762 M8×12;Cote nominale, fără elice;0.35;4;1.4;13.0;13.0;20.0;1540.3364;F1_Portal_S_21 | F1_Portal_S_22 | F1_Portal_D_21 | F1_Portal_D_22
+LF;COMERCIAL;Bloc pe șină;Oțel pentru rulmenți, finisaj fără placare solicitat;LiMo Bearing HGH15CA, Z0 la cerere;CAD LiMo Bearing integral;;4;;69.5619;34.0;23.7;37394.2322;LFM_I2_S_Patinaj_0 | LFM_I2_S_Patinaj_1 | LFM_I2_D_Patinaj_0 | LFM_I2_D_Patinaj_1
+LF;COMERCIAL;Cap de citire;De confirmat;;Anvelopă fără model furnizor;;2;;22.0;20.0;13.0;5720.0;LFM_I2_S_Cititor | LFM_I2_D_Cititor
+LF;COMERCIAL;Codor motor;De confirmat;;Anvelopă fără model furnizor;;1;;42.0;42.0;15.0;20781.6354;LFM_I2_Encoder
+LF;COMERCIAL;Conector;De confirmat;;Anvelopă fără model furnizor;;1;;10.0;24.0;22.0;5280.0;LFM_I2_Mufa
+LF;COMERCIAL;Curea închisă;De confirmat;Gates PowerGrip HTD 800-5M-15;Referință catalog, CAD simplificat;;1;;384.6432;34.6432;15.0;32416.122;LFM_I2_Curea_160
+LF;COMERCIAL;Frână cu arc și confirmare;De confirmat;;Anvelopă fără model furnizor;;1;;53.0;53.0;25.0;55154.586;LFM_I2_Frana_arc
+LF;COMERCIAL;Ieșire directă reductor;De confirmat;;Anvelopă fără model furnizor;;1;;12.0;12.0;80.0;9034.8874;LFM_I2_Iesire_D12
+LF;COMERCIAL;Limite de cursă;De confirmat;;Anvelopă fără model furnizor;;4;;7.0;12.0;24.0;2016.0;LFM_I2_Limita_606_8 | LFM_I2_Limita_643_2 | LFM_I2_Limita_756_8 | LFM_I2_Limita_793_2
+LF;COMERCIAL;Motor electric;De confirmat;;Anvelopă fără model furnizor;;1;;56.0;56.0;50.0;156800.0;LFM_I2_Motor
+LF;COMERCIAL;Reductor;De confirmat;;Anvelopă fără model furnizor;;1;;56.0;56.0;51.0;138589.9479;LFM_I2_Reductor_10
+LF;COMERCIAL;Reper de origine;De confirmat;;Anvelopă fără model furnizor;;2;;7.0;12.0;24.0;2016.0;LFM_I2_Zero_625 | LFM_I2_Zero_775
+LF;COMERCIAL;Roată flanșată;De confirmat;Gates P20-5M-15 tip 6F;Referință catalog, CAD simplificat;;1;;36.0;36.0;31.0;13395.1812;LFM_I2_Roata_875
+LF;COMERCIAL;Roată flanșată;De confirmat;Gates P20-5M-15 tip 6F;Referință catalog, CAD simplificat;;1;;36.0;36.0;31.0;13395.1821;LFM_I2_Roata_525
+LF;COMERCIAL;Rulment X875 / 0;Elastomer + armătură;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;2;;25.64;25.64;0.78;109.3362;LFM_I2_P875_NSK_6001DDUCM_0_DDU_sus | LFM_I2_P875_NSK_6001DDUCM_0_DDU_jos
+LF;COMERCIAL;Rulment X875 / 0;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;1;;22.2;22.2;2.65;45.5222;LFM_I2_P875_NSK_6001DDUCM_0_Colivie_sus
+LF;COMERCIAL;Rulment X875 / 0;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;1;;22.2;22.2;2.65;45.524;LFM_I2_P875_NSK_6001DDUCM_0_Colivie_jos
+LF;COMERCIAL;Rulment X875 / 0;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;1;;28.0;28.0;8.0;1203.9005;LFM_I2_P875_NSK_6001DDUCM_0_Exterior
+LF;COMERCIAL;Rulment X875 / 0;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;8;;4.762;4.762;4.762;56.5414;LFM_I2_P875_NSK_6001DDUCM_0_Bila_1 | LFM_I2_P875_NSK_6001DDUCM_0_Bila_2 | LFM_I2_P875_NSK_6001DDUCM_0_Bila_3 | LFM_I2_P875_NSK_6001DDUCM_0_Bila_4 | LFM_I2_P875_NSK_6001DDUCM_0_Bila_5 | LFM_I2_P875_NSK_6001DDUCM_0_Bila_6 | LFM_I2_P875_NSK_6001DDUCM_0_Bila_7 | LFM_I2_P875_NSK_6001DDUCM_0_Bila_8
+LF;COMERCIAL;Rulment X875 / 0;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;3.58;1;3.58;17.0;17.0;8.0;735.745;LFM_I2_P875_NSK_6001DDUCM_0_Interior
+LF;COMERCIAL;Rulment X875 / 1;Elastomer + armătură;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;2;;25.64;25.64;0.78;109.3362;LFM_I2_P875_NSK_6001DDUCM_1_DDU_sus | LFM_I2_P875_NSK_6001DDUCM_1_DDU_jos
+LF;COMERCIAL;Rulment X875 / 1;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;1;;22.2;22.2;2.65;45.5222;LFM_I2_P875_NSK_6001DDUCM_1_Colivie_sus
+LF;COMERCIAL;Rulment X875 / 1;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;1;;22.2;22.2;2.65;45.524;LFM_I2_P875_NSK_6001DDUCM_1_Colivie_jos
+LF;COMERCIAL;Rulment X875 / 1;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;1;;28.0;28.0;8.0;1203.9005;LFM_I2_P875_NSK_6001DDUCM_1_Exterior
+LF;COMERCIAL;Rulment X875 / 1;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;;8;;4.762;4.762;4.762;56.5414;LFM_I2_P875_NSK_6001DDUCM_1_Bila_1 | LFM_I2_P875_NSK_6001DDUCM_1_Bila_2 | LFM_I2_P875_NSK_6001DDUCM_1_Bila_3 | LFM_I2_P875_NSK_6001DDUCM_1_Bila_4 | LFM_I2_P875_NSK_6001DDUCM_1_Bila_5 | LFM_I2_P875_NSK_6001DDUCM_1_Bila_6 | LFM_I2_P875_NSK_6001DDUCM_1_Bila_7 | LFM_I2_P875_NSK_6001DDUCM_1_Bila_8
+LF;COMERCIAL;Rulment X875 / 1;Oțel;NSK 6001DDUCM;Reconstrucție din cote, interne indicative;3.58;1;3.58;17.0;17.0;8.0;735.745;LFM_I2_P875_NSK_6001DDUCM_1_Interior
+LF;COMERCIAL;Rulmenți de ieșire și palier;De confirmat;;Anvelopă fără model furnizor;;2;;28.0;28.0;8.0;4021.2386;LFM_I2_Rulment_motor_0 | LFM_I2_Rulment_motor_1
+LF;COMERCIAL;Scară liniară;De confirmat;;Anvelopă fără model furnizor;;1;;294.0;12.0;1.0;3528.0;LFM_I2_Rigla
+LF;COMERCIAL;Siguranță pe arbore;SAE 1070–1090, ulei;Rotor Clip CRS-12ST OIL;Reconstrucție din cote, fantă montată calculată;;1;;12.6514;13.0;1.0;26.2382;LFM_I2_P875_RotorClip_CRS_12ST_OIL
+LF;COMERCIAL;Șină profilată;Oțel pentru rulmenți, finisaj fără placare solicitat;LiMo Bearing HGR15 pentru HGH15CA, fără placare;CAD LiMo Bearing, tronson de comandat;;2;;280.0;15.0;15.0;51322.9165;LFM_I2_Sina_-1 | LFM_I2_Sina_1
+LF;COMERCIAL;Țintă de detecție;De confirmat;;Anvelopă fără model furnizor;;2;;2.0;10.0;3.0;60.0;LFM_I2_S_Tinta | LFM_I2_D_Tinta
+LF;PROPRIU;Ancoră tirant;De confirmat;LFM-C-16;Proiect propriu;;1;;20.0;44.0;36.0;28532.5012;LFM_I2_Ancora
+LF;PROPRIU;Arbore;Oțel C45 propus;P875-02;Studiu de montaj;;1;;15.0;15.0;68.2;7985.789;LFM_I2_Ax_liber
+LF;PROPRIU;Bloc superior LF;De confirmat;LFM-C-32;Proiect propriu;;2;;40.0;60.0;37.5;84516.8019;LFM_I2_S_Bloc | LFM_I2_D_Bloc
+LF;PROPRIU;Bucșă de oprire mecanică;De confirmat;LFM-C-20;Proiect propriu;;4;;14.0;14.0;40.0;4789.0438;LFM_I2_Opritor_561 | LFM_I2_Opritor_689 | LFM_I2_Opritor_711 | LFM_I2_Opritor_839
+LF;PROPRIU;Capac filetat;Oțel C45 propus;P875-05;Studiu de montaj;;2;;30.0;30.0;3.4;530.2959;LFM_I2_P875_Capac_sus | LFM_I2_P875_Capac_jos
+LF;PROPRIU;Carcasă;Oțel C45 propus;P875-01;Studiu de montaj;;1;;40.0;68.0;36.0;67990.0555;LFM_I2_Palier_tensionare
+LF;PROPRIU;Consolă motor;De confirmat;LFM-C-12;Proiect propriu;;1;;92.0;68.0;8.0;39183.6186;LFM_I2_Consola
+LF;PROPRIU;Distanțier;De confirmat;LFM-C-28;Proiect propriu;;2;;40.0;60.0;40.0;91679.6567;LFM_I2_S_Distanta | LFM_I2_D_Distanta
+LF;PROPRIU;Distanțier interior;Oțel C45 propus;P875-03;Studiu de montaj;;1;;15.0;15.0;12.5;747.6991;LFM_I2_P875_Distantier
+LF;PROPRIU;Falcă de sprijin;De confirmat;LFM-C-30;Proiect propriu;;2;;67.0;11.6784;44.0;29909.396;LFM_I2_S_Falca_spate | LFM_I2_D_Falca_spate
+LF;PROPRIU;Falcă profilată;De confirmat;LFM-C-29;Proiect propriu;;2;;67.0;10.3416;44.0;25272.8002;LFM_I2_S_Falca_dintata | LFM_I2_D_Falca_dintata
+LF;PROPRIU;Piedestal motor;De confirmat;LFM-C-11;Proiect propriu;;1;;24.0;68.0;86.0;138598.9913;LFM_I2_Piedestal
+LF;PROPRIU;Placă de sanie;De confirmat;LFM-C-27;Proiect propriu;;2;;74.0;192.0;10.0;137575.5782;LFM_I2_S_Sanie | LFM_I2_D_Sanie
+LF;PROPRIU;Stâlp punte;Al;20×40 L68;"Studiu; toleranțe deschise";7;2;14.0;20.0;40.0;68.0;53438.6726;LF_Stalp_275 | LF_Stalp_1125
+LF;PROPRIU;Suport comun de măsură;De confirmat;LFM-C-21;Proiect propriu;;1;;300.0;16.0;23.0;110400.0;LFM_I2_Soclu_rigla
+LF;PROPRIU;Talpă LF;De confirmat;LFM-C-33;Proiect propriu;;2;;40.0;60.0;8.0;18340.021;LFM_I2_S_Talpa | LFM_I2_D_Talpa
+LF;PROPRIU;Traversă;De confirmat;LFM-C-17;Proiect propriu;;1;;870.0;223.0;12.0;2101962.7936;LFM_I2_Traversa
+LF;PROPRIU;Șablon longitudinal LF;Al, stare elastică de probat;K36-LF-31;Proiect propriu;;2;;40.0;1770.0;37.4944;175487.5406;LFM_I2_S_Patina | LFM_I2_D_Patina
+LF;PROPRIU;Șaibă de reazem;Oțel C45 propus;P875-04;Studiu de montaj;;1;;15.0;15.0;1.04;62.2589;LFM_I2_P875_Saiba_conica
+LF;STANDARD;Bază motor;Oțel, clasă de confirmat;M6 × 25;Fixare nominală, cod neales;;2;;10.0;10.0;31.0;1107.9492;LFM_I2_Coloana_jos_0 | LFM_I2_Coloana_jos_1
+LF;STANDARD;Blocuri de ghidare;Oțel, clasă de confirmat;M4 × 8;Fixare nominală, cod neales;;16;;7.0;7.0;12.0;221.5799;LFM_I2_S_Ghidare_0_0 | LFM_I2_S_Ghidare_0_1 | LFM_I2_S_Ghidare_0_2 | LFM_I2_S_Ghidare_0_3 | LFM_I2_S_Ghidare_1_0 | LFM_I2_S_Ghidare_1_1 | LFM_I2_S_Ghidare_1_2 | LFM_I2_S_Ghidare_1_3 | LFM_I2_D_Ghidare_0_0 | LFM_I2_D_Ghidare_0_1 | LFM_I2_D_Ghidare_0_2 | LFM_I2_D_Ghidare_0_3 | LFM_I2_D_Ghidare_1_0 | LFM_I2_D_Ghidare_1_1 | LFM_I2_D_Ghidare_1_2 | LFM_I2_D_Ghidare_1_3
+LF;STANDARD;Cap motor;Oțel, clasă de confirmat;M6 × 20;Fixare nominală, cod neales;;2;;10.0;10.0;26.0;966.5775;LFM_I2_Coloana_sus_0 | LFM_I2_Coloana_sus_1
+LF;STANDARD;Cartuș;Oțel, clasă de confirmat;M6 × 60;Fixare nominală, cod neales;;4;;10.0;10.0;66.0;2097.5509;LFM_I2_S_M6_0 | LFM_I2_S_M6_1 | LFM_I2_D_M6_0 | LFM_I2_D_M6_1
+LF;STANDARD;Fază cleme;Oțel, clasă de confirmat;M4 × 55;Fixare nominală, cod neales;;8;;7.0;7.0;59.0;828.2529;LFM_I2_S_Faza_0 | LFM_I2_S_Faza_1 | LFM_I2_S_Faza_2 | LFM_I2_S_Faza_3 | LFM_I2_D_Faza_0 | LFM_I2_D_Faza_1 | LFM_I2_D_Faza_2 | LFM_I2_D_Faza_3
+LF;STANDARD;Fixare șine;Oțel, clasă de confirmat;M4 × 16;Fixare nominală, cod neales;;10;;7.0;7.0;20.0;338.1644;LFM_I2_Fixare_sina_-1_580 | LFM_I2_Fixare_sina_-1_640 | LFM_I2_Fixare_sina_-1_700 | LFM_I2_Fixare_sina_-1_760 | LFM_I2_Fixare_sina_-1_820 | LFM_I2_Fixare_sina_1_580 | LFM_I2_Fixare_sina_1_640 | LFM_I2_Fixare_sina_1_700 | LFM_I2_Fixare_sina_1_760 | LFM_I2_Fixare_sina_1_820
+LF;STANDARD;Flanșă reductor;Oțel, clasă de confirmat;M5 × 16;Fixare nominală, cod neales;;4;;8.5;8.5;21.0;556.3151;LFM_I2_Flansa_0 | LFM_I2_Flansa_1 | LFM_I2_Flansa_2 | LFM_I2_Flansa_3
+LF;STANDARD;Palier și ancoră;Oțel, clasă de confirmat;M6 × 45;Fixare nominală, cod neales;;4;;10.0;10.0;51.0;1673.4359;LFM_I2_Blocare_0 | LFM_I2_Blocare_1 | LFM_I2_Ancorare_0 | LFM_I2_Ancorare_1
+LF;STANDARD;Strângere fălci;Oțel, clasă de confirmat;M4 × 20;Fixare nominală, cod neales;;8;;7.0;24.0;7.0;388.4299;LFM_I2_S_Strangere_0 | LFM_I2_S_Strangere_1 | LFM_I2_S_Strangere_2 | LFM_I2_S_Strangere_3 | LFM_I2_D_Strangere_0 | LFM_I2_D_Strangere_1 | LFM_I2_D_Strangere_2 | LFM_I2_D_Strangere_3
+LF;STANDARD;Talpă;Oțel, clasă de confirmat;M4 × 35;Fixare nominală, cod neales;;8;;7.0;7.0;39.0;576.9255;LFM_I2_S_M4_1 | LFM_I2_S_M4_2 | LFM_I2_S_M4_3 | LFM_I2_S_M4_4 | LFM_I2_D_M4_1 | LFM_I2_D_M4_2 | LFM_I2_D_M4_3 | LFM_I2_D_M4_4
+LF;STANDARD;Tije opritoare;Oțel, clasă de confirmat;M6 × 50;Fixare nominală, cod neales;;4;;10.0;10.0;56.0;1814.8075;LFM_I2_Tija_opritor_561 | LFM_I2_Tija_opritor_689 | LFM_I2_Tija_opritor_711 | LFM_I2_Tija_opritor_839
+LF;STANDARD;Tirant palier;Oțel, clasă de confirmat;M6 × 40;Fixare nominală, cod neales;;1;;46.0;10.0;10.0;1532.0642;LFM_I2_Intinzator
+LF;STANDARD;Șaibă blocare;Oțel, clasă de confirmat;Ø16/6;Fixare nominală, cod neales;;2;;16.0;16.0;2.0;333.7;LFM_I2_Saiba_blocare_0 | LFM_I2_Saiba_blocare_1
+LF;STANDARD;Șaibă fază;Oțel, clasă de confirmat;Ø9/4;Fixare nominală, cod neales;;8;;9.0;9.0;2.0;95.4259;LFM_I2_S_Saiba_faza_0 | LFM_I2_S_Saiba_faza_1 | LFM_I2_S_Saiba_faza_2 | LFM_I2_S_Saiba_faza_3 | LFM_I2_D_Saiba_faza_0 | LFM_I2_D_Saiba_faza_1 | LFM_I2_D_Saiba_faza_2 | LFM_I2_D_Saiba_faza_3
+LF;STANDARD;Șurub CHC;8.8;ISO 4762 M6×25;Nominal;0.24;4;0.96;10.0;10.0;31.0;1100.155;LF_Fix_275_338 | LF_Fix_275_362 | LF_Fix_1125_338 | LF_Fix_1125_362
+LF;STANDARD;Șurub radial de butuc;Oțel, clasă de confirmat;M4;Fixare nominală, cod neales;;2;;4.0;4.5;4.0;51.3525;LFM_I2_Fix_525_1 | LFM_I2_Fix_875_1
+LF;STANDARD;Șurub radial de butuc;Oțel, clasă de confirmat;M4;Fixare nominală, cod neales;;2;;5.0;4.0;4.0;57.6357;LFM_I2_Fix_525_0 | LFM_I2_Fix_875_0

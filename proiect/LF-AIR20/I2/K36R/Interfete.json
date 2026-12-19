@@ -1,0 +1,168 @@
+{
+  "LF700": {
+    "g": 223.333334,
+    "Y": [
+      250.0,
+      2020.0
+    ],
+    "rezerva_LF_Y": [
+      15,
+      15
+    ],
+    "margine_textil_axa_DUO": 148.0,
+    "sprijin_benzi_X_mm": 612.0,
+    "sprijin_procent": 87.428571,
+    "sprijin_sub_patina_X_mm": 37.0,
+    "min_patina_scan_01": 37.0,
+    "joc_liber_Z": 5.0
+  },
+  "W700_sha": "60a098540d6482778d521d1d71083a9fd78877277cc8a5f0a9778f6ffe381ce7",
+  "reglaj": {
+    "perechi_relative": 74703,
+    "teste_21_pozitii": [
+      [
+        "LFM_I2_S_Patinaj_0",
+        "LFM_I2_Sina_-1"
+      ],
+      [
+        "LFM_I2_D_Patinaj_0",
+        "LFM_I2_Sina_-1"
+      ],
+      [
+        "LFM_I2_S_Patinaj_0",
+        "LFM_I2_Fixare_sina_-1_580"
+      ],
+      [
+        "LFM_I2_S_Patinaj_0",
+        "LFM_I2_Fixare_sina_-1_640"
+      ],
+      [
+        "LFM_I2_D_Patinaj_0",
+        "LFM_I2_Fixare_sina_-1_760"
+      ],
+      [
+        "LFM_I2_D_Patinaj_0",
+        "LFM_I2_Fixare_sina_-1_820"
+      ],
+      [
+        "LFM_I2_S_Patinaj_1",
+        "LFM_I2_Sina_1"
+      ],
+      [
+        "LFM_I2_D_Patinaj_1",
+        "LFM_I2_Sina_1"
+      ],
+      [
+        "LFM_I2_S_Patinaj_1",
+        "LFM_I2_Fixare_sina_1_580"
+      ],
+      [
+        "LFM_I2_S_Patinaj_1",
+        "LFM_I2_Fixare_sina_1_640"
+      ],
+      [
+        "LFM_I2_D_Patinaj_1",
+        "LFM_I2_Fixare_sina_1_760"
+      ],
+      [
+        "LFM_I2_D_Patinaj_1",
+        "LFM_I2_Fixare_sina_1_820"
+      ],
+      [
+        "LFM_I2_S_M6_0",
+        "LFM_I2_Traversa"
+      ],
+      [
+        "LFM_I2_S_M6_1",
+        "LFM_I2_Traversa"
+      ],
+      [
+        "LFM_I2_S_Distanta",
+        "LFM_I2_Traversa"
+      ],
+      [
+        "LFM_I2_D_M6_0",
+        "LFM_I2_Traversa"
+      ],
+      [
+        "LFM_I2_D_M6_1",
+        "LFM_I2_Traversa"
+      ],
+      [
+        "LFM_I2_D_Distanta",
+        "LFM_I2_Traversa"
+      ]
+    ],
+    "excluderi_curea": [
+      [
+        "LFM_I2_S_Faza_0",
+        "LFM_I2_Curea_160",
+        "contact fazat, câte o ramură"
+      ],
+      [
+        "LFM_I2_S_Faza_2",
+        "LFM_I2_Curea_160",
+        "contact fazat, câte o ramură"
+      ],
+      [
+        "LFM_I2_S_Falca_dintata",
+        "LFM_I2_Curea_160",
+        "contact fazat, câte o ramură"
+      ],
+      [
+        "LFM_I2_D_Faza_0",
+        "LFM_I2_Curea_160",
+        "contact fazat, câte o ramură"
+      ],
+      [
+        "LFM_I2_D_Faza_2",
+        "LFM_I2_Curea_160",
+        "contact fazat, câte o ramură"
+      ],
+      [
+        "LFM_I2_D_Falca_dintata",
+        "LFM_I2_Curea_160",
+        "contact fazat, câte o ramură"
+      ]
+    ],
+    "dx_pe_parte_mm": 33.333333
+  },
+  "DUO_S": {
+    "obraz_cot": 26.5,
+    "cadru_cot": 153.5,
+    "tub_pat": 2.0,
+    "tub_banda": 7.334936,
+    "jonctiune": 0.0,
+    "duze_D1_4": 32,
+    "garda_Z_la_benzi": 1.0
+  },
+  "DUO_D": {
+    "obraz_cot": 26.5,
+    "cadru_cot": 153.5,
+    "tub_pat": 2.0,
+    "tub_banda": 7.334936,
+    "jonctiune": 0.0,
+    "duze_D1_4": 32,
+    "garda_Z_la_benzi": 1.0
+  },
+  "joc_nervuri_T1": 27.0,
+  "joc_nervuri_T2": 5.5,
+  "LF500": {
+    "g": 156.666666,
+    "Y": [
+      250.0,
+      2020.0
+    ],
+    "rezerva_LF_Y": [
+      265,
+      265
+    ],
+    "margine_textil_axa_DUO": 48.0,
+    "sprijin_benzi_X_mm": 424.0,
+    "sprijin_procent": 84.8,
+    "sprijin_sub_patina_X_mm": 40.0,
+    "min_patina_scan_01": 37.0,
+    "joc_liber_Z": 5.0
+  },
+  "W500_sha": "2734ea376917bd06af8d902c8e6715330b74e5bbafd665dad91172471bb85796"
+}

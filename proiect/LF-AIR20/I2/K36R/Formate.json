@@ -1,0 +1,98 @@
+{
+  "500": {
+    "sha_step": "2734ea376917bd06af8d902c8e6715330b74e5bbafd665dad91172471bb85796",
+    "contacte_curea": [
+      "LFM_I2_D_Falca_dintata",
+      "LFM_I2_D_Falca_spate",
+      "LFM_I2_Roata_525",
+      "LFM_I2_Roata_875",
+      "LFM_I2_S_Falca_dintata",
+      "LFM_I2_S_Falca_spate"
+    ],
+    "perechi_directe": {
+      "LFM_I2_S_Faza_0": {
+        "mm3": 0.0,
+        "joc_mm": 2.014801
+      },
+      "LFM_I2_S_Faza_2": {
+        "mm3": 0.0,
+        "joc_mm": 2.014801
+      },
+      "LFM_I2_S_Falca_dintata": {
+        "mm3": 0.0,
+        "joc_mm": 0.0
+      },
+      "LFM_I2_D_Faza_0": {
+        "mm3": 0.0,
+        "joc_mm": 2.014801
+      },
+      "LFM_I2_D_Faza_2": {
+        "mm3": 0.0,
+        "joc_mm": 2.014801
+      },
+      "LFM_I2_D_Falca_dintata": {
+        "mm3": 0.0,
+        "joc_mm": 0.0
+      }
+    }
+  },
+  "700": {
+    "sha_step": "60a098540d6482778d521d1d71083a9fd78877277cc8a5f0a9778f6ffe381ce7",
+    "contacte_curea": [
+      "LFM_I2_D_Falca_dintata",
+      "LFM_I2_D_Falca_spate",
+      "LFM_I2_Roata_525",
+      "LFM_I2_Roata_875",
+      "LFM_I2_S_Falca_dintata",
+      "LFM_I2_S_Falca_spate"
+    ],
+    "perechi_directe": {
+      "LFM_I2_S_Faza_0": {
+        "mm3": 0.0,
+        "joc_mm": 2.014801
+      },
+      "LFM_I2_S_Faza_2": {
+        "mm3": 0.0,
+        "joc_mm": 2.014801
+      },
+      "LFM_I2_S_Falca_dintata": {
+        "mm3": 0.0,
+        "joc_mm": 0.0
+      },
+      "LFM_I2_D_Faza_0": {
+        "mm3": 0.0,
+        "joc_mm": 2.014801
+      },
+      "LFM_I2_D_Faza_2": {
+        "mm3": 0.0,
+        "joc_mm": 2.014801
+      },
+      "LFM_I2_D_Falca_dintata": {
+        "mm3": 0.0,
+        "joc_mm": 0.0
+      }
+    }
+  },
+  "module_identice": [
+    "Cadru",
+    "E",
+    "AB",
+    "DUO",
+    "F1",
+    "C"
+  ],
+  "variatii_AABB": {
+    "altă anvelopă LF": 5,
+    "translație S": 37,
+    "translație D": 37
+  },
+  "pas_mm": 5,
+  "pozitii": 201,
+  "unghi_roti_final_grade": -120,
+  "locasuri_pe_falca": 13,
+  "eroare_faza_max_mm": 0.000333,
+  "distanta_min_X_falca_flansa": 31.833,
+  "distanta_min_Y_falca_ramura_opusa": 18.4916,
+  "rezerva_Y_tija_M4_dinte": 1.7916,
+  "limita": "Faza geometrică pe drepte. Nu simulează intrarea pe roată, deformarea, jocul reductorului sau profilul OEM."
+}

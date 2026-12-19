@@ -36,8 +36,8 @@ R=dict(STEP=sha(file),nr_solide=len(S),build123d=b.__version__,AABB_mm=bounds(b.
 # Instrumentație pe ambele anvelope Ø63, inclusiv x dintre benzi, conservator.
 C={k:m.cx(292,1108,y,918.5,31.5) for k,y in [('E',28),('A',95)]}
 R['joc_la_role_mm']={n:{k:round(S[n].distance_to(q),6) for k,q in C.items()} for n in S if n.startswith('E_Punte_')}
-R['jocuri_benzi_mm']={n:{k:round(S[n].distance_to(S['E_'+k]),5) for k in ('Pieptene_Sus','Pieptene_Jos','Pat','Punte_Inima','Punte_Buza')} for n in S if n.startswith('E_Banda_')}
-free=m.box(335,1065,-920,79,0,730)
+R['jocuri_benzi_mm']={n:{k:round(S[n].distance_to(S['E_'+k]),5) for k in ('Pieptene2_Sus','Pieptene2_Jos','Pieptene_Sus','Pieptene_Jos','Pat','Punte_Inima','Punte_Buza')} for n in S if n.startswith('E_Banda_')}
+free=m.box(335,1065,-1660,79,0,730)
 R['evacuare']={'volum_liber_xyz':bounds(free),'joc_min_mm':min(q.distance_to(free) for q in S.values())}
 # Modul AB, dacă se află lângă E. Ignoră b fiindcă se deplasează numai B la distanță de E.
 if ab.exists():
@@ -48,7 +48,7 @@ m.dump('Verificari.json',R)
 # Tensionare simetrică. Control doar al perechilor în care se schimbă geometria relativă.
 T={k for k in S if k.startswith('E_T1_') or k.endswith(('_Sanie','_Tensionare','_rezerva','_reactie'))}; B={k for k in S if k.startswith('E_Banda_')};F=set(S)-T-B
 for d in (-10,10):
-    m.y0=-845+d; q=m.belt(31.5)-m.belt(30)
+    m.y0=-1585+d; q=m.belt(31.5)-m.belt(30)
     sh={k:(v.moved(b.Pos(0,d,0)) if k in T else v) for k,v in S.items()}
     for i,x in enumerate(m.xs,1):sh[f'E_Banda_{i:02}']=q.moved(b.Pos(x,0,0))
     R[f'reglaj_dY_{d}']=audit(sh,itertools.chain(itertools.product(sorted(T),sorted(F)),itertools.product(sorted(B),sorted(T|F))))

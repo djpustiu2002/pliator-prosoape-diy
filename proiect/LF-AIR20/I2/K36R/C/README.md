@@ -1,6 +1,6 @@
 # K36R · C — preluare bidirecțională cu două casete antrenate
 
-**Studiu mecanic pentru integrare virtuală, nu dosar de execuție.** În [C.step](C.step) sunt 339 solide. [Nomenclatorul](C.csv) are aceeași ordine: 184 piese din [C P09](../../F2/README.md) importate direct, 42 repere 31/32 retrase inclusiv suporturile, 155 noi. Costurile păstrate sunt doar ipotezele P09. Câmpurile goale nu înseamnă cost nul. Nu am atribuit coduri OEM transmisiei sau motorului MP. [Contract curent](../Interfete.md) · [Cerințe](../Cerinte.txt).
+**Studiu mecanic pentru integrare virtuală, nu dosar de execuție.** În [C.step](C.step.xz) sunt 339 solide. [Nomenclatorul](C.csv) are aceeași ordine: 184 piese din [C P09](../../F2/README.md) importate direct, 42 repere 31/32 retrase inclusiv suporturile, 155 noi. Costurile păstrate sunt doar ipotezele P09. Câmpurile goale nu înseamnă cost nul. Nu am atribuit coduri OEM transmisiei sau motorului MP. [Contract curent](../Interfete.md) · [Cerințe](../Cerinte.txt).
 
 ## Ce se montează
 
@@ -41,6 +41,10 @@ Tamburul Ø42 are **numai 68,19° înfășurare**; nasurile câte 145,91°. Lung
 - W500: de la Y2800 direct −Y spre 31; linia de presare se atinge la 127,40 mm pentru 16 mm, rezerva ideală F1 este 137,60. W700: +Y cu 32, **350 măsurați după contact**, oprire confirmată, apoi −Y cu J40 în timp ce F1 încă predă. La 20/40: `d32=158,18`, `d31=127,40`. Suprapunere ideală `350−d31−d32=64,42 mm` (P09: 126,59); rezerva F1 `700−350−185−d31=37,60 mm`. După buget ilustrativ de eroare 5 mm + (700/6) sin 1° + 1%×350 rămân 53,89 / 27,06. Nu se creditează începutul rampei drept contact garantat. După ieșirea cozii de sub 31 rămâne numai covorul C, până la evacuare. [Transfer](Transfer.csv)
 - J40 păstrat Y2851 Z658, 23 duze X568…832 pas 12 spre Y2745 Z555; Z608,44 la Y2800. Sonda Ø1 în fiecare duză lasă 0,1 radial. Snop ideal verificat prin prisma continuă X567,4…832,6, segment YZ îngroșat R0,6 până la țintă: minim 25,89 / 17,54 mm până la mobilele 31/32; 4,4 mm până la C. Față de învelișul plin al tubului rămân cel puțin 8,78 mm în pozițiile testate. Aterizare X500…900 Y2793…2827 Z550,1…735: 15 mm până la tub, 30,2 / 41,2 până la mobile. Nu modelăm dispersia jetului, aerul, scamele sau deformarea textilelor.
 - [Test serial](verifica.py) pe STEP recitit: 57.291 perechi statice, 659 candidate AABB, 499 booleene pentru suprapuneri pozitive ale cutiilor, zero volum comun detectat peste 0,0001 mm³, 491 contacte, toate cele 339 noduri conectate la obraz. [114 măsurări](Cursa.csv) cu pas 1 mm, plus AABB și booleene între grupuri diferite la 0/16/20/24/28/40/48/55/56 mm pe fiecare linie, 250 intersecții volumice testate pe linie, fără interferențe detectate. Axele rotative noi și corpurile lor de revoluție păstrează anvelopa la schimbarea fazei. Y maxim mobil 31 = 2763,15; Y minim mobil 32 = 2867,85; separare 104,70 mm chiar la ridicări independente. Zmax 674,55, numai **0,45 mm** sub plafon la limită. Nu este analiză continuă cu toleranțe, nici test pe întreg utilajul. [Rezultate și amprente](Verificari.json)
+
+### P11: revenirea după ieșirea cozii
+
+Cu accelerare imediată, [testul pe arcul 31](../Control/Revenire31.csv) cere numai pentru caseta translatată 30,25 N la W500 și 46,12 N la W700, peste apăsarea ideală de 21,58 N. În [rețeta P11](../Control/flux.py), C păstrează 300 mm/s până la Y2570 pentru coada estimată. Vârful calculat scade la 11,75 / 15,21 N pe 31. La [32](../Control/Revenire32.csv), în cursul inversării W700, rezultă 16,64 N. Analiza nu validează șocul, inerția bielelor, frecarea sau comportamentul real la pierderea contactului. Confirmarea degajării pe utilaj este obligatorie. [Audit](../Audit.md)
 
 ### Reproducere
 

@@ -1,0 +1,46 @@
+{
+  "piese": 1065,
+  "triunghiuri": 2173210,
+  "grupe": [
+    "Cadru",
+    "E",
+    "AB",
+    "DUO",
+    "LF",
+    "F1",
+    "C"
+  ],
+  "latime": 1500,
+  "inaltime": 950,
+  "benzi_marcate": 38,
+  "500": {
+    "w": 500,
+    "mostre": 1799,
+    "mx": 0.00030000000060681487,
+    "low": 15.999999999999957,
+    "both": 0,
+    "overlap": 114,
+    "ready": 224,
+    "tail": 446,
+    "rev": 0,
+    "articole": 3,
+    "triunghiuri_CAD": 2173600,
+    "geometrii_LF": 177
+  },
+  "700": {
+    "w": 700,
+    "mostre": 1952,
+    "mx": 0.0003000000001520675,
+    "low": 19.999999999999996,
+    "both": 54,
+    "overlap": 120,
+    "ready": 209,
+    "tail": 496,
+    "rev": 217,
+    "articole": 3,
+    "triunghiuri_CAD": 2173174,
+    "geometrii_LF": 177
+  },
+  "html_sha256": "18c620f7b8513a13f64f1a3af38ee74b3ee937b5a7558034976aae33e34035d6",
+  "erori": []
+}

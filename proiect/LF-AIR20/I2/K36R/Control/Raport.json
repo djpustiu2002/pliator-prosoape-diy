@@ -1,0 +1,114 @@
+{
+  "domeniu": "Cinematic, pachete rigide. Intrări simulate; fără textile deformabile sau PLC.",
+  "teste_inhibare": 19,
+  "W500": {
+    "relaxare_31": {
+      "coada_Y": 2570,
+      "degajare_nas_min": 11.008886167142919,
+      "prelungire_la_300_mm": 132.5000000000008,
+      "t_accel_s": 13.138333333333334,
+      "penalizare_s": 0.220833333333335,
+      "initial_s": 17.699166666666663
+    },
+    "esantioane": 1799,
+    "etape": 22,
+    "prima_iesire_s": 17.38,
+    "durata_s": 17.919999999999998,
+    "cadenta_s": 13.466666666666665,
+    "durata_3_s": 44.853333333333325,
+    "suprapunere_E_C_s": 4.453333333333333,
+    "rezerva_inainte_TRANSFER_s": 0.25,
+    "marja_pregatire_s": 7.726666666666665,
+    "eroare_comanda_EA": 0,
+    "h_max": [
+      16.0,
+      0
+    ],
+    "esantioane_contact_dublu": 0,
+    "evenimente": {
+      "garda_on": 0.303922,
+      "buza_in": 0.473196,
+      "intrare_A": 0.70297,
+      "prezenta_off": 1.971721,
+      "garda_off": 2.101593,
+      "buza_libera": 2.341357,
+      "E_zero": 2.740964,
+      "varf_Z550": 10.871667,
+      "rampa_31": 11.20912,
+      "priza_31": 11.298446,
+      "coada_F1": 11.755,
+      "coada_145": 17.230309,
+      "iesire_55": 17.38
+    },
+    "pregatire_0_20s_pas_1s": {
+      "loturi_nominale": 21,
+      "loturi_fara_confirmare_C": {
+        "INHIBAT_TRANSFER_2": 16,
+        "INHIBAT_LANSARE_2": 5
+      }
+    },
+    "blocaj_C": "transfer 2 inhibat, reset manual necesar",
+    "pregatire_lenta_15s": 17.740000000000002,
+    "coada_libera_la_T1_min_mm": 570
+  },
+  "W700": {
+    "relaxare_31": {
+      "coada_Y": 2570,
+      "degajare_nas_min": 11.008886167142919,
+      "prelungire_la_300_mm": 147.5000000000009,
+      "t_accel_s": 14.66424085250172,
+      "penalizare_s": 0.24583333333333357,
+      "initial_s": 19.200074185835053
+    },
+    "esantioane": 1952,
+    "etape": 27,
+    "prima_iesire_s": 18.905908,
+    "durata_s": 19.445907519168387,
+    "cadenta_s": 14.492574185835053,
+    "durata_3_s": 48.43105589083849,
+    "suprapunere_E_C_s": 4.953333333333333,
+    "rezerva_inainte_TRANSFER_s": 0.25,
+    "marja_pregatire_s": 7.752574185835053,
+    "eroare_comanda_EA": 0,
+    "h_max": [
+      40.0,
+      20.0
+    ],
+    "esantioane_contact_dublu": 54,
+    "evenimente": {
+      "garda_on": 0.303922,
+      "buza_in": 0.473213,
+      "intrare_A": 0.703016,
+      "prezenta_off": 2.971071,
+      "garda_off": 3.10096,
+      "buza_libera": 3.340754,
+      "E_zero": 3.740411,
+      "varf_Z550": 11.304241,
+      "rampa_32": 11.722882,
+      "priza_32": 11.832526,
+      "rampa_31": 12.950908,
+      "priza_31": 13.160908,
+      "coada_F1": 13.280908,
+      "coada_145": 18.756216,
+      "iesire_55": 18.905908
+    },
+    "pregatire_0_20s_pas_1s": {
+      "loturi_nominale": 21,
+      "loturi_fara_confirmare_C": {
+        "INHIBAT_TRANSFER_2": 16,
+        "INHIBAT_LANSARE_2": 5
+      }
+    },
+    "blocaj_C": "transfer 2 inhibat, reset manual necesar",
+    "pregatire_lenta_15s": 18.740000000000002,
+    "coada_libera_la_T1_min_mm": 70
+  },
+  "intrari_sha256": {
+    "Control/k36.py": "c8c05c674331c90430941a5b53cb561dd6deae2a26743b87e846bdfc5e07b52b",
+    "K36R/E/miscare.json": "e8c6449b11c96d2d4773c4da55e18a3cf89c5a7ea45ed6e348ae09eae565c208",
+    "K36R/AB/miscare.json": "9f273af00a03d4b91b810aeeaaeda86d4d1c54a39efa9f5e02811e5221632fd4",
+    "K36R/C/miscare.json": "f19b94799589e795c3f3ac3bc6cfcab7d32b4fa6cb678002c7e6fcb9a275b0cd",
+    "K36R/Control/flux.py": "ce4c76fb18926d19dbd52ad819294166f57fd8b6677d62f8e5991299442436c6"
+  },
+  "cicluri_sha256": "2160acd5bfd7ebab9b9d16ce6c0b56776f1521fd38af9a470aeac9fb5c6de245"
+}

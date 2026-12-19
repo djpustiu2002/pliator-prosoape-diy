@@ -1,0 +1,81 @@
+{
+  "sursa_sha256": "7122c4f3e78fe08e8e4daabaa6788dc01c3c9582fa8131dd3b8d6b0316e1e63e",
+  "formate_sha256": "bad32d0582f6321428663dd637ea86e0aba422907007cf60c6020ccc4d2a9972",
+  "pas_mm": 5.0,
+  "interax_mm": 350,
+  "unghi_grade": -120,
+  "sageata_discretizare_cap_mm": 1.4657020280087262e-05,
+  "probe": [
+    {
+      "decalaj_mm": 0,
+      "pozitii": 7001,
+      "joc_dinte_roata_mm": 0.185025034746868,
+      "s_la_minim_mm": -4.3,
+      "max_comun_roata_mm2": 0,
+      "pozitii_suprapuse": 0,
+      "joc_dinte_falca_mm": 0.12555956884050676,
+      "comun_falca_mm2": 0.0
+    },
+    {
+      "decalaj_mm": 0.1,
+      "pozitii": 7001,
+      "joc_dinte_roata_mm": 0.09503981976067247,
+      "s_la_minim_mm": -4.34,
+      "max_comun_roata_mm2": 0,
+      "pozitii_suprapuse": 0,
+      "joc_dinte_falca_mm": 0.028975285117039788,
+      "comun_falca_mm2": 0.0
+    },
+    {
+      "decalaj_mm": -0.1,
+      "pozitii": 7001,
+      "joc_dinte_roata_mm": 0.09503981976067015,
+      "s_la_minim_mm": 54.34,
+      "max_comun_roata_mm2": 0,
+      "pozitii_suprapuse": 0,
+      "joc_dinte_falca_mm": 0.02897528511703986,
+      "comun_falca_mm2": 0.0
+    },
+    {
+      "decalaj_mm": 0.25,
+      "pozitii": 7001,
+      "joc_dinte_roata_mm": 0.0,
+      "s_la_minim_mm": -5.65,
+      "max_comun_roata_mm2": 0.00657750598612639,
+      "pozitii_suprapuse": 257,
+      "joc_dinte_falca_mm": 0.0,
+      "comun_falca_mm2": 0.13536585365853676
+    },
+    {
+      "decalaj_mm": -0.25,
+      "pozitii": 7001,
+      "joc_dinte_roata_mm": 0.0,
+      "s_la_minim_mm": 53.09,
+      "max_comun_roata_mm2": 0.006577505986127094,
+      "pozitii_suprapuse": 257,
+      "joc_dinte_falca_mm": 0.0,
+      "comun_falca_mm2": 0.13536585365853676
+    },
+    {
+      "decalaj_mm": 0.5,
+      "pozitii": 7001,
+      "joc_dinte_roata_mm": 0.0,
+      "s_la_minim_mm": -6.77,
+      "max_comun_roata_mm2": 0.2684390002240861,
+      "pozitii_suprapuse": 6029,
+      "joc_dinte_falca_mm": 0.0,
+      "comun_falca_mm2": 0.5978658536585368
+    },
+    {
+      "decalaj_mm": -0.5,
+      "pozitii": 7001,
+      "joc_dinte_roata_mm": 0.0,
+      "s_la_minim_mm": -3.51,
+      "max_comun_roata_mm2": 0.26843900022408657,
+      "pozitii_suprapuse": 6029,
+      "joc_dinte_falca_mm": 0.0,
+      "comun_falca_mm2": 0.5978658536585368
+    }
+  ],
+  "limite": "Scanare 2D centrată, fără alungire și fără joc axial. Contactul pe umăr este intenționat. Nu este profil OEM. Decalajele sunt injecții independente, nu toleranțe de comandă."
+}

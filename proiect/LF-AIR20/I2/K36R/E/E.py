@@ -6,7 +6,7 @@ from repere import *
 import json
 parts={}; rows=[]
 xs=[350,404,458,*range(538,863,54),942,996,1050]
-y0=-845; y1=28; z=918.5; L=2*(y1-y0)+61.5*math.pi
+y0=-1585; y1=28; z=918.5; L=2*(y1-y0)+61.5*math.pi
 blue='426177'; dark='354857'; pale='abbec8'; amber='d88735'; bright='c6d6d8'; teal='398983'
 def add(n,q,fam,code,info,mat='S235JR',col=blue,typ=OWN):
     n='E_'+n
@@ -42,33 +42,33 @@ def moving():
 def sides():
     for side in 'SD':
         n=side+'_';m=lambda q:sided(q,side)
-        wall=box(278,290,-905,19,780,945)+box(280,290,19,42,866,945)
+        wall=box(278,290,-1645,19,780,945)+box(280,290,19,42,866,945)
         wall-=box(277,280,-53,43,860,946)
-        wall-=slot(277,291,y0,z,14,12)+box(277,291,-906,y0,z-14,z+14)
+        wall-=slot(277,291,y0,z,14,12)+box(277,291,-1646,y0,z-14,z+14)
         wall-=cx(277,291,y1,z,10.5)+box(277,291,y1,43,z-10.5,z+10.5)
-        for a,c in [(-725,-450),(-355,-125)]:wall-=rd(box(277,291,a,c,811,891),X,14)
-        q=rd(box(262,278,-879,-811,793,946),X,5)-cx(261,279,y0,z,18.5)-cx(265 if side=='S' else 266,279,y0,z,21)
+        for a,c in [(-1400,-1100),(-995,-840),(-725,-450),(-355,-125)]:wall-=rd(box(277,291,a,c,811,891),X,14)
+        q=rd(box(262,278,-1619,-1551,793,946),X,5)-cx(261,279,y0,z,18.5)-cx(265 if side=='S' else 266,279,y0,z,21)
         if side=='S':q-=cx(261,276,y0,837,5)
         for h in (805,880):
             q=q-slot(261,279,y0,h,4.5,11)-slot(261,271,y0,h,8,11)
             wall-=cx(277,291,y0,h,4)
             bolt(n+'Blocaj_'+str(h),m(cap((271,y0,h),(1,0,0),8,18)),8,18,'Lamaj alungit. Priză 11 în obraz.')
         add(n+'Sanie',m(q),'Sanie de tensionare','16x68x153','Două fante ±11. Umăr D fix, S cu rezervă 1.','S355','5c8292')
-        add(n+'Tachet',m(box(262,278,-779,-763,840,866)-cy(270,-781,-761,853,4)),'Opritor filetat','M8 16x16x26','Sudat pe exteriorul obrazului.')
-        bolt(n+'Tensionare',m(cap((270,-731,853),(0,-1,0),8,80)),8,80,'Reglaj prin împingere simetrică în −Y.')
-        add(n+'Contra',m(nutY(270,-763,853,8,13,6.5)),'Contrapiuliță','M8','Blocare după tensionare.','oțel',amber,STD)
+        add(n+'Tachet',m(box(262,278,-1519,-1503,840,866)-cy(270,-1521,-1501,853,4)),'Opritor filetat','M8 16x16x26','Sudat pe exteriorul obrazului.')
+        bolt(n+'Tensionare',m(cap((270,-1471,853),(0,-1,0),8,80)),8,80,'Reglaj prin împingere simetrică în −Y.')
+        add(n+'Contra',m(nutY(270,-1503,853,8,13,6.5)),'Contrapiuliță','M8','Blocare după tensionare.','oțel',amber,STD)
         q=box(262,280,-46,44.5,870,943)-cx(261,281,y1,z,11.5)-cx(272.5 if side=='S' else 273,281,y1,z,14)
         for h in (884,923):
             q=q-cx(261,281,-19,h,4.5)-cx(261,271,-19,h,7.5)
             wall-=cx(279,291,-19,h,4)
             bolt(n+'Fix_'+str(h),m(cap((271,-19,h),(1,0,0),8,18)),8,18,'Priză 9 pe obraz. Cap în lamaj.')
         add(n+'Palier',m(q),'Lagăr terminal','18x90.5x73','Ø28 dinspre interior. Umăr fix D, joc de dilatare S 0,5.','S355',pale)
-        for j in (-407,-393):
+        for j in (-1057,-1043,-407,-393):
             wall-=cx(277,291,j,898,3.3)
             bolt(n+'Ghid_'+str(-j),m(cap((278,j,898),(1,0,0),6,25)),6,25,'13 în traversa superioară a pieptenelui.')
-        add(n+'Obraz',m(wall),'Obraz frezat','12x947x165','Sudat de lonjeron, buzunar frontal și două ferestre. Axele se extrag prin capete.')
-        add(n+'Lonjeron',m(box(250,290,-905,15,740,780)-box(253,287,-906,16,743,777)),'Lonjeron','RHS40x40x3 L920','Sudat de stâlpi și obraz.')
-        for i,j in enumerate((-735,-125),1):
+        add(n+'Obraz',m(wall),'Obraz frezat','12x1687x165','Sudat de lonjeron, buzunar frontal și patru ferestre. Axele se extrag prin capete.')
+        add(n+'Lonjeron',m(box(250,290,-1645,15,740,780)-box(253,287,-1646,16,743,777)),'Lonjeron','RHS40x40x3 L1660','Sudat de stâlpi și obraz.')
+        for i,j in enumerate((-1475,-125),1):
             add(n+'Picior_'+str(i),m(box(250,290,j-20,j+20,10,740)-box(253,287,j-17,j+17,9,741)),'Stâlp','RHS40x40x3 L730','Sudat de lonjeron și talpă.')
             a=box(210,330,j-35,j+35,0,10)
             for x in (228,312):a-=cz(x,j,-1,11,6.5)
@@ -78,10 +78,11 @@ def sides():
             add(n+role+'_Suport',m(a),'Soclu optic','M8x1 37x16x15','Sudat pe muchia superioară. Filet nominal.')
             add('PE_'+role+'_'+side,m(cx(238,290,j,952,4)),'Barieră optică proces','M8x1 L52','Emițător S, receptor D. Fascicul X, Z952. Prag, rază și cablaj de confirmat.','ansamblu',amber,COM)
             add(n+role+'_Piulita',m(hexbar((248,j,952),(1,0,0),5,13)-cx(247,254,j,952,4)),'Piuliță blocare','M8x1','Blocare corp optic.','inox',dark,STD)
-    for i,j in enumerate((-704,-168,-68),1):add('Traversa_'+str(i),rhs(290,1110,j,40,835 if i==3 else 803,40,3),'Traversă structură','RHS40x40x3 L820','Sudată la ambele capete pe obraji.')
-    add('Pat',rd(box(290,1110,-795,-14,945.5,948.5),X,1.4),'Pat plan inox','820x781x3','R1,4 la atac și ieșire. Suduri laser discontinue dedesubt.','inox 304',bright)
-    for i,j in enumerate((-770,-624,-478,-332,-186,-40),1):add(f'Pat_RHS_{i}',rhs(290,1110,j,35,910.5,35,2),'Rigla pat','RHS35x35x2 L820','Sudată de obraji și pat.','inox 304',pale)
-def comb():
+    for i,j in enumerate((-1444,-168,-68,-790),1):add('Traversa_'+str(i),rhs(290,1110,j,40,835 if i==3 else 803,40,3),'Traversă structură','RHS40x40x3 L820','Sudată la ambele capete pe obraji.')
+    add('Pat',rd(box(290,1110,-1535,-14,945.5,948.5),X,1.4),'Pat plan inox','820x1521x3','R1,4 la atac și ieșire. Suduri laser discontinue dedesubt.','inox 304',bright)
+    for i,j in enumerate(range(-1510,-49,146),1):add(f'Pat_RHS_{i}',rhs(290,1110,j,35,910.5,35,2),'Rigla pat','RHS35x35x2 L820','Sudată de obraji și pat.','inox 304',pale)
+def comb(d=0):
+    key='Pieptene_' if not d else 'Pieptene2_'
     a=rd(box(290,1110,-415,-385,890,906),X,2)
     for y in (-407,-393):a=a-cx(289,306,y,898,3)-cx(1094,1111,y,898,3)
     q=rd(box(293,1107,-415,-385,871,885),X,2)
@@ -93,9 +94,9 @@ def comb():
     for x in (306,498,902,1094):
         q+=box(x-6,x+6,-410,-390,884,890)
         q-=cz(x,-400,870,891,3.3);a-=cz(x,-400,889,904,3)
-        bolt('Pieptene_M6_'+str(x),cap((x,-400,871),(0,0,1),6,30),6,30,'Priză 11. Eliberează talpa spre −Z.')
-    add('Pieptene_Sus',a,'Închidere superioară','820x30x16','Față Z890, R2 la ambele intrări.','inox 304',pale)
-    add('Pieptene_Jos',q,'Ghid demontabil','814x30x19','13 locașuri 52,4×5, R2 buze, R0,75 pe capetele dinților.','Al anodizat dur',amber)
+        bolt(key+'M6_'+str(x),cap((x,-400+d,871),(0,0,1),6,30),6,30,'Priză 11. Eliberează talpa spre −Z.')
+    add(key+'Sus',P(0,d,0)*a,'Închidere superioară','820x30x16','Față Z890, R2 la ambele intrări.','inox 304',pale)
+    add(key+'Jos',P(0,d,0)*q,'Ghid demontabil','814x30x19','13 locașuri 52,4×5, R2 buze, R0,75 pe capetele dinților.','Al anodizat dur',amber)
 def bridge():
     # 3 console de sub retur, pe traversa 3; muchie aval Y62.25 < 63.5
     for x in (330,700,1070):
@@ -109,6 +110,7 @@ def bridge():
     add('Punte_Buza',q,'Taler continuu lustruit','800x35x2.5','R1,85 sus și R0,55 dedesubt. Muchii lustruite. Solidarizare axială pe toată lățimea.','inox 304',amber)
 if __name__=='__main__':
     for fn in (moving,sides,comb,bridge):fn();print(fn.__name__,len(parts),flush=True)
+    comb(-650)
     data=b.Compound(label='E',children=list(parts.values()))
     print(data.bounding_box(),flush=True)
     assert b.export_step(data,D/'E.step',write_pcurves=False)

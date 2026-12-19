@@ -1,17 +1,17 @@
 id;familie;tip;material;cod;statut;eur;observatii
-E_Banda_01;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X350, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_02;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X404, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_03;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X458, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_04;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X538, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_05;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X592, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_06;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X646, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_07;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X700, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_08;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X754, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_09;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X808, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_10;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X862, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_11;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X942, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_12;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X996, lungime montată pe fibra mediană, nu de debitare.
-E_Banda_13;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L1939.208;REZERVARE;;X1050, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_01;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X350, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_02;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X404, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_03;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X458, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_04;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X538, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_05;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X592, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_06;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X646, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_07;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X700, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_08;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X754, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_09;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X808, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_10;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X862, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_11;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X942, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_12;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X996, lungime montată pe fibra mediană, nu de debitare.
+E_Banda_13;Bandă fără sfârșit;COMERCIAL;textil / PU;51x1.5 L3419.208;REZERVARE;;X1050, lungime montată pe fibra mediană, nu de debitare.
 E_T1_Tambur;Manta tambur;PROPRIU;Al;60x3 L816;PROIECT;;Finisat Ø60 inclusiv suprafața de tracțiune. Alezare locală la capete.
 E_T1_S_Pana;Pană paralelă;STANDARD;C45;6x6x60;NOMINAL;;Canal deschis, lățime nominală, retenție de validat.
 E_T1_S_Fus;Fus motor;PROPRIU;C45;D54-25-20-18 L168;PROIECT;;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
@@ -43,10 +43,12 @@ E_S_Contra;Contrapiuliță;STANDARD;oțel;M8;NOMINAL;;Blocare după tensionare.
 E_S_Fix_884;Șurub CHC;STANDARD;8.8;M8x18;NOMINAL;;Priză 9 pe obraz. Cap în lamaj.
 E_S_Fix_923;Șurub CHC;STANDARD;8.8;M8x18;NOMINAL;;Priză 9 pe obraz. Cap în lamaj.
 E_S_Palier;Lagăr terminal;PROPRIU;S355;18x90.5x73;PROIECT;;Ø28 dinspre interior. Umăr fix D, joc de dilatare S 0,5.
+E_S_Ghid_1057;Șurub CHC;STANDARD;8.8;M6x25;NOMINAL;;13 în traversa superioară a pieptenelui.
+E_S_Ghid_1043;Șurub CHC;STANDARD;8.8;M6x25;NOMINAL;;13 în traversa superioară a pieptenelui.
 E_S_Ghid_407;Șurub CHC;STANDARD;8.8;M6x25;NOMINAL;;13 în traversa superioară a pieptenelui.
 E_S_Ghid_393;Șurub CHC;STANDARD;8.8;M6x25;NOMINAL;;13 în traversa superioară a pieptenelui.
-E_S_Obraz;Obraz frezat;PROPRIU;S235JR;12x947x165;PROIECT;;Sudat de lonjeron, buzunar frontal și două ferestre. Axele se extrag prin capete.
-E_S_Lonjeron;Lonjeron;PROPRIU;S235JR;RHS40x40x3 L920;PROIECT;;Sudat de stâlpi și obraz.
+E_S_Obraz;Obraz frezat;PROPRIU;S235JR;12x1687x165;PROIECT;;Sudat de lonjeron, buzunar frontal și patru ferestre. Axele se extrag prin capete.
+E_S_Lonjeron;Lonjeron;PROPRIU;S235JR;RHS40x40x3 L1660;PROIECT;;Sudat de stâlpi și obraz.
 E_S_Picior_1;Stâlp;PROPRIU;S235JR;RHS40x40x3 L730;PROIECT;;Sudat de lonjeron și talpă.
 E_S_Talpa_1;Talpă ancorabilă;PROPRIU;S235;120x70x10;PROIECT;;2×Ø13, ancore M12 și cale după verificarea pardoselii.
 E_S_Picior_2;Stâlp;PROPRIU;S235JR;RHS40x40x3 L730;PROIECT;;Sudat de lonjeron și talpă.
@@ -66,10 +68,12 @@ E_D_Contra;Contrapiuliță;STANDARD;oțel;M8;NOMINAL;;Blocare după tensionare.
 E_D_Fix_884;Șurub CHC;STANDARD;8.8;M8x18;NOMINAL;;Priză 9 pe obraz. Cap în lamaj.
 E_D_Fix_923;Șurub CHC;STANDARD;8.8;M8x18;NOMINAL;;Priză 9 pe obraz. Cap în lamaj.
 E_D_Palier;Lagăr terminal;PROPRIU;S355;18x90.5x73;PROIECT;;Ø28 dinspre interior. Umăr fix D, joc de dilatare S 0,5.
+E_D_Ghid_1057;Șurub CHC;STANDARD;8.8;M6x25;NOMINAL;;13 în traversa superioară a pieptenelui.
+E_D_Ghid_1043;Șurub CHC;STANDARD;8.8;M6x25;NOMINAL;;13 în traversa superioară a pieptenelui.
 E_D_Ghid_407;Șurub CHC;STANDARD;8.8;M6x25;NOMINAL;;13 în traversa superioară a pieptenelui.
 E_D_Ghid_393;Șurub CHC;STANDARD;8.8;M6x25;NOMINAL;;13 în traversa superioară a pieptenelui.
-E_D_Obraz;Obraz frezat;PROPRIU;S235JR;12x947x165;PROIECT;;Sudat de lonjeron, buzunar frontal și două ferestre. Axele se extrag prin capete.
-E_D_Lonjeron;Lonjeron;PROPRIU;S235JR;RHS40x40x3 L920;PROIECT;;Sudat de stâlpi și obraz.
+E_D_Obraz;Obraz frezat;PROPRIU;S235JR;12x1687x165;PROIECT;;Sudat de lonjeron, buzunar frontal și patru ferestre. Axele se extrag prin capete.
+E_D_Lonjeron;Lonjeron;PROPRIU;S235JR;RHS40x40x3 L1660;PROIECT;;Sudat de stâlpi și obraz.
 E_D_Picior_1;Stâlp;PROPRIU;S235JR;RHS40x40x3 L730;PROIECT;;Sudat de lonjeron și talpă.
 E_D_Talpa_1;Talpă ancorabilă;PROPRIU;S235;120x70x10;PROIECT;;2×Ø13, ancore M12 și cale după verificarea pardoselii.
 E_D_Picior_2;Stâlp;PROPRIU;S235JR;RHS40x40x3 L730;PROIECT;;Sudat de lonjeron și talpă.
@@ -83,13 +87,19 @@ E_D_Garda_Piulita;Piuliță blocare;STANDARD;inox;M8x1;NOMINAL;;Blocare corp opt
 E_Traversa_1;Traversă structură;PROPRIU;S235JR;RHS40x40x3 L820;PROIECT;;Sudată la ambele capete pe obraji.
 E_Traversa_2;Traversă structură;PROPRIU;S235JR;RHS40x40x3 L820;PROIECT;;Sudată la ambele capete pe obraji.
 E_Traversa_3;Traversă structură;PROPRIU;S235JR;RHS40x40x3 L820;PROIECT;;Sudată la ambele capete pe obraji.
-E_Pat;Pat plan inox;PROPRIU;inox 304;820x781x3;PROIECT;;R1,4 la atac și ieșire. Suduri laser discontinue dedesubt.
+E_Traversa_4;Traversă structură;PROPRIU;S235JR;RHS40x40x3 L820;PROIECT;;Sudată la ambele capete pe obraji.
+E_Pat;Pat plan inox;PROPRIU;inox 304;820x1521x3;PROIECT;;R1,4 la atac și ieșire. Suduri laser discontinue dedesubt.
 E_Pat_RHS_1;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
 E_Pat_RHS_2;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
 E_Pat_RHS_3;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
 E_Pat_RHS_4;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
 E_Pat_RHS_5;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
 E_Pat_RHS_6;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
+E_Pat_RHS_7;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
+E_Pat_RHS_8;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
+E_Pat_RHS_9;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
+E_Pat_RHS_10;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
+E_Pat_RHS_11;Rigla pat;PROPRIU;inox 304;RHS35x35x2 L820;PROIECT;;Sudată de obraji și pat.
 E_Pieptene_M6_306;Șurub CHC;STANDARD;8.8;M6x30;NOMINAL;;Priză 11. Eliberează talpa spre −Z.
 E_Pieptene_M6_498;Șurub CHC;STANDARD;8.8;M6x30;NOMINAL;;Priză 11. Eliberează talpa spre −Z.
 E_Pieptene_M6_902;Șurub CHC;STANDARD;8.8;M6x30;NOMINAL;;Priză 11. Eliberează talpa spre −Z.
@@ -102,3 +112,9 @@ E_Punte_Brat_1070;Consolă de punte;PROPRIU;inox 304;34x40x3 L70.25;PROIECT;;Sud
 E_Punte_Rigla;Rigla punții;PROPRIU;inox 304;40x40x3 L800;PROIECT;;Sudată pe cele trei console, fără sprijin pe A.
 E_Punte_Inima;Inimă portantă;PROPRIU;inox 304;800x72.1x1.5;PROIECT;;Sudată laser între riglă și taler. Fără cordon ieșit între role.
 E_Punte_Buza;Taler continuu lustruit;PROPRIU;inox 304;800x35x2.5;PROIECT;;R1,85 sus și R0,55 dedesubt. Muchii lustruite. Solidarizare axială pe toată lățimea.
+E_Pieptene2_M6_306;Șurub CHC;STANDARD;8.8;M6x30;NOMINAL;;Priză 11. Eliberează talpa spre −Z.
+E_Pieptene2_M6_498;Șurub CHC;STANDARD;8.8;M6x30;NOMINAL;;Priză 11. Eliberează talpa spre −Z.
+E_Pieptene2_M6_902;Șurub CHC;STANDARD;8.8;M6x30;NOMINAL;;Priză 11. Eliberează talpa spre −Z.
+E_Pieptene2_M6_1094;Șurub CHC;STANDARD;8.8;M6x30;NOMINAL;;Priză 11. Eliberează talpa spre −Z.
+E_Pieptene2_Sus;Închidere superioară;PROPRIU;inox 304;820x30x16;PROIECT;;Față Z890, R2 la ambele intrări.
+E_Pieptene2_Jos;Ghid demontabil;PROPRIU;Al anodizat dur;814x30x19;PROIECT;;13 locașuri 52,4×5, R2 buze, R0,75 pe capetele dinților.

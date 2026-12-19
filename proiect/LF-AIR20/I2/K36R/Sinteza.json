@@ -1,0 +1,90 @@
+{
+  "500": {
+    "sha256": "2734ea376917bd06af8d902c8e6715330b74e5bbafd665dad91172471bb85796",
+    "limite": [
+      143.0,
+      -1645.0,
+      0.0,
+      1250.0,
+      3670.0,
+      1427.5
+    ],
+    "solide": 1065,
+    "perechi": 566580,
+    "interferente": 0,
+    "izolate": 0,
+    "structuri_independente": {
+      "masina": 946,
+      "E": 119
+    },
+    "contacte": 1952,
+    "intre_module": 58,
+    "detaliu": {
+      "Cadru / Cadru": 32,
+      "Cadru / F1": 4,
+      "Cadru / AB": 16,
+      "Cadru / C": 10,
+      "E / E": 231,
+      "AB / AB": 708,
+      "AB / F1": 14,
+      "AB / LF": 2,
+      "AB / DUO": 12,
+      "DUO / DUO": 14,
+      "LF / LF": 315,
+      "F1 / F1": 103,
+      "C / C": 491
+    },
+    "jocuri_sub_1_1": 353,
+    "tipuri": {
+      "PROPRIU": 560,
+      "COMERCIAL": 158,
+      "STANDARD": 347
+    },
+    "cost_partial": 5183.61,
+    "fara_pret_separat": 514
+  },
+  "700": {
+    "sha256": "60a098540d6482778d521d1d71083a9fd78877277cc8a5f0a9778f6ffe381ce7",
+    "limite": [
+      143.0,
+      -1645.0,
+      0.0,
+      1250.0,
+      3670.0,
+      1427.5
+    ],
+    "solide": 1065,
+    "perechi": 566580,
+    "interferente": 0,
+    "izolate": 0,
+    "structuri_independente": {
+      "masina": 946,
+      "E": 119
+    },
+    "contacte": 1952,
+    "intre_module": 58,
+    "detaliu": {
+      "Cadru / Cadru": 32,
+      "Cadru / F1": 4,
+      "Cadru / AB": 16,
+      "Cadru / C": 10,
+      "E / E": 231,
+      "AB / AB": 708,
+      "AB / F1": 14,
+      "AB / LF": 2,
+      "AB / DUO": 12,
+      "DUO / DUO": 14,
+      "LF / LF": 315,
+      "F1 / F1": 103,
+      "C / C": 491
+    },
+    "jocuri_sub_1_1": 353,
+    "tipuri": {
+      "PROPRIU": 560,
+      "COMERCIAL": 158,
+      "STANDARD": 347
+    },
+    "cost_partial": 5183.61,
+    "fara_pret_separat": 514
+  }
+}
