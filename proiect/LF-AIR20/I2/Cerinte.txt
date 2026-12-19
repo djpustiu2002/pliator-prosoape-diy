@@ -1,0 +1,470 @@
+ATF-01 – Reproiectare și optimizare C380-I2
+
+Continuă dezvoltarea mașinii industriale de pliat prosoape ATF-01, pornind de la reviziile C380-M și C380-I1 din repository-ul GitHub:
+
+https://github.com/djpustiu2002/pliator-prosoape-diy
+
+Realizează o nouă revizie C380-I2, având ca obiective principale simplitatea mecanică, reducerea gabaritului, fiabilitatea, costul redus și posibilitatea fabricării în atelierul propriu.
+
+Analizează toate documentele, modelele CAD, auditurile, manualele de piese de schimb, brevetele și cercetările disponibile în repository.
+
+Nu te limita la modificarea punctuală a ansamblului existent. Analizează integral utilajul, inclusiv componentele moștenite din versiunile anterioare, și reconstruiește zonele proiectate necorespunzător.
+
+1. Cerințe funcționale
+
+Utilajul va procesa prosoape din bumbac 100%, cu gramaje de aproximativ 500–600 g/m², în două formate:
+
+500 × 900 mm:
+
+* Alimentare manuală.
+* Pliere longitudinală a laturii stângi și a laturii drepte.
+* O singură pliere transversală în F1.
+* Evacuare directă, fără pliere în F2.
+
+700 × 1.400 mm:
+
+* Alimentare manuală.
+* Pliere longitudinală a laturii stângi și a laturii drepte.
+* Prima pliere transversală în F1.
+* A doua pliere transversală în F2.
+* Evacuare.
+
+Nu există o dimensiune finală impusă a prosopului pliat. Aceasta rezultă natural din dimensiunile prosopului și din poziția pliurilor.
+
+Obiectivul este realizarea unor pliuri uniforme, simetrice și reproductibile.
+
+2. Masa de alimentare
+
+Masa de alimentare actuală este disproporționat de mare față de restul utilajului și utilizează un alt tip de benzi transportoare.
+
+Reproiectează complet această zonă.
+
+* Redu lățimea și lungimea mesei de alimentare la dimensiunile strict necesare funcționării.
+* Integrează masa de alimentare cu masa de pliere longitudinală.
+* Utilizează același tip de benzi transportoare pe ambele zone, dacă nu există o justificare funcțională pentru diferențe.
+* Analizează utilizarea benzilor standardizate cu lățimea de aproximativ 51 mm.
+* Benzile centrale ar trebui, preferabil, să fie continue de la începutul mesei de alimentare până la intrarea în F1.
+* Analizează folosirea unui singur motor pentru aceste benzi.
+* Elimină transferurile intermediare, rolele și axele inutile.
+* Poziționează corect lagărele, întinzătoarele și rolele de antrenare.
+* Verifică posibilitatea înlocuirii individuale a benzilor.
+* Elimină spațiile și muchiile în care prosoapele sau tivurile se pot agăța.
+* Analizează necesitatea unei mese portante din tablă sub benzile de alimentare și pliere longitudinală.
+* Verifică planeitatea și rigiditatea suprafețelor de transport.
+
+Masa nu trebuie să fie supradimensionată doar pentru ca prosopul să încapă integral pe aceasta la începutul alimentării. Analizează alimentarea progresivă, fără compromiterea funcționării.
+
+3. Plierea longitudinală
+
+Păstrează ca referință soluția cu șabloane longitudinale și jeturi de aer.
+
+Analizează:
+
+* Două sau patru țevi rotunde perforate.
+* Alimentarea centrală cu aer.
+* Distribuția uniformă a aerului.
+* Poziționarea țevilor față de șabloane și benzi.
+* Orientarea jeturilor de aer.
+* Înălțimea țevilor și forma rampelor de intrare.
+* Posibilitatea folosirii țevilor fixe în locul unor mecanisme mobile complicate.
+* Poziționarea racordurilor pneumatice.
+* Prinderile mecanice și accesul pentru întreținere.
+
+Compară varianta DUO cu varianta cu patru țevi, folosind documentația industrială disponibilă.
+
+Verifică dacă sistemul motorizat de reglare simultană a celor două șabloane, realizat în C380-I1, este justificat și dacă poate fi simplificat.
+
+Analizează deplasarea șabloanelor peste benzi, riscul de agățare și stabilitatea lor pe întreaga lungime.
+
+Verifică poziționarea corectă și funcționarea pentru ambele dimensiuni de prosoape.
+
+Nu introduce sisteme mecanice suplimentare dacă aceeași funcție poate fi realizată printr-o soluție fixă sau pasivă.
+
+4. Simplificarea presoarelor F1
+
+Presoarele actuale sunt prea complicate și trebuie reproiectate.
+
+Pornește de la următoarele principii:
+
+* Role pasive, cu rotație liberă.
+* Brațe oscilante simple din tablă debitată laser.
+* Presiune gravitațională sau prin arcuri.
+* Adaptarea automată la grosimea prosopului.
+* Număr minim de componente.
+* Utilizarea acelorași tipuri de axe, lagăre și rulmenți, unde este posibil.
+* Acces facil pentru curățare și întreținere.
+* Posibilitatea demontării rapide.
+
+Analizează utilizarea unei singure role mobile pentru fiecare linie funcțională de presare, în locul ansamblurilor complexe cu numeroase role și ghidaje.
+
+Păstrează numai liniile de presare necesare pentru asigurarea tracțiunii continue.
+
+Analizează dacă este posibilă eliminarea acționărilor pneumatice individuale ale presoarelor și înlocuirea acestora cu mecanisme pasive.
+
+Păstrează acționarea pneumatică acolo unde mișcarea controlată este esențială pentru realizarea pliului.
+
+Reanalizează prototipul F12-P1, fără a integra automat toate cele 89 de componente ale acestuia.
+
+Obiectivul este obținerea aceleiași funcționalități printr-un număr semnificativ mai mic de piese.
+
+Verifică în mod special:
+
+* Preluarea prosopului după plierea longitudinală.
+* Prinderea prosopului în timpul realizării pliului transversal.
+* Menținerea tracțiunii după retragerea lamei.
+* Comportarea presoarelor la grosimi diferite.
+* Schimbarea sensului de rotație a benzilor.
+* Transferul către transportorul inferior.
+* Eliminarea zonelor fără tracțiune.
+* Trecerea tivurilor fără blocare.
+* Posibilitatea blocării sau înclinării rolelor mobile.
+
+Nu elimina un presor necesar doar pentru reducerea numărului de componente. Demonstrează funcționalitatea configurației finale.
+
+5. Plierea transversală F1 și F2
+
+Reanalizează complet mecanismele de pliere transversală, pozițiile axelor, traseele benzilor și geometria canalelor de pliere.
+
+Verifică:
+
+* Poziționarea rolelor de intrare.
+* Distanțele dintre benzi.
+* Dimensiunile și cursa lamei de pliere.
+* Poziționarea cilindrilor pneumatici.
+* Reglarea canalului în funcție de grosimea prosopului.
+* Poziția rolelor mobile pentru deschiderea și închiderea canalului.
+* Tracțiunea prosopului în timpul fiecărei faze.
+* Sincronizarea vitezelor dintre F1 și F2.
+* Inversarea sensului de deplasare.
+* Transferul dintre mecanisme.
+* Poziționarea și orientarea jetului de aer, unde este utilizat.
+
+Păstrează principiul celor două transportoare motorizate și al rolelor mobile necesare realizării pliurilor, dar simplifică mecanismele de acționare.
+
+Modelează prosopul în fiecare etapă:
+
+* Nepăturit.
+* După plierea longitudinală.
+* În timpul inserției în F1.
+* După prima pliere transversală.
+* În timpul transferului către F2 sau evacuare.
+* După a doua pliere transversală, pentru prosopul mare.
+
+Simulează grosimi diferite ale materialului și ale tivurilor. Nu deduce grosimea exclusiv din gramaj; folosește scenarii parametrice până la măsurarea prosoapelor reale.
+
+Simulează complet și separat cele două cicluri de funcționare.
+
+6. Reducerea gabaritului utilajului
+
+Lungimea actuală de aproximativ 4.802 mm este prea mare.
+
+Cerințe:
+
+* Lungime țintă: 3.500–3.700 mm.
+* Lungime maximă: 4.000 mm, inclusiv elementele fixe de alimentare și evacuare.
+* Lățime adaptată dimensiunii maxime a prosopului și necesităților mecanice reale.
+
+Analizează:
+
+* Reducerea lungimii mesei de alimentare.
+* Reducerea lungimii șabloanelor fără compromiterea pliului.
+* Poziționarea F1 imediat după zona de pliere longitudinală.
+* Reducerea distanțelor dintre module.
+* Optimizarea traseelor benzilor.
+* Repoziționarea motoarelor.
+* Utilizarea spațiului inferior al utilajului.
+* Compactarea F2 și a sistemului de evacuare.
+
+Nu scurta arbitrar componentele funcționale. Verifică dacă prosopul poate fi procesat integral în noua configurație.
+
+Prezintă un tabel cu lungimea fiecărui modul înainte și după optimizare.
+
+7. Transmisii și motorizări
+
+Analizează manualele de piese de schimb ale utilajelor comerciale existente în repository.
+
+Compară:
+
+* Motoare electrice cu transmisie prin curele.
+* Motoare electrice cu transmisie prin lanțuri.
+* Motoreductoare.
+* Transmisii comune pentru mai multe axe.
+* Acționări directe.
+* Folosirea convertizoarelor de frecvență.
+
+Nu utiliza automat câte un motoreductor pentru fiecare axă.
+
+Identifică axele care pot fi antrenate de același motor fără compromiterea controlului independent sau a funcționării utilajului.
+
+Calculează orientativ:
+
+* Vitezele benzilor.
+* Turațiile axelor.
+* Rapoartele de transmisie.
+* Cuplurile necesare.
+* Puterea motoarelor.
+* Solicitările la pornire și inversare.
+* Sarcinile asupra axelor și lagărelor.
+
+Alege soluția optimă din perspectiva costului, fiabilității, disponibilității componentelor și întreținerii.
+
+8. Componente comerciale reale
+
+Identifică piese industriale standard, disponibile în România și Europa, pentru:
+
+* Motoare.
+* Motoreductoare.
+* Rulmenți.
+* Lagăre.
+* Axe.
+* Butuci de fixare.
+* Fulii.
+* Curele.
+* Lanțuri și roți de lanț.
+* Benzi transportoare.
+* Cilindri pneumatici.
+* Electrovalve.
+* Senzori fotoelectrici.
+* Arcuri.
+* Elemente de ghidare.
+* Racorduri pneumatice.
+
+Pentru fiecare componentă comercială importantă, identifică:
+
+* Producătorul.
+* Codul exact.
+* Dimensiunile reale.
+* Dimensiunile și pozițiile prinderilor.
+* Documentația tehnică.
+* Modelul CAD original al producătorului, dacă este disponibil.
+* Prețul orientativ și furnizorii, dacă pot fi confirmați.
+
+Înlocuiește componentele CAD generice cu modele comerciale reale, acolo unde este posibil.
+
+Dacă modelul original nu este disponibil, construiește-l după desenul dimensional oficial și marchează statutul acestuia.
+
+Nu prezenta modelele aproximative drept componente validate.
+
+Standardizează componentele cât mai mult posibil, pentru reducerea costurilor și a stocului de piese de schimb.
+
+9. Proiectare pentru fabricație
+
+Utilajul trebuie să poată fi realizat într-un atelier obișnuit, folosind:
+
+* Cadru din țeavă rectangulară.
+* Tablă debitată laser sau plasmă.
+* Tablă îndoită.
+* Piese sudate.
+* Axe standardizate.
+* Componente comerciale ușor disponibile.
+
+Redu numărul pieselor care necesită frezare sau strunjire complexă.
+
+Analizează:
+
+* Grosimea și rigiditatea tablelor laterale.
+* Necesitatea traverselor.
+* Rigiditatea cadrului.
+* Deformarea axelor.
+* Poziționarea lagărelor.
+* Accesul la șuruburi și elementele de fixare.
+* Ordinea reală de montaj.
+* Accesul la întinzătoare.
+* Demontarea motoarelor.
+* Înlocuirea benzilor.
+* Curățarea scamelor.
+* Accesul pentru mentenanță.
+* Apărătorile componentelor în mișcare.
+
+Fiecare piesă proiectată trebuie să aibă o funcție mecanică justificată.
+
+Elimină componentele redundante și soluțiile excesiv de complicate.
+
+10. Automatizare și control
+
+Păstrează obiectivul realizării unui sistem de control industrial accesibil, bazat pe PLC și HMI.
+
+Analizează numărul minim necesar de:
+
+* Senzori fotoelectrici.
+* Encodere.
+* Senzori de poziție.
+* Intrări și ieșiri PLC.
+* Convertizoare de frecvență.
+* Electrovalve.
+* Cilindri pneumatici.
+
+Realizează secvențe de operare distincte pentru cele două dimensiuni de prosoape.
+
+Verifică:
+
+* Detectarea prosopului.
+* Determinarea dimensiunii acestuia sau selectarea presetului.
+* Sincronizarea jeturilor de aer.
+* Poziția de declanșare a pliurilor.
+* Inversarea benzilor.
+* Activarea sau omiterea F2.
+* Evacuarea.
+* Detectarea blocajelor.
+* Gestionarea erorilor.
+* Oprirea de urgență.
+* Comportamentul la pierderea alimentării electrice sau pneumatice.
+* Prevenirea repornirii necontrolate.
+
+Evită utilizarea senzorilor suplimentari pentru funcții care pot fi realizate fiabil printr-o soluție mecanică simplă.
+
+Modelează sistemul de control și simulează-l offline. Nu activa ieșiri fizice și nu considera funcțiile de siguranță validate fără evaluare și testare calificată.
+
+11. Capacitatea de producție
+
+Analizează posibilitatea obținerii unei capacități de aproximativ 600–800 prosoape/oră, fără a compromite calitatea pliurilor.
+
+Calculează separat:
+
+* Ciclul prosopului mic.
+* Ciclul prosopului mare.
+* Timpul de transport.
+* Timpul de pliere longitudinală.
+* Timpul F1.
+* Timpul F2.
+* Timpul de evacuare.
+* Intervalul minim între două prosoape.
+* Posibilitatea suprapunerii etapelor de procesare.
+
+Identifică mecanismul care limitează productivitatea.
+
+Modelează optimizarea fluxului, fără a introduce riscuri de coliziune sau pierdere a controlului asupra textilelor.
+
+Nu prezenta capacitatea teoretică drept capacitate demonstrată prin probe reale.
+
+12. Audit geometric și funcțional complet
+
+Verifică integral ansamblul CAD, inclusiv cele peste 1.150 de componente preluate din reviziile anterioare.
+
+Nu presupune că piesele existente sunt corecte numai pentru că provin dintr-o versiune anterioară.
+
+Verifică:
+
+* Coliziuni statice.
+* Coliziuni pe întreaga cursă a mecanismelor.
+* Alinierea axelor și rolelor.
+* Poziționarea lagărelor.
+* Contactul benzilor cu rolele.
+* Continuitatea și tensionarea benzilor.
+* Unghiurile de înfășurare pe role.
+* Sensurile de rotație.
+* Pozițiile motoarelor.
+* Interferențele cu cadrul.
+* Interferențele cu mesele portante.
+* Dimensiunile reale ale componentelor comerciale.
+* Lungimile și destinațiile șuruburilor.
+* Accesibilitatea la montaj.
+* Toleranțele.
+* Jocurile funcționale.
+* Rigiditatea mecanică.
+* Solicitările componentelor.
+* Continuitatea tracțiunii asupra prosopului.
+* Zonele în care textilele se pot agăța sau bloca.
+
+Efectuează verificări pe întreaga cursă a componentelor mobile, nu doar în pozițiile extreme.
+
+Dacă identifici o problemă, corecteaz-o efectiv în modelul CAD și repetă verificările.
+
+13. Comparație cu utilajele industriale
+
+Folosește manualele de service, cataloagele de piese și documentațiile disponibile pentru utilaje Jensen, Foltex, Kannegiesser și alte sisteme similare.
+
+Analizează principiile mecanice industriale:
+
+* Mesele de alimentare.
+* Traseele benzilor.
+* Plierea longitudinală.
+* Jeturile de aer.
+* Presoarele.
+* Plierea transversală.
+* Transferurile.
+* Transmisiile.
+* Reglajele.
+* Evacuarea.
+
+Utilizează aceste informații pentru validarea principiilor și îmbunătățirea proiectului propriu, fără a reproduce nejustificat complexitatea utilajelor comerciale.
+
+Marchează distinct informațiile confirmate documentar, ipotezele inginerești și elementele care necesită probe fizice.
+
+14. Livrabile obligatorii
+
+Generează:
+
+1. Ansamblul CAD complet și editabil.
+2. Fișierul STEP complet al utilajului, cu toate modulele și componentele modelate, nu doar modificările.
+3. Modelele STEP individuale ale modulelor.
+4. Modelul GLB complet.
+5. Vizualizator HTML 3D interactiv, cu posibilitatea afișării și ascunderii modulelor.
+6. Vederi izometrice, frontale, laterale și de sus.
+7. Vedere explodată.
+8. Secțiuni cotate prin zonele funcționale.
+9. Animații ale mecanismelor.
+10. Simularea ciclului complet pentru prosopul de 500 × 900 mm.
+11. Simularea ciclului complet pentru prosopul de 700 × 1.400 mm.
+12. BOM complet, cu cantități, materiale, coduri comerciale și prețuri orientative.
+13. Tabelul pieselor proprii și comerciale.
+14. Tabelul motoarelor și transmisiilor.
+15. Tabelul componentelor pneumatice.
+16. Tabelul senzorilor și semnalelor PLC.
+17. Lista preliminară a pieselor pentru debitare.
+18. Estimarea costului total.
+19. Raportul de verificare geometrică.
+20. Raportul de audit funcțional.
+21. Lista problemelor rămase și a probelor fizice necesare.
+22. Tabel comparativ între C380-M, C380-I1 și C380-I2.
+
+Pentru comparația celor trei versiuni, urmărește:
+
+* Dimensiunile generale.
+* Numărul componentelor.
+* Numărul motoarelor.
+* Numărul cilindrilor pneumatici.
+* Numărul rolelor și axelor.
+* Numărul tipurilor de rulmenți.
+* Complexitatea mecanică.
+* Costul estimat.
+* Capacitatea teoretică.
+* Accesibilitatea pentru întreținere.
+* Riscurile funcționale.
+
+15. Publicare GitHub
+
+Publică toate modificările într-o ramură separată:
+
+studiu/c380-i2
+
+Nu modifica ramura principală main și nu șterge reviziile anterioare.
+
+Păstrează întreaga documentație tehnică existentă.
+
+Organizează noua revizie astfel încât Codex și alți agenți de proiectare să poată analiza, verifica și continua dezvoltarea.
+
+Include în README linkuri către modelul 3D, vizualizator, documentație, audit și fișierele CAD.
+
+16. Instrucțiune finală
+
+Nu te opri la redactarea unui audit, la recomandări sau la modele conceptuale.
+
+Aplică efectiv modificările în CAD, regenerează ansamblul complet, verifică rezultatele și reia procesul de corecție pentru problemele identificate.
+
+Nu urmări creșterea numărului de componente sau a complexității modelului. Urmărește funcționalitatea reală.
+
+Prioritatea absolută este realizarea unui utilaj:
+
+* Simplu.
+* Compact.
+* Fiabil.
+* Economic.
+* Ușor de fabricat.
+* Ușor de montat.
+* Ușor de întreținut.
+* Capabil să proceseze corect ambele dimensiuni de prosoape.
+
+Separă clar rezultatele validate geometric, simulările software și funcțiile care necesită confirmare prin probe fizice.
+
+Nu declara proiectul pregătit pentru fabricație dacă există probleme funcționale, componente neconfirmate sau verificări de siguranță nefinalizate.

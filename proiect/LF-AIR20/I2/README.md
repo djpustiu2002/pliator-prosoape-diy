@@ -1,0 +1,7 @@
+# ATF-01 · C380-I2 · proiect în lucru
+
+Bază: [C380-M](../README.md) și [I1](../I1/README.md). [Cerințele integrale](Cerinte.txt) sunt obiective, nu rezultate. W500: 500 × 900, numai F1. W700: 700 × 1400, F1 apoi F2. Lungime fixă maximă 4 m. Exclusiv verificări offline; nu se comandă piese și nu se pune în funcțiune.
+
+**Punct de recuperare 01.** [Generatorul reglajului](LFM/model_i2.py), [cotele de interfață](LFM/interfata.json) și [registrul CAD](LFM/Repere.csv) fixează baza mecanică în coordonatele vechi. Acesta nu este încă utilajul compact. În directorul LFM: `python -B model_i2.py` cu build123d, numpy și trimesh; sursele din I1 trebuie păstrate.
+
+Modelul [HGH15CA](LFM/OEM/LiMo_HGH15CA.step) provine de la [LiMo Bearing, bibliotecă și condiții de utilizare](https://limobearing.com/3d-step-files). Două tronsoane de 280 mm, capete 20/20, patru cărucioare. [Configurarea comercială](https://limobearing.com/hgh15ca-hgw15cc-precision-linear-bearing) trebuie confirmată prin ofertă. LiMo păstrează drepturile asupra modelului și nu avizează acest proiect.

@@ -1,0 +1,71 @@
+{
+  "revizie": "LFM-C / I2, ghidare LiMo, contract de mișcare I1, fără comandă hardware",
+  "unitati": "mm, s, rpm; X pe lățime, centru X700; g între muchiile exterioare",
+  "reglaj": "Curea închisă HTD 800-5M-15, două roți flanșate de 20; S pe +s, D pe -s; +rotație în jurul H deschide",
+  "W_min": 500,
+  "W_max": 700,
+  "lege": "g=W/3-10; Xs=700-(g/2-20); Xd=700+(g/2-20); W măsurată, nu se saturează",
+  "repere": [
+    {
+      "W": 500,
+      "L": 900,
+      "g": 156.666667,
+      "Xs": 641.666667,
+      "Xd": 758.333333,
+      "statut": "rețetă de referință fără F2"
+    },
+    {
+      "W": 600,
+      "L": null,
+      "g": 190.0,
+      "Xs": 625.0,
+      "Xd": 775.0,
+      "statut": "numai probă de reglare în gol"
+    },
+    {
+      "W": 700,
+      "L": 1400,
+      "g": 223.333333,
+      "Xs": 608.333333,
+      "Xd": 791.666667,
+      "statut": "rețetă de referință cu F2"
+    }
+  ],
+  "pas_curea": 5,
+  "dinti": 20,
+  "avans_pe_rotatie_iesire_pe_parte": 100,
+  "raport": 10,
+  "pasi_intregi_motor_rot": 200,
+  "pas_liniar_pe_parte": 0.05,
+  "viteza_pe_parte": 5,
+  "rpm_motor": 30,
+  "toleranta_pe_parte": 0.25,
+  "toleranta_g": 0.5,
+  "toleranta_centru": 0.25,
+  "stabilizare_s": 0.2,
+  "masurare": "doi cititori liniari direcți plus encoder motor; repere independente la X625/775; zero la trecere, nu la opritoare",
+  "origine_X": [
+    625,
+    775
+  ],
+  "limite_X_S": [
+    606.8,
+    643.2
+  ],
+  "limite_X_D": [
+    756.8,
+    793.2
+  ],
+  "oprire_mecanica_X_S": [
+    605,
+    645
+  ],
+  "oprire_mecanica_X_D": [
+    755,
+    795
+  ],
+  "lift": false,
+  "deplasare": "Numai pe gol, benzi și proces oprite, după calificarea traversării rosturilor pe banc. Niciun dispozitiv de ridicare instalat. Inhibare dacă proba lipsește sau nu trece.",
+  "hold": "Frână motor cu arc, eliberată electric, cu confirmare. Cuplu prezent înainte de eliberare; verificare poziții după reblocare și monitorizare permanentă. La defect: oprire, inhibare, fără repornire automată.",
+  "calificat": false
+}
