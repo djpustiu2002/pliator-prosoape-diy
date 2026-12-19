@@ -1,0 +1,95 @@
+ATF-01 – Corecții mecanice obligatorii pentru C380-I2
+
+Reanalizează ansamblul K36 și aplică următoarele modificări înainte de continuarea proiectului.
+
+1. Traseul benzilor în F1
+
+Benzile transportoare nu trebuie să formeze bucle dreptunghiulare care păstrează ramura de retur la nivelul inferior pe întreaga lungime a mesei.
+
+Reproiectează traseul astfel încât:
+
+* Benzile să coboare vertical în zona F1, realizând prinderea și transportul prosopului după prima pliere transversală.
+* După zona de coborâre, benzile să fie deviate printr-o rolă suplimentară și să urce din nou spre nivelul tamburului superior.
+* Ramura de retur să circule cât mai aproape de partea superioară a mesei, unde geometria permite.
+* Spațiul inferior al utilajului să rămână disponibil pentru F2, evacuare și mentenanță.
+
+Verifică tensionarea, unghiurile de înfășurare, diametrele rolelor și interferențele pe întregul traseu.
+
+2. Eliminarea tablelor din spatele benzilor verticale F1
+
+Nu consider necesară utilizarea tablelor portante în spatele benzilor verticale care formează canalul de coborâre F1.
+
+Analizează eliminarea acestora pentru a permite benzilor să se adapteze natural la grosimea prosopului și pentru reducerea frecării.
+
+Păstrează mesele portante sub benzile transportoare orizontale.
+
+Verifică dacă sunt necesare role intermediare de susținere în canalul vertical, dar nu adăuga table sau role fără o justificare funcțională.
+
+3. Masă de alimentare independentă
+
+Masa de alimentare trebuie să fie separată funcțional de transportorul principal și să aibă motor propriu.
+
+Operatorul trebuie să poată pregăti următorul prosop în timp ce prosopul anterior este procesat.
+
+Masa de alimentare va porni automat atunci când PLC-ul confirmă că zona de pliere longitudinală este disponibilă și următorul prosop poate fi introdus fără interferențe.
+
+Cerințe:
+
+* Benzi de același tip cu cele de pe masa longitudinală, dacă este posibil.
+* Transfer fără spații în care tivurile se pot agăța.
+* Sincronizarea vitezelor la transfer.
+* Detectarea prezenței prosopului.
+* Posibilitatea pregătirii următorului articol în timpul ciclului anterior.
+
+Accept creșterea justificată a lungimii totale a utilajului pentru introducerea acestei mese independente. Nu compromite funcționalitatea pentru respectarea artificială a limitei de 4 metri.
+
+4. Piepteni închiși pentru ghidarea benzilor
+
+Introdu piepteni de ghidare cu locașuri închise pentru benzile transportoare, în zonele în care există risc de deplasare laterală.
+
+Fiecare bandă trebuie să rămână pe traseul său, inclusiv la inversarea sensului de deplasare.
+
+Modelează:
+
+* Locașurile individuale ale benzilor.
+* Jocurile funcționale.
+* Muchiile rotunjite.
+* Prinderile pieptenilor.
+* Posibilitatea deschiderii sau demontării acestora pentru înlocuirea benzilor.
+
+Evită frecarea excesivă, deteriorarea benzilor și agățarea textilelor.
+
+5. Presoarele F2 trebuie reevaluate
+
+Soluția cu role pasive simple deasupra transportorului inferior poate împiedica pătrunderea prosopului pliat sub acestea.
+
+Reanalizează utilizarea presoarelor cu benzi transportoare scurte, montate pe brațe oscilante, care să realizeze atât presarea, cât și ghidarea și antrenarea prosopului.
+
+Analizează:
+
+* Presoare adaptabile gravitațional sau prin arcuri.
+* Benzile presoarelor antrenate sincronizat cu transportorul inferior.
+* Posibilitatea unei transmisii comune, fără motoare individuale inutile.
+* Funcționarea în ambele sensuri.
+* Intrarea progresivă a prosopului sub presor.
+* Adaptarea la grosimea diferită a pachetului textil.
+* Menținerea tracțiunii înainte și după al doilea pliu transversal.
+
+Compară soluția cu role simple cu cea cu benzi scurte. Alege soluția care asigură funcționalitatea cea mai bună, chiar dacă implică un număr mai mare de componente.
+
+6. Validarea modificărilor
+
+Regenerează ansamblul CAD complet și simulează:
+
+* Alimentarea succesivă a mai multor prosoape.
+* Transferul dintre masa independentă și transportorul longitudinal.
+* Coborârea prosopului în F1.
+* Prinderea acestuia după retragerea lamei.
+* Transferul către F2.
+* Pătrunderea sub presoarele cu benzi.
+* Inversarea transportorului inferior.
+* Evacuarea prosopului.
+
+Actualizează vizualizatorul HTML, fișierele STEP, GLB, BOM și auditul funcțional.
+
+Simplificarea mecanică trebuie să reducă numărul pieselor inutile și costurile de fabricație, fără să compromită fiabilitatea, tracțiunea, productivitatea sau calitatea plierii.

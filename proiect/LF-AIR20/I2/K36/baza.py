@@ -74,7 +74,7 @@ XS=(498,902)
 YB=[152+2560.5*i/13 for i in range(14)]
 
 def upper():
-    a.build()
+    a.build(tg38=True)
     for n,fam,typ,mat,code,stat,cost,note in a.ROWS:
         q=a.PARTS[n]
         orig=q.color
@@ -83,12 +83,26 @@ def upper():
             if i>=len(LANES):continue
             q=P(LANES[i]-(700+54*(i-7)),0,0)*q
             note+=f' K36: centrul X{LANES[i]}.'
+        # P09: numai caseta A, +18 mm în service. Lăsăm 0,5 mm peste cursa declarată.
+        if n in ('A_Reglaj_S_Palier','A_Reglaj_D_Palier'):
+            for z in (771,883):
+                for start,end,r in [(261,279,4.5),(261,271,8.25)]:
+                    cut=a.slot(start,end,82,z,r,5.5)
+                    q=q.cut(cut if '_S_' in n else a.reflect(cut)).clean()
+            note+=' K36: fante asimetrice Y76,5…105 între centre; service +18, reglaj ±10. Rest la lamaj 3,25.'
         if n in ('A_S_Obraz','A_D_Obraz'):
+            for z in (735,918.5):
+                cut=a.slot(277,289,108,z,16,5.5)
+                q=q.cut(cut if '_S_' in n else a.reflect(cut)).clean()
+            note+=' Degajări fus R16 extinse până la Y113,5 (centre).'
+
             # Fereastră 1060…1300 extinsă direct la 1340 pentru trecerea Y1305 Ø17.
             lo=277 if n=='A_S_Obraz' else 1111
             q=q.cut(rd(box(lo,lo+12,1240,1340,765,892),X,18)).clean()
             note+=' Fereastră 1060…1340 R18. Trecere racord DUO fără contact.'
         if n=='A_Pat':
+            q=rd(box(289,1111,135,2738.5,946,948.5),X,1.15)
+            code='2.5x822x2603.5';note+=' Atac la Y135, nemodificat la F1.'
             for x in XS:q-=rd(box(x-12,x+12,513,2097,944,951),Z,3)
             edges=[e for e in q.edges() if e.length>1500 and abs(e.center().Z-948.5)<.01 and abs(e.center().X-700)<300]
             assert len(edges)==4
@@ -96,7 +110,8 @@ def upper():
             note+=' Două canale 24×1584 pentru DUO; muchie superioară R1.'
         if n.startswith('A_Traversa_'):
             i=int(n[-2:])-1
-            q=P(0,0,-30)*q;note='Coborâtă cu 30 sub nervuri, top 916. Acces sub șei prin talpa inferioară.'
+            q=P(0,13 if i==0 else 0,-30)*q;note='Coborâtă cu 30 sub nervuri, top 916. Acces sub șei prin talpa inferioară.'
+            if i==0:note+=" P09: prima axă Y165."
             if i in (2,5,9):
                 for x in XS:q=q.cut(cz(x,YB[i],912,918,3.3),cz(x,YB[i],885,890,7))
         if n=='A_Retur_3_Pieptene':
@@ -105,8 +120,8 @@ def upper():
             code='L758×34 H9,5';note='Trei grupe 3/7/3. Joc nominal 0,75 pe cant. Monitorizați deriva.'
         put(n,q,fam,mat,code,cost,note,COL,typ,stat);PART[n].color=orig
     for x in (340,453,542,700,858,947,1060):
-        q=box(x-15,x+15,140,2726,916,946)-box(x-13,x+13,139,2727,918,944)
-        put(f'A_NervPat_{x}',q,'Nervură longitudinală','Al','RHS 30×30×2 L2586',17,'Între 14 traverse și fața de alunecare, lipire structurală de calificat.',AL)
+        q=box(x-15,x+15,152,2726,916,946)-box(x-13,x+13,151,2727,918,944)
+        put(f'A_NervPat_{x}',q,'Nervură longitudinală','Al','RHS 30×30×2 L2574',17,'Între 14 traverse și fața de alunecare, lipire structurală de calificat.',AL)
     write('AB')
 
 def duo():

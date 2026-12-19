@@ -47,6 +47,9 @@ def transport():
             arc=[c for c in q.faces() if c.geom_type==b.GeomType.CYLINDER];assert len(arc)==8
             for c in arc:check(c.area/(c.radius*51),math.pi/2)
         u.R[k]['contacte_tamburi']=count;u.R[k]['unghi']=90;u.takeup(k)
+    from service import audit
+    R['service_A_TG38']=audit(P,L,u)
+    u.R['cursa_B']['rezerve_piston']=R['service_A_TG38']['B_rezerve']
     R['AB']=u.R;print('AB',u.R);save()
 def duo():
     for x,side,d in [(498,'S',1),(902,'D',-1)]:

@@ -1,11 +1,11 @@
 modul;tip;familie;material;cod;statut;unitar_EUR;cant;suma_EUR;X;Y;Z;volum;id
 AB;COMERCIAL;Bandă 51×1,5;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;9;100.62;51.0;799.5;246.5;155540.408;B_Banda_01 | B_Banda_02 | B_Banda_03 | B_Banda_04 | B_Banda_05 | B_Banda_06 | B_Banda_07 | B_Banda_08 | B_Banda_09
 AB;COMERCIAL;Bandă 51×1,5;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;13;421.33;51.0;2729.5;246.5;450830.408;A_Banda_01 | A_Banda_02 | A_Banda_03 | A_Banda_04 | A_Banda_05 | A_Banda_06 | A_Banda_07 | A_Banda_08 | A_Banda_09 | A_Banda_10 | A_Banda_11 | A_Banda_12 | A_Banda_13
-AB;COMERCIAL;Cilindru dublu efect;ansamblu;D40-C32;REZERVARE;98;1;98.0;62.0;90.0;62.0;268115.7349;G_Cilindru_rezerva
+AB;COMERCIAL;Cilindru dublu efect;ansamblu;D40-C30 TG38;REZERVARE;98;1;98.0;62.0;90.0;62.0;270629.0091;G_Cilindru_rezerva
 AB;COMERCIAL;Motoreductor cu encoder;ansamblu;MR-A D18 i8;REZERVARE;375;1;375.0;108.0;100.0;258.0;1886475.5211;A_Motor_rezerva
 AB;COMERCIAL;Motoreductor cu encoder;ansamblu;MR-B D18 i8;REZERVARE;375;1;375.0;108.0;100.0;258.0;1886475.5211;B_Motor_rezerva
 AB;COMERCIAL;Rulment radial;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;16;156.8;12.0;42.0;42.0;12389.8765;A_T1_S_Rulment | A_T1_D_Rulment | A_T2_S_Rulment | A_T2_D_Rulment | A_T3_S_Rulment | A_T3_D_Rulment | A_T4_S_Rulment | A_T4_D_Rulment | B_T1_S_Rulment | B_T1_D_Rulment | B_T2_S_Rulment | B_T2_D_Rulment | B_T3_S_Rulment | B_T3_D_Rulment | B_T4_S_Rulment | B_T4_D_Rulment
-AB;COMERCIAL;Tijă și piston;C45;D12 M10 D40;REZERVARE;;1;;40.0;119.0;40.0;40812.4302;B_Tija
+AB;COMERCIAL;Tijă și piston;C45;D12 M10x1,25 D40;REZERVARE;;1;;40.0;119.0;40.0;40812.4302;B_Tija
 AB;PROPRIU;Bolț anticuplu;C45;D12-M10 L34;PROIECT;7;2;14.0;34.0;16.0;16.0;3484.0263;A_Bolt_reactie | B_Bolt_reactie
 AB;PROPRIU;Bucșă de ghidare;bronz;D22x16x44 D;PROIECT;11;2;22.0;22.0;44.0;22.0;7527.1144;B_D_Bucsa_1 | B_D_Bucsa_2
 AB;PROPRIU;Bucșă de ghidare;bronz;D22x16x44 S;PROIECT;11;2;22.0;22.0;44.0;22.0;7879.1144;B_S_Bucsa_1 | B_S_Bucsa_2
@@ -15,12 +15,12 @@ AB;PROPRIU;Fus motor;C45;D54-25-20-18 L168;PROIECT;35;2;70.0;168.0;54.0;54.0;913
 AB;PROPRIU;Ghidaj rectificat;C45;D16x114;PROIECT;9;4;36.0;16.0;114.0;16.0;22921.06;G_S_Ghidaj_1_Bara | G_S_Ghidaj_2_Bara | G_D_Ghidaj_1_Bara | G_D_Ghidaj_2_Bara
 AB;PROPRIU;Manta tambur;Al;60x3 L816;PROIECT;24;8;192.0;816.0;60.0;60.0;438365.2725;A_T1_Tambur | A_T2_Tambur | A_T3_Tambur | A_T4_Tambur | B_T1_Tambur | B_T2_Tambur | B_T3_Tambur | B_T4_Tambur
 AB;PROPRIU;Nervură contrapat;Al;RHS 30x30x2 L824;PROIECT;6;4;24.0;824.0;30.0;30.0;178917.3788;A_Nervura_1 | A_Nervura_2 | B_Nervura_1 | B_Nervura_2
-AB;PROPRIU;Nervură longitudinală;Al;RHS 30×30×2 L2586;"Studiu; toleranțe deschise";17;7;119.0;30.0;2586.0;30.0;579264.0;A_NervPat_340 | A_NervPat_453 | A_NervPat_542 | A_NervPat_700 | A_NervPat_858 | A_NervPat_947 | A_NervPat_1060
-AB;PROPRIU;Obraz lateral;Al;10x2746.5x253;PROIECT;92;2;184.0;10.0;2746.5;253.0;4515537.4868;A_S_Obraz | A_D_Obraz
+AB;PROPRIU;Nervură longitudinală;Al;RHS 30×30×2 L2574;"Studiu; toleranțe deschise";17;7;119.0;30.0;2574.0;30.0;576576.0;A_NervPat_340 | A_NervPat_453 | A_NervPat_542 | A_NervPat_700 | A_NervPat_858 | A_NervPat_947 | A_NervPat_1060
+AB;PROPRIU;Obraz lateral;Al;10x2746.5x253;PROIECT;92;2;184.0;10.0;2746.5;253.0;4510097.4868;A_S_Obraz | A_D_Obraz
 AB;PROPRIU;Obraz lateral;Al;10x816.5x238;PROIECT;34;2;68.0;10.0;816.5;238.0;1363607.5264;B_S_Obraz | B_D_Obraz
 AB;PROPRIU;Opritor axial;C45;D25x4;PROIECT;2.5;14;35.0;4.0;25.0;25.0;1705.068;A_T1_S_Opritor | A_T1_D_Opritor | A_T2_S_Opritor | A_T2_D_Opritor | A_T3_S_Opritor | A_T3_D_Opritor | A_T4_D_Opritor | B_T1_S_Opritor | B_T1_D_Opritor | B_T2_S_Opritor | B_T2_D_Opritor | B_T3_D_Opritor | B_T4_S_Opritor | B_T4_D_Opritor
 AB;PROPRIU;Opritor axial;C45;D26x4;PROIECT;2.5;2;5.0;4.0;26.0;26.0;1865.2892;A_T4_S_Opritor | B_T3_S_Opritor
-AB;PROPRIU;Pat de alunecare;Al;2.5x822x2612.5;PROIECT;90;1;90.0;822.0;2612.5;2.5;5176334.2472;A_Pat
+AB;PROPRIU;Pat de alunecare;Al;2.5x822x2603.5;PROIECT;90;1;90.0;822.0;2603.5;2.5;5157839.2472;A_Pat
 AB;PROPRIU;Pat de alunecare;Al;2.5x822x682.5;PROIECT;25;1;25.0;822.0;682.5;2.5;1401604.3297;B_Pat
 AB;PROPRIU;Patină B;Al;28x54x67;PROIECT;16;4;64.0;28.0;54.0;67.0;55301.3484;B_S_Sanie_1 | B_S_Sanie_2 | B_D_Sanie_1 | B_D_Sanie_2
 AB;PROPRIU;Patină retur;POM;L814x34 H4;PROIECT;9;2;18.0;814.0;34.0;4.0;108181.5357;A_Retur_1_Patina | A_Retur_2_Patina
@@ -28,8 +28,10 @@ AB;PROPRIU;Pieptene retur;POM;L490x34 H9.5;PROIECT;18;1;18.0;490.0;34.0;9.5;6673
 AB;PROPRIU;Pieptene retur;POM;L758×34 H9,5;PROIECT;18;1;18.0;758.0;34.0;9.5;103322.9052;A_Retur_3_Pieptene
 AB;PROPRIU;Portlagăre dublu;Al;16x60x239 FD;PROIECT;26;2;52.0;16.0;60.0;239.0;182504.8545;A_Canal_D_Palier | B_Canal_D_Palier
 AB;PROPRIU;Portlagăre dublu;Al;16x60x239 FS;PROIECT;26;2;52.0;16.0;60.0;239.0;181884.39;A_Canal_S_Palier | B_Canal_S_Palier
-AB;PROPRIU;Portlagăre dublu;Al;16x60x239 RD;PROIECT;26;2;52.0;16.0;60.0;239.0;174044.8545;A_Reglaj_D_Palier | B_Reglaj_D_Palier
-AB;PROPRIU;Portlagăre dublu;Al;16x60x239 RS;PROIECT;26;2;52.0;16.0;60.0;239.0;172324.8325;A_Reglaj_S_Palier | B_Reglaj_S_Palier
+AB;PROPRIU;Portlagăre dublu;Al;16x60x239 RD;PROIECT;26;1;26.0;16.0;60.0;239.0;170449.3545;A_Reglaj_D_Palier
+AB;PROPRIU;Portlagăre dublu;Al;16x60x239 RD;PROIECT;26;1;26.0;16.0;60.0;239.0;174044.8545;B_Reglaj_D_Palier
+AB;PROPRIU;Portlagăre dublu;Al;16x60x239 RS;PROIECT;26;1;26.0;16.0;60.0;239.0;168729.3325;A_Reglaj_S_Palier
+AB;PROPRIU;Portlagăre dublu;Al;16x60x239 RS;PROIECT;26;1;26.0;16.0;60.0;239.0;172324.8325;B_Reglaj_S_Palier
 AB;PROPRIU;Reazem bară;S235;28x18x35;PROIECT;5;8;40.0;28.0;18.0;35.0;14020.8853;G_S_Ghidaj_1_Fata | G_S_Ghidaj_1_Spate | G_S_Ghidaj_2_Fata | G_S_Ghidaj_2_Spate | G_D_Ghidaj_1_Fata | G_D_Ghidaj_1_Spate | G_D_Ghidaj_2_Fata | G_D_Ghidaj_2_Spate
 AB;PROPRIU;Reazem superior LFM;Al;23x54x5;PROIECT;3;2;6.0;23.0;54.0;5.0;6210.0;A_S_Umar_LFM | A_D_Umar_LFM
 AB;PROPRIU;Soclu ghidaj;S235;28x12x610;PROIECT;12;2;24.0;28.0;610.0;12.0;204960.0;G_S_Baza | G_D_Baza
@@ -46,7 +48,7 @@ AB;PROPRIU;Traversă retur;Al;RHS 35x12x2 L798;PROIECT;5;1;5.0;798.0;35.0;12.0;1
 AB;PROPRIU;Traversă retur;Al;RHS 35x12x2 L824;PROIECT;5;3;15.0;824.0;35.0;12.0;136069.3788;A_Retur_1_Traversa | A_Retur_2_Traversa | A_Retur_3_Traversa
 AB;STANDARD;Contrapiuliță;oțel;M8;NOMINAL;0.09;4;0.36;13.0;6.5;15.0111;624.6033;A_Reglaj_S_Contra | A_Reglaj_D_Contra | B_Reglaj_S_Contra | B_Reglaj_D_Contra
 AB;STANDARD;Pană paralelă;C45;6x6x60;NOMINAL;1.2;2;2.4;60.0;6.0;6.0;2114.262;A_T4_S_Pana | B_T3_S_Pana
-AB;STANDARD;Piuliță tijă;oțel;M10;NOMINAL;0.25;1;0.25;17.0;8.0;19.6299;1373.9322;B_Piulita_tija
+AB;STANDARD;Piuliță tijă;oțel;M10x1,25;NOMINAL;0.25;1;0.25;17.0;8.0;19.6299;1373.9322;B_Piulita_tija
 AB;STANDARD;Șaibă tijă;oțel;10.5x20x2;NOMINAL;0.12;1;0.12;20.0;2.0;20.0;455.1382;B_Saiba_tija
 AB;STANDARD;Șurub CHC;8.8;M6x20;NOMINAL;0.18;4;0.72;10.0;26.0;10.0;958.7833;G_Surub_1 | G_Surub_2 | G_Surub_3 | G_Surub_4
 AB;STANDARD;Șurub CHC;8.8;M8x16;NOMINAL;0.18;48;8.64;24.0;13.0;13.0;1716.4568;A_Reglaj_S_Blocare_1 | A_Reglaj_S_Blocare_2 | A_Canal_S_Blocare_1 | A_Canal_S_Blocare_2 | A_S_Picior_1_1 | A_S_Picior_1_2 | A_S_Picior_2_1 | A_S_Picior_2_2 | A_S_Picior_3_1 | A_S_Picior_3_2 | A_S_Picior_4_1 | A_S_Picior_4_2 | A_S_Picior_5_1 | A_S_Picior_5_2 | A_S_Picior_6_1 | A_S_Picior_6_2 | A_Reglaj_D_Blocare_1 | A_Reglaj_D_Blocare_2 | A_Canal_D_Blocare_1 | A_Canal_D_Blocare_2 | A_D_Picior_1_1 | A_D_Picior_1_2 | A_D_Picior_2_1 | A_D_Picior_2_2 | A_D_Picior_3_1 | A_D_Picior_3_2 | A_D_Picior_4_1 | A_D_Picior_4_2 | A_D_Picior_5_1 | A_D_Picior_5_2 | A_D_Picior_6_1 | A_D_Picior_6_2 | B_Reglaj_S_Blocare_1 | B_Reglaj_S_Blocare_2 | B_Canal_S_Blocare_1 | B_Canal_S_Blocare_2 | B_S_Patina_1_1 | B_S_Patina_1_2 | B_S_Patina_2_1 | B_S_Patina_2_2 | B_Reglaj_D_Blocare_1 | B_Reglaj_D_Blocare_2 | B_Canal_D_Blocare_1 | B_Canal_D_Blocare_2 | B_D_Patina_1_1 | B_D_Patina_1_2 | B_D_Patina_2_1 | B_D_Patina_2_2

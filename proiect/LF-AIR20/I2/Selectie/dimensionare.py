@@ -50,7 +50,7 @@ def properties(k):
 def belt(k,eps):
     q=properties(k); n,b,*_=geo[k]; w=1000*n*b; L=q['L_mont_mm'];l0=L/(1+.01*eps)
     st=8.5*w*eps;rel=6*w*eps;th=m.radians(q['infasurare_grade'])
-    service=18 if k=='C' else 10
+    service=18 if k in ('C','A') else 10
     return dict(axa=k,alungire_proc=eps,L_mont_mm=L,L0_teoretic_mm=l0,reglaj_ax_mm=(L-l0)/2,
                 retragere_service_mm=service,ramas_service_mm=service-(L-l0)/2,
                 T_static_N=st,T_relaxat_N=rel,T_relaxat_unitar_N=rel/n,

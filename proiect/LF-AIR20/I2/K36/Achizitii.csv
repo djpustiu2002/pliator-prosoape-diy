@@ -117,10 +117,10 @@ AB;G_Surub_1;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm,
 AB;G_Surub_2;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 mm în corpul rezervat.;1;10.0;26.0;10.0;958.7833
 AB;G_Surub_3;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 mm în corpul rezervat.;1;10.0;26.0;10.0;958.7833
 AB;G_Surub_4;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 mm în corpul rezervat.;1;10.0;26.0;10.0;958.7833
-AB;G_Cilindru_rezerva;Cilindru dublu efect;COMERCIAL;ansamblu;D40-C32;REZERVARE;98;Rezervare funcțională, Ø40, piston 24, cursă utilă impusă 24. 4 M6 pe pătrat 46 și racorduri ipotetice.;1;62.0;90.0;62.0;268115.7349
-AB;B_Tija;Tijă și piston;COMERCIAL;C45;D12 M10 D40;REZERVARE;;"Inclusă în estimarea cilindrului G; fără etanșări. Mișcare b spre -Y.";1;40.0;119.0;40.0;40812.4302
+AB;G_Cilindru_rezerva;Cilindru dublu efect;COMERCIAL;ansamblu;D40-C30 TG38;REZERVARE;98;Rezervare funcțională, nu OEM. Ø40, cursă 30, util 24, 4 M6 TG38. Capace, adâncimi, porturi și lungime neconfirmate.;1;62.0;90.0;62.0;270629.0091
+AB;B_Tija;Tijă și piston;COMERCIAL;C45;D12 M10x1,25 D40;REZERVARE;;"Inclusă în estimarea cilindrului G; fără etanșări. Mișcare b spre -Y.";1;40.0;119.0;40.0;40812.4302
 AB;B_Saiba_tija;Șaibă tijă;STANDARD;oțel;10.5x20x2;NOMINAL;0.12;Pe fața interioară a traversei.;1;20.0;2.0;20.0;455.1382
-AB;B_Piulita_tija;Piuliță tijă;STANDARD;oțel;M10;NOMINAL;0.25;Șaibă și blocare filet la montaj. Contra dezaxării se verifică un cap flotant real.;1;17.0;8.0;19.6299;1373.9322
+AB;B_Piulita_tija;Piuliță tijă;STANDARD;oțel;M10x1,25;NOMINAL;0.25;Șaibă și blocare filet la montaj. Contra dezaxării se verifică un cap flotant real.;1;17.0;8.0;19.6299;1373.9322
 DUO;D_Cot_498;Racord de alimentare;COMERCIAL;Inox;ID13 OD17 bloc 24;REZERVARE;20;Gabarit cu canal în L, necesită uniune demontabilă reală și racord exterior.;1;305.0;24.0;24.0;36991.6245
 DUO;D_CHC_498_2;Șurub CHC;STANDARD;A2;ISO 4762 M6×12;Nominal;0.3;În traversă, acces Ø14 dedesubt, angajare 10.;1;10.0;10.0;18.0;732.5886
 DUO;D_CHC_498_5;Șurub CHC;STANDARD;A2;ISO 4762 M6×12;Nominal;0.3;În traversă, acces Ø14 dedesubt, angajare 10.;1;10.0;10.0;18.0;732.5886

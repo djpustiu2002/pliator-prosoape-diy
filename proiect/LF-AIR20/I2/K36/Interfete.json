@@ -16,7 +16,131 @@
     "min_patina_scan_01": 37.0,
     "joc_liber_Z": 5.0
   },
-  "W700_sha": "db8bece69a7aced9922287a8ec0479e8c1ce499a18a8c9177d98dc7595980486",
+  "W700_sha": "876d702a34c7629b13df0d588e21a4711f93ccbee6be8aa7280867fb47bab927",
+  "service_A_TG38": {
+    "translation_Y": [
+      -10,
+      18
+    ],
+    "numai_service": [
+      10,
+      18
+    ],
+    "fixe": 753,
+    "mobile": 25,
+    "perechi": 18825,
+    "controale": [
+      [
+        "A_Reglaj_D_Impingere",
+        "A_Reglaj_D_Contra",
+        0.0
+      ],
+      [
+        "A_Reglaj_D_Impingere",
+        "A_Reglaj_D_Tachet",
+        0.0
+      ],
+      [
+        "A_Reglaj_D_Palier",
+        "A_Reglaj_D_Blocare_1",
+        0.0
+      ],
+      [
+        "A_Reglaj_D_Palier",
+        "A_Reglaj_D_Blocare_2",
+        0.0
+      ],
+      [
+        "A_Reglaj_S_Impingere",
+        "A_Reglaj_S_Contra",
+        0.0
+      ],
+      [
+        "A_Reglaj_S_Impingere",
+        "A_Reglaj_S_Tachet",
+        0.0
+      ],
+      [
+        "A_Reglaj_S_Palier",
+        "A_Reglaj_S_Blocare_1",
+        0.0
+      ],
+      [
+        "A_Reglaj_S_Palier",
+        "A_Reglaj_S_Blocare_2",
+        0.0
+      ],
+      [
+        "A_T1_D_Fus",
+        "A_D_Obraz",
+        0.0
+      ],
+      [
+        "A_T1_D_Surub",
+        "A_D_Obraz",
+        0.0
+      ],
+      [
+        "A_T1_S_Fus",
+        "A_S_Obraz",
+        0.0
+      ],
+      [
+        "A_T1_S_Surub",
+        "A_S_Obraz",
+        0.0
+      ],
+      [
+        "A_T1_Tambur",
+        "A_Pat",
+        0.0
+      ],
+      [
+        "A_T4_D_Fus",
+        "A_D_Obraz",
+        0.0
+      ],
+      [
+        "A_T4_D_Surub",
+        "A_D_Obraz",
+        0.0
+      ],
+      [
+        "A_T4_S_Fus",
+        "A_S_Obraz",
+        0.0
+      ]
+    ],
+    "distante_maturate_mm": {
+      "A_Pat": 5.68402,
+      "A_Traversa_01": 9.854405,
+      "A_NervPat_340": 9.0,
+      "A_NervPat_700": 9.0
+    },
+    "limite": "Benzi A excluse în service; filete netede. Corpuri rigide. Nicio confirmare OEM sau de manevrare.",
+    "B_TG38_XZ": [
+      [
+        681.0,
+        810.0
+      ],
+      [
+        681.0,
+        848.0
+      ],
+      [
+        719.0,
+        810.0
+      ],
+      [
+        719.0,
+        848.0
+      ]
+    ],
+    "B_rezerve": [
+      3.0,
+      3.0
+    ]
+  },
   "AB": {
     "A": {
       "contacte_tamburi": 52,
@@ -31,9 +155,9 @@
           20
         ],
         "solide_deplasate": 25,
-        "perechi_OCC": 31,
+        "perechi_OCC": 30,
         "interferente_extreme_fara_benzi": 0,
-        "garda_min_pat_manta": 5.063879
+        "garda_min_pat_manta": 11.171921
       }
     },
     "B": {
@@ -75,8 +199,8 @@
       "pozitii_masurate_fanta": 25,
       "contacte_opritoare_per_capat": 4,
       "rezerve_piston": [
-        3,
-        5
+        3.0,
+        3.0
       ],
       "distanta_grupuri_A_B_min": 10.0,
       "distanta_cota_retur_baza": 3.0
@@ -118,7 +242,7 @@
     "duze_D1_4": 32,
     "garda_Z_la_benzi": 1.0
   },
-  "joc_nervuri_T1": 15.0,
+  "joc_nervuri_T1": 27.0,
   "joc_nervuri_T2": 5.5,
   "reglaj": {
     "perechi_relative": 54427,
@@ -247,5 +371,5 @@
     "min_patina_scan_01": 37.0,
     "joc_liber_Z": 5.0
   },
-  "W500_sha": "d5c275b4709cb69d0b8165b371c4680b8baa0587355ee8cc9e0aeb0dc7517817"
+  "W500_sha": "a5c93ed2e1726a616ac975edeff345a73aea54947f8d1717255bff9e56abe243"
 }

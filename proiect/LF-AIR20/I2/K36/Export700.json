@@ -1,7 +1,7 @@
 {
   "format": 700,
   "step": "ATF-01_C380-I2_W700.step",
-  "sha256": "db8bece69a7aced9922287a8ec0479e8c1ce499a18a8c9177d98dc7595980486",
+  "sha256": "876d702a34c7629b13df0d588e21a4711f93ccbee6be8aa7280867fb47bab927",
   "solide": 791,
   "limite": [
     143.0,
@@ -27,7 +27,7 @@
     },
     "AB": {
       "sursa": "AB.step",
-      "sha256": "929a27003cd00c4ee4ec810e3cab8372d6e9350ba4b9f7365b0321bcaacfc037",
+      "sha256": "d7ebd59627bd6f79312c296f308353032e9d681d4b4b5a6cea0c9234691f8dcc",
       "solide": 266,
       "limite": [
         143.0,

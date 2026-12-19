@@ -1,5 +1,9 @@
 # ATF-01 · C380-I2 · proiect în lucru
 
+**P09 · referință anterioară corecțiilor cerute pentru [K36R](K36R/Cerinte.txt).** [STEP W700](K36/ATF-01_C380-I2_W700.step.xz) · [STEP W500](K36/ATF-01_C380-I2_W500.step.xz) · [GLB](K36/C380-I2.glb.xz) · [vizualizator](K36/ATF-01.html.xz) · [secțiunea F1/C](K36/Vederi/01_F1_C.svg) · [secțiunea LF/A/B](K36/Vederi/02_LF_AB.svg) · [audit geometric](K36/Sinteza.json) · [BOM](K36/BOM_grupat.csv).
+
+P09 păstrează buclele dreptunghiulare, contrapaturile verticale, masa comună și rolele libere, exclusiv pentru comparație. [Verificarea service A](K36/service.py) pe [STEP recitit](K36/Interfete.json) acoperă deplasarea rigidă −10…+18 mm, fără benzi: 25 corpuri mobile, 18.825 perechi, 16 controale detaliate. Față de tambur: pat 5,68 mm, prima traversă 9,85 mm. La alungire ipotetică 0,5%, [retragerea necesară](Selectie/Tensionare.csv) 14,66 mm lasă 3,34 mm. Traversa nouă B are 4 × Ø6,6 pe pătrat 38, rezerve 3/3 la cursă utilă 24 din 30. Nu reprezintă un cilindru OEM calificat. Controlul static a fost repetat pe ambele STEP, fără interferențe la repaus. Rezultatele nu se transferă variantei K36R.
+
 Bază: [C380-M](../README.md) și [I1](../I1/README.md). [Cerințele integrale](Cerinte.txt) sunt obiective, nu rezultate. W500: 500 × 900, numai F1. W700: 700 × 1400, F1 apoi F2. Lungime fixă maximă 4 m. Exclusiv verificări offline; nu se comandă piese și nu se pune în funcțiune.
 
 **Punct de recuperare 01.** [Generatorul reglajului](LFM/model_i2.py), [cotele de interfață](LFM/interfata.json) și [registrul CAD](LFM/Repere.csv) fixează baza mecanică în coordonatele vechi. Acesta nu este încă utilajul compact. În directorul LFM: `python -B model_i2.py` cu build123d, numpy și trimesh; sursele din I1 trebuie păstrate.

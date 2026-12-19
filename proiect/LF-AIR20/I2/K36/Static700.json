@@ -1385,7 +1385,7 @@
       "index": 86,
       "occurrenceId": "o1.2.58",
       "label": "A_Reglaj_S_Palier",
-      "volumeMm3": 172324.833,
+      "volumeMm3": 168729.333,
       "bboxMinMm": [
         262.0,
         65.0,
@@ -1753,7 +1753,7 @@
       "index": 109,
       "occurrenceId": "o1.2.81",
       "label": "A_S_Obraz",
-      "volumeMm3": 4515537.487,
+      "volumeMm3": 4510097.487,
       "bboxMinMm": [
         278.0,
         45.0,
@@ -1849,7 +1849,7 @@
       "index": 115,
       "occurrenceId": "o1.2.87",
       "label": "A_Reglaj_D_Palier",
-      "volumeMm3": 174044.855,
+      "volumeMm3": 170449.355,
       "bboxMinMm": [
         1122.0,
         65.0,
@@ -2217,7 +2217,7 @@
       "index": 138,
       "occurrenceId": "o1.2.110",
       "label": "A_D_Obraz",
-      "volumeMm3": 4515537.487,
+      "volumeMm3": 4510097.487,
       "bboxMinMm": [
         1112.0,
         45.0,
@@ -2233,10 +2233,10 @@
       "index": 139,
       "occurrenceId": "o1.2.111",
       "label": "A_Pat",
-      "volumeMm3": 5176334.247,
+      "volumeMm3": 5157839.247,
       "bboxMinMm": [
         289.0,
-        126.0,
+        135.0,
         946.0
       ],
       "bboxMaxMm": [
@@ -2252,12 +2252,12 @@
       "volumeMm3": 162437.379,
       "bboxMinMm": [
         288.0,
-        139.5,
+        152.5,
         886.0
       ],
       "bboxMaxMm": [
         1112.0,
-        164.5,
+        177.5,
         916.0
       ]
     },
@@ -4459,14 +4459,14 @@
       "label": "G_Surub_1",
       "volumeMm3": 958.783,
       "bboxMinMm": [
-        672.0,
+        676.0,
         3222.0,
-        801.0
+        805.0
       ],
       "bboxMaxMm": [
-        682.0,
+        686.0,
         3248.0,
-        811.0
+        815.0
       ]
     },
     {
@@ -4475,14 +4475,14 @@
       "label": "G_Surub_2",
       "volumeMm3": 958.783,
       "bboxMinMm": [
-        718.0,
+        714.0,
         3222.0,
-        801.0
+        805.0
       ],
       "bboxMaxMm": [
-        728.0,
+        724.0,
         3248.0,
-        811.0
+        815.0
       ]
     },
     {
@@ -4491,14 +4491,14 @@
       "label": "G_Surub_3",
       "volumeMm3": 958.783,
       "bboxMinMm": [
-        718.0,
+        714.0,
         3222.0,
-        847.0
+        843.0
       ],
       "bboxMaxMm": [
-        728.0,
+        724.0,
         3248.0,
-        857.0
+        853.0
       ]
     },
     {
@@ -4507,14 +4507,14 @@
       "label": "G_Surub_4",
       "volumeMm3": 958.783,
       "bboxMinMm": [
-        672.0,
+        676.0,
         3222.0,
-        847.0
+        843.0
       ],
       "bboxMaxMm": [
-        682.0,
+        686.0,
         3248.0,
-        857.0
+        853.0
       ]
     },
     {
@@ -4537,7 +4537,7 @@
       "index": 283,
       "occurrenceId": "o1.2.255",
       "label": "G_Cilindru_rezerva",
-      "volumeMm3": 268115.735,
+      "volumeMm3": 270629.009,
       "bboxMinMm": [
         669.0,
         3140.0,
@@ -4617,10 +4617,10 @@
       "index": 288,
       "occurrenceId": "o1.2.260",
       "label": "A_NervPat_340",
-      "volumeMm3": 579264.0,
+      "volumeMm3": 576576.0,
       "bboxMinMm": [
         325.0,
-        140.0,
+        152.0,
         916.0
       ],
       "bboxMaxMm": [
@@ -4633,10 +4633,10 @@
       "index": 289,
       "occurrenceId": "o1.2.261",
       "label": "A_NervPat_453",
-      "volumeMm3": 579264.0,
+      "volumeMm3": 576576.0,
       "bboxMinMm": [
         438.0,
-        140.0,
+        152.0,
         916.0
       ],
       "bboxMaxMm": [
@@ -4649,10 +4649,10 @@
       "index": 290,
       "occurrenceId": "o1.2.262",
       "label": "A_NervPat_542",
-      "volumeMm3": 579264.0,
+      "volumeMm3": 576576.0,
       "bboxMinMm": [
         527.0,
-        140.0,
+        152.0,
         916.0
       ],
       "bboxMaxMm": [
@@ -4665,10 +4665,10 @@
       "index": 291,
       "occurrenceId": "o1.2.263",
       "label": "A_NervPat_700",
-      "volumeMm3": 579264.0,
+      "volumeMm3": 576576.0,
       "bboxMinMm": [
         685.0,
-        140.0,
+        152.0,
         916.0
       ],
       "bboxMaxMm": [
@@ -4681,10 +4681,10 @@
       "index": 292,
       "occurrenceId": "o1.2.264",
       "label": "A_NervPat_858",
-      "volumeMm3": 579264.0,
+      "volumeMm3": 576576.0,
       "bboxMinMm": [
         843.0,
-        140.0,
+        152.0,
         916.0
       ],
       "bboxMaxMm": [
@@ -4697,10 +4697,10 @@
       "index": 293,
       "occurrenceId": "o1.2.265",
       "label": "A_NervPat_947",
-      "volumeMm3": 579264.0,
+      "volumeMm3": 576576.0,
       "bboxMinMm": [
         932.0,
-        140.0,
+        152.0,
         916.0
       ],
       "bboxMaxMm": [
@@ -4713,10 +4713,10 @@
       "index": 294,
       "occurrenceId": "o1.2.266",
       "label": "A_NervPat_1060",
-      "volumeMm3": 579264.0,
+      "volumeMm3": 576576.0,
       "bboxMinMm": [
         1045.0,
-        140.0,
+        152.0,
         916.0
       ],
       "bboxMaxMm": [

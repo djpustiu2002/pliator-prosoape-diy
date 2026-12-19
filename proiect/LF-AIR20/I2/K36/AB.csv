@@ -56,7 +56,7 @@ A_Reglaj_S_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta
 A_Reglaj_S_Tachet;Tachet reglaj;PROPRIU;Al;16x16x26 M8;PROIECT;4;Sudat pe obraz. Împinge simultan ambele role de capăt.
 A_Reglaj_S_Impingere;Șurub CHC;STANDARD;8.8;M8x70;NOMINAL;0.18;M8, cap exterior, împingere pe cant. Recalare prin contrapiuliță.
 A_Reglaj_S_Contra;Contrapiuliță;STANDARD;oțel;M8;NOMINAL;0.09;Desfaceți înaintea detensionării.
-A_Reglaj_S_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 RS;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+A_Reglaj_S_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 RS;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat. K36: fante asimetrice Y76,5…105 între centre; service +18, reglaj ±10. Rest la lamaj 3,25."
 A_Canal_S_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
 A_Canal_S_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
 A_Canal_S_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 FS;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
@@ -79,13 +79,13 @@ A_S_Talpa_5;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe band
 A_S_Picior_6_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
 A_S_Picior_6_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
 A_S_Talpa_6;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
-A_S_Obraz;Obraz lateral;PROPRIU;Al;10x2746.5x253;PROIECT;92;Decupaj apă / frezare. Tarodări M8 nominale. Alezați în pereche după asamblarea traverselor. Fereastră 1060…1340 R18. Trecere racord DUO fără contact.
+A_S_Obraz;Obraz lateral;PROPRIU;Al;10x2746.5x253;PROIECT;92;Decupaj apă / frezare. Tarodări M8 nominale. Alezați în pereche după asamblarea traverselor. Degajări fus R16 extinse până la Y113,5 (centre). Fereastră 1060…1340 R18. Trecere racord DUO fără contact.
 A_Reglaj_D_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
 A_Reglaj_D_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
 A_Reglaj_D_Tachet;Tachet reglaj;PROPRIU;Al;16x16x26 M8;PROIECT;4;Sudat pe obraz. Împinge simultan ambele role de capăt.
 A_Reglaj_D_Impingere;Șurub CHC;STANDARD;8.8;M8x70;NOMINAL;0.18;M8, cap exterior, împingere pe cant. Recalare prin contrapiuliță.
 A_Reglaj_D_Contra;Contrapiuliță;STANDARD;oțel;M8;NOMINAL;0.09;Desfaceți înaintea detensionării.
-A_Reglaj_D_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 RD;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+A_Reglaj_D_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 RD;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat. K36: fante asimetrice Y76,5…105 între centre; service +18, reglaj ±10. Rest la lamaj 3,25."
 A_Canal_D_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
 A_Canal_D_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
 A_Canal_D_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 FD;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
@@ -108,9 +108,9 @@ A_D_Talpa_5;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe band
 A_D_Picior_6_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
 A_D_Picior_6_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
 A_D_Talpa_6;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
-A_D_Obraz;Obraz lateral;PROPRIU;Al;10x2746.5x253;PROIECT;92;Decupaj apă / frezare. Tarodări M8 nominale. Alezați în pereche după asamblarea traverselor. Fereastră 1060…1340 R18. Trecere racord DUO fără contact.
-A_Pat;Pat de alunecare;PROPRIU;Al;2.5x822x2612.5;PROIECT;90;"Canturi de atac și ieșire R1,15 fără bavuri; finisaj dur. Fixare pe dedesubt, fără capete pe traseu. Două canale 24×1584 pentru DUO; muchie superioară R1."
-A_Traversa_01;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Coborâtă cu 30 sub nervuri, top 916. Acces sub șei prin talpa inferioară.
+A_D_Obraz;Obraz lateral;PROPRIU;Al;10x2746.5x253;PROIECT;92;Decupaj apă / frezare. Tarodări M8 nominale. Alezați în pereche după asamblarea traverselor. Degajări fus R16 extinse până la Y113,5 (centre). Fereastră 1060…1340 R18. Trecere racord DUO fără contact.
+A_Pat;Pat de alunecare;PROPRIU;Al;2.5x822x2603.5;PROIECT;90;"Canturi de atac și ieșire R1,15 fără bavuri; finisaj dur. Fixare pe dedesubt, fără capete pe traseu. Atac la Y135, nemodificat la F1. Două canale 24×1584 pentru DUO; muchie superioară R1."
+A_Traversa_01;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Coborâtă cu 30 sub nervuri, top 916. Acces sub șei prin talpa inferioară. P09: prima axă Y165.
 A_Traversa_02;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Coborâtă cu 30 sub nervuri, top 916. Acces sub șei prin talpa inferioară.
 A_Traversa_03;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Coborâtă cu 30 sub nervuri, top 916. Acces sub șei prin talpa inferioară.
 A_Traversa_04;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Coborâtă cu 30 sub nervuri, top 916. Acces sub șei prin talpa inferioară.
@@ -253,15 +253,15 @@ G_Surub_2;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 
 G_Surub_3;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 mm în corpul rezervat.
 G_Surub_4;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 mm în corpul rezervat.
 G_Traversa_cilindru;Traversă actuator;PROPRIU;S235;80x12x700;PROIECT;12;Sudată la cei doi montanți de pe soclurile fixe.
-G_Cilindru_rezerva;Cilindru dublu efect;COMERCIAL;ansamblu;D40-C32;REZERVARE;98;Rezervare funcțională, Ø40, piston 24, cursă utilă impusă 24. 4 M6 pe pătrat 46 și racorduri ipotetice.
-B_Tija;Tijă și piston;COMERCIAL;C45;D12 M10 D40;REZERVARE;;"Inclusă în estimarea cilindrului G; fără etanșări. Mișcare b spre -Y."
+G_Cilindru_rezerva;Cilindru dublu efect;COMERCIAL;ansamblu;D40-C30 TG38;REZERVARE;98;Rezervare funcțională, nu OEM. Ø40, cursă 30, util 24, 4 M6 TG38. Capace, adâncimi, porturi și lungime neconfirmate.
+B_Tija;Tijă și piston;COMERCIAL;C45;D12 M10x1,25 D40;REZERVARE;;"Inclusă în estimarea cilindrului G; fără etanșări. Mișcare b spre -Y."
 B_Traversa_forta;Traversă de forță;PROPRIU;Al;RHS 30x80x4 L824;PROIECT;11;Sudată între obraze, acces tubular Ø28 dinspre F1. Alezaj Ø11, strângere pe umăr.
 B_Saiba_tija;Șaibă tijă;STANDARD;oțel;10.5x20x2;NOMINAL;0.12;Pe fața interioară a traversei.
-B_Piulita_tija;Piuliță tijă;STANDARD;oțel;M10;NOMINAL;0.25;Șaibă și blocare filet la montaj. Contra dezaxării se verifică un cap flotant real.
-A_NervPat_340;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2586;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
-A_NervPat_453;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2586;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
-A_NervPat_542;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2586;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
-A_NervPat_700;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2586;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
-A_NervPat_858;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2586;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
-A_NervPat_947;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2586;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
-A_NervPat_1060;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2586;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
+B_Piulita_tija;Piuliță tijă;STANDARD;oțel;M10x1,25;NOMINAL;0.25;Șaibă și blocare filet la montaj. Contra dezaxării se verifică un cap flotant real.
+A_NervPat_340;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2574;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
+A_NervPat_453;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2574;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
+A_NervPat_542;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2574;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
+A_NervPat_700;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2574;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
+A_NervPat_858;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2574;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
+A_NervPat_947;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2574;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.
+A_NervPat_1060;Nervură longitudinală;PROPRIU;Al;RHS 30×30×2 L2574;"Studiu; toleranțe deschise";17;Între 14 traverse și fața de alunecare, lipire structurală de calificat.

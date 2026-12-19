@@ -211,28 +211,29 @@ def guides():
         top=rd(box(350,390,3242,3282,692,869),Z,4.5)-rd(box(353,387,3245,3279,691,870),Z,1.5)
         emit(name+'Stalp',put(top),'Stâlp actuator',C_ST,ST,'RHS 40x40x3 L177',5,'Sudat pe talpă și traversa fixă; levier vertical 137.')
 
-def cylinder():
+def cylinder(tg38=False):
     # Corp fix, tijă cu piston unic în mișcare -Y. Opritoarele de cadru au întâietate.
     z=829; q=rd(box(669,731,3140,3230,798,860),Y,6)
-    q-=cy(700,3139,3160,z,6); q-=cy(700,3159,3215,z,20)
-    for yy in (3160.5,3212.5):
+    q-=cy(700,3139,3160,z,6); q-=cy(700,3159,3213 if tg38 else 3215,z,20)
+    for yy in (3160.5,3211.5 if tg38 else 3212.5):
         q-=cz(700,yy,844,861,1.2);q-=cz(700,yy,852,861,4.8)
     f=box(350,1050,3230,3242,789,869)
-    for i,(dx,dz) in enumerate(((-23,-23),(23,-23),(23,23),(-23,23))):
+    d=19 if tg38 else 23
+    for i,(dx,dz) in enumerate(((-d,-d),(d,-d),(d,d),(-d,d))):
         x=700+dx; h=z+dz
         f-=cy(x,3229,3243,h,3.3);q-=cy(x,3218,3231,h,3)
         addbolt(f'G_Surub_{i+1}',cap((x,3242,h),(0,-1,0),6,20),6,20,'Consolă cilindru 12 mm, 8 mm în corpul rezervat.')
     emit('G_Traversa_cilindru',f,'Traversă actuator',C_ST,ST,'80x12x700',12,'Sudată la cei doi montanți de pe soclurile fixe.')
-    emit('G_Cilindru_rezerva',q,'Cilindru dublu efect',C_MOT,'ansamblu','D40-C32',98,'Rezervare funcțională, Ø40, piston 24, cursă utilă impusă 24. 4 M6 pe pătrat 46 și racorduri ipotetice.',COM,'REZERVARE')
-    # Piston y3186…3210 la deschis, 3162…3186 la închis; 3 și 5 mm de gardă.
+    emit('G_Cilindru_rezerva',q,'Cilindru dublu efect',C_MOT,'ansamblu','D40-C30 TG38' if tg38 else 'D40-C32',98,'Rezervare funcțională, nu OEM. Ø40, cursă 30, util 24, 4 M6 TG38. Capace, adâncimi, porturi și lungime neconfirmate.' if tg38 else 'Rezervare funcțională, Ø40, piston 24, cursă utilă impusă 24. 4 M6 pe pătrat 46 și racorduri ipotetice.',COM,'REZERVARE')
+    # Piston y3186…3210 la deschis, 3162…3186 la închis; 3 și 5 mm de gardă (3 și 3 în varianta TG38).
     t=cy(700,3186,3210,z,20)+cy(700,3110,3186,z,6)+cy(700,3110,3114,z,9)+cy(700,3091,3110,z,5)
-    emit('B_Tija',t,'Tijă și piston',C_AX,AX,'D12 M10 D40','', 'Inclusă în estimarea cilindrului G; fără etanșări. Mișcare b spre -Y.',COM,'REZERVARE')
+    emit('B_Tija',t,'Tijă și piston',C_AX,AX,'D12 M10x1,25 D40' if tg38 else 'D12 M10 D40','', 'Inclusă în estimarea cilindrului G; fără etanșări. Mișcare b spre -Y.',COM,'REZERVARE')
     s=rhs(288,1112,3095,30,789,80,4)-cy(700,3105,3111,z,5.5)-cy(700,3079,3085,z,14)
     emit('B_Traversa_forta',s,'Traversă de forță',C_WALL,AL,'RHS 30x80x4 L824',11,'Sudată între obraze, acces tubular Ø28 dinspre F1. Alezaj Ø11, strângere pe umăr.')
     emit('B_Saiba_tija',cy(700,3104,3106,z,10)-cy(700,3103,3107,z,5.25),'Șaibă tijă',C_AX,'oțel','10.5x20x2',.12,'Pe fața interioară a traversei.',STD,'NOMINAL')
-    emit('B_Piulita_tija',nutY(700,3096,z,10,17,8),'Piuliță tijă',C_HI,'oțel','M10',.25,'Șaibă și blocare filet la montaj. Contra dezaxării se verifică un cap flotant real.',STD,'NOMINAL')
+    emit('B_Piulita_tija',nutY(700,3096,z,10,17,8),'Piuliță tijă',C_HI,'oțel','M10x1,25' if tg38 else 'M10',.25,'Șaibă și blocare filet la montaj. Contra dezaxării se verifică un cap flotant real.',STD,'NOMINAL')
 
-def build():
+def build(tg38=False):
     PARTS.clear();ROWS.clear()
     for k,(start,end,n) in SPECS.items():
         m,f=(start,end) if k=='A' else (end,start)
@@ -241,7 +242,7 @@ def build():
         motor(k,m)
         for side in ('S','D'):sidewall(k,side,m,f)
         desk(k,start,end);returns(k,n)
-    guides(); cylinder()
+    guides(); cylinder(tg38)
     return b.Compound(children=list(PARTS.values()),label='K36_Transport_AB')
 
 if __name__=='__main__':
