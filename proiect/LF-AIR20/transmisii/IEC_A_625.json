@@ -1,0 +1,47 @@
+{
+  "statut": "P. Gabarit separat, lagăre și corp simplificate. Fără autorizare de debitare.",
+  "unitati": "mm",
+  "C": 167.544779,
+  "pas_axial": 36.0,
+  "axe_Y": [
+    0,
+    167.544779,
+    335.089558
+  ],
+  "plane_X": [
+    17.75,
+    53.75
+  ],
+  "rotire_grade": 160.30964,
+  "lungime_neutra": 550,
+  "dinti_in_contact": 10.68731,
+  "joc_axial_fulii_intermediare": 8.0,
+  "joc_banda_flanc": 1.75,
+  "gauri_talpa_XY": [
+    [
+      -135,
+      -56
+    ],
+    [
+      -135,
+      56
+    ],
+    [
+      -45,
+      -56
+    ],
+    [
+      -45,
+      56
+    ]
+  ],
+  "diametru_gauri": 7,
+  "gabarit_XYZ_mm": [
+    320.0,
+    475.09,
+    181.0
+  ],
+  "componente": 15,
+  "perechi": 105,
+  "max_intersectie_mm3": 0.0
+}

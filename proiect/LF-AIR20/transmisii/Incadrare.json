@@ -1,0 +1,2016 @@
+{
+  "inlocuite": [
+    "A_M6_0",
+    "A_Imbus_0",
+    "A_M6_1",
+    "A_Imbus_1",
+    "A_M6_2",
+    "A_Imbus_2",
+    "A_M6_3",
+    "A_Imbus_3",
+    "A_NMRV040",
+    "A_IEC63_B14",
+    "A_Tub0",
+    "A_Prindere0",
+    "A_Cap0",
+    "A_Saiba0",
+    "A_Nuca0",
+    "A_Tub1",
+    "A_Prindere1",
+    "A_Cap1",
+    "A_Saiba1",
+    "A_Nuca1",
+    "A_Tub2",
+    "A_Prindere2",
+    "A_Cap2",
+    "A_Saiba2",
+    "A_Nuca2",
+    "A_Placa",
+    "A_InRondelle",
+    "A_InRetenue_M6",
+    "A_InTete",
+    "A_InPana0",
+    "A_InAx",
+    "A_RedRondelle",
+    "A_RedRetenue_M6",
+    "A_RedTete",
+    "A_RedPana0",
+    "A_RedPana1",
+    "A_RedAx",
+    "A_HTD26_0",
+    "A_HTD26_1",
+    "HTD_600_5M_15"
+  ],
+  "excluse": [
+    "Fus_tambur_A_20",
+    "Rezervare_lagar_1_0",
+    "Rezervare_lagar_1_1"
+  ],
+  "probe": [
+    {
+      "sens_Y": 1,
+      "plan_X": 215.75,
+      "X_min": -90.0,
+      "teste": 4,
+      "volume": [
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 27",
+          70.66
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 28",
+          128.51
+        ]
+      ]
+    },
+    {
+      "sens_Y": 1,
+      "plan_X": 200,
+      "X_min": -105.75,
+      "teste": 5,
+      "volume": [
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 12",
+          450.0
+        ],
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 27",
+          70.66
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 28",
+          128.51
+        ]
+      ]
+    },
+    {
+      "sens_Y": 1,
+      "plan_X": 180,
+      "X_min": -125.75,
+      "teste": 5,
+      "volume": [
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 12",
+          600.0
+        ],
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 27",
+          70.66
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 28",
+          128.51
+        ]
+      ]
+    },
+    {
+      "sens_Y": 1,
+      "plan_X": 160,
+      "X_min": -145.75,
+      "teste": 5,
+      "volume": [
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 12",
+          600.0
+        ],
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 27",
+          70.66
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 28",
+          128.51
+        ]
+      ]
+    },
+    {
+      "sens_Y": 1,
+      "plan_X": 140,
+      "X_min": -165.75,
+      "teste": 13,
+      "volume": [
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 14",
+          803.87
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 15",
+          501.77
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 15",
+          173.8
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 15",
+          922.11
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Receptoarele mesei 01",
+          372.04
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Receptoarele mesei 02",
+          716.75
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Receptoarele mesei 03",
+          2035.62
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 12",
+          600.0
+        ],
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 27",
+          70.66
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 28",
+          128.51
+        ]
+      ]
+    },
+    {
+      "sens_Y": -1,
+      "plan_X": 215.75,
+      "X_min": -90.0,
+      "teste": 79,
+      "volume": [
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 01",
+          3347.68
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 03",
+          68332.38
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          2119.37
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          14054.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          10820.36
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          118.82
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          61.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          52.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 06",
+          10343.66
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 07",
+          8351.74
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1222.86
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          914.42
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1596.92
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1343.93
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2228.46
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2350.88
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          28077.06
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          1750.0
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          7987.71
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          2153.02
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 20",
+          1481.67
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 25",
+          7529.62
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 26",
+          3307.83
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 18",
+          6559.99
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 19",
+          492.32
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_coloana",
+          11103.41
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_int",
+          922.15
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac",
+          8271.08
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          26196.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Shim28_0_0",
+          10.14
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 11",
+          5237.7
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 16",
+          8736.66
+        ],
+        [
+          "Motor_14x30",
+          "Masa operatorului 01",
+          596.33
+        ],
+        [
+          "Motor_14x30",
+          "Masa operatorului 20",
+          918.77
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 16",
+          138.13
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 31",
+          327.31
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 18",
+          1280.0
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 16",
+          138.13
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 31",
+          327.31
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 18",
+          1280.0
+        ],
+        [
+          "P24_1",
+          "Masa operatorului 01",
+          888.44
+        ],
+        [
+          "P24_1",
+          "Masa operatorului 20",
+          1278.67
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 01",
+          5841.12
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 20",
+          4621.14
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 31",
+          583.24
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 18",
+          1896.98
+        ],
+        [
+          "P60_1",
+          "Shim28_0_2",
+          76.05
+        ],
+        [
+          "Curea_1",
+          "Masa operatorului 01",
+          507.34
+        ],
+        [
+          "Curea_1",
+          "Masa operatorului 20",
+          171.7
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 01",
+          30.74
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 20",
+          285.57
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 18",
+          555.28
+        ],
+        [
+          "P24_2",
+          "Shim28_0_2",
+          2.29
+        ],
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 01",
+          1025.18
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 20",
+          340.19
+        ]
+      ]
+    },
+    {
+      "sens_Y": -1,
+      "plan_X": 200,
+      "X_min": -105.75,
+      "teste": 87,
+      "volume": [
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 03",
+          63395.52
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          2119.37
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          14054.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          10820.36
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          118.82
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          61.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          52.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 06",
+          10343.66
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 07",
+          8351.74
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1222.86
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          914.42
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1596.92
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1343.93
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2228.46
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2350.88
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          25207.22
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          1418.53
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          7987.71
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          2153.02
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          1490.42
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 25",
+          7808.5
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 26",
+          3307.83
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 18",
+          5929.99
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 19",
+          492.32
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_coloana",
+          13305.27
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_ext",
+          77.63
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_int",
+          922.15
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac",
+          12923.56
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          26196.25
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          133.71
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          368.53
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 10",
+          20.55
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 11",
+          4445.46
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 16",
+          8052.29
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 17",
+          2750.6
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 17",
+          2400.0
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 19",
+          12.07
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 12",
+          8861.31
+        ],
+        [
+          "Motor_14x30",
+          "Masa operatorului 01",
+          462.16
+        ],
+        [
+          "Motor_14x30",
+          "Masa operatorului 20",
+          620.17
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 16",
+          138.13
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 31",
+          327.31
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 18",
+          1280.0
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 16",
+          138.13
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 31",
+          327.31
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 18",
+          1280.0
+        ],
+        [
+          "P24_1",
+          "Masa operatorului 01",
+          753.16
+        ],
+        [
+          "P24_1",
+          "Masa operatorului 20",
+          938.39
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 01",
+          5204.17
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 20",
+          3486.1
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 31",
+          583.24
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 18",
+          1896.98
+        ],
+        [
+          "P60_1",
+          "Shim28_0_2",
+          41.19
+        ],
+        [
+          "Curea_1",
+          "Masa operatorului 01",
+          507.34
+        ],
+        [
+          "Curea_1",
+          "Masa operatorului 20",
+          171.7
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 01",
+          30.74
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 20",
+          285.57
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 18",
+          555.28
+        ],
+        [
+          "P24_2",
+          "Shim28_0_2",
+          2.29
+        ],
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 01",
+          1025.18
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 20",
+          340.19
+        ]
+      ]
+    },
+    {
+      "sens_Y": -1,
+      "plan_X": 180,
+      "X_min": -125.75,
+      "teste": 89,
+      "volume": [
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 03",
+          57126.5
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          2119.37
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          14054.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          10820.36
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          2710.68
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          118.82
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          61.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          52.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 06",
+          10343.66
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 07",
+          8351.74
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1222.86
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          914.42
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1596.92
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1343.93
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2228.46
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2350.88
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          21562.98
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          997.62
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          7987.71
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          2153.02
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          3758.01
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 25",
+          7808.5
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 26",
+          3307.83
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 18",
+          5129.99
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 19",
+          492.32
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_coloana",
+          14214.87
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_ext",
+          809.23
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_int",
+          922.15
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac",
+          24779.07
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          26196.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          2716.55
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          2716.55
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 04",
+          3327.09
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 04",
+          1380.3
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 06",
+          196.37
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          133.71
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          275.02
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          77.12
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          329.79
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 10",
+          38.14
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 11",
+          3439.43
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 16",
+          6887.4
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 17",
+          2736.8
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 17",
+          2400.0
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 19",
+          35.03
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 12",
+          11668.6
+        ],
+        [
+          "Motor_14x30",
+          "Masa operatorului 01",
+          64.6
+        ],
+        [
+          "Motor_14x30",
+          "Masa operatorului 20",
+          7.66
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 16",
+          138.13
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 31",
+          327.31
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 18",
+          1280.0
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 16",
+          138.13
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 31",
+          327.31
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 18",
+          1280.0
+        ],
+        [
+          "P24_1",
+          "Masa operatorului 01",
+          51.55
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 01",
+          314.0
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 31",
+          583.24
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 18",
+          1896.98
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 01",
+          30.74
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 20",
+          285.57
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 18",
+          555.28
+        ],
+        [
+          "P24_2",
+          "Shim28_0_2",
+          2.29
+        ],
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 01",
+          1025.18
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 20",
+          340.19
+        ]
+      ]
+    },
+    {
+      "sens_Y": -1,
+      "plan_X": 160,
+      "X_min": -145.75,
+      "teste": 88,
+      "volume": [
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 03",
+          50857.47
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          2119.37
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          14054.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          10820.36
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          3044.03
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          1707.21
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          118.82
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          61.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          52.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 06",
+          10343.66
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 06",
+          97.69
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 07",
+          8351.74
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1222.86
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          914.42
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1596.92
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1343.93
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2228.46
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2350.88
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          17918.73
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          576.71
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          7987.71
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          2153.02
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          4335.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 25",
+          7808.5
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 26",
+          3307.83
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 18",
+          4330.0
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 19",
+          492.32
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_coloana",
+          14214.87
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_ext",
+          809.23
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_int",
+          922.15
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac",
+          24779.07
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          26196.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          2940.0
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          2940.0
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 04",
+          3314.13
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 04",
+          3147.94
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 06",
+          407.29
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          84.02
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          237.75
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          133.71
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          368.53
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 10",
+          38.87
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 11",
+          2433.41
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 16",
+          5722.51
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 17",
+          2750.6
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 17",
+          2400.0
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 19",
+          35.03
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 12",
+          11795.11
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 16",
+          138.13
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 31",
+          327.31
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 18",
+          1280.0
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 16",
+          138.13
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 31",
+          327.31
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 18",
+          1280.0
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 31",
+          583.24
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 18",
+          1896.98
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 01",
+          15.37
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 20",
+          185.52
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 18",
+          555.28
+        ],
+        [
+          "P24_2",
+          "Shim28_0_2",
+          1.15
+        ],
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 01",
+          991.01
+        ],
+        [
+          "Curea_2",
+          "Masa operatorului 20",
+          260.81
+        ]
+      ]
+    },
+    {
+      "sens_Y": -1,
+      "plan_X": 140,
+      "X_min": -165.75,
+      "teste": 100,
+      "volume": [
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 03",
+          44588.44
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          2119.37
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          14054.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          10820.36
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          3066.32
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 04",
+          1707.21
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          118.82
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          61.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 05",
+          52.97
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 06",
+          10343.66
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 06",
+          97.69
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 07",
+          8351.74
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 08",
+          90.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          300.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1222.86
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          914.42
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          454.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1596.92
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 09",
+          1343.93
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2228.46
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 10",
+          2350.88
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          14274.49
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 11",
+          133.11
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          7987.71
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          2153.02
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 17",
+          4335.78
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 25",
+          7808.5
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 25",
+          1029.0
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 26",
+          3307.83
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 18",
+          3530.0
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 19",
+          492.32
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_coloana",
+          14214.87
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_ext",
+          809.23
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac_-835_881_int",
+          922.15
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "R17_capac",
+          24779.07
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          26196.25
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          2940.0
+        ],
+        [
+          "A_71MLA4_anvelopa",
+          "Masa operatorului 12",
+          2940.0
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 04",
+          3327.09
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 04",
+          3147.94
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 06",
+          407.29
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          133.71
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          306.11
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          133.71
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 09",
+          368.53
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 10",
+          39.14
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 11",
+          1427.39
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 14",
+          803.87
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 15",
+          645.13
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 15",
+          173.8
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 15",
+          922.11
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 16",
+          4557.62
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 17",
+          2750.6
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 17",
+          2400.0
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 25",
+          8492.16
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 26",
+          333.58
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Receptoarele mesei 01",
+          372.04
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Receptoarele mesei 02",
+          716.75
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Receptoarele mesei 03",
+          2009.41
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 19",
+          35.03
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "R17_capac",
+          282.0
+        ],
+        [
+          "Talpa_comuna_studiu",
+          "Masa operatorului 12",
+          11795.11
+        ],
+        [
+          "Ax_intermediar_20_14",
+          "Masa operatorului 31",
+          2336.5
+        ],
+        [
+          "Ax_intermediar_20_14",
+          "Masa operatorului 19",
+          491.76
+        ],
+        [
+          "Ax_intermediar_20_14",
+          "Masa operatorului 12",
+          1293.58
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 16",
+          84.61
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 17",
+          453.66
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 31",
+          9250.72
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 31",
+          200.48
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 18",
+          784.0
+        ],
+        [
+          "Rezervare_lagar_0_0",
+          "Masa operatorului 19",
+          227.49
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 16",
+          138.13
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 31",
+          327.31
+        ],
+        [
+          "Rezervare_lagar_0_1",
+          "Masa operatorului 18",
+          1280.0
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 31",
+          583.24
+        ],
+        [
+          "P60_1",
+          "Masa operatorului 18",
+          1896.98
+        ],
+        [
+          "P24_2",
+          "Masa operatorului 18",
+          555.28
+        ],
+        [
+          "P60_2",
+          "Masa operatorului 27",
+          335.98
+        ]
+      ]
+    }
+  ]
+}

@@ -25,6 +25,8 @@
 
 ## Ieșirea
 
+Pentru revizia cu Ø63 și tălpi prelungite se aplică [șorțul 50 corectat](Iesire_50.md). Valorile de mai jos păstrează baza istorică.
+
 La 50, buza superioară a tablei de 2 mm este cu 3,27 mm peste punctul de plecare al benzii, la 26,61 mm în față. Marginea ideală urmează tangenta cu doar **4,10 mm rezervă verticală**. Un tiv curbat poate agăța. Verifică pe piesa reală raza, bavura și reglajul șorțului și măsoară săgeata tivului la traversare. Cel mai scurt pachet mai are aproximativ 126 mm pe 34 când frontul atinge capătul tablei, în ipoteza rostului parcurs drept. Alunecarea pe pantă doar prin gravitație pentru un corp rigid liber cere μ static sub 52/190 ≈ 0,274. Testează și prosop umed. Detectează frontul și coada la 31 și dincolo de capătul 50, apoi cere traseu liber înainte de reset.
 
 ## Reproducere

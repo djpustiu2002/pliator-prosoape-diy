@@ -1,8 +1,10 @@
-# C380 - 18.12.2026
+# C380-M · 19.12.2026 · după auditul din 18 decembrie
 
-[Montaj 3D 70 × 140 cm](proiect/LF-AIR20/ansamblu/README.md) | [GLB](proiect/LF-AIR20/ansamblu/C380_700.glb) | [Presoare F2](proiect/LF-AIR20/aval/Simplificare.md) | [Motoare](proiect/LF-AIR20/actionari/README.md) | [Reglaj șabloane](proiect/LF-AIR20/SABLOANE_REGLAJ.md)
+[Audit și decizii](proiect/LF-AIR20/AUDIT_C380.md) · [105 repere OEM](proiect/LF-AIR20/oem/README.md) · [Mese și secțiuni](proiect/LF-AIR20/mese/README.md) · [Transmisii și BOM](proiect/LF-AIR20/transmisii/README.md) · [Cicluri 50 × 90 și 70 × 140](proiect/LF-AIR20/ciclu/README.md)
 
-Studiu de integrare cu 3 presoare scurte, 6 tamburi, 18 KFL004. Joc minim calculat de 1,42 mm la banda 34. De verificat pe primul exemplar. Fără aprobare de fabricație.
+[GLB cu mese](proiect/LF-AIR20/mese/Mese_C380.glb) · [Montaj de referință și STEP pe module](proiect/LF-AIR20/ansamblu/README.md) · [Presoare F2](proiect/LF-AIR20/aval/Simplificare.md) · [Șabloane](proiect/LF-AIR20/SABLOANE_REGLAJ.md)
+
+**Studiu, fără aprobare de execuție sau achiziție.** Joc calculat flanșă–34 de 5,42 mm. Lungimea actuală este 4.802 mm. Transmisia externă A se studiază separat. Rămân de rezolvat compactarea, aderența, fixările, protecțiile și semnalele din scanarea integrală. Rezultatele sunt digitale.
 
 # LF-AIR20 · transport comun și reglaje · 17.12.2026
 

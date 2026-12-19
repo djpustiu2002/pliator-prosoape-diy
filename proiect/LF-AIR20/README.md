@@ -2,6 +2,14 @@
 
 **Revizie de studiu.** Mecanism longitudinal cu jeturi, fără lame longitudinale sau presoare centrale. Prima lamă transversală F1 se păstrează. [Audit tehnic](AUDIT_TEHNIC.md) · [Comparația variantelor](COMPARATIE_VARIANTE.md) · [Date industriale](REGISTRU_SURSE.md) · [Brevete](BREVETE.md)
 
+## C380-M · 19.12.2026 · după auditul din 18 decembrie
+
+[Audit și decizii](AUDIT_C380.md) · [105 repere OEM](oem/README.md) · [Mese și secțiuni](mese/README.md) · [Transmisii și BOM](transmisii/README.md) · [Cicluri 50 × 90 și 70 × 140](ciclu/README.md)
+
+[GLB cu mese](mese/Mese_C380.glb) · [Montaj de referință și STEP pe module](ansamblu/README.md) · [Presoare F2](aval/Simplificare.md) · [Șabloane](SABLOANE_REGLAJ.md)
+
+**Studiu, fără aprobare de execuție sau achiziție.** Joc calculat flanșă–34 de 5,42 mm. Lungimea actuală este 4.802 mm. Transmisia externă A se studiază separat. Rămân de rezolvat compactarea, aderența, fixările, protecțiile și semnalele din scanarea integrală. Rezultatele sunt digitale.
+
 ## Montaj C380, 70 × 140 cm
 
 [Dosarul de integrare](ansamblu/README.md) · [GLB](ansamblu/C380_700.glb) · [Presoare scurte](aval/Simplificare.md) · [Antrenări](actionari/README.md) · [Șabloane](SABLOANE_REGLAJ.md)

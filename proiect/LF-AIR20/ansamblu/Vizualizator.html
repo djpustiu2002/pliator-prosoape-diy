@@ -1,14 +1,14 @@
 <!doctype html><html lang="ro"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>C380 • Pliator de prosoape</title><style>*{box-sizing:border-box}body{margin:0;color:#15304a;font:16px system-ui;background:#f1f5f8}
+<title>C380 • Pliator de prosoape</title><style>*{box-sizing:border-box}body{margin:0;color:#15304a;font:14px system-ui;background:#f1f5f8}
 
-canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}aside,footer{position:absolute;left:2.6%;right:2.6%;display:flex;align-items:center;gap:12px;flex-wrap:wrap}aside{top:3.5%}footer{bottom:3.7%}h1{font-size:clamp(18px,2.1vw,36px);margin:0 10px 0 0;letter-spacing:-.7px}small{display:block;color:#546679;font-size:14px}aside,footer{background:rgba(241,245,248,.95);border-radius:14px;padding:6px}aside{top:2%}footer{bottom:2%}button{background:#fff;color:inherit;border:1px solid #c0d0da;border-radius:20px;padding:8px 14px;cursor:pointer;font:inherit;font-weight:600}button.sel{background:#164562;color:white}#tag{margin-left:auto;background:#ffeacd;color:#85421b;padding:8px 12px;border-radius:8px;font-size:14px}footer span{display:inline-flex;align-items:center;gap:7px}i{width:12px;height:12px;border-radius:3px}#hint{margin-left:auto;font-size:14px;color:#516278}@media(max-width:850px){footer,aside{font-size:12px;gap:6px}#hint{display:none}button{padding:5px 9px}#tag{font-size:11px}}
+canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}aside,footer{position:absolute;left:2.6%;right:2.6%;display:flex;align-items:center;gap:8px;flex-wrap:wrap}aside{top:3.5%}footer{bottom:3.7%}h1{font-size:clamp(18px,2.1vw,36px);margin:0 10px 0 0;letter-spacing:-.7px}small{display:block;color:#546679;font-size:14px}aside,footer{background:rgba(241,245,248,.95);border-radius:14px;padding:6px}aside{top:2%}footer{bottom:2%}button{background:#fff;color:inherit;border:1px solid #c0d0da;border-radius:20px;padding:6px 10px;cursor:pointer;font:inherit;font-weight:600}button.sel{background:#164562;color:white}#tag{margin-left:auto;background:#ffeacd;color:#85421b;padding:8px 12px;border-radius:8px;font-size:14px}footer span{display:inline-flex;align-items:center;gap:7px}i{width:12px;height:12px;border-radius:3px}#hint{margin-left:auto;font-size:14px;color:#516278}@media(max-width:850px){footer,aside{font-size:12px;gap:6px}#hint{display:none}button{padding:5px 9px}#tag{font-size:11px}}
 
 </style><canvas id="view"></canvas>
 
 <aside><div><h1>C380 · Pliator de prosoape</h1><small>70 × 140 cm  /  două bare fixe  /  34 în poziția 47</small></div>
 
-<button class="sel" id="all">Ansamblu</button><button id="top">De sus</button><button id="side">Lateral</button><button id="path">Benzi</button><button id="focus">F1</button><button id="f2">Presoare F2</button><button id="drive">Motor A</button><button id="frame">Ascunde cadrul</button><span id="tag">Studiu de integrare</span></aside>
+<button class="sel" id="all">Ansamblu</button><button id="top">De sus</button><button id="side">Lateral</button><button id="path">Benzi</button><button id="focus">F1</button><button id="f2">Presoare F2</button><button id="drive">Motor A</button><button id="motorB">Motor B</button><button id="motor34">Motor 34</button><button id="bed">Mese</button><button id="frame">Ascunde cadrul</button><span id="tag">Studiu de integrare</span></aside>
 
 <footer><span><i style="background:#216987"></i>Benzi comune LF și 19</span><span><i style="background:#e88022"></i>Țevi pneumatice</span><span><i style="background:#ebc362"></i>Șabloane</span><span id="hint">Trage pentru rotire · rotiță pentru zoom · Shift + trage pentru deplasare</span></footer>
 
@@ -46,7 +46,7 @@ function draw(){
 
  gl.uniformMatrix3fv(u('axes'),false,[b,-a*c,a*d,0,d,c,-a,-b*c,b*d]);
 
- gl.uniform3fv(u('center'),mode==='drive'?[.28,.9,.29]:mode==='f2'?[.7,.495,-2.36]:mode==='focus'?[.7,.74,-2.41]:[.7,.63,-1.30]);
+ gl.uniform3fv(u('center'),mode==='motorB'?[.40,.95,-3.45]:mode==='motor34'?[.38,.55,-1.62]:mode==='bed'?[.7,.86,-.68]:mode==='drive'?[.28,.9,.29]:mode==='f2'?[.7,.495,-2.36]:mode==='focus'?[.7,.74,-2.41]:[.7,.63,-1.30]);
 
  let f=Math.min(W/5.05,H/(mode==='all'?3.45:2.7))*mag;
 
@@ -57,6 +57,9 @@ function draw(){
  if(hide&&/sprijin|Cadru|Lonjeroane|Obraz|Punte_baza|Reazem|Cala|Pat\d|Stalp|Picior|carcase/.test(n))continue;
 
  if(mode==='f2'&&!/^P3|^Banda_P|^34 · banda|^Presoare · jeturi|^Presoare · 50 01/.test(n))continue;
+ if(mode==='motorB'&&!/^B_|^F1 · (role|carcase|lagare)|^F1 · benzi 02/.test(n))continue;
+ if(mode==='motor34'&&!/^T34_|^M34 ·|^34 · role|^Capac34/.test(n))continue;
+ if(mode==='bed'&&!/^Pat_|^Cala_|^Reazem_|^Stud_|^Suport_|^LF_[SD]700|^LF_Pat|^LF_Cala|^LF_Reazem|^Masa operatorului 20|^Traversa_|^Shim28/.test(n))continue;
  if(mode==='drive'&&!/^A_|^IN|^HTD|^LF_Obraz|^LF_Reazem|^Comuna|^Laterala/.test(n))continue;
  if(mode==='path'&&!/Comuna|Laterala|Tambur|Q_|· benzi|· role|· banda|Sablon|^LF_[SD]700$|^Banda_P|^P3.*teava/.test(n))continue;
 
@@ -78,7 +81,7 @@ function openGlb(raw){
 
  gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.FLOAT,false,0,0);
 
- let col=a.COLOR_0!=null?Array.from(data(a.COLOR_0).slice(0,3),v=>v/255):doc.materials[p.material].pbrMetallicRoughness.baseColorFactor.slice(0,3);
+ let col=a.COLOR_0!=null?Array.from(data(a.COLOR_0).slice(0,3),v=>v/255):(doc.materials?.[p.material]?.pbrMetallicRoughness?.baseColorFactor??[.55,.65,.7,1]).slice(0,3);
 
  if(/^Banda_P32/.test(m.name))col=[.05,.56,.45];
  if(/^Banda_P31B/.test(m.name))col=[.25,.51,.81];
@@ -90,12 +93,12 @@ function openGlb(raw){
 
 }
 
-const reset=kind=>{mode=kind;pan=[0,0];[angle,pitch,mag]=({all:[1.02,.45,.97],top:[1.5708,1.5707,.94],side:[1.5708,.02,.94],path:[1.25,.25,1.03],focus:[1.09,.46,2.15],f2:[1.26,.27,3.55],drive:[-1.11,.41,4.2]})[kind];for(let b of ['all','top','side','path','focus','f2','drive'])$(b).className=b===kind?'sel':'';draw()};
+const reset=kind=>{mode=kind;pan=[0,0];[angle,pitch,mag]=({all:[1.02,.45,.97],top:[1.5708,1.5707,.94],side:[1.5708,.02,.94],path:[1.25,.25,1.03],focus:[1.09,.46,2.15],f2:[1.26,.27,3.55],drive:[-1.11,.41,4.2],motorB:[-1.23,.38,5.4],motor34:[-1.15,.42,5.4],bed:[1.2,.72,1.56]})[kind];for(let b of ['all','top','side','path','focus','f2','drive','motorB','motor34','bed'])$(b).className=b===kind?'sel':'';draw()};
 
-for(let b of ['all','top','side','path','focus','f2','drive'])$(b).onclick=()=>reset(b);
+for(let b of ['all','top','side','path','focus','f2','drive','motorB','motor34','bed'])$(b).onclick=()=>reset(b);
 
 const ft=document.querySelector('footer'),standard=ft.innerHTML;
-for(const k of ['all','top','side','focus','path','f2','drive'])$(k).onclick=()=>{hide=false;$('frame').innerText='Ascunde cadrul';ft.innerHTML=k==='f2'?'<span><i style="background:#4083cf"></i>31B · ieșire</span><span><i style="background:#cf935e"></i>31A · preluare</span><span><i style="background:#119075"></i>32 · inversare</span><span id="hint">Poziția 47 · reazemele și cadrul sunt parțial ascunse</span>':k==='drive'?'<span>NMRV040 · 63 B14</span><span>Două fulii de 26 de dinți · interax 235 mm</span><span id="hint">Gabarite de montaj · apărătoarea și cablurile lipsesc</span>':standard;reset(k)};
+for(const k of ['all','top','side','focus','path','f2','drive','motorB','motor34','bed'])$(k).onclick=()=>{hide=false;$('frame').innerText='Ascunde cadrul';ft.innerHTML=k==='f2'?'<span><i style="background:#4083cf"></i>31B · ieșire</span><span><i style="background:#cf935e"></i>31A · preluare</span><span><i style="background:#119075"></i>32 · inversare</span><span id="hint">Poziția 47 · reazemele și cadrul sunt parțial ascunse</span>':k==='drive'?'<span>NMRV040 · 63 B14</span><span>Două fulii de 26 de dinți · interax 235 mm</span><span id="hint">Gabarite de montaj · apărătoarea și cablurile lipsesc</span>':k==='bed'?'<span>Paturi sub ramura de lucru · suporturile și cadrul sunt parțial ascunse.</span>':k==='motorB'||k==='motor34'?'<span>Detaliu de montaj · motor reprezentat prin gabarit</span>':standard;reset(k)};
 $('frame').onclick=()=>{hide=!hide;$('frame').innerText=hide?'Arată cadrul':'Ascunde cadrul';draw()};
 
 cv.onpointerdown=e=>{drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};

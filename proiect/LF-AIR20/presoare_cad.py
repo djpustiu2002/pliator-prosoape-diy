@@ -14,9 +14,9 @@ def press():
         a0=atan2(v,u)
         for j,(yy,zz) in enumerate([(y,z),(ym,zm)]):
             n='P'+code+'_'+str(j)
-            put(n+'_teava',ring(507,yy,zz,55,51,386),'inox')
+            put(n+'_teava',ring(507,yy,zz,63,59,386),'inox')
             for side in (-1,1):
-                put(n+'_dop'+str(side),ring(507 if side<0 else 885,yy,zz,51,20,8),'corp')
+                put(n+'_dop'+str(side),ring(507 if side<0 else 885,yy,zz,59,20,8),'corp')
             xa=455 if j else (422 if code=='32' else 391)
             put(n+'_ax',cyl((xa,yy,zz),ex,10,1400-2*xa))
         for side in (-1,1):

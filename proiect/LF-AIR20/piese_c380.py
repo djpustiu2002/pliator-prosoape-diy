@@ -26,6 +26,16 @@ def key(a,x,y,z,l,outside=False):
 def shaft(tag,x,l,y,z,xkeys,flange=None):
     a=cyl((x,y,z),ex,9,l)
     if flange:a=join(a,cyl((x+l,y,z),ex,10,flange))
+    # M6, diametru nominal pentru filet. Reazemul șaibei este pe butuc.
+    if tag in ('A_In','A_Red'):
+        s=-1 if tag=='A_In' else 1
+        face=x if s<0 else x+l
+        a=remove(a,around(face+s,y,z,-s,10,1.3))
+        if s>0:a=join(a,around(190,y,z,1,11.5,8))
+        a=remove(a,around(face+s,y,z,-s,3,18))
+        put(tag+'Rondelle',ring(min(face,face+3*s),y,z,25,6.6,3))
+        put(tag+'Retenue_M6',around(face+3*s,y,z,-s,3,16))
+        put(tag+'Tete',around(face+3*s,y,z,s,5,6))
     for k,(u,m) in enumerate(xkeys):
         a=key(a,u,y,z,m)
         put(tag+'Pana'+str(k),box(u,y-3,z+5.5,m,6,6),'activ')
@@ -127,7 +137,9 @@ def adapter(tag,x,y,z,t):
             tool=BRepPrimAPI_MakeCone(gp_Ax2(gp_Pnt(x,Y,Z),gp_Dir(*ex)),8.5,4,4.5).Shape()
             a=remove(a,tool)
             put(tag+'Cap'+suf,BRepPrimAPI_MakeCone(gp_Ax2(gp_Pnt(x+.2,Y,Z),gp_Dir(*ex)),8.25,4,4.25).Shape())
-            put(tag+'Prindere'+suf,around(x+4.45,Y,Z,1,4,43.55),'inox')
+            put(tag+'Prindere'+suf,around(x+4.45,Y,Z,1,4,55.55),'inox')
+            put(tag+'Saiba'+suf,ring(435,Y,Z,16,8.4,1.6),'inox')
+            put(tag+'Nuca'+suf,hexnut(436.6,Y,Z,1,13,6.5,8))
         if A:
             put(tag+'Saiba'+suf,ring(x-2,Y,Z,24,10.5,2),'inox')
             put(tag+'Nuca'+suf,hexnut(270,Y,Z,1,17,8,10))
@@ -147,11 +159,23 @@ def drives():
     y,z,_=F.axes('20',-380)[1]
     gearbox('B_',387,y,z,1,8)
     adapter('B_',387,y,z,8)
-    shaft('B_',315,94,y,z,[(316,70)])
+    shaft('B_',315,94,y,z,[(316,70)],582)
     y,z=2043.9750889679715-380,561.3534994068802
     gearbox('T34_',318,y,z,-1,10)
     shaft('T34_',241,121,y,z,[(247,68),(336,25)])
     put('T34_Butuc',key(ring(334,y,z,55,18,30),333,y,z,32,True),'corp')
+    # Fus unic în trepte cu pană pe partea tamburului.
+    stub=join(around(384,y,z,1,12.5,27),around(411,y,z,1,24.979/2,60))
+    stub=join(stub,around(471,y,z,1,12.5,10))
+    put('T34_Fus',remove(stub,box(386,y-4,z+8.5,22,8,7)),'inox')
+    put('T34_Pana8',box(386,y-4,z+8.5,22,8,7),'activ')
+    put('T34_Butuc25',remove(ring(382,y,z,55,25,30),box(381,y-4,z,32,8,15.8)),'corp')
+    # Placă motor, 4 M6 și centrare pe pilot după sudură.
+    plate=hole(box(318,y-49,z-46,10,101,92),(317,y,z),ex,30.01,12)
+    p=37.5/sqrt(2)
+    for u,v in itertools.product([-p,p],repeat=2):
+        plate=hole(plate,(317,y+u,z+v),ex,3.3,12)
+    put('T34_Placa',plate,'cadru')
     put('A_Tambur',ring(300,Y1,zf,58,53,800),'inox')
     for s in [-1,1]:put('A_Dop'+str(s),ring(300 if s<0 else 1090,Y1,zf,53,20,10))
 if __name__=='__main__':

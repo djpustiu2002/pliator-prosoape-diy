@@ -1,13 +1,14 @@
 {
-  "piese": 153,
-  "perechi": 11628,
-  "intersectii_testate": 161,
+  "piese": 167,
+  "perechi": 13861,
+  "intersectii_testate": 181,
   "maxim_mm3": 0.0,
-  "volum_total_mm3": 12285270.243,
+  "volum_total_mm3": 12642905.249,
   "sha256_kfl004": "7e8714285cef06be4d679a18ce7d281e114c9fad65070e677c9d37a86dd1cddd",
-  "reimport_STEP": 153,
+  "reimport_STEP": 167,
   "valid_STEP": true,
-  "eroare_volum_mm3": 0.09392,
+  "eroare_volum_mm3": 0.09344,
   "delta_maxim_piesa_mm3": 0.015515,
-  "reimport_GLB": 153
+  "delta_ppm": 0.007391,
+  "reimport_GLB": 167
 }

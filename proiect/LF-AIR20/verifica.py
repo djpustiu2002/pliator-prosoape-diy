@@ -1,6 +1,6 @@
 """Verificare livrabil pe disc, independentă de biblioteca de modelare."""
 from geometrie import D
-import csv,json,zipfile,struct,re
+import hashlib,csv,json,zipfile,struct,re
 import xml.etree.ElementTree as ET
 def check():
     for key,n in [('Contact',2700),('Eliberare',216),('Compact',90),('Bucla19',30),('Comparatie_bare',972),('Sectiuni',756),('Reglaje_compact',180)]:
@@ -23,7 +23,7 @@ def check():
                 assert len(rows)==st['intersectii_testate'] and max(float(k['V_mm3']) for k in rows)<=.0001
     # Reîncărcare independentă a livrabilelor C380 și a rapoartelor CAD.
     folder=D/'ansamblu'
-    for name,n,nk in [('Actionari_Q',153,6),('Presoare_scurte',214,18),('C380_700',703,24)]:
+    for name,n,nk in [('Actionari_Q',167,6),('Presoare_scurte',214,18),('C380_700',830,24)]:
         base=folder/name
         st=json.loads(base.with_suffix('.json').read_text(encoding='utf-8'))
         b=base.with_suffix('.glb').read_bytes()
@@ -37,6 +37,9 @@ def check():
             assert st['noduri']==sum(st['grupe'].values())==n
             assert not (st['semnale'] or st['noduri_neconvertite'] or st['perechi_omise'])
             assert st['perechi_solide']>0 and st['setari']['B']==0
+            integral=json.loads((folder/'Audit_integral.json').read_text(encoding='utf-8'))
+            assert integral['sha256']==hashlib.sha256(b).hexdigest()
+            assert len(st['contacte_fatetate'])==3 and all(i[-1]<.04 for i in st['contacte_fatetate'])
             assert {'A_NMRV040','B_NMRV040','T34_NMRV040'}<=set(parts)
             assert all(f'Banda_P{k}_{i}' in parts for k in ('31A','31B','32') for i in range(5))
             continue

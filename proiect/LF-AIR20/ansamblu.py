@@ -23,7 +23,7 @@ def old():
     current={n:m for n,m in sc.geometry.items() if n.startswith(('Masa ','Receptoarele','Plăcile receptoarelor','Caseta transmisiei','Cadru ','Lonjeroane '))}
     current.update(other.geometry)
     for n,m in current.items():
-        if n.startswith(('Presoare · 31','Presoare · 32','F1 · motoare','M34 · motor')) or n in ('F1 · benzi 01','M34 · coupling 01'):continue
+        if n.startswith(('Caseta transmisiei mesei','Cadru și racorduri 04','Presoare · 31','Presoare · 32','F1 · motoare','M34 · motor')) or n in ('F1 · benzi 01','M34 · coupling 01','M34 · coupling 02'):continue
         v=world(m.vertices)
         if n.startswith(('Masa ','Receptoarele','Plăcile receptoarelor','Caseta transmisiei')):
             group='operator'
@@ -31,17 +31,30 @@ def old():
             v[v[:,1]>1000,1]-=dy;group='cadru'
         else:
             group='aval';v[:,1]-=dy
+        if n.startswith('Lonjeroane fixe') and n.endswith(' 01'):
+            v[v[:,1]<1597.1,1]-=100
+        if n=='Presoare · 50 01':
+            edge=(v[:,1]>1645)|(v[:,1]<1457)
+            assert set(np.unique(v[edge,1]).round(1))=={1646.,1645.5,1456.,1455.5}
+            v[:,2]-=4-6*52/190
+            v[edge,1]-=6
+            v[edge,2]-=6*52/190
+        if n=='Presoare · 50 02':
+            v[v[:,2]>509.9,2]-=4-6*52/190
+        if n in ('Masa operatorului 25','Masa operatorului 26'):v[:,0]-=5
         m.vertices=v
         add(n,m,group)
-    k='M34 · coupling 02'
-    rest=[a for a in solid(g[k]).decompose() if a.bounding_box()[0]>380]
-    assert len(rest)==1
-    del g[k]
-    add(k,convert(rest[0]),'aval','8a9ba8')
+    # Replaced by full one-piece keyed supply in the new STEP.
+    for n,first,last,count in [('34 · role 03',384,481,3),('M34 · console 01',318,328,1)]:
+        objs=solid(g[n]).decompose()
+        rest=[a for a in objs if a.bounding_box()[0]<first-.01 or a.bounding_box()[3]>last+.01 or (first==384 and a.bounding_box()[1]>1700)]
+        assert len(objs)-len(rest)==count
+        del g[n]
+        add(n,convert(mf.Manifold.compose(rest)),'aval','8a9ba8')
     # Take the drive off 19.1. The driven extension now belongs only to B.
     n='F1 · role 03'
     ax=solid(g[n])
-    shaft=mf.Manifold.batch_boolean([a for a in ax.decompose() if a.bounding_box()[0]>400],mf.OpType.Add)
+    shaft=mf.Manifold.batch_boolean([a for a in ax.decompose() if a.bounding_box()[0]>400 and a.bounding_box()[1]<3450],mf.OpType.Add)
     assert not shaft.is_empty()
     del g[n]
     add(n,convert(shaft),'aval','a5abb2')
@@ -167,7 +180,7 @@ def hardware():
             y,z,ym,zm,C=[float(r[k]) for k in ('Y_pivot','Z_pivot','Y_mobil','Z_mobil','interax')]
             ym=y+copysign(sqrt(C*C-(zm-z)**2),ym-y)
             for i in range(5):
-                add('Banda_P'+r['presor']+'_'+str(i),strip([(y,z,28.2),(ym,zm,28.2)],60,540+80*i),'bpress','CF935E')
+                add('Banda_P'+r['presor']+'_'+str(i),strip([(y,z,32.2),(ym,zm,32.2)],60,540+80*i),'bpress','CF935E')
     # B carries the fixed flange of 32. Follow the lower edge of the cheek.
     n='F1 · carcase 01'
     for s in (-1,1):
@@ -180,6 +193,115 @@ def hardware():
                 else:cs=mf.Manifold.cylinder(4.25,4,8.25,96)
                 hole+=cs.rotate((0,90,0)).translate((xl if s<0 else xl+3.75,y,z))
             cutpart(n,hole,'51717C')
+def operator_edits(tube,block,place,swap):
+    def item(j):return f'Masa operatorului {j:02d}'
+    def pieces(j):return solid(g[item(j)]).decompose()
+    def combine(p):return mf.Manifold.batch_boolean(p,mf.OpType.Add)
+    # R17 pressure-free aperture for the lower sensor and bracket.
+    cutpart(item(18),block((693,-712,894),(17,22,32)),'A0B0B5')
+    # One vendor motor envelope and one boss. Clear M6 holes in B14 face.
+    swap(item(23),combine(pieces(23)),'365E78')
+    swap(item(24),combine(pieces(24)),'A4B5B9')
+    a=solid(g[item(23)])
+    for j in range(4):
+        y=-675+50*cos(pi/4+j*pi/2);z=710+50*sin(pi/4+j*pi/2)
+        a-=tube((-50,y,z),3,13,0)
+        place('R17_B14_'+str(j),tube((-59,y,z),3,20,0)+tube((-65,y,z),5,6,0))
+    swap(item(23),a,'365E78')
+    # Replace the four protruding M8 sets with flush heads. Keep the two pulleys aligned.
+    keep=[p for p in pieces(19) if not (-66.1<p.bounding_box()[0]<-58.9 or (p.bounding_box()[0]<-9.9 and abs(p.bounding_box()[3]+4)<.02))]
+    assert len(keep)==len(pieces(19))-12
+    swap(item(19),mf.Manifold.compose(keep),'9BAAB5')
+    for y,z in [(-760,660),(-590,660),(-774,744),(-590,781)]:
+        cone=tube((-59,y,z),8.25,4.25,0,4)
+        cutpart(item(21),cone,'42627A')
+        tag=f'R17_{y}_{z}'
+        place(tag+'_M8',cone+tube((-54.75,y,z),4,55.75,0))
+        place(tag+'_piulita',tube((-10,y,z),13/sqrt(3),6.5,0,facets=6)-tube((-11,y,z),4,9,0))
+    # Three tapped pillars on existing holes. Demountable local cover replaces the intersecting door.
+    cov=block((-115,-911,610),(2,322,285))
+    for z in (610,893):cov+=block((-113,-911,z),(51,322,2))
+    for y in (-911,-591):cov+=block((-113,y,612),(51,2,281))
+    cov-=block((-113,-612,807.5),(56,28,36))
+    cov+=block((-113,-614,807.5),(51,2,36))
+    for z in (807.5,841.5):cov+=block((-113,-612,z),(51,23,2))
+    for y,z in ((-835,881),(-601,870),(-601,628)):
+        tag=f'R17_capac_{y}_{z}'
+        cov-=tube((-116,y,z),3.3,5,0)
+        p=tube((-113,y,z),7,98,0)-tube((-114,y,z),3,16,0)-tube((-30,y,z),3,16,0)
+        place(tag+'_coloana',p)
+        place(tag+'_ext',tube((-121,y,z),5,6,0)+tube((-115,y,z),3,12,0))
+        place(tag+'_int',tube((-10,y,z),5,6,0)+tube((-26,y,z),3,16,0))
+    place('R17_capac',cov,'437587')
+    # Gussets terminate against the mating plates. Clear the washers on both sides.
+    pieces12=pieces(12);parts=[]
+    for p in pieces12:
+        b=p.bounding_box()
+        if b[3]-b[0]>10:
+            p-=block((-135,-585,780),(1670,20,170))
+            p-=block((-15,-620,780),(1430,60,170))
+            if b[2]<850:
+                for x in (-103,-67,1467,1503):
+                    p-=tube((x,-616,827),10,34,1)
+        parts.append(p)
+    swap(item(12),mf.Manifold.compose(parts),'557787')
+
+def retouches():
+    # Mounts in global XYZ. Thread cylinders correspond to the major diameter.
+    metal='AEBCC4'
+    def tube(p,r,L,ax=2,r2=None,facets=64):
+        h=mf.Manifold.cylinder(L,r,r if r2 is None else r2,facets)
+        return h.rotate(((0,90,0),(-90,0,0),(0,0,0))[ax]).translate(p)
+    def block(p,d):return mf.Manifold.cube(d).translate(p)
+    def place(n,h,color=metal):
+        assert h.status()==mf.Error.NoError and h.volume()>0,n
+        add(n,convert(h),'montaj',color)
+    def swap(n,h,col='527585'):
+        grp=groups[n];del g[n]
+        add(n,convert(h),grp,col)
+    def vertical(n,x,y,bottom,top,L):
+        z=top-L
+        place(n+'_M8',tube((x,y,z),4,L)+tube((x,y,top),6.5,8))
+        nut(n,x,y,bottom)
+    def nut(n,x,y,z):
+        place(n+'_saiba',tube((x,y,z-1.6),8,1.6)-tube((x,y,z-2),4.2,3))
+        place(n+'_piulita',tube((x,y,z-8.1),13/sqrt(3),6.5,facets=6)-tube((x,y,z-9),4,8))
+    # R17 motor, cells and lateral protection
+    operator_edits(tube,block,place,swap)
+    # Continuous support under both 50 feet, M8x60 plus crush sleeves in hollow section.
+    base=next(n for n in g if n.startswith('Lonjeroane fixe') and n.endswith(' 01'))
+    for x in (395,1005):
+        for y in (1524,1595):
+            tag=f'Evac_{x}_{y}'
+            for k in (base,'Presoare · 50 02'):
+                cutpart(k,tube((x,y,64),4.5,50),'47677E')
+            place(tag+'_tub',tube((x,y,68),7,34)-tube((x,y,67),4.5,36))
+            vertical(tag,x,y,65,113,60)
+    # Two bridge plates. Existing short shanks had no heads and did not reach through.
+    for k,y in enumerate((-458.942,1931.058)):
+        h0=767.398+(y+dy*k+458.942)*(922.898-898.6)/(2472.64+559)
+        for x in (43,129,1271,1357):
+            for i,yy in enumerate((y-18,y+18)):
+                vertical(f'Cadru_{k}_{x}_{i}',x,yy,h0-8.0+(yy-y)*tan(th)-.15,h0+31,50)
+    for x in (440,478,922,960):
+        for yy in (1912,1948):
+            datum=h0+(yy-y)*tan(th)+.5
+            cutpart('Punte_baza1',tube((x,yy,datum-2),11,2),'527585')
+            nut(f'Q_{x}_{yy}',x,yy,datum)
+    # Sheet cover of the 34 coupling. Four M5 per half, 1-mm standoffs.
+    yc,zc=2043.9750889679715-380,561.3534994068802
+    web='M34 · console 02'
+    for x in (350,412):
+        for s in (-1,1):
+            for k in (-1,1):
+                z=zc+20*k
+                q=yc+s*52
+                tag=f'Capac34_{x}_{s}_{k}'
+                cutpart(web,tube((x,q-11 if s==1 else q,z),2.5,11,1),'617E83')
+                place(tag+'_M5',tube((x,min(q,q-s*10),z),2.5,10,1)+tube((x,min(q,q+s*5),z),4.25,5,1))
+                p=(x,min(q-2*s,q-3*s),z)
+                place(tag+'_cala',tube(p,5,1,1)-tube(p,2.75,1,1))
+
 def solids(m):
     a=mf.Mesh(np.asarray(m.vertices,dtype=np.float32,order='C').copy(),np.asarray(m.faces,dtype=np.uint32,order='C').copy())
     a.merge()
@@ -188,7 +310,7 @@ def solids(m):
     return [(v,np.array(v.bounding_box())) for v in h.decompose()]
 def audit():
     # Evaluate new LF vs legacy geometry, support interfaces and runs as individual triangle solids.
-    vol={};bad=[];conf=[];nb=0;skips=0
+    vol={};bad=[];conf=[];mates=[];nb=0;skips=0
     keys=list(g);bb=np.stack([g[k].bounds.flatten() for k in keys])
     for i,a in enumerate(keys):
         for j in np.where((np.minimum(bb[i,3:],bb[:,3:])-np.maximum(bb[i,:3],bb[:,:3])>.03).all(axis=1))[0]:
@@ -207,11 +329,22 @@ def audit():
                     nb+=1
                     m=h^t
                     if m.volume()>.5:
-                        conf.append([a,b,round(m.volume(),2),[round(z,2) for z in m.bounding_box()]])
-    return dict(perechi_solide=nb,noduri_neconvertite=bad,perechi_omise=skips,semnale=conf)
+                        row=[a,b,round(m.volume(),3),[round(z,3) for z in m.bounding_box()]]
+                        # Quantify both cylindrical faces before classifying a mesh fit.
+                        spec={frozenset(('F1 · lagare 02','B_Ax')):(3493.524,934.186,10),
+                              frozenset(('34 · role 02','T34_Fus')):(1663.975089,561.353499,12.5)}.get(frozenset((a,b)))
+                        if spec:
+                            y,z,r=spec
+                            pts=m.to_mesh().vert_properties[:,1:3]
+                            delta=float(np.max(abs(np.linalg.norm(pts-[y,z],axis=1)-r)))
+                            if delta<.04:
+                                mates.append(row+[round(delta,5)])
+                                continue
+                        conf.append(row)
+    return dict(perechi_solide=nb,noduri_neconvertite=bad,perechi_omise=skips,semnale=conf,contacte_fatetate=mates)
 def run(w):
     g.clear();groups.clear()
-    old();lf(w);hardware()
+    old();lf(w);hardware();retouches()
     print('grupe',Counter(groups.values()),flush=True)
     rep=audit()
     rep['setari']={'W':w,'L':1400,'B':0,'H21':-3,'H22':2,'lama':10,'pozitie34':47,'decalajY':-380}

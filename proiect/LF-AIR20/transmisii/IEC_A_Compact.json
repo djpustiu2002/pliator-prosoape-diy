@@ -1,0 +1,65 @@
+{
+  "statut": "P. Gabarit teoretic, cote extrapolate la 75, 20 si 40 dinti.",
+  "unitati": "mm",
+  "C": 171.422967,
+  "pas_axial": 36.0,
+  "axe_Y": [
+    0,
+    171.422967,
+    345.695718
+  ],
+  "plane_X": [
+    17.75,
+    53.75
+  ],
+  "rotire_grade": 152.61031,
+  "lungime_neutra": 600,
+  "dinti_in_contact": 10.17402,
+  "joc_axial_fulii_intermediare": 8.0,
+  "joc_banda_flanc": 1.75,
+  "gauri_talpa_XY": [
+    [
+      -135,
+      -56
+    ],
+    [
+      -135,
+      56
+    ],
+    [
+      -45,
+      -56
+    ],
+    [
+      -45,
+      56
+    ]
+  ],
+  "diametru_gauri": 7,
+  "gabarit_XYZ_mm": [
+    320.0,
+    485.696,
+    181.0
+  ],
+  "componente": 15,
+  "perechi": 105,
+  "max_intersectie_mm3": 0.0,
+  "trepte": [
+    {
+      "z": 24,
+      "Z": 75,
+      "C": 171.422967,
+      "unghi": 152.61031,
+      "dinti": 10.174,
+      "Lp": 600
+    },
+    {
+      "z": 20,
+      "Z": 40,
+      "C": 174.272751,
+      "unghi": 169.5203,
+      "dinti": 9.4178,
+      "Lp": 500
+    }
+  ]
+}

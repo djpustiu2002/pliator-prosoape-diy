@@ -1,0 +1,106 @@
+model_serie;pagina_PDF;cod;cant;W;rpm;D_mm;pas_mm;lat_mm;L_mm;material;rol_OEM;statut;analog_C380_P
+Girbau FT-M1211A;47;4M05932;1;N;N;51;N;N;1400;N;Tambur antrenat 4M05675 B55,5;C;28
+Girbau FT-M1211A;47;10-0360;2;N;N;51;N;N;1400;N;Rolă 1400/1395 fus 16xM10;C;28
+Girbau FT-M1211A;49;10-0178;1;250;680;N;N;N;N;N;Alimentare L5 4M05632;C;28
+Girbau FT-M1211A;49;2D01812;1;N;N;40;N;N;59;Al;Fulie alimentare L5. Conflict p.73;C;28
+Girbau FT-M1211A;55;2T06926;4;N;N;N;N;120;2779;tablă;Masă LF H20 t2 în 4M05616;C;Pat LF
+Girbau FT-M1211A;57;2T06929;1;N;N;N;N;440;2829;tablă;Masă centrală H20 t2 în 4M05622;C;Pat LF
+Girbau FT-M1211A;57;2T06926;2;N;N;N;N;120;2779;tablă;H20 t2 în 4M05622. Fără sumare automată;C;Pat LF
+Girbau FT-M1211A;59;2D01821;1;N;N;25;N;N;1394;N;Ax reglaj;C;Șabloane LF
+Girbau FT-M1211A;59;10-0358;4;N;N;25;N;N;40;N;Bucșă exterior 35;C;Șabloane LF
+Girbau FT-M1211A;59;2S04694;1;N;N;N;N;N;N;N;Schi;C;Șabloane LF
+Girbau FT-M1211A;59;2S04696;1;N;N;N;N;N;N;N;Schi opus;C;Șabloane LF
+Girbau FT-M1211A;59;10-0208;4;N;N;N;N;N;N;N;Articulație M10;C;Șabloane LF
+Girbau FT-M1211A;59;18-0024;1;N;N;N;N;N;N;N;Actuator electric;C;Șabloane LF
+Girbau FT-M1211A;59;15-0184;1;N;N;N;N;N;N;N;Generator impulsuri;C;Șabloane LF
+Girbau FT-M1211A;59;15-0570;2;N;N;N;N;N;N;N;Senzor;C;Șabloane LF
+Girbau FT-M1211A;69;4M05921;5;N;N;51;N;N;983;N;Rolă de tracțiune B55,5 t2;C;F1/F2
+Girbau FT-M1211A;69;4M05922;1;N;N;51;N;N;1295;N;Rolă de tracțiune B110 t2;C;F1/F2
+Girbau FT-M1211A;69;10-0354;10;N;N;50;N;N;915;N;Rolă 915/905 fus 14xM10 t1,5;C;F1/F2
+Girbau FT-M1211A;69;2T07187;1;N;N;N;N;N;N;N;Masă transversală;C;F1/F2
+Girbau FT-M1211A;69;4M05619;2;N;N;N;N;N;985;N;Tub suflare transversal;C;F1/F2
+Girbau FT-M1211A;69;2C01895;5;N;N;N;N;88;831;bumbac elastic;Bandă capsată;C;F1/F2
+Girbau FT-M1211A;69;2C01896;5;N;N;N;N;88;925;bumbac elastic;Bandă capsată;C;F1/F2
+Girbau FT-M1211A;69;2C01897;5;N;N;N;N;88;1348;bumbac elastic;Bandă capsată;C;F1/F2
+Girbau FT-M1211A;69;2C02515;5;N;N;N;N;88;2610;bumbac elastic;Bandă capsată;C;F1/F2
+Girbau FT-M1211A;69;16-0883;2;N;N;N;N;40;740;N;Curea T150;C;Transmisie F1/F2
+Girbau FT-M1211A;69;16-0881;1;N;N;N;N;40;2030;N;Curea T150;C;Transmisie F1/F2
+Girbau FT-M1211A;69;16-0882;1;N;N;N;N;40;1125;N;Curea T150;C;Transmisie F1/F2
+Girbau FT-M1211A;69;16-0880;1;N;N;N;N;40;760;N;Curea T150;C;Transmisie F1/F2
+Girbau FT-M1211A;40+73;10-0177;2;250;680;N;N;N;N;N;4M05633 L5 motor cu frână 24V;C;Transversal
+Girbau FT-M1211A;73;10-0178;3;250;680;N;N;N;N;N;4M05633 L5 motor normal;C;Transversal
+Girbau FT-M1211A;73;2T07451;5;N;N;135;N;N;N;N;Flanșă motor L5;C;Transversal
+Girbau FT-M1211A;73;2D01812;5;N;N;48;N;N;59;Al;Fulie bombată L5 alezaj 19. Conflict p.49;C;Transversal
+Girbau FT-M1211A;75;2C02514;2;N;N;N;N;100;4760;pâslă;Bandă legătură;C;Transfer
+Girbau FT-M1211A;75;2C01992;4;N;N;N;N;180;5985;pâslă;Bandă legătură;C;Transfer
+Girbau FT-M1211A;95;10-1209;1;75;N;80;N;N;N;N;Mototambur 0,6 m/s;C;Evacuare
+Electrolux 1.3 SN14945;109;950367;1;250;680;N;N;N;N;N;M14 alimentare;C;28
+Electrolux 1.3 SN14945;109;950819;1;N;N;N;N;40;683;N;Curea plată;C;28
+Electrolux 1.3 SN14945;109;950834;1;N;N;N;N;N;1231;N;Tambur cu fulie. L indică IL;C;28
+Electrolux 1.3 SN14945;111;950109;4;N;N;N;N;N;N;N;Articulație;C;LF
+Electrolux 1.3 SN14945;111;950132;4;N;N;25;N;N;50;N;Cilindru. L indică cursa;C;LF
+Electrolux 1.3 SN14945;111;280156-1;1;N;N;N;N;N;N;N;Tub dreapta;C;LF
+Electrolux 1.3 SN14945;111;280157-1;1;N;N;N;N;N;N;N;Tub stânga;C;LF
+Electrolux 1.3 SN14945;111;903680;2;N;N;N;N;N;N;N;Valvă 2/2 1/2 in;C;LF
+Electrolux 1.3 SN14945;112;912613;4;N;N;N;N;N;N;N;Lagăr FLCTE15;C;LF
+Electrolux 1.3 SN14945;112;N;3;N;N;N;N;N;N;N;Arbore;C;LF
+Electrolux 1.3 SN14945;112;922932;12;N;N;N;N;N;N;N;Bucșă liniară KH25;C;LF
+Electrolux 1.3 SN14945;114;906188;4;N;N;N;N;N;N;N;Articulație GIKR10-PW. Pagină etichetată Stacker;C;Reglaj de verificat
+Electrolux 1.3 SN14945;114;938332;2;N;N;N;N;N;N;N;Lagăr FLCTE25. Pagină etichetată Stacker;C;Reglaj de verificat
+Electrolux 1.3 SN14945;115;919751;5;N;N;N;N;N;N;N;Rolă tensionare R15/18;C;F1/F2
+Electrolux 1.3 SN14945;115;950838;6;N;N;N;N;N;624;N;Tambur cu fulie. L indică IL;C;F1/F2
+Electrolux 1.3 SN14945;115;903680;2;N;N;N;N;N;N;N;Valvă 2/2 1/2 in;C;F1/F2
+Electrolux 1.3 SN14945;115;950828;12;N;N;N;N;N;559;N;Rolă transport. L indică IL;C;F1/F2
+Electrolux 1.3 SN14945;115;N;5;N;N;50;N;N;N;N;Fulie pos 9;C;F1/F2
+Electrolux 1.3 SN14945;115;950367;5;250;680;N;N;N;N;N;Motoare pos 10;C;F1/F2
+Electrolux 1.3 SN14945;115;950829;1;N;N;N;N;40;1576;N;Curea plată;C;Transmisie F1/F2
+Electrolux 1.3 SN14945;115;950827;1;N;N;N;N;40;1222;N;Curea plată;C;Transmisie F1/F2
+Electrolux 1.3 SN14945;115;950823;1;N;N;N;N;40;950;N;Curea plată;C;Transmisie F1/F2
+Electrolux 1.3 SN14945;115;950819;1;N;N;N;N;40;683;N;Curea plată;C;Transmisie F1/F2
+Electrolux 1.3 SN14945;115;950825;1;N;N;N;N;40;1136;N;Curea plată;C;Transmisie F1/F2
+Electrolux 1.3 SN14945;117;950697;1;N;N;N;N;N;512;N;Mototambur. L indică RL;C;Evacuare
+Electrolux 1.3 SN14945;117;950830;4;N;N;N;N;N;539;N;Rolă transport. L indică IL;C;Evacuare
+Electrolux 1.3 SN14945;120;951759;10;N;N;N;N;88;2418;N;Bandă tip P poz. 1;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951547;4;N;N;N;N;88;7175;N;Bandă tip P poz. 2;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951760;2;N;N;N;N;180;4224;N;Bandă tip P poz. 3;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951761;6;N;N;N;N;88;4211;N;Bandă tip C poz. 3;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951762;8;N;N;N;N;88;4309;N;Bandă tip P poz. 4;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951763;6;N;N;N;N;50;4309;N;Bandă tip P poz. 4;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951798;4;N;N;N;N;50;5120;N;Bandă tip P poz. 5;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951546;4;N;N;N;N;88;554;N;Bandă tip P poz. 6;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951764;2;N;N;N;N;50;554;N;Bandă tip P poz. 6;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951552;4;N;N;N;N;88;1674;N;Bandă tip P poz. 7;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951765;2;N;N;N;N;50;1674;N;Bandă tip P poz. 7;C;Studiu benzi
+Electrolux 1.3 SN14945;120;951554;4;N;N;N;N;88;908;N;Bandă tip P poz. 8 reversibilă;C;Studiu reversare
+Electrolux 1.3 SN14945;120;951766;2;N;N;N;N;50;908;N;Bandă tip P poz. 8 reversibilă;C;Studiu reversare
+Electrolux 1.3 SN14945;120;951549;4;N;N;N;N;88;1260;N;Bandă tip P poz. 9 reversibilă;C;Studiu reversare
+Electrolux 1.3 SN14945;120;951767;2;N;N;N;N;50;1260;N;Bandă tip P poz. 9 reversibilă;C;Studiu reversare
+Electrolux 1.3 SN14945;120;951553;4;N;N;N;N;88;1487;N;Bandă tip P poz. 10 reversibilă;C;Studiu reversare
+Electrolux 1.3 SN14945;120;951768;2;N;N;N;N;50;1487;N;Bandă tip P poz. 10 reversibilă;C;Studiu reversare
+Electrolux 1.3 SN14945;124;951138;3;370;N;N;N;N;N;N;AV5/7/9 variator ATV312H037M2;C;Inversare și stivuitor
+Chicago Express 3039-034;17;3204-059;N;N;N;88.9;N;N;863.6;N;Rolă liberă 11GA;C;28/LF
+Chicago Express 3039-034;17;3209-670;N;N;N;88.9;N;N;152.4;N;Tambur alimentare;C;28/LF
+Chicago Express 3039-034;17;3203-414;N;N;N;88.9;N;N;368.3;N;Rolă;C;28/LF
+Chicago Express 3039-034;17;1003-430;N;N;N;N;N;101.6;5461;N;Bandă;C;28/LF
+Chicago Express 3039-034;17;1003-431;N;N;N;N;N;50.8;N;N;Bandă;C;28/LF
+Chicago Express 3039-034;19;0401-825;N;N;N;25.4;N;N;N;N;Lagăr cu talpă;C;LF
+Chicago Express 3039-034;19;1210-219;N;N;N;25.4;N;N;923.925;N;Ax;C;LF
+Chicago Express 3039-034;21;3401-078;N;N;N;N;N;368.3;2146.3;N;Masă centrală 14GA;C;Pat LF
+Chicago Express 3039-034;21;3401-079;N;N;N;N;N;N;N;N;Masă dreaptă;C;Pat LF
+Chicago Express 3039-034;21;3401-080;N;N;N;N;N;N;N;N;Masă stângă;C;Pat LF
+Chicago Express 3039-034;26;1201-215;N;N;N;25.4;N;N;N;N;Pinion #40 15 dinți. D alezaj;C;Alternativă lanț
+Chicago Express 3039-034;26;1201-203;N;N;N;25.4;N;N;N;N;Pinion #40 13 dinți. D alezaj;C;Alternativă lanț
+Chicago Express 3039-034;31;1201-285;N;N;N;25.4;N;N;N;N;Pinion #40 22 dinți. D alezaj;C;Alternativă lanț
+Chicago Express 3039-034;31;1201-210;N;N;N;25.4;N;N;N;N;Pinion #40 14 dinți. D alezaj;C;Alternativă lanț
+Chicago Express 3039-034;26;1204-330;N;N;N;N;12.7;N;N;N;Lanț #40 90 zale;C;Alternativă lanț
+Chicago Express 3039-034;31;1204-028;N;N;N;N;12.7;N;N;N;Lanț #40 164 zale;C;Alternativă lanț
+Chicago Express 3039-034;27+32;0402-600;N;N;N;25.4;N;N;N;N;Lagăr cu flanșă 2 șuruburi;C;Lagăre
+Chicago Express 3039-034;27+32;0402-026;N;N;N;25.4;N;N;N;N;Lagăr de întindere;C;Tensionare
+Chicago Express 3039-034;27+32;0402-027;N;N;N;N;N;N;N;N;Suport cu locaș de arc;C;Tensionare
+Chicago Express 3039-034;46;6500-449;N;750;N;N;N;N;N;N;Principal (fișă generală);C;Comparație puteri
+Chicago Express 3039-034;46;6500-449;N;375;N;N;N;N;N;N;Descărcare (fișă generală);C;Comparație puteri
+Chicago Express 3039-034;46;6500-449;N;125;N;N;N;N;N;N;Transportor 1 (fișă generală);C;Comparație puteri
+Chicago Express 3039-034;21;0209-079;2;N;N;N;N;N;1397;N;Tub scurt;E;LF
+Chicago Express 3039-034;21;0209-073;2;N;N;N;N;N;1879.6;N;Tub lung;E;LF
+Jensen EP0505318B2;Fig. 3;20;1;N;N;N;N;N;N;N;Motor reversibil de reglaj;E;Șabloane LF
+Jensen HPU;N;N;N;N;N;N;N;N;N;N;Catalog neidentificat;N;Fără transfer

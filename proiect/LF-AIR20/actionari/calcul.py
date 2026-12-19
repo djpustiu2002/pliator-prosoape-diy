@@ -35,12 +35,23 @@ def inertia(r,L,t,shaft,d,cap):
 def calculate():
     arcs=[]; speeds=[]; torque=[]
     data={}
+    reference=json.loads((D.parents[1]/'modules/Transport34/R31_Audit_extensie_34.json').read_text(encoding='utf-8'))
     for name,points,j in paths():
         _,length,angles=F.loop(points)
+        if name.startswith('34_'):
+            ref=reference[name.split('_')[1]]
+            # Aceeași condiție ca la prelungeste_traseu34.active_loop. Poziția
+            # fizică a rolei 35 rămâne în CSV, fără contact, arc sau antrenare.
+            if angles[4] < -270:
+                _,length,angles=F.loop(points[:4]+points[5:])
+                angles.insert(4,0.)
+            assert bool(angles[4])==ref['rola_35_in_contact']
+            assert abs(length-ref['lungime_neutra_mm'])<.001
         for k,((y,z,r),a) in enumerate(zip(points,angles)):
             beta=radians(abs(a))
             arcs.append(dict(traseu=name,pozitie=k+1,Y=y,Z=z,D_neutru=2*abs(r),arc_grade=abs(a),
-                   selectie=k==j,T_slaba_la_10N_mu020_N=10/expm1(.2*beta),T_slaba_la_10N_mu030_N=10/expm1(.3*beta)))
+                   selectie=k==j,T_slaba_la_10N_mu020_N=10/expm1(.2*beta) if beta else '',
+                   T_slaba_la_10N_mu030_N=10/expm1(.3*beta) if beta else ''))
         diam=2*abs(points[j][2])
         for speed in [120,160,200]:
             rpm=60*speed/(pi*diam)
@@ -48,7 +59,8 @@ def calculate():
             base=700 if name=='28' else 68.5
             speeds.append(dict(traseu=name,v_mm_s=speed,D_neutru=diam,n_tambur=rpm,
                       n_inainte_raport=rpm*factor,Hz_proportional=50*rpm*factor/base))
-        data[name]=(length,points,abs(angles[j]),diam/2)
+        active=[q for q,angle in zip(points,angles,strict=True) if angle]
+        data[name]=(length,active,abs(angles[j]),diam/2)
     assert abs(arcs[0]['arc_grade']-180)<1e-5 and abs(arcs[1]['arc_grade']-5.77)<.01
     assert len(data)==10
     write('Role',arcs);write('Viteze',speeds)
@@ -60,7 +72,7 @@ def calculate():
             sizes=[(800,2.5,940,20,10)]+[(458,3,582,20,8)]*5+[(414,2.5,546,20,10),(800,2.5,940,20,10)]
             area=.304*length/1000+.270*data['A_lateral'][0]/1000
         elif name.startswith('34'):
-            p=points;sizes=[(458,2.5,580,25,10)]*7;area=.4*length/1000
+            p=points;sizes=[(458,2.5,580,25,10)]*len(p);area=.4*length/1000
         elif name=='28':
             p=points;sizes=[(1370,2,1512,20,8)]*2+[(1295,2,1512,20,8),(1370,2,1545,20,8)]
             area=.95*length/1000

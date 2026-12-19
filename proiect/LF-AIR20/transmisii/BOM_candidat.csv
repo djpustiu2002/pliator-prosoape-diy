@@ -1,0 +1,18 @@
+﻿functie;cantitate_studiu;reper_prop;interfata;stare;confirmare
+A;1;ABB M2BAX 71MLA 4;B3 0.37 kW 1441 rpm 2.47 Nm;P;catalog ABB si gabarit aprovizionare
+B;1;ABB M2BAX 71MB 4;B3 0.25 kW 1440 rpm 1.67 Nm;P;masa casetei cursa protectie frana
+34 inclusiv F2;1;ABB M2BAX 71MB 4;B3 0.25 kW 1440 rpm 1.67 Nm;P;reversare sarcina reala si suport
+28;1;BESEL Cantoni 2SIEK 80-8B2;B14/2 0.25 kW;P;R17 temperatura la turatie joasa
+A extern;1;24-75;HTD 5M 600x15;P;2 fulii si o curea de verificat cu producatorul
+A extern;1;20-40;HTD 5M 500x15;P;2 fulii si o curea de verificat cu producatorul
+A intermediar;1;arbore in trepte;20 si 14;P;canale umeri forte oboseala
+A intermediar;2;lagar;fus 20;P;reazeme reale de dimensionat
+B si 34 extern;4;24-60;HTD 5M 550x15;P;alternative doar dupa verificare pe fiecare caseta
+A B 34;3;NMRV040 i20;IEC63 B14;reper alternativ;nu se aduna cu cele externe
+28 A B 34;4;VFD vectorial;retea si curent de confirmat;P;STO dupa risc si franare
+31A 31B 32;18;ASAHI KFL004;20 pas71 M8;P;modele furnizor in STEP al presoarelor
+31A 31B 32;15;benzi elastice;60 pas80;P;lungimi neutre 426.32 x10 si 522.32 x5
+LF;3;tavi tabla;1.5 cu H12;P;planeitate si frecare
+LF;13;traverse;20x30x2 L860;P;talpi si curatare
+LF;91;set fixare;M5x50 bucsa saiba piulita;P;acces si retentie
+F1 A B si iesire 34;3;tavi de studiu;Paturi.csv;P;console si prinderi

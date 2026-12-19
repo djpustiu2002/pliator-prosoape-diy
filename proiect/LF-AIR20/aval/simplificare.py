@@ -9,7 +9,8 @@ from geometrie import band
 DESIGN = {"31A": (2759.268,557.792,112,-1),
           "31B": (2470,575,112,-1),
           "32": (3010,560,160,1)}
-R = 27.5 + 1.4 + .02
+D_ROLA = 63.0
+R = D_ROLA/2 + 1.4 + .02
 FLOOR = {r[0]:Polygon(r[2]) for r in scad("modules/Transport34/R31_Date_traseu34.scad","trasee")}
 ORDER = [47,104,103,102,101,49]
 def solve(code,b,pose,t):
@@ -20,7 +21,7 @@ def solve(code,b,pose,t):
         return LineString([(y,z),(y+s*m.sqrt(c*c-(v-z)**2),v)])
     def gap(v):
         return bb.distance(capsule(v))-R
-    lo,hi = {"31A":(475,550),"31B":(528,596),"32":(450,530)}[code]
+    lo,hi = {"31A":(470,566),"31B":(528,610),"32":(445,550)}[code]
     assert gap(lo)<t<gap(hi), (code,b,pose,t)
     for _ in range(32):
         mid=(lo+hi)/2
@@ -33,7 +34,7 @@ def solve(code,b,pose,t):
     assert m.dist((cf.x,cf.y),(x,v))<.01
     ff=Polygon(band("20" if s>0 else "19",b if s>0 else 0).exterior)
     j=Point(2955+b,547)
-    run=2*c+2*m.pi*28.2
+    run=2*c+2*m.pi*(D_ROLA/2+.7)
     arm=abs((x-y)*(cf.y-cb.y)-(v-z)*(cf.x-cb.x))/(R+t)
     return dict(presor=code,B=b,pozitie=pose,grosime=t,Y_pivot=y-380,Z_pivot=z,interax=c,
                 Y_mobil=x-380,Z_mobil=v,unghi_fata_de_orizontala=m.degrees(m.atan2(v-z,abs(x-y))),
