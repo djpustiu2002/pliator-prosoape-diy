@@ -1,0 +1,162 @@
+{
+  "unitati": "mm",
+  "baza": "I1/LFM, comparație numai perechi care implică palierul X875",
+  "elimina_I1": [
+    "LFM_I1_Rulment_liber_0",
+    "LFM_I1_Rulment_liber_1",
+    "LFM_I1_Ax_liber",
+    "LFM_I1_Inel_ax",
+    "LFM_I1_Palier_tensionare"
+  ],
+  "introdu_I2": [
+    "LFM_I2_Palier_tensionare",
+    "LFM_I2_Ax_liber",
+    "LFM_I2_P875_Capac_sus",
+    "LFM_I2_P875_Capac_jos",
+    "LFM_I2_P875_Distantier",
+    "LFM_I2_P875_Saiba_conica",
+    "LFM_I2_P875_RotorClip_CRS_12ST_OIL",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Interior",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Exterior",
+    "LFM_I2_P875_NSK_6001DDUCM_0_DDU_sus",
+    "LFM_I2_P875_NSK_6001DDUCM_0_DDU_jos",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Bila_1",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Bila_2",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Bila_3",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Bila_4",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Bila_5",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Bila_6",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Bila_7",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Bila_8",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Colivie_sus",
+    "LFM_I2_P875_NSK_6001DDUCM_0_Colivie_jos",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Interior",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Exterior",
+    "LFM_I2_P875_NSK_6001DDUCM_1_DDU_sus",
+    "LFM_I2_P875_NSK_6001DDUCM_1_DDU_jos",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Bila_1",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Bila_2",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Bila_3",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Bila_4",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Bila_5",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Bila_6",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Bila_7",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Bila_8",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Colivie_sus",
+    "LFM_I2_P875_NSK_6001DDUCM_1_Colivie_jos"
+  ],
+  "cazuri": {
+    "700": {
+      "joc_flotant_jos_sus_mm": [
+        0.4,
+        0.4
+      ],
+      "joc_con_normal_mm": 0.196212,
+      "joc_con_axial_mm": 0.200098,
+      "joc_pana_la_flanc_ideal_mm": 0.282078,
+      "trecere_inel_deschis_calibru_mm": 0.078543,
+      "fanta_montata_calcul_mm": 4.200257,
+      "perechi": 5355,
+      "interne": 595,
+      "candidate_BRep": 165,
+      "contacte_interne": 85,
+      "contacte_externe": [
+        [
+          "Palier_tensionare",
+          "Saiba_blocare_0"
+        ],
+        [
+          "Palier_tensionare",
+          "Saiba_blocare_1"
+        ],
+        [
+          "Palier_tensionare",
+          "Intinzator"
+        ],
+        [
+          "Palier_tensionare",
+          "Traversa"
+        ],
+        [
+          "Ax_liber",
+          "Fix_875_0"
+        ],
+        [
+          "Ax_liber",
+          "Fix_875_1"
+        ],
+        [
+          "Ax_liber",
+          "Roata_875"
+        ]
+      ],
+      "interferente": 0,
+      "izolate": 0,
+      "retragere_fara_tirant_mm": 8,
+      "ghidaj_la_retragere_mm": 7,
+      "cheie_D10_la_roata_mm": 2,
+      "joc_radial_blocare_mm": 0.3,
+      "angajare_tirant_la_dx_minus2_0_plus2_mm": [
+        7,
+        9,
+        11
+      ]
+    },
+    "500": {
+      "joc_flotant_jos_sus_mm": [
+        0.4,
+        0.4
+      ],
+      "joc_con_normal_mm": 0.196212,
+      "joc_con_axial_mm": 0.200098,
+      "joc_pana_la_flanc_ideal_mm": 0.282078,
+      "trecere_inel_deschis_calibru_mm": 0.078543,
+      "fanta_montata_calcul_mm": 4.200257,
+      "perechi": 5355,
+      "interne": 595,
+      "candidate_BRep": 165,
+      "contacte_interne": 85,
+      "contacte_externe": [
+        [
+          "Palier_tensionare",
+          "Saiba_blocare_0"
+        ],
+        [
+          "Palier_tensionare",
+          "Saiba_blocare_1"
+        ],
+        [
+          "Palier_tensionare",
+          "Intinzator"
+        ],
+        [
+          "Palier_tensionare",
+          "Traversa"
+        ],
+        [
+          "Ax_liber",
+          "Fix_875_0"
+        ],
+        [
+          "Ax_liber",
+          "Fix_875_1"
+        ],
+        [
+          "Ax_liber",
+          "Roata_875"
+        ]
+      ],
+      "interferente": 0,
+      "izolate": 0,
+      "retragere_fara_tirant_mm": 8,
+      "ghidaj_la_retragere_mm": 7,
+      "cheie_D10_la_roata_mm": 2,
+      "joc_radial_blocare_mm": 0.3,
+      "angajare_tirant_la_dx_minus2_0_plus2_mm": [
+        7,
+        9,
+        11
+      ]
+    }
+  }
+}
