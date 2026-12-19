@@ -1,0 +1,9 @@
+ID;Denumire;Cantitate;UM;Model;Dimensiuni de studiu (mm);Alegere și verificări înaintea eliberării
+LF-I1-01;Punte indexată;1;buc;LF_I1_Punte;870 × 74 × 10 | 8 × Ø6.6 și 8 × Ø5.02;Compatibilitate cu stâlpii și cu îmbinarea. Control planeitate și rigiditate după montaj.
+LF-I1-02;Patină schimbabilă identică S/D;2;buc;LF_I1_{S,D}_Patina;40 × 2.5 | proiecție 2186 | 4 × Ø4.5 la 22 × 22 | colțuri R8 și muchii R1;Profil preformat. Ipoteză aliaj ușor. Calificare formare și frecare pe ambele fețe, uzură și transfer de culoare.
+LF-I1-03;Bloc superior;2;buc;LF_I1_{S,D}_Bloc;40 × 60 × 37.5 | 2 × M6 | 4 × Ø4.5 și locașuri Ø8.5 adânci de 10 | index rotund și alungit;Verificați pozițiile și filetele utile, posibilitatea strângerii repetate și prevenirea slăbirii.
+LF-I1-04;Talpă inferioară;2;buc;LF_I1_{S,D}_Talpa;40 × 60 × 8 | colțuri R5 | muchii inferioare R3 | 4 × M4 oarbe;Față inferioară continuă. Fund plat, perete și rezistență la smulgere de verificat.
+LF-I1-05;Șurub cu cap cilindric și locaș hexagonal;4;buc;LF_I1_{S,D}_M6_{1,2};M6 × 25 | cap Ø10 × 6 | cheie 5;Anvelopă nominală fără șaibă. Clasa, pretensionarea și blocarea se aleg după materialele reale.
+LF-I1-06;Șurub cu cap cilindric și locaș hexagonal;8;buc;LF_I1_{S,D}_M4_{1…4};M4 × 35 | cap Ø7 × 4 | cheie 3;Anvelopă nominală fără șaibă. Verificați lungimea filetată, alezajul și blocarea.
+LF-I1-T1;Tije de centrare cu mâner;2;buc;scule temporare în afara modelului;Ø5 nominal | 10 prin punte + aproximativ 8 în bloc;Un set reutilizabil succesiv. Reglaj cu dispozitiv de aliniere pe toată lungimea. Nu rămân în utilaj.
+LF-I1-R1;Stâlpi reutilizați;2;buc;LF_Stalp_-1 și LF_Stalp_1;Amprente nominale 5 × 74 pe fețele existente;Nu se cumpără din nou. Îmbinările cu puntea și obrajii nu sunt validate.

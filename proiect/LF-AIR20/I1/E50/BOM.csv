@@ -1,0 +1,31 @@
+﻿Cod;Familie;Buc;Material_orientativ;Interfață_mm;Noduri
+01;Bandă plană fără sfârșit;1;PU/textil, dos culisant candidat;370 × 1,2. L neutră montată calculată, nu L de comandă. Rulare pe Ø40 de confirmat.;E50_I1_01_Covor
+02;Mantă tambur;2;Al sau oțel finisat;Ø40/35 × 390. Rulare și aderență de validat.;E50_I1_02_Nas, E50_I1_02_Motor
+03;Butuc;4;oțel;"Ø35/18 × 19. Îmbinare solidară cu mantaua și arborele; procedeu de calificat.";E50_I1_03_Nas_S, E50_I1_03_Nas_D, E50_I1_03_Motor_S, E50_I1_03_Motor_D
+04;Arbore în trepte;2;oțel;"Ø18, fusuri Ø12; lungimi diferite la intrare și motor. Ajustaje nealese.";E50_I1_04_Nas, E50_I1_04_Motor
+05;Rulment etanș, anvelopă;4;de selectat;12 × 28 × 8. Joc axial, sarcină, aliniere și fixare de verificat.;E50_I1_05_Nas_S, E50_I1_05_Nas_D, E50_I1_05_Motor_S, E50_I1_05_Motor_D
+06;Inel de fixare, anvelopă;4;de selectat;Ø12/20 × 6. Strângere și sculă de validat.;E50_I1_06_Nas_S, E50_I1_06_Nas_D, E50_I1_06_Motor_S, E50_I1_06_Motor_D
+07;Obraz frezat;2;Al 16;Lăcaș lagăr, fereastră arbore, urechi senzori, talon de tensionare integrat.;E50_I1_07_S_Obraz, E50_I1_07_D_Obraz
+08;Sanie lagăr;2;Al 16;84 × 81, patru fante 20,6 × 6,6. Dreapta cu reacție motor.;E50_I1_08_S_Sanie, E50_I1_08_D_Sanie
+09;Șurub sanie;8;oțel;M6 × 30, cap și suprafață de reazem simplificate.;E50_I1_09_S_1023_547, E50_I1_09_S_1023_576, E50_I1_09_S_1075_547, E50_I1_09_S_1075_576, E50_I1_09_D_1023_547, E50_I1_09_D_1023_576, E50_I1_09_D_1075_547, E50_I1_09_D_1075_576
+10;Împingător;2;oțel;"M8 × 40; reazem plan pe sanie.";E50_I1_10_S_Reglaj, E50_I1_10_D_Reglaj
+11;Contrapiuliță;2;oțel;"M8; anvelopă rotundă.";E50_I1_11_S_Blocaj, E50_I1_11_D_Blocaj
+12;Grup motor cu reductor și codor;1;rezervare, NU reper ales;Corp Ø84 × 165, arbore tubular Ø12, talon de reacție și rezervă conector. Cotare și cuplu de închis.;E50_I1_12_Motor_rezerva
+13;Șurub reacție;2;oțel;"M6 × 20; interfață propusă.";E50_I1_13_1, E50_I1_13_2
+14;Punte scurtă de transfer;1;inox lustruit;Lățime X 462, profil central 20 × 8, muchii de atac/răsfrângere R0,6.;E50_I1_14_Punte
+15;Șurub punte;2;inox;M4 × 16, cap Ø7 îngropat lateral.;E50_I1_15_481, E50_I1_15_919
+16;Pat alunecare;1;Al finisat, dos compatibil;408 × 491 × 4, buze R1,5, fixare pe nervuri în afara feței de lucru.;E50_I1_16_Pat
+17;Nervură pat;3;Al;"428 × 20 × 24,8; legătură continuă cu patul de calificat.";E50_I1_17_1110, E50_I1_17_1325, E50_I1_17_1550
+18;Șurub nervură;6;oțel;M6 × 30.;E50_I1_18_S_1110, E50_I1_18_S_1325, E50_I1_18_S_1550, E50_I1_18_D_1110, E50_I1_18_D_1325, E50_I1_18_D_1550
+19;Cap optic proces;4;rezervare;Două perechi opuse, corp Ø18 + nas M12. Fascicul Z596.;E50_I1_19_S_1520, E50_I1_19_S_1100, E50_I1_19_D_1520, E50_I1_19_D_1100
+20;Piuliță optică;4;rezervare;M12, anvelopă Ø18.;E50_I1_20_S_1520, E50_I1_20_S_1100, E50_I1_20_D_1520, E50_I1_20_D_1100
+21;Talpă amonte;2;oțel;"43 × 120 × 8, 2 × Ø9; geometria de reazem a lui 50, prinderea existentă.";E50_I1_21_S_Amonte, E50_I1_21_D_Amonte
+22;Montant;4;oțel;"Profil 30 × 40 × 3 amonte / 40 × 40 × 3 aval, înălțime după stație; sudat.";E50_I1_22_S_Aval, E50_I1_22_S_Amonte, E50_I1_22_D_Aval, E50_I1_22_D_Amonte
+23;Șa de sprijin;4;oțel;"119 × 116 × 12, 2 × Ø9; sudată la montant.";E50_I1_23_S_Aval, E50_I1_23_S_Amonte, E50_I1_23_D_Aval, E50_I1_23_D_Amonte
+24;Șurub casetă;8;oțel;"M8 × 30 de jos în sus; acces de jos obligatoriu.";E50_I1_24_S_1120, E50_I1_24_S_1200, E50_I1_24_S_1494, E50_I1_24_S_1574, E50_I1_24_D_1120, E50_I1_24_D_1200, E50_I1_24_D_1494, E50_I1_24_D_1574
+25;Guseu;4;oțel;"Triunghi 65 sau 70 × 85, grosime 6; sudat.";E50_I1_25_S_Aval, E50_I1_25_S_Amonte, E50_I1_25_D_Aval, E50_I1_25_D_Amonte
+26;Placă inferioară aval;2;oțel;60 × 60 × 12, filet M16 convențional.;E50_I1_26_S_Aval, E50_I1_26_D_Aval
+27;Picior reglabil;2;rezervare;"Talpă Ø72, tijă M16; sprijin la sol Z0, blocare și ancorare de definit.";E50_I1_27_S_Aval, E50_I1_27_D_Aval
+28;Piuliță de blocare;2;oțel;"M16; anvelopă Ø28.";E50_I1_28_S_Aval, E50_I1_28_D_Aval
+29;Traversă picioare aval;1;oțel;"570 × 40 × 40, perete 3; sudată între montanți.";E50_I1_29_Traversa
+R;Set prindere talpă amonte;4;existent C380-M;M8 × 60 + tub + șaibă + piuliță. De verificat sub sarcină.;Evac_* în bază, nu în E50.step

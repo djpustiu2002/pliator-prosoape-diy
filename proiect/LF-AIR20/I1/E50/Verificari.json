@@ -1,0 +1,317 @@
+{
+  "baza": 1165,
+  "scoase": [
+    "Presoare · 50 01",
+    "Presoare · 50 02"
+  ],
+  "pastrate": 1163,
+  "adaugate": 86,
+  "abatere_max_contur_AABB_STEP_GLB": 0.007,
+  "reglaje": [
+    {
+      "deplasare_Y": 0,
+      "perechi": 3655,
+      "booleene": 98,
+      "contacte": 142,
+      "intersectii_peste_0_001_mm3": 0,
+      "nelegate": 0,
+      "dist_axe": 560,
+      "L_neutra": 1249.434,
+      "banda_punte": 3.936,
+      "banda_pat": 0.0,
+      "arbore_obraz": 2.0,
+      "pat_senzor": 1.2,
+      "motor_senzor": 6.8,
+      "sanie_senzor": 7.971,
+      "banda_obraz": 29.0,
+      "nervura_banda": 4.0,
+      "Y_nas_receptor_propusa": 1012,
+      "garda_receptor_repozitionat": 4.455,
+      "joc_semnat_receptor_fix_Y1012": 4.455
+    },
+    {
+      "deplasare_Y": -6,
+      "perechi": 3655,
+      "booleene": 98,
+      "contacte": 142,
+      "intersectii_peste_0_001_mm3": 0,
+      "nelegate": 0,
+      "dist_axe": 566,
+      "L_neutra": 1261.434,
+      "banda_punte": 3.936,
+      "banda_pat": 0.0,
+      "arbore_obraz": 2.0,
+      "pat_senzor": 1.2,
+      "motor_senzor": 12.157,
+      "sanie_senzor": 12.213,
+      "banda_obraz": 29.0,
+      "nervura_banda": 4.0,
+      "Y_nas_receptor_propusa": 1006,
+      "garda_receptor_repozitionat": 4.455,
+      "joc_semnat_receptor_fix_Y1012": -1.384
+    },
+    {
+      "deplasare_Y": 6,
+      "perechi": 3655,
+      "booleene": 98,
+      "contacte": 142,
+      "intersectii_peste_0_001_mm3": 0,
+      "nelegate": 0,
+      "dist_axe": 554,
+      "L_neutra": 1237.434,
+      "banda_punte": 3.936,
+      "banda_pat": 0.0,
+      "arbore_obraz": 2.0,
+      "pat_senzor": 1.2,
+      "motor_senzor": 1.582,
+      "sanie_senzor": 3.728,
+      "banda_obraz": 29.0,
+      "nervura_banda": 4.0,
+      "Y_nas_receptor_propusa": 1018,
+      "garda_receptor_repozitionat": 4.455,
+      "joc_semnat_receptor_fix_Y1012": 10.338
+    }
+  ],
+  "montaj": {
+    "perechi": 100018,
+    "teste_booleene": 194,
+    "contacte": 6,
+    "intersectii_peste_0_001_mm3": 0,
+    "jocuri_minime_mm": [
+      [
+        "Bandă E50 / benzi 34",
+        3.874,
+        "E50_I1_01_Covor",
+        "34 · banda 01"
+      ],
+      [
+        "Punte / benzi 34",
+        3.648,
+        "E50_I1_14_Punte",
+        "34 · banda 01"
+      ],
+      [
+        "Punte / tambur 34",
+        5.072,
+        "E50_I1_14_Punte",
+        "34 · role 01"
+      ],
+      [
+        "Casetă / transportor 34",
+        3.57,
+        "E50_I1_07_D_Obraz",
+        "34 · banda 01"
+      ],
+      [
+        "E50 / pereți 34",
+        6.0,
+        "E50_I1_23_D_Amonte",
+        "34 · pereti 01"
+      ],
+      [
+        "E50 / acționare 34",
+        10.0,
+        "E50_I1_14_Punte",
+        "M34 · console 03"
+      ],
+      [
+        "E50 / 31B",
+        296.952,
+        "E50_I1_14_Punte",
+        "P31B_-1_brat"
+      ],
+      [
+        "E50 / 31A",
+        594.734,
+        "E50_I1_14_Punte",
+        "P31A_-1_brat"
+      ],
+      [
+        "E50 / 19",
+        276.946,
+        "E50_I1_07_D_Obraz",
+        "Comuna_19_13"
+      ],
+      [
+        "E50 / structură LF",
+        179.323,
+        "E50_I1_12_Motor_rezerva",
+        "LF_Obraz_1"
+      ],
+      [
+        "E50 / cadru",
+        437.699,
+        "E50_I1_14_Punte",
+        "Cadru și racorduri 05"
+      ],
+      [
+        "Acționare E50 / ansamblu",
+        179.323,
+        "E50_I1_12_Motor_rezerva",
+        "LF_Obraz_1"
+      ]
+    ],
+    "sub_6_mm": [
+      [
+        "E50_I1_01_Covor",
+        "34 · banda 01",
+        3.874
+      ],
+      [
+        "E50_I1_01_Covor",
+        "34 · role 01",
+        5.329
+      ],
+      [
+        "E50_I1_02_Nas",
+        "34 · banda 01",
+        5.073
+      ],
+      [
+        "E50_I1_07_D_Obraz",
+        "34 · banda 01",
+        3.57
+      ],
+      [
+        "E50_I1_07_D_Obraz",
+        "34 · role 01",
+        4.995
+      ],
+      [
+        "E50_I1_07_S_Obraz",
+        "34 · banda 01",
+        3.57
+      ],
+      [
+        "E50_I1_07_S_Obraz",
+        "34 · role 01",
+        4.995
+      ],
+      [
+        "E50_I1_14_Punte",
+        "34 · banda 01",
+        3.648
+      ],
+      [
+        "E50_I1_14_Punte",
+        "34 · role 01",
+        5.072
+      ],
+      [
+        "E50_I1_21_D_Amonte",
+        "Evac_1005_1524_M8",
+        0.0
+      ],
+      [
+        "E50_I1_21_D_Amonte",
+        "Evac_1005_1524_tub",
+        3.0
+      ],
+      [
+        "E50_I1_21_D_Amonte",
+        "Evac_1005_1595_M8",
+        0.0
+      ],
+      [
+        "E50_I1_21_D_Amonte",
+        "Evac_1005_1595_tub",
+        3.0
+      ],
+      [
+        "E50_I1_21_D_Amonte",
+        "Lonjeroane fixe și suporturi 34 01",
+        0.0
+      ],
+      [
+        "E50_I1_21_D_Amonte",
+        "Lonjeroane fixe și suporturi 34 02",
+        1.0
+      ],
+      [
+        "E50_I1_21_S_Amonte",
+        "Evac_395_1524_M8",
+        0.0
+      ],
+      [
+        "E50_I1_21_S_Amonte",
+        "Evac_395_1524_tub",
+        3.0
+      ],
+      [
+        "E50_I1_21_S_Amonte",
+        "Evac_395_1595_M8",
+        0.0
+      ],
+      [
+        "E50_I1_21_S_Amonte",
+        "Evac_395_1595_tub",
+        3.0
+      ],
+      [
+        "E50_I1_21_S_Amonte",
+        "Lonjeroane fixe și suporturi 34 01",
+        0.0
+      ],
+      [
+        "E50_I1_21_S_Amonte",
+        "Lonjeroane fixe și suporturi 34 02",
+        1.0
+      ]
+    ]
+  },
+  "sectiune_X700": {
+    "A_punte": 107.823,
+    "I_punte_mm4": 470.91,
+    "sageata_proprie": 0.045,
+    "sageata_10N": 0.196,
+    "Y_tangenta": 1672.08,
+    "Z_tangenta": 590.664,
+    "panta": -0.277,
+    "Z_crestet_34": 591.763,
+    "Z_punte": 590.5,
+    "Z_banda_E50": 590.0,
+    "Y_liber_la_punte": 28.08,
+    "Y_punte": 20.0,
+    "Y_liber_la_E50": 15.0,
+    "Y_tangente": 63.08,
+    "rezerva_sub_tangenta": 7.936,
+    "rost_34_punte": 3.648,
+    "rost_E50_punte": 3.937,
+    "rost_benzi": 3.874
+  },
+  "service": {
+    "cursa": [
+      {
+        "pas_XYZ": [
+          0,
+          0,
+          12
+        ],
+        "solide_mobile": 57,
+        "perechi_apropiate": 213,
+        "limita_inferioara_plafonata_la_12": 3.57
+      },
+      {
+        "pas_XYZ": [
+          0,
+          -250,
+          0
+        ],
+        "solide_mobile": 57,
+        "perechi_apropiate": 211,
+        "limita_inferioara_plafonata_la_12": 3.57
+      },
+      {
+        "pas_XYZ": [
+          1200,
+          0,
+          0
+        ],
+        "solide_mobile": 57,
+        "perechi_apropiate": 299,
+        "limita_inferioara_plafonata_la_12": 12.0
+      }
+    ],
+    "acces_scula_18x160_min": 2.801
+  }
+}

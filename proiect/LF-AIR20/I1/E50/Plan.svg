@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="DejaVu Sans, sans-serif">
+<title>Caseta de evacuare activă</title>
+<rect x="0.00" y="0.00" width="1600.00" height="1120.00" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0.00" y="0.00" width="1600.00" height="10.00" fill="#00675f" stroke="none" stroke-width="1.5"/>
+<text x="48.00" y="54.00" fill="#00675f" text-anchor="start" font-size="20" font-weight="700" transform="rotate(0 48 54)">C380-I1    /    E50    •    PLAN DE MONTAJ  /  VEDERE DE SUS</text>
+<text x="46.00" y="110.00" fill="#132f43" text-anchor="start" font-size="42" font-weight="700" transform="rotate(0 46 110)">Caseta de evacuare activă</text>
+<text x="1550.00" y="70.00" fill="#132f43" text-anchor="end" font-size="28" font-weight="700" transform="rotate(0 1550 70)">E50–01</text>
+<text x="1550.00" y="105.00" fill="#39566b" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1550 105)">mm   /   1 din 2</text>
+<path d="M48.00,134.00 L1552.00,134.00" stroke="#b4c6d0" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M48.00,1055.00 L1552.00,1055.00" stroke="#b4c6d0" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="48.00" y="1090.00" fill="#39566b" text-anchor="start" font-size="19" font-weight="400" transform="rotate(0 48 1090)">ATF-01    /    LF-AIR20    •    Integrare C380-M    /    19.12.2026</text>
+<text x="1552.00" y="1090.00" fill="#a5480f" text-anchor="end" font-size="19" font-weight="700" transform="rotate(0 1552 1090)">STUDIU  •  NU SE EXECUTĂ DUPĂ ACEASTĂ PLANȘĂ</text>
+<rect x="46.00" y="157.00" width="865.00" height="869.00" fill="#f5f9fa" stroke="none" stroke-width="1.5"/>
+<path d="M930.00,157.00 L930.00,1020.00" stroke="#b4c6d0" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<rect x="130.00" y="200.00" width="46.00" height="183.00" fill="#dfe8ef" stroke="#b4c6d0" stroke-width="1.5"/>
+<circle cx="153.00" cy="720.00" r="36.00" fill="#bbcdd7" stroke="#39566b" stroke-width="1.5"/>
+<circle cx="153.00" cy="356.00" r="7.00" fill="white" stroke="#132f43" stroke-width="2"/>
+<path d="M141.00,356.00 L165.00,356.00" stroke="#132f43" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M153.00,344.00 L153.00,368.00" stroke="#132f43" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<circle cx="153.00" cy="285.00" r="7.00" fill="white" stroke="#132f43" stroke-width="2"/>
+<path d="M141.00,285.00 L165.00,285.00" stroke="#132f43" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M153.00,273.00 L153.00,297.00" stroke="#132f43" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<rect x="133.00" y="662.00" width="119.00" height="116.00" fill="none" stroke="#39566b" stroke-width="1.8"/>
+<rect x="133.00" y="288.00" width="119.00" height="116.00" fill="none" stroke="#39566b" stroke-width="1.8"/>
+<rect x="740.00" y="200.00" width="46.00" height="183.00" fill="#dfe8ef" stroke="#b4c6d0" stroke-width="1.5"/>
+<circle cx="763.00" cy="720.00" r="36.00" fill="#bbcdd7" stroke="#39566b" stroke-width="1.5"/>
+<circle cx="763.00" cy="356.00" r="7.00" fill="white" stroke="#132f43" stroke-width="2"/>
+<path d="M751.00,356.00 L775.00,356.00" stroke="#132f43" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M763.00,344.00 L763.00,368.00" stroke="#132f43" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<circle cx="763.00" cy="285.00" r="7.00" fill="white" stroke="#132f43" stroke-width="2"/>
+<path d="M751.00,285.00 L775.00,285.00" stroke="#132f43" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M763.00,273.00 L763.00,297.00" stroke="#132f43" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<rect x="664.00" y="662.00" width="119.00" height="116.00" fill="none" stroke="#39566b" stroke-width="1.8"/>
+<rect x="664.00" y="288.00" width="119.00" height="116.00" fill="none" stroke="#39566b" stroke-width="1.8"/>
+<rect x="230.00" y="190.00" width="80.00" height="56.43" fill="#dfe8ef" stroke="#b4c6d0" stroke-width="1.5"/>
+<rect x="324.00" y="190.00" width="80.00" height="56.43" fill="#dfe8ef" stroke="#b4c6d0" stroke-width="1.5"/>
+<rect x="418.00" y="190.00" width="80.00" height="56.43" fill="#dfe8ef" stroke="#b4c6d0" stroke-width="1.5"/>
+<rect x="512.00" y="190.00" width="80.00" height="56.43" fill="#dfe8ef" stroke="#b4c6d0" stroke-width="1.5"/>
+<rect x="606.00" y="190.00" width="80.00" height="56.43" fill="#dfe8ef" stroke="#b4c6d0" stroke-width="1.5"/>
+<text x="458.00" y="214.00" fill="#39566b" text-anchor="middle" font-size="19" font-weight="700" transform="rotate(0 458 214)">34   •   5 × 80</text>
+<rect x="228.00" y="250.00" width="16.00" height="630.00" fill="#6485a1" stroke="#39566b" stroke-width="1.5"/>
+<rect x="672.00" y="250.00" width="16.00" height="630.00" fill="#6485a1" stroke="#39566b" stroke-width="1.5"/>
+<rect x="254.00" y="302.00" width="408.00" height="491.00" fill="#cddce6" stroke="#39566b" stroke-width="1.5"/>
+<rect x="218.00" y="262.00" width="480.00" height="18.00" fill="#39566b" stroke="#39566b" stroke-width="1.5"/>
+<rect x="202.00" y="822.00" width="546.00" height="18.00" fill="#39566b" stroke="#39566b" stroke-width="1.5"/>
+<rect x="263.00" y="251.00" width="390.00" height="39.99" fill="#86a4b4" stroke="#39566b" stroke-width="1.5"/>
+<rect x="263.00" y="811.00" width="390.00" height="39.99" fill="#86a4b4" stroke="#39566b" stroke-width="1.5"/>
+<rect x="273.00" y="249.80" width="370.00" height="602.39" fill="#d0eee8" stroke="#39566b" stroke-width="1.5"/>
+<rect x="688.00" y="789.00" width="16.00" height="84.00" fill="#81a0b2" stroke="#39566b" stroke-width="1.5"/>
+<rect x="212.00" y="789.00" width="16.00" height="84.00" fill="#81a0b2" stroke="#39566b" stroke-width="1.5"/>
+<rect x="227.00" y="236.00" width="462.00" height="20.00" fill="#f6c986" stroke="#a5480f" stroke-width="1.5"/>
+<rect x="232.00" y="250.00" width="14.00" height="12.00" fill="#f6c986" stroke="#a5480f" stroke-width="1.5"/>
+<circle cx="239.00" cy="254.00" r="4.00" fill="white" stroke="#a5480f" stroke-width="1.5"/>
+<rect x="670.00" y="250.00" width="14.00" height="12.00" fill="#f6c986" stroke="#a5480f" stroke-width="1.5"/>
+<circle cx="677.00" cy="254.00" r="4.00" fill="white" stroke="#a5480f" stroke-width="1.5"/>
+<rect x="714.00" y="789.00" width="165.00" height="84.00" fill="#f6c986" stroke="#a5480f" stroke-width="2"/>
+<rect x="828.00" y="815.00" width="40.00" height="32.00" fill="#ffdeac" stroke="#a5480f" stroke-width="1.5"/>
+<rect x="215.00" y="742.00" width="10.00" height="47.00" fill="#96aebc" stroke="#39566b" stroke-width="1.5"/>
+<rect x="212.00" y="764.00" width="16.00" height="16.00" fill="#39566b" stroke="#39566b" stroke-width="1.5"/>
+<rect x="691.00" y="742.00" width="10.00" height="47.00" fill="#96aebc" stroke="#39566b" stroke-width="1.5"/>
+<rect x="688.00" y="764.00" width="16.00" height="16.00" fill="#39566b" stroke="#39566b" stroke-width="1.5"/>
+<rect x="198.00" y="351.00" width="56.00" height="18.00" fill="#f6c986" stroke="#a5480f" stroke-width="1.5"/>
+<rect x="662.00" y="351.00" width="56.00" height="18.00" fill="#f6c986" stroke="#a5480f" stroke-width="1.5"/>
+<path d="M254.00,360.00 L662.00,360.00" stroke="#a5480f" stroke-width="2.6" fill="none" stroke-dasharray="12 7"/>
+<text x="472.00" y="346.00" fill="#a5480f" text-anchor="start" font-size="19" font-weight="700" transform="rotate(0 472 346)">Y 1520</text>
+<rect x="198.00" y="771.00" width="56.00" height="18.00" fill="#f6c986" stroke="#a5480f" stroke-width="1.5"/>
+<rect x="662.00" y="771.00" width="56.00" height="18.00" fill="#f6c986" stroke="#a5480f" stroke-width="1.5"/>
+<path d="M254.00,780.00 L662.00,780.00" stroke="#a5480f" stroke-width="2.6" fill="none" stroke-dasharray="12 7"/>
+<text x="472.00" y="766.00" fill="#a5480f" text-anchor="start" font-size="19" font-weight="700" transform="rotate(0 472 766)">Y 1100</text>
+<path d="M193.00,271.00 L708.00,271.00" stroke="#39566b" stroke-width="1.4" fill="none" stroke-dasharray="15 6 3 6"/>
+<path d="M193.00,831.00 L708.00,831.00" stroke="#39566b" stroke-width="1.4" fill="none" stroke-dasharray="15 6 3 6"/>
+<path d="M458.00,265.00 L458.00,890.00" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="18 8 4 8"/>
+<path d="M153.00,285.00 L153.00,183.00" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M763.00,285.00 L763.00,183.00" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M147.00,183.00 L769.00,183.00" stroke="#39566b" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<path d="M148.00,188.00 L158.00,178.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M758.00,188.00 L768.00,178.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="458.00" y="173.00" fill="#132f43" text-anchor="middle" font-size="20" font-weight="700" transform="rotate(0 458.0 173)">610  •  prinderi amonte</text>
+<path d="M198.00,271.00 L80.00,271.00" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M198.00,831.00 L80.00,831.00" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M80.00,265.00 L80.00,837.00" stroke="#39566b" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<path d="M75.00,276.00 L85.00,266.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M75.00,836.00 L85.00,826.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="70.00" y="551.00" fill="#132f43" text-anchor="middle" font-size="20" font-weight="700" transform="rotate(-90 70 551.0)">560  •  nominal</text>
+<path d="M718.00,360.00 L863.00,360.00" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M718.00,780.00 L863.00,780.00" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M863.00,354.00 L863.00,786.00" stroke="#39566b" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<path d="M858.00,365.00 L868.00,355.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M858.00,785.00 L868.00,775.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="853.00" y="570.00" fill="#132f43" text-anchor="middle" font-size="20" font-weight="700" transform="rotate(-90 853 570.0)">420  •  între bariere</text>
+<path d="M267.00,460.00 L649.00,460.00" stroke="#39566b" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<path d="M268.00,465.00 L278.00,455.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M638.00,465.00 L648.00,455.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="458.00" y="450.00" fill="#132f43" text-anchor="middle" font-size="20" font-weight="700" transform="rotate(0 458.0 450)">370  •  bandă</text>
+<path d="M263.00,828.00 L263.00,929.00" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M653.00,828.00 L653.00,929.00" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M257.00,929.00 L659.00,929.00" stroke="#39566b" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<path d="M258.00,934.00 L268.00,924.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M648.00,934.00 L658.00,924.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="458.00" y="919.00" fill="#132f43" text-anchor="middle" font-size="20" font-weight="700" transform="rotate(0 458.0 919)">390  •  tamburi</text>
+<text x="472.00" y="542.00" fill="#00675f" text-anchor="start" font-size="26" font-weight="700" transform="rotate(0 472 542)">−Y</text>
+<path d="M458.00,520.00 L458.00,640.00" stroke="#00675f" stroke-width="6" fill="none" stroke-dasharray="none"/>
+<path d="M458.00,640.00 L440.00,614.00" stroke="#00675f" stroke-width="6" fill="none" stroke-dasharray="none"/>
+<path d="M458.00,640.00 L476.00,614.00" stroke="#00675f" stroke-width="6" fill="none" stroke-dasharray="none"/>
+<text x="748.00" y="838.00" fill="#a5480f" text-anchor="middle" font-size="21" font-weight="700" transform="rotate(0 748 838)">M</text>
+<text x="474.00" y="299.00" fill="#39566b" text-anchor="start" font-size="17" font-weight="700" transform="rotate(0 474 299)">Y 1609</text>
+<text x="474.00" y="817.00" fill="#39566b" text-anchor="start" font-size="17" font-weight="700" transform="rotate(0 474 817)">Y 1049</text>
+<text x="132.00" y="989.00" fill="#39566b" text-anchor="start" font-size="19" font-weight="400" transform="rotate(0 132 989)">X spre dreapta   •   axă X700   •   reper 34 parțial   •   LF ascuns</text>
+<text x="961.00" y="187.00" fill="#132f43" text-anchor="start" font-size="27" font-weight="700" transform="rotate(0 961 187)">Repere funcționale</text>
+<text x="961.00" y="233.00" fill="#39566b" text-anchor="start" font-size="19" font-weight="700" transform="rotate(0 961 233)">Stație</text>
+<text x="1362.00" y="233.00" fill="#39566b" text-anchor="end" font-size="19" font-weight="700" transform="rotate(0 1362 233)">Y</text>
+<text x="1543.00" y="233.00" fill="#39566b" text-anchor="end" font-size="19" font-weight="700" transform="rotate(0 1543 233)">Z</text>
+<path d="M961.00,244.00 L1549.00,244.00" stroke="#b4c6d0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="961.00" y="272.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="700" transform="rotate(0 961 272)">Tangentă 34.1</text>
+<text x="1362.00" y="272.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1362 272)">1672,08</text>
+<text x="1543.00" y="272.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1543 272)">590,66</text>
+<path d="M961.00,285.00 L1549.00,285.00" stroke="#b4c6d0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="961.00" y="313.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="700" transform="rotate(0 961 313)">Punte centrală</text>
+<text x="1362.00" y="313.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1362 313)">1644…1624</text>
+<text x="1543.00" y="313.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1543 313)">590,5</text>
+<path d="M961.00,326.00 L1549.00,326.00" stroke="#b4c6d0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="961.00" y="354.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="700" transform="rotate(0 961 354)">Rolă de intrare</text>
+<text x="1362.00" y="354.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1362 354)">1609</text>
+<text x="1543.00" y="354.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1543 354)">568,8</text>
+<path d="M961.00,367.00 L1549.00,367.00" stroke="#b4c6d0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="961.00" y="395.00" fill="#00675f" text-anchor="start" font-size="20" font-weight="700" transform="rotate(0 961 395)">Barieră de intrare</text>
+<text x="1362.00" y="395.00" fill="#00675f" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1362 395)">1520</text>
+<text x="1543.00" y="395.00" fill="#00675f" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1543 395)">596</text>
+<path d="M961.00,408.00 L1549.00,408.00" stroke="#b4c6d0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="961.00" y="436.00" fill="#00675f" text-anchor="start" font-size="20" font-weight="700" transform="rotate(0 961 436)">Barieră de ieșire</text>
+<text x="1362.00" y="436.00" fill="#00675f" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1362 436)">1100</text>
+<text x="1543.00" y="436.00" fill="#00675f" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1543 436)">596</text>
+<path d="M961.00,449.00 L1549.00,449.00" stroke="#b4c6d0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="961.00" y="477.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="700" transform="rotate(0 961 477)">Rolă motor</text>
+<text x="1362.00" y="477.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1362 477)">1049 ± 6</text>
+<text x="1543.00" y="477.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1543 477)">568,8</text>
+<path d="M961.00,490.00 L1549.00,490.00" stroke="#b4c6d0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="961.00" y="518.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="700" transform="rotate(0 961 518)">Confirmare aval¹</text>
+<text x="1362.00" y="518.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1362 518)">950</text>
+<text x="1543.00" y="518.00" fill="#132f43" text-anchor="end" font-size="20" font-weight="400" transform="rotate(0 1543 518)">de definit</text>
+<text x="961.00" y="558.00" fill="#39566b" text-anchor="start" font-size="19" font-weight="400" transform="rotate(0 961 558)">¹ Receptor separat, nemodelat. Coada trebuie</text>
+<text x="961.00" y="585.00" fill="#39566b" text-anchor="start" font-size="19" font-weight="400" transform="rotate(0 961 585)">confirmată dincolo de rolă, nu numai la Y1100.</text>
+<path d="M961.00,615.00 L1548.00,615.00" stroke="#b4c6d0" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="961.00" y="658.00" fill="#132f43" text-anchor="start" font-size="24" font-weight="700" transform="rotate(0 961 658)">Tălpi pe lonjeroanele existente</text>
+<rect x="1015.00" y="718.00" width="90.30" height="252.00" fill="#dfe8ef" stroke="#39566b" stroke-width="2"/>
+<rect x="1029.70" y="818.80" width="63.00" height="84.00" fill="#9dbac9" stroke="#39566b" stroke-width="1.5"/>
+<circle cx="1061.20" cy="936.40" r="9.45" fill="white" stroke="#39566b" stroke-width="2"/>
+<path d="M1044.20,936.40 L1078.20,936.40" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<circle cx="1061.20" cy="787.30" r="9.45" fill="white" stroke="#39566b" stroke-width="2"/>
+<path d="M1044.20,787.30 L1078.20,787.30" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M1061.20,713.80 L1061.20,976.30" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="10 4 2 4"/>
+<path d="M1009.00,1013.00 L1111.30,1013.00" stroke="#39566b" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<path d="M1010.00,1018.00 L1020.00,1008.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M1100.30,1018.00 L1110.30,1008.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="1060.15" y="1003.00" fill="#132f43" text-anchor="middle" font-size="20" font-weight="700" transform="rotate(0 1060.15 1003)">43</text>
+<path d="M978.00,712.00 L978.00,976.00" stroke="#39566b" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<path d="M973.00,723.00 L983.00,713.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M973.00,975.00 L983.00,965.00" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="968.00" y="844.00" fill="#132f43" text-anchor="middle" font-size="20" font-weight="700" transform="rotate(-90 968 844.0)">120</text>
+<path d="M1084.30,787.30 L1158.00,787.30" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M1084.30,936.40 L1158.00,936.40" stroke="#39566b" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<path d="M1158.00,781.30 L1158.00,942.40" stroke="#39566b" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<path d="M1153.00,792.30 L1163.00,782.30" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M1153.00,941.40 L1163.00,931.40" stroke="#132f43" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="1148.00" y="861.85" fill="#132f43" text-anchor="middle" font-size="20" font-weight="700" transform="rotate(-90 1148 861.8499999999999)">71</text>
+<text x="1190.00" y="737.00" fill="#00675f" text-anchor="start" font-size="20" font-weight="700" transform="rotate(0 1190 737)">4 × Ø9   /   M8 recuperate</text>
+<text x="1190.00" y="778.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="400" transform="rotate(0 1190 778)">X 395 și 1005</text>
+<text x="1190.00" y="819.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="400" transform="rotate(0 1190 819)">Y 1524 și 1595</text>
+<text x="1190.00" y="860.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="400" transform="rotate(0 1190 860)">Reazem Z105, grosime 8</text>
+<text x="1190.00" y="901.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="400" transform="rotate(0 1190 901)">Stânga în detaliu; dreapta</text>
+<text x="1190.00" y="942.00" fill="#132f43" text-anchor="start" font-size="20" font-weight="400" transform="rotate(0 1190 942)">simetrică față de X700.</text>
+</svg>

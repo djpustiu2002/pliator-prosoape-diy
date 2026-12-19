@@ -1,0 +1,58 @@
+{
+  "baza": 1165,
+  "ramase": 1152,
+  "adaugate": 19,
+  "panta_grade": 0.51203165,
+  "cazuri": {
+    "500": {
+      "solide": 19,
+      "contacte_STEP": 30,
+      "perechi_interne": 171,
+      "perechi_cu_baza": 21888,
+      "contacte_baza": [
+        "LF_Stalp_-1",
+        "LF_Stalp_1"
+      ],
+      "suprapuneri_nedorite": 0,
+      "g_mm": 156.66667,
+      "intre_patine_mm": 76.66667,
+      "lateral_DUO_mm": 113.667,
+      "acoperire_benzi_mm": 34.0,
+      "h_liber_mm": 5.0,
+      "volum_patina_mm3": 216621.64
+    },
+    "700": {
+      "solide": 19,
+      "contacte_STEP": 30,
+      "perechi_interne": 171,
+      "perechi_cu_baza": 21888,
+      "contacte_baza": [
+        "LF_Stalp_-1",
+        "LF_Stalp_1"
+      ],
+      "suprapuneri_nedorite": 0,
+      "g_mm": 223.33333,
+      "intre_patine_mm": 143.33333,
+      "lateral_DUO_mm": 80.333,
+      "acoperire_benzi_mm": 34.0,
+      "h_liber_mm": 5.0,
+      "volum_patina_mm3": 216621.64
+    }
+  },
+  "service": {
+    "volum_limita_X_s_h_mm": [
+      [
+        588.3333333333334,
+        -508.0,
+        4.0
+      ],
+      [
+        811.6666666666666,
+        1828.0,
+        180.0
+      ]
+    ],
+    "separare_minima_fata_de_baza_mm": 4.0,
+    "rezerva_dupa_translatie_mm": 13.0
+  }
+}

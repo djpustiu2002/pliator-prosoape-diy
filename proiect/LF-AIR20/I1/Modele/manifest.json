@@ -1,0 +1,35 @@
+{
+  "Integrare/C380-I1.glb": {
+    "octeti": 37964780,
+    "sha256": "ea52549545d4d53ed5004f03ed78d657eb4ce8a3f449200e66fd87ae67ec3b2d",
+    "git_blob": "96e261164181c9d318120a4f4ae9236dc9740117",
+    "parti_sha256": {
+      "C380-I1.glb.xz.001": "89fbf0b64d61acb2897be4b78c46e6d89cc45a5301ea005d2dad1e04677ffa86",
+      "C380-I1.glb.xz.002": "4e08ffb692d3443d8b6df890a63f890985da63fb74405a5f818a467a3e56d15d"
+    }
+  },
+  "Integrare/C380-I1_PARTIAL_LFM700_E50.step": {
+    "octeti": 11665124,
+    "sha256": "0e30f4b62fbf159154ae82fa85d85417188210f38bf0a76ef98ee3375daa7c52",
+    "git_blob": "778f0930693ac9b33b8dca42012c6fb26fd772c5",
+    "parti_sha256": {
+      "C380-I1_PARTIAL_LFM700_E50.step.xz": "4cef6a527886362230bcc0f2eb4ac1f316a787121515691f5e337c517f01d5a8"
+    }
+  },
+  "LFM/LFM_500.step": {
+    "octeti": 9733622,
+    "sha256": "ce563c23807a4d5e8ddb005e1ef16b7cf0c7a61e4622e25fdc3e5a13ff2493fd",
+    "git_blob": "f31cbfe1c0d6a7e4d864f3453faae581474e28b6",
+    "parti_sha256": {
+      "LFM_500.step.xz": "4c5a61fab9d6e55dcfe08ce613664cd5ce7817afb3e1f9492c8bd58ed2fc052d"
+    }
+  },
+  "LFM/LFM_700.step": {
+    "octeti": 9752160,
+    "sha256": "27f644ce5ad11461d8bf8c66e6634f07fb4f0fbc2c110dba8d799c325ee95e8d",
+    "git_blob": "2d67f1fc3ba82c71c0c33e08768552d6b3e6a131",
+    "parti_sha256": {
+      "LFM_700.step.xz": "d28735108b53712d772480f33c926d9f23f4f2896caacc18b4cc9cf55e7fc0ec"
+    }
+  }
+}

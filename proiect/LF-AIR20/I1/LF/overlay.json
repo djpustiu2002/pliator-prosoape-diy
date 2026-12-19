@@ -1,0 +1,43 @@
+{
+  "remove_nodes": [
+    "LF_Punte",
+    "LF_Sablon-1",
+    "LF_Sablon1",
+    "LF_Bloc-1",
+    "LF_Bloc-1_-389",
+    "LF_Bloc-1_-389_cap",
+    "LF_Bloc-1_-427",
+    "LF_Bloc-1_-427_cap",
+    "LF_Bloc1",
+    "LF_Bloc1_-389",
+    "LF_Bloc1_-389_cap",
+    "LF_Bloc1_-427",
+    "LF_Bloc1_-427_cap"
+  ],
+  "add_nodes": [
+    "LF_I1_Punte",
+    "LF_I1_S_Patina",
+    "LF_I1_S_Bloc",
+    "LF_I1_S_Talpa",
+    "LF_I1_S_M6_1",
+    "LF_I1_S_M6_2",
+    "LF_I1_S_M4_1",
+    "LF_I1_S_M4_2",
+    "LF_I1_S_M4_3",
+    "LF_I1_S_M4_4",
+    "LF_I1_D_Patina",
+    "LF_I1_D_Bloc",
+    "LF_I1_D_Talpa",
+    "LF_I1_D_M6_1",
+    "LF_I1_D_M6_2",
+    "LF_I1_D_M4_1",
+    "LF_I1_D_M4_2",
+    "LF_I1_D_M4_3",
+    "LF_I1_D_M4_4"
+  ],
+  "notes": [
+    "W700, h5 de referință. Patine preformate în starea liberă (fără greutate), nu joc garantat.",
+    "Punte înlocuită pe aceiași doi stâlpi LF_Stalp, îmbinările la capete de definit. DUO, benzile și patul rămân neschimbate.",
+    "Filete nominale simplificate; tijele temporare de indexare nu rămân în utilaj. Nu include textilul, protecții sau scule."
+  ]
+}

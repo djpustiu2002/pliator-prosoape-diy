@@ -1,0 +1,163 @@
+{
+  "noduri_retrase": 13,
+  "adaugate": 141,
+  "cazuri": {
+    "700": {
+      "perechi": 9870,
+      "contacte": 226,
+      "interferente": 0,
+      "izolate": 0,
+      "contacte_curea": [
+        "D_Falca_dintata",
+        "D_Falca_spate",
+        "Roata_525",
+        "Roata_875",
+        "S_Falca_dintata",
+        "S_Falca_spate"
+      ],
+      "roata_525_fata_joc_jos_sus_mm": [
+        16.5,
+        0.75,
+        0.75
+      ],
+      "roata_875_fata_joc_jos_sus_mm": [
+        16.5,
+        0.75,
+        0.75
+      ],
+      "g_exterior_mm": 223.3333,
+      "intre_fete_mm": 143.3333
+    },
+    "500": {
+      "perechi": 9870,
+      "contacte": 226,
+      "interferente": 0,
+      "izolate": 0,
+      "contacte_curea": [
+        "D_Falca_dintata",
+        "D_Falca_spate",
+        "Roata_525",
+        "Roata_875",
+        "S_Falca_dintata",
+        "S_Falca_spate"
+      ],
+      "roata_525_fata_joc_jos_sus_mm": [
+        16.5,
+        0.75,
+        0.75
+      ],
+      "roata_875_fata_joc_jos_sus_mm": [
+        16.5,
+        0.75,
+        0.75
+      ],
+      "g_exterior_mm": 156.6667,
+      "intre_fete_mm": 76.6667
+    }
+  },
+  "baza": {
+    "piese": 1152,
+    "perechi": 162432,
+    "contacte": [
+      "LF_Stalp_-1",
+      "LF_Stalp_1"
+    ],
+    "suprapuneri_neprevazute": 0
+  },
+  "pozitii": [
+    [
+      500.0,
+      641.6667,
+      758.3333,
+      156.6667,
+      34.0,
+      113.6667,
+      0.0,
+      0.0
+    ],
+    [
+      540.0,
+      635.0,
+      765.0,
+      170.0,
+      34.0,
+      107.0,
+      6.6667,
+      133.0
+    ],
+    [
+      576.0,
+      629.0,
+      771.0,
+      182.0,
+      40.0,
+      101.0,
+      12.6667,
+      253.0
+    ],
+    [
+      588.0,
+      627.0,
+      773.0,
+      186.0,
+      40.0,
+      99.0,
+      14.6667,
+      293.0
+    ],
+    [
+      600.0,
+      625.0,
+      775.0,
+      190.0,
+      38.0,
+      97.0,
+      16.6667,
+      333.0
+    ],
+    [
+      624.0,
+      621.0,
+      779.0,
+      198.0,
+      34.0,
+      93.0,
+      20.6667,
+      413.0
+    ],
+    [
+      700.0,
+      608.3333,
+      791.6667,
+      223.3333,
+      34.0,
+      80.3333,
+      33.3333,
+      667.0
+    ]
+  ],
+  "unitati_pozitii": "W; Xs; Xd; g; sprijin; lateral DUO; cursa de la W500 [mm]; pași întregi",
+  "extragere_sustinuta": {
+    "pasi": [
+      "M6 scoase",
+      "H−1",
+      "t+215",
+      "H+110"
+    ],
+    "separare_baza_mm": 4.0,
+    "rezerva_t_traversa_mm": 15.0
+  },
+  "limite_geometrice_mm": {
+    "intre_sanii": 36.0,
+    "sub_bloc_ghidaj": 3.0,
+    "oriz_ghidaj_capat": 14.0,
+    "clema_ramura_opusa": 18.4916,
+    "ramura_peste_placa": 19.0,
+    "falca_roata_la_faza_3": 25.5,
+    "sanie_palier_cu_retragere_8": 15.0,
+    "sanie_consola": 11.0,
+    "sanie_ghidaj_cu_retragere_8": 7.0,
+    "liber_perete_fereastra_t": 4.0,
+    "liber_perete_fereastra_X": 20.0
+  }
+}

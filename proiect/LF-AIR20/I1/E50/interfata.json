@@ -1,0 +1,21 @@
+{
+  "unitati": "mm, mm/s, mm/s², s; X transversal, transport E50 către -Y, Z sus",
+  "reper": "C380-M, E50 comun W500 / W700, poziție nominală de studiu",
+  "X_central": 700,
+  "latime_banda": 370,
+  "grosime_banda": 1.2,
+  "diametru_tambur": 40,
+  "Z_suprafata": 590,
+  "Y_tangenta_34": 1672.08,
+  "Y_rola_intrare": 1609,
+  "Y_rola_motor": 1049,
+  "reglaj_Y_motor": [-6, 6],
+  "Y_intrare_E50": 1520,
+  "Y_iesire_E50": 1100,
+  "Z_fascicul": 596,
+  "Y_confirmare_aval_propusa": 950,
+  "v_nominal": 160,
+  "a_nominal": 800,
+  "latenta_studiu_s": 0.04,
+  "conditie": "Fasciculul de la Y1100 nu dovedește eliberarea benzii. Cerem separat confirmarea cozii în aval, zona liberă și oprirea confirmată. Nu este modelat niciun receptor aval."
+}

@@ -1,0 +1,47 @@
+﻿ID;Denumire;Cantitate CAD;Statut;Cod producător verificat ca referință, nu aprobat;Dimensiuni model mm / funcție;Diferențe și puncte deschise;Referință;Noduri STEP fără prefixul LFM_I1_
+LFM-C-01;Curea închisă;1;Referință catalog, CAD simplificat;Gates PowerGrip HTD 800-5M-15;800 primitivi × 15, 160 dinți, pas 5;Numai lungime, lățime și pas de catalog. Dinți poligonali, grosime și jocuri de studiu. Verificare profil, alungire, tensiune și sarcină.;https://www.gates.com/content/dam/documents-library/catalogs/light-power-and-precision-manual.pdf#page=42;Curea_160
+LFM-C-02;Roată flanșată;2;Referință catalog, CAD simplificat;Gates P20-5M-15 tip 6F;20 canale, Ø primitiv 31,831, Ø exterior 30,683, flanșe Ø36, între flanșe 16,50, alezaj Ø12 prin realezare;Nu este modelul Gates. Flanșă catalog Ø34,925. Alezaj livrat minim Ø6,35. Șuruburi 8-32, nu M4. Butuc și profil de adaptat. Față utilă conform recomandării, flanșe proprii 1,25, joc 0,75 pe parte. Confirmați secțiunea și realezarea la furnizor.;https://www.gates.com/content/dam/documents-library/catalogs/light-power-and-precision-manual.pdf#page=51;Roata_525 | Roata_875
+LFM-C-03;Șurub radial de butuc;4;Fixare nominală, cod neales;;M4, 5 și 4,5 lungime;Convenție metrică proprie, nu 8-32 Gates. Verificați plat, blocare, cuplu și reținere axială.;;Fix_525_0 | Fix_525_1 | Fix_875_0 | Fix_875_1
+LFM-C-04;Motor electric;1;Anvelopă fără model furnizor;;56 × 56 × 50, ipoteză 200 pași/rot;Motorul nu e identificat. Obțineți curba la 30 rot/min și interfețele grupului complet.;;Motor
+LFM-C-05;Reductor;1;Anvelopă fără model furnizor;;56 × 56 × 48, pilot Ø38, 4 × M5 pe pătrat 47, i=10 propus;Niciun motoreductor ales. Verificați ieșire, joc, arbore, rulmenți, încărcări și flanșă.;;Reductor_10
+LFM-C-06;Ieșire directă reductor;1;Anvelopă fără model furnizor;;Ø12 × 80, plat 0,5;Interfață propusă, nu arbore de catalog. Include zona internă.;;Iesire_D12
+LFM-C-07;Frână cu arc și confirmare;1;Anvelopă fără model furnizor;;Ø53 × 25;Cuplu static și dinamic, confirmare, probă la lipsa alimentării.;;Frana_arc
+LFM-C-08;Codor motor;1;Anvelopă fără model furnizor;;Ø42 × 15;Rezoluția și interfața nu sunt alese. Nu substituie citirile liniare.;;Encoder
+LFM-C-09;Conector;1;Anvelopă fără model furnizor;;10 × 24 × 22;Traseu și rază cablu neincluse.;;Mufa
+LFM-C-10;Rulmenți de ieșire și palier;4;Anvelopă fără model furnizor;;12 × 28 × 8, câte doi pe ax;Inele pline. Doi aparțin conceptual reductorului. Alegeți joc, etanșare, reținere și ajustaje.;;Rulment_motor_0 | Rulment_motor_1 | Rulment_liber_0 | Rulment_liber_1
+LFM-C-11;Piedestal motor;1;Proiect propriu;;24 × 68 × 86;Verificați săgeata consolei și prinderea de jos.;;Piedestal
+LFM-C-12;Consolă motor;1;Proiect propriu;;92 × 68 × 8, Ø39;Refaceți după flanșa reală.;;Consola
+LFM-C-13;Palier culisant;1;Proiect propriu;;40 × 68 × 36, fante 24,6 × 6,6;Frezare scurtă. Paralelism, reținere axială și rezistență la strângere de demonstrat.;;Palier_tensionare
+LFM-C-14;Arbore liber;1;Proiect propriu;;Ø12 × 68, umăr Ø16;Verificați arborele și încărcarea la pretensionare.;;Ax_liber
+LFM-C-15;Inel de reținere;1;Anvelopă fără model furnizor;;Ø16, canal Ø11,4 × 1,6;Geometrie indicativă, validați profil și toleranțe în catalog.;;Inel_ax
+LFM-C-16;Ancoră tirant;1;Proiect propriu;;20 × 44 × 36;Nu preia singură blocarea.;;Ancora
+LFM-C-17;Traversă;1;Proiect propriu;;870 × 223 × 12, fereastră 270 × 68 R6;Se păstrează ambii stâlpi. Îmbinarea și rigiditatea nu sunt dimensionate.;;Traversa
+LFM-C-18;Șină de ghidare;2;Anvelopă fără model furnizor;;280 × 15 × 13, 5 găuri la pas 60;Profil simplificat. Alegeți împreună cu blocul, rigiditatea și sistemul de ungere.;;Sina_-1 | Sina_1
+LFM-C-19;Bloc de ghidare;4;Anvelopă fără model furnizor;;62 × 34 × 20, prindere 26 × 26, 4 × M4;Profil schematic fără bile sau recirculare. Momente și joc nevalidate.;;S_Patinaj_0 | S_Patinaj_1 | D_Patinaj_0 | D_Patinaj_1
+LFM-C-20;Bucșă de oprire mecanică;4;Proiect propriu;;Ø14 × 35, Ø6,6;Nu este dispozitiv de siguranță. Verificați energia de oprire.;;Opritor_561 | Opritor_689 | Opritor_711 | Opritor_839
+LFM-C-21;Suport comun de măsură;1;Proiect propriu;;300 × 16 × 18;Detaliați fixarea, planeitatea și protecția la scame.;;Soclu_rigla
+LFM-C-22;Scară liniară;1;Anvelopă fără model furnizor;;294 × 12 × 1;Compatibilitate cu două capete, dilatare și lipire de stabilit.;;Rigla
+LFM-C-23;Cap de citire;2;Anvelopă fără model furnizor;;22 × 20 × 13, joc 1;Rezoluție, precizie, cablu și offset de verificat.;;S_Cititor | D_Cititor
+LFM-C-24;Reper de origine;2;Anvelopă fără model furnizor;;7 × 12 × 19, X625/775;Nu se face zero în capăt mecanic.;;Zero_625 | Zero_775
+LFM-C-25;Limite de cursă;4;Anvelopă fără model furnizor;;7 × 12 × 19;Repere nominale, ferestre de comutare și timp de oprire nevalidate.;;Limita_606_8 | Limita_643_2 | Limita_756_8 | Limita_793_2
+LFM-C-26;Țintă de detecție;2;Anvelopă fără model furnizor;;2 × 10 × 3;Poziția relativă și histerezisul se califică la banc.;;S_Tinta | D_Tinta
+LFM-C-27;Placă de sanie;2;Proiect propriu;;74 × 192 × 10;Verificați filet, planeitate și paralelism.;;S_Sanie | D_Sanie
+LFM-C-28;Distanțier;2;Proiect propriu;;40 × 60 × 35;Găuri de acces pentru alinierea cartușului, fără indexare de format.;;S_Distanta | D_Distanta
+LFM-C-29;Falcă profilată;2;Proiect propriu;;67 × 49, 13 locașuri la pas 5;Înlocuiți profilul schematic cu unul compatibil HTD. Verificați forța fără deteriorarea cordului.;;S_Falca_dintata | D_Falca_dintata
+LFM-C-30;Falcă de sprijin;2;Proiect propriu;;67 × 49, reglaj de fază ±3;Calare independentă de tensiunea curelei, contact și paralelism de verificat.;;S_Falca_spate | D_Falca_spate
+LFM-C-31;Șablon longitudinal LF;2;Proiect propriu;;40 × 2,5, proiecție 2186;Forma liberă a patinei LF, nu poziția sub greutate. Probe de trecere peste rosturi obligatorii.;;S_Patina | D_Patina
+LFM-C-32;Bloc superior LF;2;Proiect propriu;;40 × 60 × 37,5;Confirmați prinderea și rezistența filetului.;;S_Bloc | D_Bloc
+LFM-C-33;Talpă LF;2;Proiect propriu;;40 × 60 × 8, H20;Verificați tivul și intrarea articolului pe ambele părți.;;S_Talpa | D_Talpa
+LFM-C-34;Bază motor;2;Fixare nominală, cod neales;;M6 × 25;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;Coloana_jos_0 | Coloana_jos_1
+LFM-C-35;Cap motor;2;Fixare nominală, cod neales;;M6 × 20;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;Coloana_sus_0 | Coloana_sus_1
+LFM-C-36;Flanșă reductor;4;Fixare nominală, cod neales;;M5 × 16;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;Flansa_0 | Flansa_1 | Flansa_2 | Flansa_3
+LFM-C-37;Șaibă blocare;2;Fixare nominală, cod neales;;Ø16/6,6 × 2;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;Saiba_blocare_0 | Saiba_blocare_1
+LFM-C-38;Palier, ancoră, opritoare;8;Fixare nominală, cod neales;;M6 × 45;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;Blocare_0 | Blocare_1 | Ancorare_0 | Ancorare_1 | Tija_opritor_561 | Tija_opritor_689 | Tija_opritor_711 | Tija_opritor_839
+LFM-C-39;Tirant palier;1;Fixare nominală, cod neales;;M6 × 40;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;Intinzator
+LFM-C-40;Fixare șine;10;Fixare nominală, cod neales;;M4 × 16;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;Fixare_sina_-1_580 | Fixare_sina_-1_640 | Fixare_sina_-1_700 | Fixare_sina_-1_760 | Fixare_sina_-1_820 | Fixare_sina_1_580 | Fixare_sina_1_640 | Fixare_sina_1_700 | Fixare_sina_1_760 | Fixare_sina_1_820
+LFM-C-41;Talpă;8;Fixare nominală, cod neales;;M4 × 35;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;S_M4_1 | S_M4_2 | S_M4_3 | S_M4_4 | D_M4_1 | D_M4_2 | D_M4_3 | D_M4_4
+LFM-C-42;Cartuș;4;Fixare nominală, cod neales;;M6 × 60;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;S_M6_0 | S_M6_1 | D_M6_0 | D_M6_1
+LFM-C-43;Blocuri de ghidare;16;Fixare nominală, cod neales;;M4 × 12;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;S_Ghidare_0_0 | S_Ghidare_0_1 | S_Ghidare_0_2 | S_Ghidare_0_3 | S_Ghidare_1_0 | S_Ghidare_1_1 | S_Ghidare_1_2 | S_Ghidare_1_3 | D_Ghidare_0_0 | D_Ghidare_0_1 | D_Ghidare_0_2 | D_Ghidare_0_3 | D_Ghidare_1_0 | D_Ghidare_1_1 | D_Ghidare_1_2 | D_Ghidare_1_3
+LFM-C-44;Strângere fălci;8;Fixare nominală, cod neales;;M4 × 20;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;S_Strangere_0 | S_Strangere_1 | S_Strangere_2 | S_Strangere_3 | D_Strangere_0 | D_Strangere_1 | D_Strangere_2 | D_Strangere_3
+LFM-C-45;Șaibă fază;8;Fixare nominală, cod neales;;Ø9/4,5 × 2;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;S_Saiba_faza_0 | S_Saiba_faza_1 | S_Saiba_faza_2 | S_Saiba_faza_3 | D_Saiba_faza_0 | D_Saiba_faza_1 | D_Saiba_faza_2 | D_Saiba_faza_3
+LFM-C-46;Fază cleme;8;Fixare nominală, cod neales;;M4 × 60;Convenție cilindrică. Verificați material, clasă, filet util, acces, blocare și cuplu.;;S_Faza_0 | S_Faza_1 | S_Faza_2 | S_Faza_3 | D_Faza_0 | D_Faza_1 | D_Faza_2 | D_Faza_3

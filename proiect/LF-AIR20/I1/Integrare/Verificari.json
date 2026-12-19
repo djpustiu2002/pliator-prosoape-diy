@@ -1,0 +1,60 @@
+{
+  "sha256": "ea52549545d4d53ed5004f03ed78d657eb4ce8a3f449200e66fd87ae67ec3b2d",
+  "varianta": "LFM",
+  "total": 1377,
+  "grupe": {
+    "M": {
+      "noduri": 1150,
+      "triunghiuri": 1937366,
+      "degenerate": 768,
+      "fara_volum_brut": 462
+    },
+    "LFM": {
+      "noduri": 141,
+      "triunghiuri": 222336,
+      "degenerate": 0,
+      "fara_volum_brut": 0
+    },
+    "E50": {
+      "noduri": 86,
+      "triunghiuri": 127104,
+      "degenerate": 0,
+      "fara_volum_brut": 0
+    }
+  },
+  "pozitii_unice": 1377,
+  "minim_mm": [
+    -125.0,
+    -1050.0,
+    0.0
+  ],
+  "maxim_mm": [
+    1525.0,
+    3751.524,
+    1268.0
+  ],
+  "XYZ_mm": [
+    1650.0,
+    4801.524,
+    1268.0
+  ],
+  "LF_E50_GLB": {
+    "perechi": 12126,
+    "intersectii": 0,
+    "limita_cutii_mm": 319.57
+  },
+  "LF_E50_STEP_W700": {
+    "perechi": 12126,
+    "intersectii": 0,
+    "limita_cutii_mm": 319.483,
+    "minim_mm": 355.02,
+    "g_mm": 223.333
+  },
+  "LF_E50_STEP_W500": {
+    "perechi": 12126,
+    "intersectii": 0,
+    "limita_cutii_mm": 334.867,
+    "minim_mm": 358.344,
+    "g_mm": 156.667
+  }
+}
