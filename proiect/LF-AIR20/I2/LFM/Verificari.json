@@ -171,6 +171,9 @@
         10,
         1
       ],
+      "tije_temporare_libere": 4,
+      "joc_radial_tija_centrare": 0.01,
+      "tije_temporare_diametru": 5,
       "cap_sina_sub_profil": 1.3,
       "sub_dop": 0.79,
       "retragere_dop": 0.01,
@@ -400,7 +403,16 @@
       "surub_faza_dinte": 1.7916,
       "cap_opritor_lateral": 2,
       "cap_opritor_diagonala": 2.8284,
-      "corp_palier_retras_8_la_sina": 7.0
+      "corp_palier_retras_8_la_sina": 7.0,
+      "sanie_la_palier_retras_8": 15.0,
+      "sanie_la_consola": 11.0,
+      "alimentare_prin_fereastra_X": 20.0
+    },
+    "extragere_cartus_mm": {
+      "traseu": "M6 scoase; distanțier reținut; H−1, t+215, H+110; înveliș rigid, fără dispozitive sau cabluri",
+      "sub_traversa": 1.0,
+      "dupa_traversa": 15.0,
+      "separare_baza": 4.0
     },
     "fata_de_baza": {
       "perechi": 162432,
@@ -502,6 +514,9 @@
         10,
         1
       ],
+      "tije_temporare_libere": 4,
+      "joc_radial_tija_centrare": 0.01,
+      "tije_temporare_diametru": 5,
       "cap_sina_sub_profil": 1.3,
       "sub_dop": 0.79,
       "retragere_dop": 0.01,

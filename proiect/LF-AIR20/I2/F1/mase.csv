@@ -1,0 +1,78 @@
+id;grup;volum_mm3;kg;baza
+F1_Picior_S_21;fix;117120.0;0.91939;volum×densitate
+F1_Talpa_S_21;fix;11497.34518;0.09025;volum×densitate
+F1_Portal_S_21;fix;1540.33645;0.01209;volum×densitate
+F1_Picior_S_22;fix;117120.0;0.91939;volum×densitate
+F1_Talpa_S_22;fix;11497.34518;0.09025;volum×densitate
+F1_Portal_S_22;fix;1540.33645;0.01209;volum×densitate
+F1_Grinda_S;fix;202379.48246;1.58868;volum×densitate
+F1_Stalp_S;fix;84480.0;0.66317;volum×densitate
+F1_Picior_D_21;fix;117120.0;0.91939;volum×densitate
+F1_Talpa_D_21;fix;11497.34518;0.09025;volum×densitate
+F1_Portal_D_21;fix;1540.33645;0.01209;volum×densitate
+F1_Picior_D_22;fix;117120.0;0.91939;volum×densitate
+F1_Talpa_D_22;fix;11497.34518;0.09025;volum×densitate
+F1_Portal_D_22;fix;1540.33645;0.01209;volum×densitate
+F1_Grinda_D;fix;202379.48246;1.58868;volum×densitate
+F1_Stalp_D;fix;84480.0;0.66317;volum×densitate
+F1_Traversa;fix;656640.0;5.15462;volum×densitate
+F1_Punte_21;fix;653586.37194;5.13065;volum×densitate
+F1_Ureche_21_S;fix;17201.5222;0.13503;volum×densitate
+F1_Ureche_21_D;fix;17201.5222;0.13503;volum×densitate
+F1_Punte_22;fix;653586.37194;5.13065;volum×densitate
+F1_Ureche_22_S;fix;17201.5222;0.13503;volum×densitate
+F1_Ureche_22_D;fix;17201.5222;0.13503;volum×densitate
+F1_21_mob_Brat_S;F1_21_mob_;37089.35821;0.29115;volum×densitate
+F1_21_mob_Bucsa_S;F1_21_mob_;921.32899;0.00131;volum×densitate
+F1_21_Pivot_S;fix;3580.74765;0.02811;volum×densitate
+F1_21_mob_Surub_S;F1_21_mob_;915.225;0.00718;volum×densitate
+F1_21_mob_Distantier_S;F1_21_mob_;897.23886;0.00704;volum×densitate
+F1_21_mob_NSK_S;F1_21_mob_;3879.07797;0.022;NSK catalog
+F1_21_mob_rot_Butuc_S;F1_21_mob_;34884.24483;0.09419;volum×densitate
+F1_21_mob_Brat_D;F1_21_mob_;37089.35821;0.29115;volum×densitate
+F1_21_mob_Bucsa_D;F1_21_mob_;921.32899;0.00131;volum×densitate
+F1_21_Pivot_D;fix;3580.74765;0.02811;volum×densitate
+F1_21_mob_Surub_D;F1_21_mob_;915.225;0.00718;volum×densitate
+F1_21_mob_Distantier_D;F1_21_mob_;897.23886;0.00704;volum×densitate
+F1_21_mob_NSK_D;F1_21_mob_;3879.07797;0.022;NSK catalog
+F1_21_mob_rot_Butuc_D;F1_21_mob_;34802.56342;0.09397;volum×densitate
+F1_21_mob_Ax;F1_21_mob_;63331.68046;0.49715;volum×densitate
+F1_21_mob_rot_Tub;F1_21_mob_;127548.66174;0.34438;volum×densitate
+F1_21_mob_rot_Mantaua;F1_21_mob_;67037.84768;0.08045;volum×densitate
+F1_22_mob_Brat_S;F1_22_mob_;37089.35821;0.29115;volum×densitate
+F1_22_mob_Bucsa_S;F1_22_mob_;921.32899;0.00131;volum×densitate
+F1_22_Pivot_S;fix;3580.74765;0.02811;volum×densitate
+F1_22_mob_Surub_S;F1_22_mob_;915.225;0.00718;volum×densitate
+F1_22_mob_Distantier_S;F1_22_mob_;897.23886;0.00704;volum×densitate
+F1_22_mob_NSK_S;F1_22_mob_;3879.07797;0.022;NSK catalog
+F1_22_mob_rot_Butuc_S;F1_22_mob_;34884.24483;0.09419;volum×densitate
+F1_22_mob_Brat_D;F1_22_mob_;37089.35821;0.29115;volum×densitate
+F1_22_mob_Bucsa_D;F1_22_mob_;921.32899;0.00131;volum×densitate
+F1_22_Pivot_D;fix;3580.74765;0.02811;volum×densitate
+F1_22_mob_Surub_D;F1_22_mob_;915.225;0.00718;volum×densitate
+F1_22_mob_Distantier_D;F1_22_mob_;897.23886;0.00704;volum×densitate
+F1_22_mob_NSK_D;F1_22_mob_;3879.07797;0.022;NSK catalog
+F1_22_mob_rot_Butuc_D;F1_22_mob_;34802.56342;0.09397;volum×densitate
+F1_22_mob_Ax;F1_22_mob_;63331.68046;0.49715;volum×densitate
+F1_22_mob_rot_Tub;F1_22_mob_;127548.66174;0.34438;volum×densitate
+F1_22_mob_rot_Mantaua;F1_22_mob_;67037.84768;0.08045;volum×densitate
+F1_Z_Tija;F1_Z_;12566.37061;0;întreg cilindru la corp, masă de referință 150
+F1_Z_Ghidaj_0;F1_Z_;43932.03167;0;întreg cilindru la corp, masă de referință 150
+F1_Z_Ghidaj_1;F1_Z_;43932.03167;0;întreg cilindru la corp, masă de referință 150
+F1_Vertical_M5_0;fix;1132.657;0.00889;volum×densitate
+F1_Vertical_M5_1;fix;1132.657;0.00889;volum×densitate
+F1_Vertical_M5_2;fix;1132.657;0.00889;volum×densitate
+F1_Vertical_M5_3;fix;1132.657;0.00889;volum×densitate
+F1_Suport_SMC;fix;258257.5222;2.02732;volum×densitate
+F1_SMC_Corp;fix;635278.33667;2.25;întreg cilindru la corp, masă de referință 150
+F1_Z_M6_0;F1_Z_;1537.26035;0.01207;volum×densitate
+F1_Z_M6_1;F1_Z_;1537.26035;0.01207;volum×densitate
+F1_Z_M6_2;F1_Z_;1537.26035;0.01207;volum×densitate
+F1_Z_M6_3;F1_Z_;1537.26035;0.01207;volum×densitate
+F1_Z_Placa;F1_Z_;30104.12398;0;întreg cilindru la corp, masă de referință 150
+F1_Z_Fix_limba_0;F1_Z_;641.78315;0.00504;volum×densitate
+F1_Z_Fix_limba_1;F1_Z_;641.78315;0.00504;volum×densitate
+F1_Z_Fix_limba_2;F1_Z_;641.78315;0.00504;volum×densitate
+F1_Z_Fix_limba_3;F1_Z_;641.78315;0.00504;volum×densitate
+F1_Z_Suport;F1_Z_;225705.98277;0.60941;volum×densitate
+F1_Z_Limba;F1_Z_;228813.64015;0.6178;volum×densitate

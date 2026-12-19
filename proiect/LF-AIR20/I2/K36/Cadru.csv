@@ -1,0 +1,30 @@
+id;familie;tip;material;cod;statut;eur;observatii
+R_S_Lonjeron;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L3650;"Studiu; toleranțe deschise";29.2;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Reazem_S;Platbandă de montaj;PROPRIU;S235JR;30×10 L3440;"Studiu; toleranțe deschise";27;"Fața finită la 680; îmbinare laterală cu lonjeronul. Planeitate după sudare."
+R_S_Stalp_300;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_S_300;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_S_Stalp_1100;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_S_1100;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_S_Stalp_1900;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_S_1900;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_S_Stalp_2600;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_S_2600;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_S_Stalp_3300;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_S_3300;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_D_Lonjeron;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L3650;"Studiu; toleranțe deschise";29.2;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Reazem_D;Platbandă de montaj;PROPRIU;S235JR;30×10 L3440;"Studiu; toleranțe deschise";27;"Fața finită la 680; îmbinare laterală cu lonjeronul. Planeitate după sudare."
+R_D_Stalp_300;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_D_300;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_D_Stalp_1100;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_D_1100;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_D_Stalp_1900;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_D_1900;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_D_Stalp_2600;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_D_2600;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_D_Stalp_3300;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L630;"Studiu; toleranțe deschise";5.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Talpa_D_3300;Placă sol;PROPRIU;S235JR;80×40×10;"Studiu; toleranțe deschise";2;Calare și ancorare la sol de proiectat.
+R_Traversa_300;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L880;"Studiu; toleranțe deschise";7.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Traversa_1100;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L880;"Studiu; toleranțe deschise";7.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Traversa_1900;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L880;"Studiu; toleranțe deschise";7.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Traversa_2600;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L880;"Studiu; toleranțe deschise";7.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."
+R_Traversa_3300;Profil șasiu;PROPRIU;S235JR;RHS 40×40×3 L880;"Studiu; toleranțe deschise";7.04;"Sudat în dispozitiv; capete drepte; controlează răsucirea după răcire."

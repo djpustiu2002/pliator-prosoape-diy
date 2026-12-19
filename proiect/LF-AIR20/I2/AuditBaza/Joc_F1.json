@@ -2,6 +2,9 @@
   {
     "W": 500,
     "B": -12,
+    "primul_unghi_sub_t3": -9.1,
+    "joc_19_21": 6.79087,
+    "joc_20_22": 6.81024,
     "h3_ipoteza": 7.5,
     "raza_mm": 403.68809,
     "pas_grade": 0.02,
@@ -44,6 +47,9 @@
   {
     "W": 700,
     "B": 0,
+    "primul_unghi_sub_t3": null,
+    "joc_19_21": 8.78246,
+    "joc_20_22": 8.80789,
     "h3_ipoteza": 10,
     "raza_mm": 403.68809,
     "pas_grade": 0.02,

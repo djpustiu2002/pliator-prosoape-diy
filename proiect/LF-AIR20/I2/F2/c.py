@@ -120,12 +120,13 @@ def create():
         for s in (-1,1):nut-=box(372,381,y+11.7 if s>0 else y-15,y+15 if s>0 else y-11.7,Z-1.7,Z+1.7)
         both(rot+'Piulita',nut,BRONZE,'Inel filetat fus',B,3.8,'M20×1, Ø26×7, fixare de asigurat fără prestrângerea bilelor')
         brg(name+'_6204',380,y,Z,False)
-        wall-=slot(397,405,y,Z,16,7) if move else cx(397,405,y,Z,16)
-        h=box(374,398,y-52,y+52,Z-31,Z+31)-cx(373,399,y,Z,20)
+        wall-=slot(397,405,y+6,Z,16,13) if move else cx(397,405,y,Z,16)
+        wing=66 if move else 52
+        h=box(374,398,y-wing,y+wing,Z-31,Z+31)-cx(373,399,y,Z,20)
         h=b.fillet([e for e in h.edges() if abs(e.length-24)<.001 and abs(e.center().Y-y)>40],4)
-        for i,dy in enumerate((-39,39)):
+        for i,dy in enumerate((-39,51) if move else (-39,39)):
             for j,dz in enumerate((-19,19)):
-                h-=slot(373,399,y+dy,Z+dz,3.3,7) if move else cx(373,399,y+dy,Z+dz,3.3)
+                h-=slot(373,399,y+dy-6,Z+dz,3.3,13) if move else cx(373,399,y+dy,Z+dz,3.3)
                 wall-=cx(397,405,y+dy,Z+dz,3)
                 bolt(f'{name}_M6_{i}_{j}',(374,y+dy,Z+dz),(1,0,0),6,30,'placă de lagăr 24 + M6 prin obraz 6')
         for side,delta in [('S',0),('D',.5)]:
@@ -133,12 +134,12 @@ def create():
             cap=ring(374,380-delta,y,Z,24.5,20)
             for s in [-1,1]:cap-=box(373,376,y-2,y+2,Z+19 if s==1 else Z-26,Z+26 if s==1 else Z-19)
             if side=='D':a=a.mirror(b.Plane.YZ.offset(X0));cap=cap.mirror(b.Plane.YZ.offset(X0))
-            put(name+'_Lagar_'+side,a,BLUE,'Palier '+name,A,26,'24×104×62; alezaj Ø47, guler Ø40; '+('4 fante 20,6×6,6' if move else '4 găuri Ø6,6')+('; flotant ±0,5' if delta else '; reper fix'))
+            put(name+'_Lagar_'+side,a,BLUE,'Palier '+name,A,26,f'24×{2*wing}×62; alezaj Ø47, guler Ø40; '+('4 fante 32,6×6,6' if move else '4 găuri Ø6,6')+('; flotant ±0,5' if delta else '; reper fix'))
             put(name+'_Capac_'+side,cap,DARK,'Capac palier',B,8,'M49×1, două locașuri de cheie; alezaj Ø40')
-    block=box(374,398,166,184,Z-14,Z+14)-cy(165,185,386,Z,4)
+    block=box(374,398,196,214,Z-14,Z+14)-cy(195,215,386,Z,4)
     both('Intinzator_Baza',block,BLUE,'Reazem reglaj',A,4,'sudat pe obraz, M8 în Y')
-    both('Intinzator_Impinge',screw((386,207,Z),(0,-1,0),8,60),S,'Împingător','8.8',.52,'spre -Y, 60 până la sanie',ISO,'ISO 4762 M8x60',NOM)
-    both('Intinzator_Blocare',hexbar((386,184,Z),(0,1,0),13,6.5)-cy(183,191,386,Z,4),BRONZE,'Blocare','oțel',.18,'pe M8 după reglaj',ISO,'M8 AF13',NOM)
+    both('Intinzator_Impinge',screw((386,241,Z),(0,-1,0),8,80),S,'Împingător','8.8',.52,'spre -Y, 80 până la sanie',ISO,'ISO 4762 M8x80',NOM)
+    both('Intinzator_Blocare',hexbar((386,214,Z),(0,1,0),13,6.5)-cy(213,221,386,Z,4),BRONZE,'Blocare','oțel',.18,'pe M8 după reglaj',ISO,'M8 AF13',NOM)
     # Rezervare explicită de grup reversibil, interfață axială funcțională Ø18 + pană.
     mount=box(1038,1046,M-73,M+73,Z-60,Z+60)-cx(1037,1047,M,Z,30.05)
     env=cx(1046,1250,M,Z,56).fuse(cx(1042,1046,M,Z,30))
@@ -214,7 +215,8 @@ def create():
     # E3Z la ieșire; axa lungă pe Y, lentile pe X, șuruburile vin de jos.
     for name,(y,z) in I['optic_YZ'].items():
         a='PE_'+name+'_'; h=z-5.4
-        seat=box(404,458,y-19,y+19,h-4,h).fuse(box(404,409,y-19,y+19,510,h-4))
+        seat=box(404,458,y-19,y+19,h-4,h).fuse(box(404,409,y-15,y+15,510,h-4))
+        seat-=box(451,459,y-8,y+8,h-5,h+1)
         sensor=box(433,453,y-15.5,y+15.5,h,h+10.8)
         # Pană aproximată la ieșirea cablului / indicatorul superior (rotație de 90°).
         corner=b.Solid.extrude(b.Face(b.Wire.make_polygon([(432,y-16,h-1),(440,y-16,h-1),(432,y-8,h-1)],close=True)),(0,0,13))

@@ -1,0 +1,38 @@
+{
+  "step": "d5ede5d7ad2bb742c78f95ac171d8843ea8dade515be03a2883ba9fde1379e81",
+  "total_kg": 33.80267043503205,
+  "portal_fara_picioare_talpi_suruburi_kg": 29.715719232048396,
+  "sarcina_externa_cilindru_kg": 1.295624947788603,
+  "cilindru_0_4_MPa_ideal_N": {
+    "avans": 196.34954084936206,
+    "retragere": 164.93361431346415
+  },
+  "21": {
+    "masa_pe_brate_kg": 1.76751005874806,
+    "masa_rotitoare_sup_kg": 0.6569811861615317,
+    "inertie_max_kgm2": 0.0006313589199012318,
+    "accelerare_1_5_m_s2_efort_max_inertie_N": 0.9854717792422976,
+    "rpm_600": 184.82509520349137
+  },
+  "22": {
+    "masa_pe_brate_kg": 1.76751005874806,
+    "masa_rotitoare_sup_kg": 0.6569811861615317,
+    "inertie_max_kgm2": 0.0006313589199012318,
+    "accelerare_1_5_m_s2_efort_max_inertie_N": 0.9854717792422976,
+    "rpm_600": 184.82509520349137
+  },
+  "normal_min_max_N": [
+    13.86739895960285,
+    13.867398959603058
+  ],
+  "incovoiere_grinzi": {
+    "sageata_superioara_mm_la_250N": 0.034577604170751924,
+    "sageata_tub_rola_mm": 0.0011700888944648693,
+    "sageata_ax_12_mm_sarcina_centrata": 0.0777322984072252,
+    "sageata_limba_10N_capat_mm": {
+      "160": 0.2318840579710145,
+      "220": 0.1686429512516469,
+      "320": 0.11594202898550725
+    }
+  }
+}

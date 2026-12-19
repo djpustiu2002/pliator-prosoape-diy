@@ -1,0 +1,158 @@
+{
+  "STEP": "7f5e50ea077cb9d803069be1bbd9db179cfa4c462df13c242c6375b90d084f4b",
+  "ipoteze": {
+    "T0_N_pe_banda": 20.0,
+    "raport": 8,
+    "randament": 0.8,
+    "J_rotor_kgm2": 0.0001,
+    "acc_m_s2": 1.5,
+    "motor_kg": 5.5,
+    "prosop_kg": 0.588,
+    "banda_kg_m2": 1.8,
+    "regim": "Efort pe întreaga buclă, motor pe tamburul inferior exterior. Sensul B se inversează prin zero."
+  },
+  "rpm": {
+    "160": {
+      "tambur": 49.687397,
+      "motor": 397.499175
+    },
+    "240": {
+      "tambur": 74.531095,
+      "motor": 596.248762
+    },
+    "300": {
+      "tambur": 93.163869,
+      "motor": 745.310953
+    },
+    "500": {
+      "tambur": 155.273115,
+      "motor": 1242.184922
+    },
+    "600": {
+      "tambur": 186.327738,
+      "motor": 1490.621906
+    },
+    "1000": {
+      "tambur": 310.54623,
+      "motor": 2484.369843
+    }
+  },
+  "A": {
+    "masa_modul_kg": 80.45338,
+    "masa_benzi_kg": 8.114947,
+    "masa_tamburi_kg": 4.734345,
+    "J_majorat_kgm2": 0.007135,
+    "masa_echiv_kg": 18.248774,
+    "sageata_retur_mm": 3.136544,
+    "sageata_pat_mm": 0.030427,
+    "sageata_traversa_mm": 0.109358,
+    "scenarii": {
+      "mediu": {
+        "normal_N": 125.375913,
+        "F_pornire_N": 87.478417,
+        "F_mers_N": 50.075183,
+        "capacitate_N": 116.318735,
+        "rezerva_N": 28.840318,
+        "rezerva_doar_9_benzi_N": -17.687176,
+        "mu_min_tambur": 0.186967,
+        "cuplu_tambur_Nm": 2.689961,
+        "cuplu_motor_Nm": 0.459331,
+        "cuplu_frana_motor_inertial_Nm": 0.170544,
+        "P_motor_regim_la_06_W": 37.556387,
+        "P_motor_varf_la_06_W": 71.700425,
+        "energie_oprire_la_06_J": 4.503102,
+        "forta_bolt_reactie_N": 30.224284,
+        "forta_tangentiala_pana_N": 298.884591,
+        "reactie_lagar_motor_N": 317.043724,
+        "incovoiere_D18_nominal_MPa": 11.320837,
+        "torsiune_D18_nominal_MPa": 2.349084,
+        "sageata_tub_sarcina_concentrata_mm": 0.388444
+      },
+      "sever": {
+        "normal_N": 165.375913,
+        "F_pornire_N": 170.061118,
+        "F_mers_N": 117.88157,
+        "capacitate_N": 70.360621,
+        "rezerva_N": -99.700497,
+        "rezerva_doar_9_benzi_N": -127.844745,
+        "mu_min_tambur": 0.371039,
+        "cuplu_tambur_Nm": 5.229379,
+        "cuplu_motor_Nm": 0.856115,
+        "cuplu_frana_motor_inertial_Nm": 0.170544,
+        "P_motor_regim_la_06_W": 88.411177,
+        "P_motor_varf_la_06_W": 133.637451,
+        "energie_oprire_la_06_J": 4.503102,
+        "forta_bolt_reactie_N": 58.757072,
+        "forta_tangentiala_pana_N": 581.042153,
+        "reactie_lagar_motor_N": 354.256635,
+        "incovoiere_D18_nominal_MPa": 15.158064,
+        "torsiune_D18_nominal_MPa": 4.566703,
+        "sageata_tub_sarcina_concentrata_mm": 0.399027
+      }
+    }
+  },
+  "B": {
+    "masa_modul_kg": 38.180727,
+    "masa_benzi_kg": 1.679836,
+    "masa_tamburi_kg": 4.734345,
+    "J_majorat_kgm2": 0.007135,
+    "masa_echiv_kg": 11.813663,
+    "sageata_retur_mm": 1.472594,
+    "sageata_pat_mm": 0.012092,
+    "sageata_traversa_mm": 0.090626,
+    "scenarii": {
+      "mediu": {
+        "normal_N": 62.247475,
+        "F_pornire_N": 60.149788,
+        "F_mers_N": 37.449495,
+        "capacitate_N": 69.791241,
+        "rezerva_N": 9.641453,
+        "rezerva_doar_9_benzi_N": 9.641453,
+        "mu_min_tambur": 0.21475,
+        "cuplu_tambur_Nm": 1.849606,
+        "cuplu_motor_Nm": 0.328025,
+        "cuplu_frana_motor_inertial_Nm": 0.124166,
+        "P_motor_regim_la_06_W": 28.087121,
+        "P_motor_varf_la_06_W": 51.203953,
+        "energie_oprire_la_06_J": 3.344782,
+        "forta_bolt_reactie_N": 20.78209,
+        "forta_tangentiala_pana_N": 205.511775,
+        "reactie_lagar_motor_N": 221.420958,
+        "incovoiere_D18_nominal_MPa": 10.051005,
+        "torsiune_D18_nominal_MPa": 1.61522,
+        "sageata_tub_sarcina_concentrata_mm": 0.240716
+      },
+      "sever": {
+        "normal_N": 102.247475,
+        "F_pornire_N": 128.844232,
+        "F_mers_N": 95.786616,
+        "capacitate_N": 42.216372,
+        "rezerva_N": -86.62786,
+        "rezerva_doar_9_benzi_N": -86.62786,
+        "mu_min_tambur": 0.476798,
+        "cuplu_tambur_Nm": 3.96196,
+        "cuplu_motor_Nm": 0.658081,
+        "cuplu_frana_motor_inertial_Nm": 0.124166,
+        "P_motor_regim_la_06_W": 71.839962,
+        "P_motor_varf_la_06_W": 102.724786,
+        "energie_oprire_la_06_J": 3.344782,
+        "forta_bolt_reactie_N": 44.516406,
+        "forta_tangentiala_pana_N": 440.217794,
+        "reactie_lagar_motor_N": 253.432103,
+        "incovoiere_D18_nominal_MPa": 13.242911,
+        "torsiune_D18_nominal_MPa": 3.459893,
+        "sageata_tub_sarcina_concentrata_mm": 0.251349
+      }
+    }
+  },
+  "deplasare_B": {
+    "masa_kg": 38.180727,
+    "G_per_bucsa_N": 93.638233,
+    "inertie_la_08_N": 30.544582,
+    "frecare_008_N": 29.964235,
+    "frecare_020_N": 74.910586,
+    "cilindru_forta_ideala_N_per_bar": 125.663706,
+    "retur_ideal_N_per_bar": 114.353973,
+    "cursa_utila_mm": 24
+  }
+}

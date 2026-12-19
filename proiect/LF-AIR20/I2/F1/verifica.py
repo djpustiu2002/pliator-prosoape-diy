@@ -169,13 +169,15 @@ def maintenance(F,U,Q,D2):
             if n.startswith(('F1_Portal_','F1_Picior_','F1_Talpa_')):continue
             if gap(Q[n],bbox(probe))<1.95:assert F[n].distance_to(probe)>=1.99,n
     # Extragem limba după cele patru M5. Alunecare prin canalul L01 (joc selectat la montaj).
-    down=sweep(Q[TIP],[0,0,-22]);out=sweep(bbox(P(0,0,-22)*F[TIP]),[670,0,0]);min_out=1e5
-    for l,x in (Q|D2).items():
-        if l.startswith(V+'Fix_limba') or l==TIP:continue
-        if l!=V+'Suport':assert gap(x,down)>=1-EPS,(l,gap(x,down))
-        min_out=min(min_out,gap(out,x))
-    assert min_out>=1-EPS,min_out
-    ret['joc_min_iesire_limba_X670']=fmt(min_out)
+    # O ieșire directă pe X după coborâre lovește grinda laterală. Evităm și capetele celor patru M6.
+    path=[[0,0,-28],[0,-32,0],[0,0,66],[670,0,0]];a=Q[TIP];g=[]
+    for step,travel in enumerate(path):
+        bx=sweep(a,travel);min_out=1e5
+        for l,x in (Q|D2).items():
+            if l.startswith(V+'Fix_limba') or l==TIP or (step==0 and l==V+'Suport'):continue
+            min_out=min(min_out,gap(bx,x));assert gap(bx,x)>=1-EPS,(step,l,gap(bx,x))
+        g.append(fmt(min_out));a=tuple(a[j]+travel[j%3] for j in range(6))
+    ret['iesire_limba']=dict(incremente_XYZ=path,joc_min_inclusiv_capete=g)
     return ret
 
 if __name__=='__main__':

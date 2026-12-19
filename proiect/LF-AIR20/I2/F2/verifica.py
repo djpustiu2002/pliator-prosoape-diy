@@ -9,7 +9,7 @@ from OCP.BRepAlgoAPI import BRepAlgoAPI_Common
 assert __debug__
 
 from functools import lru_cache
-@lru_cache(maxsize=800)
+@lru_cache(maxsize=460)
 def size(o):
     bb=o.bounding_box();return tuple(bb.min)+tuple(bb.max)
 
@@ -27,7 +27,8 @@ def sweep(A,G=None):
     """G = nume -> grup cinematic. Nu se retestează două piese din același corp rigid după transformare."""
     overlaps=[];q=collections.Counter();g=collections.defaultdict(set)
     bb={name:size(o) for name,o in A.items()}
-    for m,n in itertools.combinations(A,2):
+    pairs=itertools.combinations(A,2) if G is None else itertools.chain(itertools.product(G,list(set(A)-set(G))),itertools.combinations(G,2))
+    for m,n in pairs:
         if G is not None and G.get(m)==G.get(n): continue
         q['perechi']+=1
         if not close(bb[m],bb[n]):continue
@@ -64,6 +65,8 @@ def main():
     assert all(len(p.solids())==1 and p.is_valid and p.volume>0 and n.isascii() and p.color for n,p in A.items())
     assert all(r['tip'] in {'PROPRIU','STANDARD','COMERCIAL'} for r in rows)
     R['identitate']=dict(solide=len(A),tip=dict(collections.Counter(r['tip'] for r in rows)),eur_ipotetic=round(sum(float(r['eur']) for r in rows),2))
+    # Eliminăm referința la arborele STEP înainte de rotații (nu copiem tot ansamblul la fiecare reper).
+    A={n:b.Solid(p.solids()[0].wrapped) for n,p in A.items()}
     R['minXYZ_maxXYZ']=[fit(u,v) for u,v in zip(size(B),(347,25,400,1250,3473,674))]
     for n,p in A.items():
         x,y,z,X,Y,H=size(p)
@@ -101,7 +104,7 @@ def main():
     assert R['canal_iesire'][1]>0
     for name,(y,z) in I['optic_YZ'].items():
         R[name+'_optic_D12']=probe(A,cx(453.01,946.99,y,z,6),exclude=['C_PE_'+name+'_L','C_PE_'+name+'_D'])
-        # Capetele au lentilă liberă, dar talpa începe la -5,4 pe Z. Verificăm separat axa utilă Ø8.
+        assert R[name+'_optic_D12'][1]>0
         R[name+'_optic_D8']=probe(A,cx(453.01,946.99,y,z,4),exclude=['C_PE_'+name+'_L','C_PE_'+name+'_D'])
         assert R[name+'_optic_D8'][1]>0
     # Admisie și perforații radiale J40. Controlul tirului e geometric, nu CFD.
@@ -130,7 +133,7 @@ def main():
                 y=M if n.startswith('C_Motor_rot_') else F;P[n]=p.rotate(b.Axis((700,y,Z),(1,0,0)),ang);g[n]=y
         R['rotation_MC'][ang]=sweep(P,g);print('Rotație',ang,flush=True)
     R['reglaj_Y_mm']={}
-    for delta in [-6,-3,3,6]:
+    for delta in [-6,-3,3,6,10.174289,12,16.923403,18]:
         P=dict(A);g={}
         for n,p in A.items():
             if (n.startswith('C_Nas_') and '_M6_' not in n) or n.startswith('C_Intinzator_Impinge_'):

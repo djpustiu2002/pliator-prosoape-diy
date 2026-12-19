@@ -1,6 +1,6 @@
 {
   "mm_XYZ": "K36 - pozitie goala, unicul covor inferior",
-  "C": {"banda": "C_Covor_440", "X": [480,920], "Z":550, "D":60, "t":1.5, "axe_YZ":[[95,518.5],[3400,518.5]], "prefixe_rotatie":["C_Nas_rot_","C_Motor_rot_"], "rot_X_rad_per_mm_Y": -0.032520325203252036, "reglaj_nas_Y_mm":[-6,6]},
+  "C": {"banda": "C_Covor_440", "X": [480,920], "Z":550, "D":60, "t":1.5, "axe_YZ":[[95,518.5],[3400,518.5]], "prefixe_rotatie":["C_Nas_rot_","C_Motor_rot_"], "rot_X_rad_per_mm_Y": -0.032520325203252036, "reglaj_nas_Y_mm":[-6,6], "destindere_numai_service_Y_mm":[6,18]},
   "31": {"centru_YZ":[2718,581], "pivot_YZ":[2578,550], "prefix_osc":"C_31_mob_", "prefix_rot_pe_osc":"C_31_mob_rot_", "R":31, "h_mm":[0,56], "semn_osc_X":1},
   "32": {"centru_YZ":[2920,581], "pivot_YZ":[3060,550], "prefix_osc":"C_32_mob_", "prefix_rot_pe_osc":"C_32_mob_rot_", "R":31, "h_mm":[0,56], "semn_osc_X":-1},
   "lege_osc_X_rad":"semn_osc_X * (asin((31+h)/hypot(140,31)) - atan2(31,140))",

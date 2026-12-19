@@ -94,9 +94,9 @@ C_Nas_M6_1_0_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16
 C_Nas_M6_1_0_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
 C_Nas_M6_1_1_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
 C_Nas_M6_1_1_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
-C_Nas_Lagar_S;Palier Nas;PROPRIU;S235JR;C_Nas_Lagar_S;studiu;26;"24×104×62; alezaj Ø47, guler Ø40; 4 fante 20,6×6,6; reper fix"
+C_Nas_Lagar_S;Palier Nas;PROPRIU;S235JR;C_Nas_Lagar_S;studiu;26;"24×132×62; alezaj Ø47, guler Ø40; 4 fante 32,6×6,6; reper fix"
 C_Nas_Capac_S;Capac palier;PROPRIU;C45;C_Nas_Capac_S;studiu;8;"M49×1, două locașuri de cheie; alezaj Ø40"
-C_Nas_Lagar_D;Palier Nas;PROPRIU;S235JR;C_Nas_Lagar_D;studiu;26;"24×104×62; alezaj Ø47, guler Ø40; 4 fante 20,6×6,6; flotant ±0,5"
+C_Nas_Lagar_D;Palier Nas;PROPRIU;S235JR;C_Nas_Lagar_D;studiu;26;"24×132×62; alezaj Ø47, guler Ø40; 4 fante 32,6×6,6; flotant ±0,5"
 C_Nas_Capac_D;Capac palier;PROPRIU;C45;C_Nas_Capac_D;studiu;8;"M49×1, două locașuri de cheie; alezaj Ø40"
 C_Motor_rot_Manta;Tambur Ø60;PROPRIU;S235JR;C_Motor_rot_Manta;studiu;28;"Ø60/54 L460, cilindric; echilibrare după sudare"
 C_Motor_rot_Butuc_S;Butuc tambur;PROPRIU;C45;C_Motor_rot_Butuc_S;studiu;5.5;"Ø54/26 L16; sudat la arbore și manta"
@@ -121,8 +121,8 @@ C_Motor_Lagar_D;Palier Motor;PROPRIU;S235JR;C_Motor_Lagar_D;studiu;26;"24×104×
 C_Motor_Capac_D;Capac palier;PROPRIU;C45;C_Motor_Capac_D;studiu;8;"M49×1, două locașuri de cheie; alezaj Ø40"
 C_Intinzator_Baza_S;Reazem reglaj;PROPRIU;S235JR;C_Intinzator_Baza_S;studiu;4;sudat pe obraz, M8 în Y
 C_Intinzator_Baza_D;Reazem reglaj;PROPRIU;S235JR;C_Intinzator_Baza_D;studiu;4;sudat pe obraz, M8 în Y
-C_Intinzator_Impinge_S;Împingător;STANDARD;8.8;ISO 4762 M8x60;interfață nominală;0.52;spre -Y, 60 până la sanie
-C_Intinzator_Impinge_D;Împingător;STANDARD;8.8;ISO 4762 M8x60;interfață nominală;0.52;spre -Y, 60 până la sanie
+C_Intinzator_Impinge_S;Împingător;STANDARD;8.8;ISO 4762 M8x80;interfață nominală;0.52;spre -Y, 80 până la sanie
+C_Intinzator_Impinge_D;Împingător;STANDARD;8.8;ISO 4762 M8x80;interfață nominală;0.52;spre -Y, 80 până la sanie
 C_Intinzator_Blocare_S;Blocare;STANDARD;oțel;M8 AF13;interfață nominală;0.18;pe M8 după reglaj
 C_Intinzator_Blocare_D;Blocare;STANDARD;oțel;M8 AF13;interfață nominală;0.18;pe M8 după reglaj
 C_Motor_rot_Iesire;Ieșire rezervată MC;COMERCIAL;oțel;MC-ieșire;inclusă în rezervare;0;"parte din rezerva MC, d18/D36×54 cu degajare canal de pană; fără interne"
