@@ -34,7 +34,7 @@ def properties(k):
     if lower:
         parts=[(1,60,54,460,7850),(2,54,26,16,7850),(1,26,0,612,7850),(2,20,0,22,7850)]
         ext=[(1,18,0,62,7850)]
-        # douǎ presoare și două role de retur, convertite separat la masă liniară
+        # două presoare și două role de retur, convertite separat la masă liniară
         passive=2*body([(1,58,54,436,2700),(1,62,58,436,1200),(2,54,25,14,2700)])[1]/.031**2
         passive+=2*body([(1,40,36,436,2700),(2,36,25,14,2700)])[1]/.020**2
     else:
@@ -50,7 +50,9 @@ def properties(k):
 def belt(k,eps):
     q=properties(k); n,b,*_=geo[k]; w=1000*n*b; L=q['L_mont_mm'];l0=L/(1+.01*eps)
     st=8.5*w*eps;rel=6*w*eps;th=m.radians(q['infasurare_grade'])
+    service=18 if k=='C' else 10
     return dict(axa=k,alungire_proc=eps,L_mont_mm=L,L0_teoretic_mm=l0,reglaj_ax_mm=(L-l0)/2,
+                retragere_service_mm=service,ramas_service_mm=service-(L-l0)/2,
                 T_static_N=st,T_relaxat_N=rel,T_relaxat_unitar_N=rel/n,
                 Fcap_mu010_N=2*rel*m.tanh(.10*th/2),Fcap_mu015_N=2*rel*m.tanh(.15*th/2),Fcap_mu035_N=2*rel*m.tanh(.35*th/2))
 
@@ -137,12 +139,13 @@ def cycle(plan,k,case,gsm):
 
 def air():
     rows=[]
-    for code,n,d,s,v in [('F1_MGPM',25,10,140,.4),('B_ADN',40,16,24,.08)]:
+    for code,n,d,s,v in [('F1_MGPM',25,10,140,.4),('B_ADN',40,12,24,.08)]:
         for p in (1,2,4,6):
             a=PI*n*n/4;ar=a-PI*d*d/4
-            rows.append(dict(actuator=code,p_rel_bar=p,F_avans_N=a*p/10,F_retragere_N=ar*p/10,
+            rows.append(dict(actuator=code,p_rel_bar=p,D_piston_mm=n,D_tija_mm=d,cursa_utila_mm=s,v_max_m_s=v,F_avans_N=a*p/10,F_retragere_N=ar*p/10,
                    consum_NL_ciclu_ideal=(a+ar)*s*1e-6*(1+p/1.01325),Q_avans_NL_min_ideal=60*a*v*.001*(1+p/1.01325),
                    Q_retragere_NL_min_ideal=60*ar*v*.001*(1+p/1.01325)))
+    assert round(rows[-1]['F_retragere_N'])==686  # Festo ADN Ø40 standard, tija Ø12, nu S1
     table('Cilindri.csv',rows)
     jets=[]; duo=[]
     for p in (1,2,3,4,6):
@@ -160,7 +163,11 @@ def main():
         with path.open(encoding='utf-8-sig') as f:return list(csv.DictReader(f,delimiter=';'))
     plan=json.loads((P/'Control/cicluri.json').read_text(encoding='utf8'))
     assert set(plan)=={'W500','W700'}
-    assert json.loads((P/'F2/interfata.json').read_text(encoding='utf8'))['C']['X']==[480,920]
+    modelc=json.loads((P/'F2/interfata.json').read_text(encoding='utf8'))
+    assert modelc['C']['X']==[480,920] and modelc['C']['D']==60 and modelc['C']['t']==1.5
+    assert modelc['C']['reglaj_nas_Y_mm']==[-6,6] and modelc['C']['destindere_numai_service_Y_mm']==[6,18]
+    assert modelc['J40']['duze']==23
+    assert modelc['C']['axe_YZ']==[[95,518.5],[3400,518.5]]
     rows=[r for module in ('Transport','F2','F1') for r in records(P/module/'piese.csv')];codes=Counter(r['cod'] for r in rows)
     for ref,n in [('NSK 6004DDUCM',16),('NSK 6001DDUCM',12),('SKF 6204-2RSH',4)]:
         assert codes[ref]==n,(ref,n,codes[ref])
@@ -171,7 +178,7 @@ def main():
     assert sum(r['id'].startswith('B_Banda_') for r in sourceAB)==9
     assert sum(r['id'].startswith('A_Banda_') for r in rows)==15
     assert sum('32 ieșiri' in r['observatii'] for r in records(P/'K36/DUO.csv'))==2
-    assert io['DI']==26 and io['DO']==8
+    assert [io[typ] for typ in ('DI','DO','AI','AO','HSC','BUS')]==[26,8,4,1,3,6]
     print('I/O:',io)
     table('Bucle.csv',[properties(k) for k in geo]);table('Tensionare.csv',[belt(k,e) for k in geo for e in (.3,.5)])
     table('Arbori.csv',[beam(k,e,r) for k in geo for e in (.3,.5) for r in (False,True)])
