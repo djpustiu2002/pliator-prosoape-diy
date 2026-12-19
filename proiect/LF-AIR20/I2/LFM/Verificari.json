@@ -1,0 +1,658 @@
+{
+  "unitati": "mm; mm³. Verificări nominale OCCT. Interferență respinsă de la 0,0001 mm³.",
+  "LiMo": {
+    "sha256": "07009eeb0bb3da5c309a1d80033ae8d06d0f3af6f40da96a9dd9686ef99d3ec3",
+    "origine_filete_Y": 70.701,
+    "debitare_Y": [
+      110,
+      390
+    ],
+    "bloc_mm3": 37394.2322,
+    "sina_mm3": 51322.9165,
+    "distanta_originala": 0,
+    "interferente_originale": 0
+  },
+  "benzi_C380_M": {
+    "format": "W; Xs; Xd; g; sprijin pe benzi; lateral DUO; cursa de la W500 [mm]",
+    "puncte": [
+      [
+        500.0,
+        641.6667,
+        758.3333,
+        156.6667,
+        34.0,
+        113.6667,
+        0.0
+      ],
+      [
+        540.0,
+        635.0,
+        765.0,
+        170.0,
+        34.0,
+        107.0,
+        6.6667
+      ],
+      [
+        576.0,
+        629.0,
+        771.0,
+        182.0,
+        40.0,
+        101.0,
+        12.6667
+      ],
+      [
+        588.0,
+        627.0,
+        773.0,
+        186.0,
+        40.0,
+        99.0,
+        14.6667
+      ],
+      [
+        600.0,
+        625.0,
+        775.0,
+        190.0,
+        38.0,
+        97.0,
+        16.6667
+      ],
+      [
+        624.0,
+        621.0,
+        779.0,
+        198.0,
+        34.0,
+        93.0,
+        20.6667
+      ],
+      [
+        700.0,
+        608.3333,
+        791.6667,
+        223.3333,
+        34.0,
+        80.3333,
+        33.3333
+      ]
+    ]
+  },
+  "W700": {
+    "solide_valide": 141,
+    "perechi": 9870,
+    "intersectii_OCCT_testate": 276,
+    "contacte": 226,
+    "suprapuneri": 0,
+    "izolate": 0,
+    "contacte_curea": [
+      "D_Falca_dintata",
+      "D_Falca_spate",
+      "Roata_525",
+      "Roata_875",
+      "S_Falca_dintata",
+      "S_Falca_spate"
+    ],
+    "pozitii_mm": {
+      "S": {
+        "X_cititor_intrare_varf": [
+          608.3333,
+          608.3333,
+          608.3333
+        ],
+        "t_varf": 2086.0,
+        "H_centru_fata_varf": 6.25,
+        "H_sub_sablon_t2083": 5.0
+      },
+      "D": {
+        "X_cititor_intrare_varf": [
+          791.6667,
+          791.6667,
+          791.6667
+        ],
+        "t_varf": 2086.0,
+        "H_centru_fata_varf": 6.25,
+        "H_sub_sablon_t2083": 5.0
+      },
+      "g_exterior": 223.3333,
+      "intre_fete": 143.3333,
+      "centru": 700.0
+    },
+    "curea_mm": {
+      "H_curea": [
+        132,
+        147
+      ],
+      "fata_utila": 16.5,
+      "joc_axial_pe_parte": 0.75,
+      "placa_sub_curea": 14
+    },
+    "prinderi": {
+      "format": "număr; diametru; lungime sub cap; strâns; pătrundere nominală; rezervă față de fund sau ieșire [mm]",
+      "sina": [
+        10,
+        4,
+        16,
+        9.7,
+        6.3,
+        3.7
+      ],
+      "bloc_LiMo": [
+        16,
+        4,
+        8,
+        4,
+        4,
+        1
+      ],
+      "cartus": [
+        4,
+        6,
+        60,
+        50,
+        10,
+        8
+      ],
+      "faza": [
+        8,
+        4,
+        55,
+        46,
+        9,
+        1
+      ],
+      "opritoare": [
+        4,
+        6,
+        50,
+        40,
+        10,
+        1
+      ],
+      "cap_sina_sub_profil": 1.3,
+      "sub_dop": 0.79,
+      "retragere_dop": 0.01,
+      "cap_bloc_sub_placa": 2,
+      "joc_radial_cap_sina": 0.25,
+      "joc_radial_cap_bloc": 0.5,
+      "joc_radial_tija_M4": 0.25,
+      "joc_radial_tija_M6": 0.3
+    },
+    "acces": {
+      "sonde_verticale_total_libere_final": {
+        "Fixare_sina": [
+          10,
+          0
+        ],
+        "Tija_opritor": [
+          4,
+          4
+        ],
+        "M6": [
+          4,
+          4
+        ],
+        "Ghidare": [
+          16,
+          8
+        ],
+        "Faza": [
+          8,
+          8
+        ]
+      },
+      "libere_in_ordinea_de_montaj": {
+        "Fixare_sina": 10,
+        "Tija_opritor": 4,
+        "M6": 4,
+        "Ghidare": 16,
+        "Faza": 8
+      },
+      "obstacole_finale": {
+        "Fixare_sina_-1_580": [
+          "Sina_-1",
+          "S_Patinaj_0",
+          "S_Sanie"
+        ],
+        "Fixare_sina_-1_640": [
+          "Sina_-1",
+          "S_Patinaj_0",
+          "S_Sanie"
+        ],
+        "Fixare_sina_-1_700": [
+          "Sina_-1"
+        ],
+        "Fixare_sina_-1_760": [
+          "Sina_-1",
+          "D_Patinaj_0",
+          "D_Sanie"
+        ],
+        "Fixare_sina_-1_820": [
+          "Sina_-1",
+          "D_Patinaj_0",
+          "D_Sanie"
+        ],
+        "Fixare_sina_1_580": [
+          "Sina_1",
+          "S_Patinaj_1",
+          "S_Sanie"
+        ],
+        "Fixare_sina_1_640": [
+          "Sina_1",
+          "S_Patinaj_1",
+          "S_Sanie"
+        ],
+        "Fixare_sina_1_700": [
+          "Sina_1"
+        ],
+        "Fixare_sina_1_760": [
+          "Sina_1",
+          "D_Patinaj_1",
+          "D_Falca_dintata",
+          "D_Sanie"
+        ],
+        "Fixare_sina_1_820": [
+          "Sina_1",
+          "D_Patinaj_1",
+          "D_Saiba_faza_0",
+          "D_Faza_0",
+          "D_Falca_dintata",
+          "D_Sanie"
+        ],
+        "S_Ghidare_1_0": [
+          "Curea_160"
+        ],
+        "S_Ghidare_1_1": [
+          "S_Strangere_0",
+          "S_Strangere_1",
+          "S_Falca_dintata"
+        ],
+        "S_Ghidare_1_2": [
+          "Curea_160"
+        ],
+        "S_Ghidare_1_3": [
+          "S_Strangere_2",
+          "S_Strangere_3",
+          "S_Falca_dintata"
+        ],
+        "D_Ghidare_1_0": [
+          "Curea_160",
+          "D_Strangere_2",
+          "D_Strangere_3",
+          "D_Falca_dintata",
+          "D_Falca_spate"
+        ],
+        "D_Ghidare_1_1": [
+          "Curea_160"
+        ],
+        "D_Ghidare_1_2": [
+          "Curea_160",
+          "D_Strangere_0",
+          "D_Strangere_1",
+          "D_Falca_dintata",
+          "D_Falca_spate"
+        ],
+        "D_Ghidare_1_3": [
+          "Curea_160"
+        ]
+      },
+      "gresor_format": "parte; șină 0=−t 1=+t; X; obstacole la Ø8×150. Ø8×20 liber pentru toate.",
+      "gresoare": [
+        [
+          "S",
+          0,
+          571.1438,
+          []
+        ],
+        [
+          "S",
+          1,
+          571.1438,
+          [
+            "Piedestal"
+          ]
+        ],
+        [
+          "D",
+          0,
+          828.8562,
+          []
+        ],
+        [
+          "D",
+          1,
+          828.8562,
+          [
+            "Ax_liber",
+            "Palier_tensionare",
+            "Ancora",
+            "Intinzator"
+          ]
+        ]
+      ],
+      "cutie_de_acces_lateral_plus_t_W500": "netestată"
+    }
+  },
+  "miscare": {
+    "cursa_pe_parte_mm": 33.3333,
+    "zero_fara_curea_reangrenata": {
+      "S": {
+        "X_cititor_intrare_varf": [
+          625.0,
+          625.0,
+          625.0
+        ],
+        "t_varf": 2086.0,
+        "H_centru_fata_varf": 6.25,
+        "H_sub_sablon_t2083": 5.0
+      },
+      "D": {
+        "X_cititor_intrare_varf": [
+          775.0,
+          775.0,
+          775.0
+        ],
+        "t_varf": 2086.0,
+        "H_centru_fata_varf": 6.25,
+        "H_sub_sablon_t2083": 5.0
+      },
+      "g_exterior": 190.0,
+      "intre_fete": 110.0,
+      "centru": 700.0
+    },
+    "limite_X": [
+      [
+        606.8,
+        643.2
+      ],
+      [
+        756.8,
+        793.2
+      ]
+    ],
+    "opritoare_X": [
+      [
+        605,
+        645
+      ],
+      [
+        755,
+        795
+      ]
+    ],
+    "limita_opritor_mm": 1.8,
+    "reper_opritor_mm": 3.3333,
+    "joc_tinta_reper_mm": 1,
+    "joc_cititor_rigla_mm": 1,
+    "perechi_mobile_fixe": 4958,
+    "anvelope_de_detaliat": 32,
+    "rezerve_mm": {
+      "intre_sanii": 36.0,
+      "sub_bloc": 4.3,
+      "gresor_pana_la_capat_sina": 7.8104,
+      "bloc_fata_de_prisma_cap_M4": 1.27,
+      "alimentare_prin_fereastra_t": 4,
+      "placa_pana_la_curea": 14.0,
+      "falca_ramura_opusa": 18.4916,
+      "falca_roata_la_faza_extrema": 25.5,
+      "surub_faza_dinte": 1.7916,
+      "cap_opritor_lateral": 2,
+      "cap_opritor_diagonala": 2.8284,
+      "corp_palier_retras_8_la_sina": 7.0
+    },
+    "fata_de_baza": {
+      "perechi": 162432,
+      "contacte": [
+        "LF_Stalp_-1",
+        "LF_Stalp_1"
+      ],
+      "suprapuneri_neprevazute": 0
+    }
+  },
+  "W500": {
+    "solide_valide": 141,
+    "perechi": 9870,
+    "intersectii_OCCT_testate": 272,
+    "contacte": 226,
+    "suprapuneri": 0,
+    "izolate": 0,
+    "contacte_curea": [
+      "D_Falca_dintata",
+      "D_Falca_spate",
+      "Roata_525",
+      "Roata_875",
+      "S_Falca_dintata",
+      "S_Falca_spate"
+    ],
+    "pozitii_mm": {
+      "S": {
+        "X_cititor_intrare_varf": [
+          641.6667,
+          641.6667,
+          641.6667
+        ],
+        "t_varf": 2086.0,
+        "H_centru_fata_varf": 6.25,
+        "H_sub_sablon_t2083": 5.0
+      },
+      "D": {
+        "X_cititor_intrare_varf": [
+          758.3333,
+          758.3333,
+          758.3333
+        ],
+        "t_varf": 2086.0,
+        "H_centru_fata_varf": 6.25,
+        "H_sub_sablon_t2083": 5.0
+      },
+      "g_exterior": 156.6667,
+      "intre_fete": 76.6667,
+      "centru": 700.0
+    },
+    "curea_mm": {
+      "H_curea": [
+        132,
+        147
+      ],
+      "fata_utila": 16.5,
+      "joc_axial_pe_parte": 0.75,
+      "placa_sub_curea": 14
+    },
+    "prinderi": {
+      "format": "număr; diametru; lungime sub cap; strâns; pătrundere nominală; rezervă față de fund sau ieșire [mm]",
+      "sina": [
+        10,
+        4,
+        16,
+        9.7,
+        6.3,
+        3.7
+      ],
+      "bloc_LiMo": [
+        16,
+        4,
+        8,
+        4,
+        4,
+        1
+      ],
+      "cartus": [
+        4,
+        6,
+        60,
+        50,
+        10,
+        8
+      ],
+      "faza": [
+        8,
+        4,
+        55,
+        46,
+        9,
+        1
+      ],
+      "opritoare": [
+        4,
+        6,
+        50,
+        40,
+        10,
+        1
+      ],
+      "cap_sina_sub_profil": 1.3,
+      "sub_dop": 0.79,
+      "retragere_dop": 0.01,
+      "cap_bloc_sub_placa": 2,
+      "joc_radial_cap_sina": 0.25,
+      "joc_radial_cap_bloc": 0.5,
+      "joc_radial_tija_M4": 0.25,
+      "joc_radial_tija_M6": 0.3
+    },
+    "acces": {
+      "sonde_verticale_total_libere_final": {
+        "Fixare_sina": [
+          10,
+          0
+        ],
+        "Tija_opritor": [
+          4,
+          4
+        ],
+        "M6": [
+          4,
+          4
+        ],
+        "Ghidare": [
+          16,
+          8
+        ],
+        "Faza": [
+          8,
+          8
+        ]
+      },
+      "libere_in_ordinea_de_montaj": {
+        "Fixare_sina": 10,
+        "Tija_opritor": 4,
+        "M6": 4,
+        "Ghidare": 16,
+        "Faza": 8
+      },
+      "obstacole_finale": {
+        "Fixare_sina_-1_580": [
+          "Sina_-1"
+        ],
+        "Fixare_sina_-1_640": [
+          "Sina_-1",
+          "S_Patinaj_0",
+          "S_Sanie"
+        ],
+        "Fixare_sina_-1_700": [
+          "Sina_-1"
+        ],
+        "Fixare_sina_-1_760": [
+          "Sina_-1",
+          "D_Patinaj_0",
+          "D_Sanie"
+        ],
+        "Fixare_sina_-1_820": [
+          "Sina_-1"
+        ],
+        "Fixare_sina_1_580": [
+          "Sina_1"
+        ],
+        "Fixare_sina_1_640": [
+          "Sina_1",
+          "S_Patinaj_1",
+          "S_Sanie"
+        ],
+        "Fixare_sina_1_700": [
+          "Sina_1"
+        ],
+        "Fixare_sina_1_760": [
+          "Sina_1",
+          "D_Patinaj_1",
+          "D_Falca_dintata",
+          "D_Sanie"
+        ],
+        "Fixare_sina_1_820": [
+          "Sina_1"
+        ],
+        "S_Ghidare_1_0": [
+          "Curea_160"
+        ],
+        "S_Ghidare_1_1": [
+          "S_Strangere_0",
+          "S_Strangere_1",
+          "S_Falca_dintata"
+        ],
+        "S_Ghidare_1_2": [
+          "Curea_160"
+        ],
+        "S_Ghidare_1_3": [
+          "S_Strangere_2",
+          "S_Strangere_3",
+          "S_Falca_dintata"
+        ],
+        "D_Ghidare_1_0": [
+          "Curea_160",
+          "D_Strangere_2",
+          "D_Strangere_3",
+          "D_Falca_dintata",
+          "D_Falca_spate"
+        ],
+        "D_Ghidare_1_1": [
+          "Curea_160"
+        ],
+        "D_Ghidare_1_2": [
+          "Curea_160",
+          "D_Strangere_0",
+          "D_Strangere_1",
+          "D_Falca_dintata",
+          "D_Falca_spate"
+        ],
+        "D_Ghidare_1_3": [
+          "Curea_160"
+        ]
+      },
+      "gresor_format": "parte; șină 0=−t 1=+t; X; obstacole la Ø8×150. Ø8×20 liber pentru toate.",
+      "gresoare": [
+        [
+          "S",
+          0,
+          604.4771,
+          []
+        ],
+        [
+          "S",
+          1,
+          604.4771,
+          [
+            "Piedestal"
+          ]
+        ],
+        [
+          "D",
+          0,
+          795.5229,
+          []
+        ],
+        [
+          "D",
+          1,
+          795.5229,
+          [
+            "Ax_liber",
+            "Palier_tensionare",
+            "Ancora",
+            "Intinzator"
+          ]
+        ]
+      ],
+      "cutie_de_acces_lateral_plus_t_W500": "liberă"
+    }
+  }
+}

@@ -1,0 +1,262 @@
+id;familie;tip;material;cod;statut;eur;observatii
+A_Banda_01;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_02;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_03;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_04;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_05;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_06;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_07;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_08;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_09;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_10;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_11;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_12;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_13;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_14;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_Banda_15;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L5893.21;REZERVARE;32.41;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+A_T1_Tambur;Manta tambur;PROPRIU;Al;60x3 L816;PROIECT;24;Finisat Ø60 inclusiv suprafața de tracțiune. Alezare locală la capete.
+A_T1_S_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+A_T1_S_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+A_T1_S_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+A_T1_S_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+A_T1_D_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+A_T1_D_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+A_T1_D_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+A_T1_D_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+A_T2_Tambur;Manta tambur;PROPRIU;Al;60x3 L816;PROIECT;24;Finisat Ø60 inclusiv suprafața de tracțiune. Alezare locală la capete.
+A_T2_S_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+A_T2_S_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+A_T2_S_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+A_T2_S_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+A_T2_D_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+A_T2_D_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+A_T2_D_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+A_T2_D_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+A_T3_Tambur;Manta tambur;PROPRIU;Al;60x3 L816;PROIECT;24;Finisat Ø60 inclusiv suprafața de tracțiune. Alezare locală la capete.
+A_T3_S_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+A_T3_S_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+A_T3_S_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+A_T3_S_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+A_T3_D_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+A_T3_D_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+A_T3_D_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+A_T3_D_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+A_T4_Tambur;Manta tambur;PROPRIU;Al;60x3 L816;PROIECT;24;Finisat Ø60 inclusiv suprafața de tracțiune. Alezare locală la capete.
+A_T4_S_Pana;Pană paralelă;STANDARD;C45;6x6x60;NOMINAL;1.2;Canal deschis, lățime nominală, retenție de validat.
+A_T4_S_Fus;Fus motor;PROPRIU;C45;D54-25-20-18 L168;PROIECT;35;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+A_T4_S_Opritor;Opritor axial;PROPRIU;C45;D26x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+A_T4_S_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+A_T4_S_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+A_T4_D_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+A_T4_D_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+A_T4_D_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+A_T4_D_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+A_Motor_rezerva;Motoreductor cu encoder;COMERCIAL;ansamblu;MR-A D18 i8;REZERVARE;375;Rezervare proprie, inclusiv ureche de reacție. Nu indică motor selectat, preț confirmat sau interfețe de furnizor.
+A_Bolt_reactie;Bolț anticuplu;PROPRIU;C45;D12-M10 L34;PROIECT;7;"Filet 13 în sanie, braț 89; joc în ureche 0,2 radial. Deblocare după extragerea motorului."
+A_Reglaj_S_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+A_Reglaj_S_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+A_Reglaj_S_Tachet;Tachet reglaj;PROPRIU;Al;16x16x26 M8;PROIECT;4;Sudat pe obraz. Împinge simultan ambele role de capăt.
+A_Reglaj_S_Impingere;Șurub CHC;STANDARD;8.8;M8x70;NOMINAL;0.18;M8, cap exterior, împingere pe cant. Recalare prin contrapiuliță.
+A_Reglaj_S_Contra;Contrapiuliță;STANDARD;oțel;M8;NOMINAL;0.09;Desfaceți înaintea detensionării.
+A_Reglaj_S_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 RS;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+A_Canal_S_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+A_Canal_S_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+A_Canal_S_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 FS;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+A_S_Umar_LFM;Reazem superior LFM;PROPRIU;Al;23x54x5;PROIECT;3;"Sudat; finisați în pereche la Z950. Contact nominal pe 20×40."
+A_S_Picior_1_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Picior_1_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Talpa_1;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_S_Picior_2_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Picior_2_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Talpa_2;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_S_Picior_3_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Picior_3_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Talpa_3;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_S_Picior_4_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Picior_4_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Talpa_4;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_S_Picior_5_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Picior_5_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Talpa_5;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_S_Picior_6_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Picior_6_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_S_Talpa_6;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_S_Obraz;Obraz lateral;PROPRIU;Al;10x2746.5x253;PROIECT;92;Decupaj apă / frezare. Tarodări M8 nominale. Alezați în pereche după asamblarea traverselor.
+A_Reglaj_D_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+A_Reglaj_D_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+A_Reglaj_D_Tachet;Tachet reglaj;PROPRIU;Al;16x16x26 M8;PROIECT;4;Sudat pe obraz. Împinge simultan ambele role de capăt.
+A_Reglaj_D_Impingere;Șurub CHC;STANDARD;8.8;M8x70;NOMINAL;0.18;M8, cap exterior, împingere pe cant. Recalare prin contrapiuliță.
+A_Reglaj_D_Contra;Contrapiuliță;STANDARD;oțel;M8;NOMINAL;0.09;Desfaceți înaintea detensionării.
+A_Reglaj_D_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 RD;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+A_Canal_D_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+A_Canal_D_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+A_Canal_D_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 FD;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+A_D_Umar_LFM;Reazem superior LFM;PROPRIU;Al;23x54x5;PROIECT;3;"Sudat; finisați în pereche la Z950. Contact nominal pe 20×40."
+A_D_Picior_1_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Picior_1_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Talpa_1;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_D_Picior_2_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Picior_2_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Talpa_2;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_D_Picior_3_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Picior_3_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Talpa_3;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_D_Picior_4_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Picior_4_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Talpa_4;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_D_Picior_5_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Picior_5_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Talpa_5;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_D_Picior_6_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Picior_6_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere obraz pe talpă, 7 mm angajați.
+A_D_Talpa_6;Talpă A;PROPRIU;S235;L 28x52x69;PROIECT;8;"Prindere sudată pe banda de reazem Z680; găuri lamate pentru obrazul demontabil."
+A_D_Obraz;Obraz lateral;PROPRIU;Al;10x2746.5x253;PROIECT;92;Decupaj apă / frezare. Tarodări M8 nominale. Alezați în pereche după asamblarea traverselor.
+A_Pat;Pat de alunecare;PROPRIU;Al;2.5x822x2612.5;PROIECT;90;"Canturi de atac și ieșire R1,15 fără bavuri; finisaj dur. Fixare pe dedesubt, fără capete pe traseu."
+A_Traversa_01;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_02;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_03;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_04;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_05;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_06;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_07;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_08;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_09;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_10;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_11;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_12;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_13;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Traversa_14;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+A_Contrapat;Contrapat F1;PROPRIU;Al;4x139x822;PROIECT;12;Dur, neted, R1,95, rost zero pe dosul drept al benzii. Controlați frecarea sub sarcină.
+A_Nervura_1;Nervură contrapat;PROPRIU;Al;RHS 30x30x2 L824;PROIECT;6;"Sudată la obraze; contrapat solidarizat pe fețele de 30."
+A_Nervura_2;Nervură contrapat;PROPRIU;Al;RHS 30x30x2 L824;PROIECT;6;"Sudată la obraze; contrapat solidarizat pe fețele de 30."
+A_Retur_1_Traversa;Traversă retur;PROPRIU;Al;RHS 35x12x2 L824;PROIECT;5;Sudare la obraze / coborâtoare. Z699,5.
+A_Retur_1_Patina;Patină retur;PROPRIU;POM;L814x34 H4;PROIECT;9;"Lipire după tratarea suprafeței. Muchii rotunjite pe retur; test de abraziune și fluaj."
+A_Retur_2_Traversa;Traversă retur;PROPRIU;Al;RHS 35x12x2 L824;PROIECT;5;Sudare la obraze / coborâtoare. Z699,5.
+A_Retur_2_Patina;Patină retur;PROPRIU;POM;L814x34 H4;PROIECT;9;"Lipire după tratarea suprafeței. Muchii rotunjite pe retur; test de abraziune și fluaj."
+A_Retur_3_Traversa;Traversă retur;PROPRIU;Al;RHS 35x12x2 L824;PROIECT;5;Sudare la obraze / coborâtoare. Z699,5.
+A_Retur_3_Pieptene;Pieptene retur;PROPRIU;POM;L814x34 H9.5;PROIECT;18;"Lipire după tratarea suprafeței. Muchii rotunjite pe retur; test de abraziune și fluaj."
+B_Banda_01;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+B_Banda_02;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+B_Banda_03;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+B_Banda_04;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+B_Banda_05;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+B_Banda_06;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+B_Banda_07;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+B_Banda_08;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+B_Banda_09;Bandă 51×1,5;COMERCIAL;textil / PU;51x1.5 L2033.21;REZERVARE;11.18;Fibră mediană montată. Furnizor, pretensionare, tracking și lipire la cald de confirmat.
+B_T1_Tambur;Manta tambur;PROPRIU;Al;60x3 L816;PROIECT;24;Finisat Ø60 inclusiv suprafața de tracțiune. Alezare locală la capete.
+B_T1_S_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+B_T1_S_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+B_T1_S_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+B_T1_S_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+B_T1_D_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+B_T1_D_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+B_T1_D_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+B_T1_D_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+B_T2_Tambur;Manta tambur;PROPRIU;Al;60x3 L816;PROIECT;24;Finisat Ø60 inclusiv suprafața de tracțiune. Alezare locală la capete.
+B_T2_S_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+B_T2_S_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+B_T2_S_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+B_T2_S_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+B_T2_D_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+B_T2_D_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+B_T2_D_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+B_T2_D_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+B_T3_Tambur;Manta tambur;PROPRIU;Al;60x3 L816;PROIECT;24;Finisat Ø60 inclusiv suprafața de tracțiune. Alezare locală la capete.
+B_T3_S_Pana;Pană paralelă;STANDARD;C45;6x6x60;NOMINAL;1.2;Canal deschis, lățime nominală, retenție de validat.
+B_T3_S_Fus;Fus motor;PROPRIU;C45;D54-25-20-18 L168;PROIECT;35;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+B_T3_S_Opritor;Opritor axial;PROPRIU;C45;D26x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+B_T3_S_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+B_T3_S_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+B_T3_D_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+B_T3_D_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+B_T3_D_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+B_T3_D_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+B_T4_Tambur;Manta tambur;PROPRIU;Al;60x3 L816;PROIECT;24;Finisat Ø60 inclusiv suprafața de tracțiune. Alezare locală la capete.
+B_T4_S_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+B_T4_S_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+B_T4_S_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+B_T4_S_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+B_T4_D_Fus;Fus liber;PROPRIU;C45;D54-25-20 L49;PROIECT;14;"Suprafață de solidarizare Ø54×23, umăr Ø25 R0,3; asigurare electrochimică Al/oțel necesară."
+B_T4_D_Opritor;Opritor axial;PROPRIU;C45;D25x4;PROIECT;2.5;"Înecare 90°; la motor reține capătul grupului, nu apasă pe carcasă."
+B_T4_D_Surub;Șurub înecat;STANDARD;8.8;M6x16;NOMINAL;0.16;12,3 mm angajați, înecare 0,3 mm la cap.
+B_T4_D_Rulment;Rulment radial;COMERCIAL;oțel / NBR;NSK 6004DDUCM;INTERFATA_CATALOG;9.8;"20×42×12, r min. 0,6. Profil de contact conform catalogului; interior și etanșări convenționale."
+B_Motor_rezerva;Motoreductor cu encoder;COMERCIAL;ansamblu;MR-B D18 i8;REZERVARE;375;Rezervare proprie, inclusiv ureche de reacție. Nu indică motor selectat, preț confirmat sau interfețe de furnizor.
+B_Bolt_reactie;Bolț anticuplu;PROPRIU;C45;D12-M10 L34;PROIECT;7;"Filet 13 în sanie, braț 89; joc în ureche 0,2 radial. Deblocare după extragerea motorului."
+B_Reglaj_S_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+B_Reglaj_S_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+B_Reglaj_S_Tachet;Tachet reglaj;PROPRIU;Al;16x16x26 M8;PROIECT;4;Sudat pe obraz. Împinge simultan ambele role de capăt.
+B_Reglaj_S_Impingere;Șurub CHC;STANDARD;8.8;M8x70;NOMINAL;0.18;M8, cap exterior, împingere pe cant. Recalare prin contrapiuliță.
+B_Reglaj_S_Contra;Contrapiuliță;STANDARD;oțel;M8;NOMINAL;0.09;Desfaceți înaintea detensionării.
+B_Reglaj_S_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 RS;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+B_Canal_S_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+B_Canal_S_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+B_Canal_S_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 FS;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+B_S_Patina_1_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere patină pe obraz, 7 mm angajați.
+B_S_Patina_1_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere patină pe obraz, 7 mm angajați.
+B_S_Sanie_1;Patină B;PROPRIU;Al;28x54x67;PROIECT;16;"Finisare Ø22 în montaj; oprire pe fețele frontale."
+B_S_Patina_2_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere patină pe obraz, 7 mm angajați.
+B_S_Patina_2_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere patină pe obraz, 7 mm angajați.
+B_S_Sanie_2;Patină B;PROPRIU;Al;28x54x67;PROIECT;16;"Finisare Ø22 în montaj; oprire pe fețele frontale."
+B_S_Obraz;Obraz lateral;PROPRIU;Al;10x816.5x238;PROIECT;34;Decupaj apă / frezare. Tarodări M8 nominale. Alezați în pereche după asamblarea traverselor.
+B_Reglaj_D_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+B_Reglaj_D_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+B_Reglaj_D_Tachet;Tachet reglaj;PROPRIU;Al;16x16x26 M8;PROIECT;4;Sudat pe obraz. Împinge simultan ambele role de capăt.
+B_Reglaj_D_Impingere;Șurub CHC;STANDARD;8.8;M8x70;NOMINAL;0.18;M8, cap exterior, împingere pe cant. Recalare prin contrapiuliță.
+B_Reglaj_D_Contra;Contrapiuliță;STANDARD;oțel;M8;NOMINAL;0.09;Desfaceți înaintea detensionării.
+B_Reglaj_D_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 RD;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+B_Canal_D_Blocare_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+B_Canal_D_Blocare_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;"Strânge caseta de lagăre; lamaj 9, 7 mm în obraz."
+B_Canal_D_Palier;Portlagăre dublu;PROPRIU;Al;16x60x239 FD;PROIECT;26;"Ø42 pe interior; la S 1 mm rezervă axială. În alezaj se verifică retenția separat."
+B_D_Patina_1_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere patină pe obraz, 7 mm angajați.
+B_D_Patina_1_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere patină pe obraz, 7 mm angajați.
+B_D_Sanie_1;Patină B;PROPRIU;Al;28x54x67;PROIECT;16;"Finisare Ø22 în montaj; oprire pe fețele frontale."
+B_D_Patina_2_1;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere patină pe obraz, 7 mm angajați.
+B_D_Patina_2_2;Șurub CHC;STANDARD;8.8;M8x16;NOMINAL;0.18;Prindere patină pe obraz, 7 mm angajați.
+B_D_Sanie_2;Patină B;PROPRIU;Al;28x54x67;PROIECT;16;"Finisare Ø22 în montaj; oprire pe fețele frontale."
+B_D_Obraz;Obraz lateral;PROPRIU;Al;10x816.5x238;PROIECT;34;Decupaj apă / frezare. Tarodări M8 nominale. Alezați în pereche după asamblarea traverselor.
+B_Pat;Pat de alunecare;PROPRIU;Al;2.5x822x682.5;PROIECT;25;"Canturi de atac și ieșire R1,15 fără bavuri; finisaj dur. Fixare pe dedesubt, fără capete pe traseu."
+B_Traversa_01;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+B_Traversa_02;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+B_Traversa_03;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+B_Traversa_04;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+B_Traversa_05;Traversă pat;PROPRIU;Al;RHS 25x30x2 L824;PROIECT;5.5;Capete sudate la obraze, cotă comună Z946. Pat lipit structural, grosime nominală a stratului nefigurată.
+B_Contrapat;Contrapat F1;PROPRIU;Al;4x139x822;PROIECT;12;Dur, neted, R1,95, rost zero pe dosul drept al benzii. Controlați frecarea sub sarcină.
+B_Nervura_1;Nervură contrapat;PROPRIU;Al;RHS 30x30x2 L824;PROIECT;6;"Sudată la obraze; contrapat solidarizat pe fețele de 30."
+B_Nervura_2;Nervură contrapat;PROPRIU;Al;RHS 30x30x2 L824;PROIECT;6;"Sudată la obraze; contrapat solidarizat pe fețele de 30."
+B_S_Cota_retur;Suport patină retur;PROPRIU;Al;13x36x77.5;PROIECT;3;"Sudat pe obrazul B; coboară sub decupajul ghidajelor."
+B_D_Cota_retur;Suport patină retur;PROPRIU;Al;13x36x77.5;PROIECT;3;"Sudat pe obrazul B; coboară sub decupajul ghidajelor."
+B_Retur_1_Traversa;Traversă retur;PROPRIU;Al;RHS 35x12x2 L798;PROIECT;5;Sudare la obraze / coborâtoare. Z699,5.
+B_Retur_1_Pieptene;Pieptene retur;PROPRIU;POM;L490x34 H9.5;PROIECT;18;"Lipire după tratarea suprafeței. Muchii rotunjite pe retur; test de abraziune și fluaj."
+G_S_Baza;Soclu ghidaj;PROPRIU;S235;28x12x610;PROIECT;12;Sudat în dispozitiv pe banda portantă Z680, alezat după răcire.
+G_S_Ghidaj_1_Fata;Reazem bară;PROPRIU;S235;28x18x35;PROIECT;5;"Sudat pe soclu. Opritoare plane la b24 și b0; dezaxarea perechilor se verifică simultan."
+G_S_Ghidaj_1_Spate;Reazem bară;PROPRIU;S235;28x18x35;PROIECT;5;"Sudat pe soclu. Opritoare plane la b24 și b0; dezaxarea perechilor se verifică simultan."
+G_S_Ghidaj_1_Bara;Ghidaj rectificat;PROPRIU;C45;D16x114;PROIECT;9;"Prindere în reazeme 18+18; fixare numai după alinierea perechilor."
+B_S_Bucsa_1;Bucșă de ghidare;PROPRIU;bronz;D22x16x44 S;PROIECT;11;"S: ghidaj conductor; D: alezaj eliberat transversal ±0,25. Joc de ajustaj nefigurat, ungere și protecție de scame de validat."
+G_S_Ghidaj_2_Fata;Reazem bară;PROPRIU;S235;28x18x35;PROIECT;5;"Sudat pe soclu. Opritoare plane la b24 și b0; dezaxarea perechilor se verifică simultan."
+G_S_Ghidaj_2_Spate;Reazem bară;PROPRIU;S235;28x18x35;PROIECT;5;"Sudat pe soclu. Opritoare plane la b24 și b0; dezaxarea perechilor se verifică simultan."
+G_S_Ghidaj_2_Bara;Ghidaj rectificat;PROPRIU;C45;D16x114;PROIECT;9;"Prindere în reazeme 18+18; fixare numai după alinierea perechilor."
+B_S_Bucsa_2;Bucșă de ghidare;PROPRIU;bronz;D22x16x44 S;PROIECT;11;"S: ghidaj conductor; D: alezaj eliberat transversal ±0,25. Joc de ajustaj nefigurat, ungere și protecție de scame de validat."
+G_S_Punte;Talpă consolă;PROPRIU;S235;12x110x131;PROIECT;6;"Sudată pe flancul soclului; în afara buclei B."
+G_S_Stalp;Stâlp actuator;PROPRIU;S235;RHS 40x40x3 L177;PROIECT;5;"Sudat pe talpă și traversa fixă; levier vertical 137."
+G_D_Baza;Soclu ghidaj;PROPRIU;S235;28x12x610;PROIECT;12;Sudat în dispozitiv pe banda portantă Z680, alezat după răcire.
+G_D_Ghidaj_1_Fata;Reazem bară;PROPRIU;S235;28x18x35;PROIECT;5;"Sudat pe soclu. Opritoare plane la b24 și b0; dezaxarea perechilor se verifică simultan."
+G_D_Ghidaj_1_Spate;Reazem bară;PROPRIU;S235;28x18x35;PROIECT;5;"Sudat pe soclu. Opritoare plane la b24 și b0; dezaxarea perechilor se verifică simultan."
+G_D_Ghidaj_1_Bara;Ghidaj rectificat;PROPRIU;C45;D16x114;PROIECT;9;"Prindere în reazeme 18+18; fixare numai după alinierea perechilor."
+B_D_Bucsa_1;Bucșă de ghidare;PROPRIU;bronz;D22x16x44 D;PROIECT;11;"S: ghidaj conductor; D: alezaj eliberat transversal ±0,25. Joc de ajustaj nefigurat, ungere și protecție de scame de validat."
+G_D_Ghidaj_2_Fata;Reazem bară;PROPRIU;S235;28x18x35;PROIECT;5;"Sudat pe soclu. Opritoare plane la b24 și b0; dezaxarea perechilor se verifică simultan."
+G_D_Ghidaj_2_Spate;Reazem bară;PROPRIU;S235;28x18x35;PROIECT;5;"Sudat pe soclu. Opritoare plane la b24 și b0; dezaxarea perechilor se verifică simultan."
+G_D_Ghidaj_2_Bara;Ghidaj rectificat;PROPRIU;C45;D16x114;PROIECT;9;"Prindere în reazeme 18+18; fixare numai după alinierea perechilor."
+B_D_Bucsa_2;Bucșă de ghidare;PROPRIU;bronz;D22x16x44 D;PROIECT;11;"S: ghidaj conductor; D: alezaj eliberat transversal ±0,25. Joc de ajustaj nefigurat, ungere și protecție de scame de validat."
+G_D_Punte;Talpă consolă;PROPRIU;S235;12x110x131;PROIECT;6;"Sudată pe flancul soclului; în afara buclei B."
+G_D_Stalp;Stâlp actuator;PROPRIU;S235;RHS 40x40x3 L177;PROIECT;5;"Sudat pe talpă și traversa fixă; levier vertical 137."
+G_Surub_1;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 mm în corpul rezervat.
+G_Surub_2;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 mm în corpul rezervat.
+G_Surub_3;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 mm în corpul rezervat.
+G_Surub_4;Șurub CHC;STANDARD;8.8;M6x20;NOMINAL;0.18;Consolă cilindru 12 mm, 8 mm în corpul rezervat.
+G_Traversa_cilindru;Traversă actuator;PROPRIU;S235;80x12x700;PROIECT;12;Sudată la cei doi montanți de pe soclurile fixe.
+G_Cilindru_rezerva;Cilindru dublu efect;COMERCIAL;ansamblu;D40-C32;REZERVARE;98;Rezervare funcțională, Ø40, piston 24, cursă utilă impusă 24. 4 M6 pe pătrat 46 și racorduri ipotetice.
+B_Tija;Tijă și piston;COMERCIAL;C45;D12 M10 D40;REZERVARE;;"Inclusă în estimarea cilindrului G; fără etanșări. Mișcare b spre -Y."
+B_Traversa_forta;Traversă de forță;PROPRIU;Al;RHS 30x80x4 L824;PROIECT;11;Sudată între obraze, acces tubular Ø28 dinspre F1. Alezaj Ø11, strângere pe umăr.
+B_Saiba_tija;Șaibă tijă;STANDARD;oțel;10.5x20x2;NOMINAL;0.12;Pe fața interioară a traversei.
+B_Piulita_tija;Piuliță tijă;STANDARD;oțel;M10;NOMINAL;0.25;Șaibă și blocare filet la montaj. Contra dezaxării se verifică un cap flotant real.

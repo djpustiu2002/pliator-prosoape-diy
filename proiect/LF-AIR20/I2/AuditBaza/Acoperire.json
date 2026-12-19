@@ -1,0 +1,43 @@
+{
+  "git": "1d426d99bc7d5c7c9dfd243643b0bb60fe6959ef",
+  "fisiere": 1304,
+  "octeti": 1158233338,
+  "tipuri": {
+    "GITATTRIBUTES": 1,
+    "GITIGNORE": 1,
+    "MD": 115,
+    "JSON": 131,
+    "GLB": 78,
+    "arhiva": 19,
+    "CSV": 157,
+    "DXF": 322,
+    "STEP": 214,
+    "SVG": 22,
+    "PY": 170,
+    "TXT": 2,
+    "PNG": 13,
+    "HTML": 9,
+    "TPL": 1,
+    "JS": 7,
+    "SCAD": 42
+  },
+  "membri": {
+    "JSON": 7,
+    "STEP": 14,
+    "GLB": 1
+  },
+  "index_text": 665,
+  "linii_text": 160744,
+  "URL": 969,
+  "URL_distincte": 622,
+  "fisiere_pe_tema": {
+    "LF": 276,
+    "F1": 284,
+    "F2": 245,
+    "transport": 462,
+    "audit": 246,
+    "OEM": 69,
+    "cercetare": 190
+  },
+  "py7zr": "1.1.4"
+}

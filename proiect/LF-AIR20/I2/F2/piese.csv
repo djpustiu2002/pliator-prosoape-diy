@@ -1,0 +1,227 @@
+id;familie;tip;material;cod;statut;eur;observatii
+C_Picior_M8_300_377_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_300_377_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_300_425_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_300_425_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Ancora_300_S;Placă pe traversă;PROPRIU;S235JR;C_Ancora_300_S;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Ancora_300_D;Placă pe traversă;PROPRIU;S235JR;C_Ancora_300_D;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Talpa_300_S;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_300_S;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Talpa_300_D;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_300_D;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Picior_M8_1100_377_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_1100_377_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_1100_425_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_1100_425_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Ancora_1100_S;Placă pe traversă;PROPRIU;S235JR;C_Ancora_1100_S;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Ancora_1100_D;Placă pe traversă;PROPRIU;S235JR;C_Ancora_1100_D;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Talpa_1100_S;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_1100_S;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Talpa_1100_D;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_1100_D;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Picior_M8_1900_377_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_1900_377_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_1900_425_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_1900_425_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Ancora_1900_S;Placă pe traversă;PROPRIU;S235JR;C_Ancora_1900_S;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Ancora_1900_D;Placă pe traversă;PROPRIU;S235JR;C_Ancora_1900_D;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Talpa_1900_S;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_1900_S;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Talpa_1900_D;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_1900_D;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Picior_M8_2600_377_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_2600_377_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_2600_425_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_2600_425_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Ancora_2600_S;Placă pe traversă;PROPRIU;S235JR;C_Ancora_2600_S;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Ancora_2600_D;Placă pe traversă;PROPRIU;S235JR;C_Ancora_2600_D;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Talpa_2600_S;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_2600_S;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Talpa_2600_D;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_2600_D;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Picior_M8_3300_377_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_3300_377_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_3300_425_S;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Picior_M8_3300_425_D;Șurub CHC;STANDARD;8.8;ISO 4762 M8x20;interfață nominală;0.29;talpă 8 + 12 în ancoră, 2 la fund
+C_Ancora_3300_S;Placă pe traversă;PROPRIU;S235JR;C_Ancora_3300_S;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Ancora_3300_D;Placă pe traversă;PROPRIU;S235JR;C_Ancora_3300_D;studiu;3.5;70×36×20, 2 M8, sudură de proiectat la Z400
+C_Talpa_3300_S;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_3300_S;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Talpa_3300_D;Talpă demontabilă;PROPRIU;S235JR;C_Talpa_3300_D;studiu;2.2;70×36×8 sudată pe cantul obrazului, 2 Ø9
+C_Pat;Pat de glisare;PROPRIU;1.4301;C_Pat;studiu;102;"468×3201×2,5; muchii de intrare R1; puncte de sudură pe dos, fără șuruburi în cale"
+C_Nervura_S;Rigidizare pat;PROPRIU;1.4301;C_Nervura_S;studiu;39;30×20×2 L3201, sudată
+C_Nervura_D;Rigidizare pat;PROPRIU;1.4301;C_Nervura_D;studiu;39;30×20×2 L3201, sudată
+C_Grinda_300;Grindă internă pat;PROPRIU;1.4301;C_Grinda_300;studiu;13;"34×25×2 L572; sudată de flanșe și de nervuri"
+C_Grinda_M6_290_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_290_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_310_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_310_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Flansa_300_S;Flanșă grindă;PROPRIU;1.4301;C_Flansa_300_S;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Flansa_300_D;Flanșă grindă;PROPRIU;1.4301;C_Flansa_300_D;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Grinda_1100;Grindă internă pat;PROPRIU;1.4301;C_Grinda_1100;studiu;13;"34×25×2 L572; sudată de flanșe și de nervuri"
+C_Grinda_M6_1090_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_1090_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_1110_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_1110_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Flansa_1100_S;Flanșă grindă;PROPRIU;1.4301;C_Flansa_1100_S;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Flansa_1100_D;Flanșă grindă;PROPRIU;1.4301;C_Flansa_1100_D;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Grinda_1900;Grindă internă pat;PROPRIU;1.4301;C_Grinda_1900;studiu;13;"34×25×2 L572; sudată de flanșe și de nervuri"
+C_Grinda_M6_1890_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_1890_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_1910_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_1910_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Flansa_1900_S;Flanșă grindă;PROPRIU;1.4301;C_Flansa_1900_S;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Flansa_1900_D;Flanșă grindă;PROPRIU;1.4301;C_Flansa_1900_D;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Grinda_2600;Grindă internă pat;PROPRIU;1.4301;C_Grinda_2600;studiu;13;"34×25×2 L572; sudată de flanșe și de nervuri"
+C_Grinda_M6_2590_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_2590_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_2610_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_2610_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Flansa_2600_S;Flanșă grindă;PROPRIU;1.4301;C_Flansa_2600_S;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Flansa_2600_D;Flanșă grindă;PROPRIU;1.4301;C_Flansa_2600_D;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Grinda_3300;Grindă internă pat;PROPRIU;1.4301;C_Grinda_3300;studiu;13;"34×25×2 L572; sudată de flanșe și de nervuri"
+C_Grinda_M6_3290_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_3290_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_3310_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Grinda_M6_3310_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;obraz 6 + flanșă M6 străpunsă 10
+C_Flansa_3300_S;Flanșă grindă;PROPRIU;1.4301;C_Flansa_3300_S;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Flansa_3300_D;Flanșă grindă;PROPRIU;1.4301;C_Flansa_3300_D;studiu;2.5;"10×40×29, 2 M6; sudată de grindă"
+C_Covor_440;Bandă C continuă;COMERCIAL;PU / țesătură;C440-1.5;de selectat și probat;195;"440×1,5, lungime montată la fibra medie 6803,21; îmbinare netedă pe mașină"
+C_Nas_rot_Manta;Tambur Ø60;PROPRIU;S235JR;C_Nas_rot_Manta;studiu;28;"Ø60/54 L460, cilindric; echilibrare după sudare"
+C_Nas_rot_Butuc_S;Butuc tambur;PROPRIU;C45;C_Nas_rot_Butuc_S;studiu;5.5;"Ø54/26 L16; sudat la arbore și manta"
+C_Nas_rot_Butuc_D;Butuc tambur;PROPRIU;C45;C_Nas_rot_Butuc_D;studiu;5.5;"Ø54/26 L16; sudat la arbore și manta"
+C_Nas_rot_Arbore;Arbore Nas;PROPRIU;C45;C_Nas_rot_Arbore;studiu;55;"Ø26 central; fusuri Ø20, R0,6; M20×1 la exterior"
+C_Nas_rot_Piulita_S;Inel filetat fus;PROPRIU;C45;C_Nas_rot_Piulita_S;studiu;3.8;M20×1, Ø26×7, fixare de asigurat fără prestrângerea bilelor
+C_Nas_rot_Piulita_D;Inel filetat fus;PROPRIU;C45;C_Nas_rot_Piulita_D;studiu;3.8;M20×1, Ø26×7, fixare de asigurat fără prestrângerea bilelor
+C_Nas_6204_S;Rulment tambur;COMERCIAL;oțel / elastomer;SKF 6204-2RSH;interfață nominală;7.2;Ø20×47×14
+C_Nas_6204_D;Rulment tambur;COMERCIAL;oțel / elastomer;SKF 6204-2RSH;interfață nominală;7.2;Ø20×47×14
+C_Nas_M6_0_0_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Nas_M6_0_0_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Nas_M6_0_1_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Nas_M6_0_1_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Nas_M6_1_0_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Nas_M6_1_0_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Nas_M6_1_1_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Nas_M6_1_1_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Nas_Lagar_S;Palier Nas;PROPRIU;S235JR;C_Nas_Lagar_S;studiu;26;"24×104×62; alezaj Ø47, guler Ø40; 4 fante 20,6×6,6; reper fix"
+C_Nas_Capac_S;Capac palier;PROPRIU;C45;C_Nas_Capac_S;studiu;8;"M49×1, două locașuri de cheie; alezaj Ø40"
+C_Nas_Lagar_D;Palier Nas;PROPRIU;S235JR;C_Nas_Lagar_D;studiu;26;"24×104×62; alezaj Ø47, guler Ø40; 4 fante 20,6×6,6; flotant ±0,5"
+C_Nas_Capac_D;Capac palier;PROPRIU;C45;C_Nas_Capac_D;studiu;8;"M49×1, două locașuri de cheie; alezaj Ø40"
+C_Motor_rot_Manta;Tambur Ø60;PROPRIU;S235JR;C_Motor_rot_Manta;studiu;28;"Ø60/54 L460, cilindric; echilibrare după sudare"
+C_Motor_rot_Butuc_S;Butuc tambur;PROPRIU;C45;C_Motor_rot_Butuc_S;studiu;5.5;"Ø54/26 L16; sudat la arbore și manta"
+C_Motor_rot_Butuc_D;Butuc tambur;PROPRIU;C45;C_Motor_rot_Butuc_D;studiu;5.5;"Ø54/26 L16; sudat la arbore și manta"
+C_Motor_rot_Pana;Pană paralelă;STANDARD;C45;6×6×24 formă A;interfață nominală;1.1;canal închis 26, 0,30 la fundul butucului
+C_Motor_rot_Arbore;Arbore Motor;PROPRIU;C45;C_Motor_rot_Arbore;studiu;73;"Ø26 central; fusuri Ø20, R0,6; M20×1 la exterior; ieșire Ø18×62"
+C_Motor_rot_Piulita_S;Inel filetat fus;PROPRIU;C45;C_Motor_rot_Piulita_S;studiu;3.8;M20×1, Ø26×7, fixare de asigurat fără prestrângerea bilelor
+C_Motor_rot_Piulita_D;Inel filetat fus;PROPRIU;C45;C_Motor_rot_Piulita_D;studiu;3.8;M20×1, Ø26×7, fixare de asigurat fără prestrângerea bilelor
+C_Motor_6204_S;Rulment tambur;COMERCIAL;oțel / elastomer;SKF 6204-2RSH;interfață nominală;7.2;Ø20×47×14
+C_Motor_6204_D;Rulment tambur;COMERCIAL;oțel / elastomer;SKF 6204-2RSH;interfață nominală;7.2;Ø20×47×14
+C_Motor_M6_0_0_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Motor_M6_0_0_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Motor_M6_0_1_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Motor_M6_0_1_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Motor_M6_1_0_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Motor_M6_1_0_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Motor_M6_1_1_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Motor_M6_1_1_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x30;interfață nominală;0.16;placă de lagăr 24 + M6 prin obraz 6
+C_Motor_Lagar_S;Palier Motor;PROPRIU;S235JR;C_Motor_Lagar_S;studiu;26;"24×104×62; alezaj Ø47, guler Ø40; 4 găuri Ø6,6; reper fix"
+C_Motor_Capac_S;Capac palier;PROPRIU;C45;C_Motor_Capac_S;studiu;8;"M49×1, două locașuri de cheie; alezaj Ø40"
+C_Motor_Lagar_D;Palier Motor;PROPRIU;S235JR;C_Motor_Lagar_D;studiu;26;"24×104×62; alezaj Ø47, guler Ø40; 4 găuri Ø6,6; flotant ±0,5"
+C_Motor_Capac_D;Capac palier;PROPRIU;C45;C_Motor_Capac_D;studiu;8;"M49×1, două locașuri de cheie; alezaj Ø40"
+C_Intinzator_Baza_S;Reazem reglaj;PROPRIU;S235JR;C_Intinzator_Baza_S;studiu;4;sudat pe obraz, M8 în Y
+C_Intinzator_Baza_D;Reazem reglaj;PROPRIU;S235JR;C_Intinzator_Baza_D;studiu;4;sudat pe obraz, M8 în Y
+C_Intinzator_Impinge_S;Împingător;STANDARD;8.8;ISO 4762 M8x60;interfață nominală;0.52;spre -Y, 60 până la sanie
+C_Intinzator_Impinge_D;Împingător;STANDARD;8.8;ISO 4762 M8x60;interfață nominală;0.52;spre -Y, 60 până la sanie
+C_Intinzator_Blocare_S;Blocare;STANDARD;oțel;M8 AF13;interfață nominală;0.18;pe M8 după reglaj
+C_Intinzator_Blocare_D;Blocare;STANDARD;oțel;M8 AF13;interfață nominală;0.18;pe M8 după reglaj
+C_Motor_rot_Iesire;Ieșire rezervată MC;COMERCIAL;oțel;MC-ieșire;inclusă în rezervare;0;"parte din rezerva MC, d18/D36×54 cu degajare canal de pană; fără interne"
+C_Motor_Talpa_M6_0_0;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;placă 8 + 12 în montant, adâncime 15
+C_Motor_Pilot_M6_0_0;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;"placă 8 + 8 în grup, adâncime 11; se premontează"
+C_Motor_Talpa_M6_0_1;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;placă 8 + 12 în montant, adâncime 15
+C_Motor_Pilot_M6_0_1;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;"placă 8 + 8 în grup, adâncime 11; se premontează"
+C_Motor_Suport_0;Montant reductor;PROPRIU;S235JR;C_Motor_Suport_0;studiu;5;36×12×80 sudat pe obraz, două M6
+C_Motor_Talpa_M6_1_0;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;placă 8 + 12 în montant, adâncime 15
+C_Motor_Pilot_M6_1_0;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;"placă 8 + 8 în grup, adâncime 11; se premontează"
+C_Motor_Talpa_M6_1_1;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;placă 8 + 12 în montant, adâncime 15
+C_Motor_Pilot_M6_1_1;Șurub CHC;STANDARD;8.8;ISO 4762 M6x16;interfață nominală;0.16;"placă 8 + 8 în grup, adâncime 11; se premontează"
+C_Motor_Suport_1;Montant reductor;PROPRIU;S235JR;C_Motor_Suport_1;studiu;5;36×12×80 sudat pe obraz, două M6
+C_Motor_Placa;Adaptor demontabil;PROPRIU;S235JR;C_Motor_Placa;studiu;13;"8×146×120, pilot Ø60,10 + 4 Ø6,6 PCD75; 4 Ø6,6 spre suport"
+C_Motor_REZERVA;Rezervare motor C;COMERCIAL;mixt;MC-reversibil;rezervare nevalidată;290;"spațiu nominal Ø112 L204; 4 M6 Ø75, arbore tubular Ø18, pană 6; nu este motor OEM"
+C_31_mob_Brat_S;Balansier laser;PROPRIU;S235JR;C_31_mob_Brat_S;studiu;6.9;T8, R14, Ø14 și Ø6,6, alezare în perechi
+C_31_mob_Brat_D;Balansier laser;PROPRIU;S235JR;C_31_mob_Brat_D;studiu;6.9;T8, R14, Ø14 și Ø6,6, alezare în perechi
+C_31_mob_Bucsa_S;Bucșă oscilantă;PROPRIU;bronz;C_31_mob_Bucsa_S;studiu;2.8;"Ø14/12,1 L8, joc radial 0,05; ungere de stabilit"
+C_31_mob_Bucsa_D;Bucșă oscilantă;PROPRIU;bronz;C_31_mob_Bucsa_D;studiu;2.8;"Ø14/12,1 L8, joc radial 0,05; ungere de stabilit"
+C_31_Piedestal_S;Montant pivot;PROPRIU;S235JR;C_31_Piedestal_S;studiu;8;"T12, două M8, sudat la obraz; axele la același X"
+C_31_Piedestal_D;Montant pivot;PROPRIU;S235JR;C_31_Piedestal_D;studiu;8;"T12, două M8, sudat la obraz; axele la același X"
+C_31_Pivot_S;Bolț Pivot;PROPRIU;C45;C_31_Pivot_S;studiu;5;M8×10 în montant, Ø12 umăr 8.5, locaș cheie 5
+C_31_Pivot_D;Bolț Pivot;PROPRIU;C45;C_31_Pivot_D;studiu;5;M8×10 în montant, Ø12 umăr 8.5, locaș cheie 5
+C_31_Limita_S;Bolț Limita;PROPRIU;C45;C_31_Limita_S;studiu;5;M8×10 în montant, Ø12 umăr 10.0, locaș cheie 5
+C_31_Limita_D;Bolț Limita;PROPRIU;C45;C_31_Limita_D;studiu;5;M8×10 în montant, Ø12 umăr 10.0, locaș cheie 5
+C_31_mob_rot_Invelis;Strat presor;PROPRIU;PU elastic;C_31_mob_rot_Invelis;studiu;26;Ø62/58 L436, aderență și duritate de probat
+C_31_mob_rot_Tub;Tub presor;PROPRIU;Al 6082;C_31_mob_rot_Tub;studiu;19;Ø58/54 L436
+C_31_mob_rot_Dop_S;Dop presor;PROPRIU;Al 6082;C_31_mob_rot_Dop_S;studiu;5.6;"Ø54 L14, locaș Ø28×8, umăr Ø25; retenție de calificat"
+C_31_mob_rot_Dop_D;Dop presor;PROPRIU;Al 6082;C_31_mob_rot_Dop_D;studiu;5.6;"Ø54 L14, locaș Ø28×8, umăr Ø25; retenție de calificat"
+C_31_mob_6001_S;Rulment liber;COMERCIAL;oțel / elastomer;NSK 6001DDUCM;interfață nominală;5.9;Ø12×28×8
+C_31_mob_6001_D;Rulment liber;COMERCIAL;oțel / elastomer;NSK 6001DDUCM;interfață nominală;5.9;Ø12×28×8
+C_31_mob_Ax;Ax liber de presor;PROPRIU;C45;C_31_mob_Ax;studiu;23;ax nerotativ Ø15, Ø12 la capete, capete M6, racord R0,2
+C_31_mob_Dist_S;Distanțier fix;PROPRIU;C45;C_31_mob_Dist_S;studiu;2.4;"Ø15/12,1; reazem pe inelul interior"
+C_31_mob_Dist_D;Distanțier limitator;PROPRIU;C45;C_31_mob_Dist_D;studiu;2.4;"Ø15/12, montaj solidar pe fus; 0,5 până la rulment"
+C_31_mob_Ax_M6_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;strângere ax nerotativ M6, 12 în ax la presor / 14 la retur
+C_31_mob_Ax_M6_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;strângere ax nerotativ M6, 12 în ax la presor / 14 la retur
+C_32_mob_Brat_S;Balansier laser;PROPRIU;S235JR;C_32_mob_Brat_S;studiu;6.9;T8, R14, Ø14 și Ø6,6, alezare în perechi
+C_32_mob_Brat_D;Balansier laser;PROPRIU;S235JR;C_32_mob_Brat_D;studiu;6.9;T8, R14, Ø14 și Ø6,6, alezare în perechi
+C_32_mob_Bucsa_S;Bucșă oscilantă;PROPRIU;bronz;C_32_mob_Bucsa_S;studiu;2.8;"Ø14/12,1 L8, joc radial 0,05; ungere de stabilit"
+C_32_mob_Bucsa_D;Bucșă oscilantă;PROPRIU;bronz;C_32_mob_Bucsa_D;studiu;2.8;"Ø14/12,1 L8, joc radial 0,05; ungere de stabilit"
+C_32_Piedestal_S;Montant pivot;PROPRIU;S235JR;C_32_Piedestal_S;studiu;8;"T12, două M8, sudat la obraz; axele la același X"
+C_32_Piedestal_D;Montant pivot;PROPRIU;S235JR;C_32_Piedestal_D;studiu;8;"T12, două M8, sudat la obraz; axele la același X"
+C_32_Pivot_S;Bolț Pivot;PROPRIU;C45;C_32_Pivot_S;studiu;5;M8×10 în montant, Ø12 umăr 8.5, locaș cheie 5
+C_32_Pivot_D;Bolț Pivot;PROPRIU;C45;C_32_Pivot_D;studiu;5;M8×10 în montant, Ø12 umăr 8.5, locaș cheie 5
+C_32_Limita_S;Bolț Limita;PROPRIU;C45;C_32_Limita_S;studiu;5;M8×10 în montant, Ø12 umăr 10.0, locaș cheie 5
+C_32_Limita_D;Bolț Limita;PROPRIU;C45;C_32_Limita_D;studiu;5;M8×10 în montant, Ø12 umăr 10.0, locaș cheie 5
+C_32_mob_rot_Invelis;Strat presor;PROPRIU;PU elastic;C_32_mob_rot_Invelis;studiu;26;Ø62/58 L436, aderență și duritate de probat
+C_32_mob_rot_Tub;Tub presor;PROPRIU;Al 6082;C_32_mob_rot_Tub;studiu;19;Ø58/54 L436
+C_32_mob_rot_Dop_S;Dop presor;PROPRIU;Al 6082;C_32_mob_rot_Dop_S;studiu;5.6;"Ø54 L14, locaș Ø28×8, umăr Ø25; retenție de calificat"
+C_32_mob_rot_Dop_D;Dop presor;PROPRIU;Al 6082;C_32_mob_rot_Dop_D;studiu;5.6;"Ø54 L14, locaș Ø28×8, umăr Ø25; retenție de calificat"
+C_32_mob_6001_S;Rulment liber;COMERCIAL;oțel / elastomer;NSK 6001DDUCM;interfață nominală;5.9;Ø12×28×8
+C_32_mob_6001_D;Rulment liber;COMERCIAL;oțel / elastomer;NSK 6001DDUCM;interfață nominală;5.9;Ø12×28×8
+C_32_mob_Ax;Ax liber de presor;PROPRIU;C45;C_32_mob_Ax;studiu;23;ax nerotativ Ø15, Ø12 la capete, capete M6, racord R0,2
+C_32_mob_Dist_S;Distanțier fix;PROPRIU;C45;C_32_mob_Dist_S;studiu;2.4;"Ø15/12,1; reazem pe inelul interior"
+C_32_mob_Dist_D;Distanțier limitator;PROPRIU;C45;C_32_mob_Dist_D;studiu;2.4;"Ø15/12, montaj solidar pe fus; 0,5 până la rulment"
+C_32_mob_Ax_M6_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;strângere ax nerotativ M6, 12 în ax la presor / 14 la retur
+C_32_mob_Ax_M6_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;strângere ax nerotativ M6, 12 în ax la presor / 14 la retur
+C_Retur1_rot_Tub;Rolă pe retur;PROPRIU;Al 6082;C_Retur1_rot_Tub;studiu;12;Ø40/36 L436
+C_Retur1_rot_Dop_S;Dop rolă retur;PROPRIU;Al 6082;C_Retur1_rot_Dop_S;studiu;5.6;"Ø36 L14, locaș Ø28×8, umăr Ø25; retenție de calificat"
+C_Retur1_rot_Dop_D;Dop rolă retur;PROPRIU;Al 6082;C_Retur1_rot_Dop_D;studiu;5.6;"Ø36 L14, locaș Ø28×8, umăr Ø25; retenție de calificat"
+C_Retur1_6001_S;Rulment liber;COMERCIAL;oțel / elastomer;NSK 6001DDUCM;interfață nominală;5.9;Ø12×28×8
+C_Retur1_6001_D;Rulment liber;COMERCIAL;oțel / elastomer;NSK 6001DDUCM;interfață nominală;5.9;Ø12×28×8
+C_Retur1_Ax;Ax retur;PROPRIU;C45;C_Retur1_Ax;studiu;23;ax nerotativ Ø15, Ø12 la capete, capete M6, racord R0,2
+C_Retur1_Dist_S;Distanțier fix;PROPRIU;C45;C_Retur1_Dist_S;studiu;2.4;"Ø15/12,1; reazem pe inelul interior"
+C_Retur1_Dist_D;Distanțier limitator;PROPRIU;C45;C_Retur1_Dist_D;studiu;2.4;"Ø15/12, montaj solidar pe fus; 0,5 până la rulment"
+C_Retur1_Ax_M6_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;strângere ax nerotativ M6, 12 în ax la presor / 14 la retur
+C_Retur1_Ax_M6_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;strângere ax nerotativ M6, 12 în ax la presor / 14 la retur
+C_Retur2_rot_Tub;Rolă pe retur;PROPRIU;Al 6082;C_Retur2_rot_Tub;studiu;12;Ø40/36 L436
+C_Retur2_rot_Dop_S;Dop rolă retur;PROPRIU;Al 6082;C_Retur2_rot_Dop_S;studiu;5.6;"Ø36 L14, locaș Ø28×8, umăr Ø25; retenție de calificat"
+C_Retur2_rot_Dop_D;Dop rolă retur;PROPRIU;Al 6082;C_Retur2_rot_Dop_D;studiu;5.6;"Ø36 L14, locaș Ø28×8, umăr Ø25; retenție de calificat"
+C_Retur2_6001_S;Rulment liber;COMERCIAL;oțel / elastomer;NSK 6001DDUCM;interfață nominală;5.9;Ø12×28×8
+C_Retur2_6001_D;Rulment liber;COMERCIAL;oțel / elastomer;NSK 6001DDUCM;interfață nominală;5.9;Ø12×28×8
+C_Retur2_Ax;Ax retur;PROPRIU;C45;C_Retur2_Ax;studiu;23;ax nerotativ Ø15, Ø12 la capete, capete M6, racord R0,2
+C_Retur2_Dist_S;Distanțier fix;PROPRIU;C45;C_Retur2_Dist_S;studiu;2.4;"Ø15/12,1; reazem pe inelul interior"
+C_Retur2_Dist_D;Distanțier limitator;PROPRIU;C45;C_Retur2_Dist_D;studiu;2.4;"Ø15/12, montaj solidar pe fus; 0,5 până la rulment"
+C_Retur2_Ax_M6_S;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;strângere ax nerotativ M6, 12 în ax la presor / 14 la retur
+C_Retur2_Ax_M6_D;Șurub CHC;STANDARD;8.8;ISO 4762 M6x20;interfață nominală;0.16;strângere ax nerotativ M6, 12 în ax la presor / 14 la retur
+C_J40_Tub;Distribuitor aer;PROPRIU;1.4301;C_J40_Tub;studiu;39;"Ø18×2 L664; 23×Ø1,2, pas 12, între X568 și 832"
+C_J40_Capat;Dop jet;PROPRIU;1.4301;C_J40_Capat;studiu;3.2;dop demontabil M14×1 nominal, etanșeitate necalificată
+C_J40_Admisie;Adaptor admisie;PROPRIU;1.4301;C_J40_Admisie;studiu;7.4;"G1/4 femelă nominal, AF20×21; sudat, furtun necuprins"
+C_J40_Suport_S;Montant jet;PROPRIU;S235JR;C_J40_Suport_S;studiu;6.5;8×50×134 sudat, gaură Ø18 aliniată și M5 lateral
+C_J40_Suport_D;Montant jet;PROPRIU;S235JR;C_J40_Suport_D;studiu;6.5;8×50×134 sudat, gaură Ø18 aliniată și M5 lateral
+C_J40_Blocare_S;Blocare orientare;STANDARD;oțel;M5×16 vârf plat;interfață nominală;0.21;M5 lungime 16, radial pe țeavă
+C_J40_Blocare_D;Blocare orientare;STANDARD;oțel;M5×16 vârf plat;interfață nominală;0.21;M5 lungime 16, radial pe țeavă
+C_PE_coada_M3_0_S;Șurub CHC;STANDARD;8.8;ISO 4762 M3x10;interfață nominală;0.16;consolă 4 + 6 în filet M3 nominal
+C_PE_coada_M3_0_D;Șurub CHC;STANDARD;8.8;ISO 4762 M3x10;interfață nominală;0.16;consolă 4 + 6 în filet M3 nominal
+C_PE_coada_M3_1_S;Șurub CHC;STANDARD;8.8;ISO 4762 M3x10;interfață nominală;0.16;consolă 4 + 6 în filet M3 nominal
+C_PE_coada_M3_1_D;Șurub CHC;STANDARD;8.8;ISO 4762 M3x10;interfață nominală;0.16;consolă 4 + 6 în filet M3 nominal
+C_PE_coada_Console_S;Consolă optică;PROPRIU;S235JR;C_PE_coada_Console_S;studiu;4.2;"T4, 2 Ø3,4 pas 25,4; suport sudat pe obraz"
+C_PE_coada_Console_D;Consolă optică;PROPRIU;S235JR;C_PE_coada_Console_D;studiu;4.2;"T4, 2 Ø3,4 pas 25,4; suport sudat pe obraz"
+C_PE_coada_L;Emițător;COMERCIAL;PBT;Omron E3Z-T81-L 2M;interfață nominală;35;"10,8×20×31, 2 M3; axă optică la 12,7 de găuri; fără cablu"
+C_PE_coada_D;Receptor;COMERCIAL;PBT;Omron E3Z-T81-D 2M;interfață nominală;35;"10,8×20×31, 2 M3; axă optică la 12,7 de găuri; fără cablu"
+C_PE_degajare_M3_0_S;Șurub CHC;STANDARD;8.8;ISO 4762 M3x10;interfață nominală;0.16;consolă 4 + 6 în filet M3 nominal
+C_PE_degajare_M3_0_D;Șurub CHC;STANDARD;8.8;ISO 4762 M3x10;interfață nominală;0.16;consolă 4 + 6 în filet M3 nominal
+C_PE_degajare_M3_1_S;Șurub CHC;STANDARD;8.8;ISO 4762 M3x10;interfață nominală;0.16;consolă 4 + 6 în filet M3 nominal
+C_PE_degajare_M3_1_D;Șurub CHC;STANDARD;8.8;ISO 4762 M3x10;interfață nominală;0.16;consolă 4 + 6 în filet M3 nominal
+C_PE_degajare_Console_S;Consolă optică;PROPRIU;S235JR;C_PE_degajare_Console_S;studiu;4.2;"T4, 2 Ø3,4 pas 25,4; suport sudat pe obraz"
+C_PE_degajare_Console_D;Consolă optică;PROPRIU;S235JR;C_PE_degajare_Console_D;studiu;4.2;"T4, 2 Ø3,4 pas 25,4; suport sudat pe obraz"
+C_PE_degajare_L;Emițător;COMERCIAL;PBT;Omron E3Z-T81-L 2M;interfață nominală;35;"10,8×20×31, 2 M3; axă optică la 12,7 de găuri; fără cablu"
+C_PE_degajare_D;Receptor;COMERCIAL;PBT;Omron E3Z-T81-D 2M;interfață nominală;35;"10,8×20×31, 2 M3; axă optică la 12,7 de găuri; fără cablu"
+C_Obraz_S;Obraz portant;PROPRIU;S235JR;C_Obraz_S;studiu;68;"T6, 3445×112, picioare sudate; M6 și treceri de ax"
+C_Obraz_D;Obraz portant;PROPRIU;S235JR;C_Obraz_D;studiu;68;"T6, 3445×112, picioare sudate; M6 și treceri de ax"

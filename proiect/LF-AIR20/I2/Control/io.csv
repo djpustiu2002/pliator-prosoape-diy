@@ -1,0 +1,36 @@
+tip;tag;nr;amplasare_sau_interfata;rol_si_limita
+DI;intrare;1;A Y160;primul front și coada pentru lungime pe A
+DI;patinaS patinaD;2;A Y2020 la ambele ieșiri;trecerea tivului separat, traseu optic de rezolvat
+DI;punte;1;B Y2900 echivalent staționar;apariție și retragere front, evitați 22 și compensați offsetul real
+DI;canal;1;F1 la Z735;intrare și eliberare coadă, vizibilitate între benzi de demonstrat
+DI;contact;1;C la Y2800 Z550 echivalent;origine C, un simplu fascicul deasupra nu dovedește contactul
+DI;iesire;1;C Y145 Z557;front și coadă
+DI;aval55;1;C Y55 Z557;front și coadă, validare cu receptor real
+DI;R31 R32;2;brațe oscilante F2;preluare și cădere, nu dovedesc singure tracțiunea
+DI;sus jos;2;capete actuator vertical;confirmări distincte, nu înlocuiesc poziția continuă
+DI;ref_s ref_d;2;X625 775;treceri proaspete separate
+DI;limite_ok;4;min max S D;4 limite agregate logic, alte opritoare fizice
+DI;frana;1;motor X;feedback fizic necesar, nedovedit
+DI;aer;1;amonte distribuție;permis pneumatic separat de răspunsul ramurilor
+DI;jet;3;presostate S D J40;exclusivitate, apariție și stingere, nu calitate pliere
+DI;siguranta protectii;2;monitor circuit separat;doar diagnostic disponibilitate și acces, nu funcție de siguranță
+DI;aval;1;receptor extern;rezervare menținută până la golire
+AI;b b_d;2;casetă ambele capete;poziții directe, verificare înclinare și rost
+AI;force;1;lanț efort B;efort măsurat normalizat, nu presiunea rețelei
+AI;z;1;lamă;pragurile dinamice cer măsurare suplimentară față de capete
+HSC;A B C;3;arbori de antrenare;3 encodere bidirecționale sau date de poziție pe magistrală, nu 3 DI simple
+BUS;xs xd;2;cititoare LFM;poziții directe, prospețime distinctă necesară
+BUS;u cuplu;1;unitate X;encoder motor echivalent liniar și confirmare cuplu
+BUS;vA vB vC variatoare oprit;3;unități A B C;comenzi independente cu semn și stare, turația confirmată, nu alunecarea stofei
+DO;EV_S EV_D EV_J40;3;distribuitoare separate;3 impulsuri independente, ramură LF DUO presupusă
+DO;EV_Z;2;distribuitor lamă;două comenzi exclusive, un cilindru ghidat, menținere la cădere de energie nerezolvată
+DO;EV_B;2;distribuitor casetă;două comenzi exclusive, un cilindru cu limitare de efort pasivă de calificat
+AO;REF_B;1;regulator proporțional B;doar buget, referință efort, nu apăsare până la o poziție rigidă
+DO;DEBLOC_X;1;frână X;comandă abstractă, numai după cuplu confirmat
+HMI;RESET ZERO WIDTH SELECT START STOP;0;buton logic distinct;STOP de proces, nu E-STOP
+SIM;putere date;0;monitor extern simulare;pierdere energie sau cadru, nicio garanție de execuție la blackout
+SIM;gol unic traversare varfuri lot_ok;0;calificări simulate;acorduri externe, fără autoritate reală, golirea nu rezultă din câțiva senzori
+SIM;centruLF latime_ok pliu_s pliu_d centruF1;0;martori markeri de banc;verificări suplimentare neacoperite de PE, validare independentă necesară
+SIM;U priza role_sus tractiune;0;martori buclă controlată și tracțiune;calibrare pe material, forța singură nu dovedește prinderea
+SIM;mijloc fereastra depus;0;martori marcaj F2 și aterizare;nu se pot deduce exclusiv din encoder
+LOGIC;B_deschis fara_jet;0;derivate monitorizate;închidere nulă și lipsa presiunii de suflare

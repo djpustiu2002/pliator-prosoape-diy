@@ -1,0 +1,141 @@
+{
+  "git": "1d426d99bc7d5c7c9dfd243643b0bb60fe6959ef",
+  "versiuni": {
+    "numpy": "2.5.5",
+    "trimesh": "5.2.5",
+    "manifold3d": "4.0.0",
+    "python-fcl": "0.7.0.11"
+  },
+  "M": {
+    "sha256": "50d70f36d88744fb8c5febb2cd76cfd58bfb76b87026e9af7415f8ee75247b99",
+    "noduri": {
+      "BVH": 8005,
+      "contact_suprafete": 1505,
+      "comune_BVH": 7931,
+      "comune_contact": 1480,
+      "noduri": 1165,
+      "perechi": 678030,
+      "respinse": 670025,
+      "triunghiuri": 1944870,
+      "tri_area0": 768,
+      "fara_volum_brut": 475,
+      "agregate": 128
+    },
+    "dupa_unire": {
+      "candidate": 8402,
+      "intra": 1162,
+      "comune_candidate": 8334,
+      "vecine_sub025": 4580,
+      "booleene": 6310,
+      "semnale": 103,
+      "comune_semnale": 103,
+      "intra_semnale": 16,
+      "componente": 2864,
+      "perechi": 4099816,
+      "respinse": 4091414,
+      "grup_max025": 2862,
+      "grupuri025": 3
+    },
+    "grupuri_separate": [
+      [
+        "60:1"
+      ],
+      [
+        "60:3"
+      ]
+    ],
+    "fragmente_plane": [
+      {
+        "nod": 89,
+        "nume": "34 · pereti 01",
+        "j": 1,
+        "tri": 8,
+        "Xmin": 444.0,
+        "Ymin": 2613.1462,
+        "Zmin": 373.0144,
+        "Xmax": 449.0,
+        "Ymax": 2613.446,
+        "Zmax": 373.0439
+      },
+      {
+        "nod": 89,
+        "nume": "34 · pereti 01",
+        "j": 3,
+        "tri": 8,
+        "Xmin": 951.0,
+        "Ymin": 2613.1462,
+        "Zmin": 373.0144,
+        "Xmax": 956.0,
+        "Ymax": 2613.446,
+        "Zmax": 373.0439
+      }
+    ]
+  },
+  "I1": {
+    "sha256": "ea52549545d4d53ed5004f03ed78d657eb4ce8a3f449200e66fd87ae67ec3b2d",
+    "noduri": {
+      "BVH": 8620,
+      "contact_suprafete": 1849,
+      "comune_BVH": 7931,
+      "comune_contact": 1480,
+      "noduri": 1377,
+      "perechi": 947376,
+      "respinse": 938756,
+      "triunghiuri": 2286806,
+      "tri_area0": 768,
+      "fara_volum_brut": 462,
+      "agregate": 127
+    },
+    "dupa_unire": {
+      "candidate": 8927,
+      "intra": 1156,
+      "comune_candidate": 8334,
+      "vecine_sub025": 4930,
+      "booleene": 6780,
+      "semnale": 103,
+      "comune_semnale": 103,
+      "intra_semnale": 16,
+      "componente": 3069,
+      "perechi": 4707846,
+      "respinse": 4698919,
+      "grup_max025": 3067,
+      "grupuri025": 3
+    },
+    "grupuri_separate": [
+      [
+        "60:1"
+      ],
+      [
+        "60:3"
+      ]
+    ],
+    "fragmente_plane": [
+      {
+        "nod": 89,
+        "nume": "34 · pereti 01",
+        "j": 1,
+        "tri": 8,
+        "Xmin": 444.0,
+        "Ymin": 2613.1462,
+        "Zmin": 373.0144,
+        "Xmax": 449.0,
+        "Ymax": 2613.446,
+        "Zmax": 373.0439
+      },
+      {
+        "nod": 89,
+        "nume": "34 · pereti 01",
+        "j": 3,
+        "tri": 8,
+        "Xmin": 951.0,
+        "Ymin": 2613.1462,
+        "Zmin": 373.0144,
+        "Xmax": 956.0,
+        "Ymax": 2613.446,
+        "Zmax": 373.0439
+      }
+    ]
+  },
+  "noduri_comune_XYZ_indici": 1150,
+  "perechi_noduri_comune": 660675
+}

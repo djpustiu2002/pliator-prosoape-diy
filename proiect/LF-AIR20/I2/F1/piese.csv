@@ -1,0 +1,78 @@
+id;familie;tip;material;cod;statut;eur;observatii
+F1_Picior_S_21;Picior;PROPRIU;S235JR;P01;"Proiect; de probat";4.90;"30×40×3 L305; sudat pe lonjeronul Z680 și la P08"
+F1_Talpa_S_21;Reazem filetat;PROPRIU;S235JR;P08;"Proiect; de probat";1.80;"30×40×10; M8 străpuns; sudat la P01"
+F1_Portal_S_21;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M8×12;Cote nominale, fără elice;0.35;"În interiorul P02, prin peretele inferior; prindere 9 în P08"
+F1_Picior_S_22;Picior;PROPRIU;S235JR;P01;"Proiect; de probat";4.90;"30×40×3 L305; sudat pe lonjeronul Z680 și la P08"
+F1_Talpa_S_22;Reazem filetat;PROPRIU;S235JR;P08;"Proiect; de probat";1.80;"30×40×10; M8 străpuns; sudat la P01"
+F1_Portal_S_22;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M8×12;Cote nominale, fără elice;0.35;"În interiorul P02, prin peretele inferior; prindere 9 în P08"
+F1_Grinda_S;Grindă laterală;PROPRIU;S235JR;P02;"Proiect; de probat";7.50;"30×40×3 L532; sprijin P03, P04"
+F1_Stalp_S;Stâlp;PROPRIU;S235JR;P03;"Proiect; de probat";3.90;"30×40×3 L220; sudat la P02 și P05"
+F1_Picior_D_21;Picior;PROPRIU;S235JR;P01;"Proiect; de probat";4.90;"30×40×3 L305; sudat pe lonjeronul Z680 și la P08"
+F1_Talpa_D_21;Reazem filetat;PROPRIU;S235JR;P08;"Proiect; de probat";1.80;"30×40×10; M8 străpuns; sudat la P01"
+F1_Portal_D_21;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M8×12;Cote nominale, fără elice;0.35;"În interiorul P02, prin peretele inferior; prindere 9 în P08"
+F1_Picior_D_22;Picior;PROPRIU;S235JR;P01;"Proiect; de probat";4.90;"30×40×3 L305; sudat pe lonjeronul Z680 și la P08"
+F1_Talpa_D_22;Reazem filetat;PROPRIU;S235JR;P08;"Proiect; de probat";1.80;"30×40×10; M8 străpuns; sudat la P01"
+F1_Portal_D_22;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M8×12;Cote nominale, fără elice;0.35;"În interiorul P02, prin peretele inferior; prindere 9 în P08"
+F1_Grinda_D;Grindă laterală;PROPRIU;S235JR;P02;"Proiect; de probat";7.50;"30×40×3 L532; sprijin P03, P04"
+F1_Stalp_D;Stâlp;PROPRIU;S235JR;P03;"Proiect; de probat";3.90;"30×40×3 L220; sudat la P02 și P05"
+F1_Traversa;Traversă portal;PROPRIU;S235JR;P05;"Proiect; de probat";18.00;80×40×3 L960
+F1_Punte_21;Traversă pivot;PROPRIU;S235JR;P04;"Proiect; de probat";18.00;"80×40×3 L960; intradosul limitează coborârea brațelor"
+F1_Ureche_21_S;Ureche pivot;PROPRIU;S235JR;P06;"Proiect; de probat";2.50;"12×36×42; M10 pe 12; sudură la P04, alezare coaxială după fixare"
+F1_Ureche_21_D;Ureche pivot;PROPRIU;S235JR;P06;"Proiect; de probat";2.50;"12×36×42; M10 pe 12; sudură la P04, alezare coaxială după fixare"
+F1_Punte_22;Traversă pivot;PROPRIU;S235JR;P04;"Proiect; de probat";18.00;"80×40×3 L960; intradosul limitează coborârea brațelor"
+F1_Ureche_22_S;Ureche pivot;PROPRIU;S235JR;P06;"Proiect; de probat";2.50;"12×36×42; M10 pe 12; sudură la P04, alezare coaxială după fixare"
+F1_Ureche_22_D;Ureche pivot;PROPRIU;S235JR;P06;"Proiect; de probat";2.50;"12×36×42; M10 pe 12; sudură la P04, alezare coaxială după fixare"
+F1_21_mob_Brat_S;Braț oscilant;PROPRIU;S235JR;R01;"Proiect; de probat";5.80;"Laser 6, pas 143.178, alezaj Ø16 + trecere Ø6,6; talon limitator"
+F1_21_mob_Bucsa_S;Bucșă pivot;PROPRIU;POM-C;R02;"Proiect; de probat";2.30;"Guler 21×1,75; presat OD16, alezat Ø12,1 după montaj"
+F1_21_Pivot_S;Pivot demontabil;PROPRIU;C45;R03;"Proiect; de probat";6.50;"M10×12; umăr Ø12×8; cap Ø16×10 cu hexagon 8. Asigurare filetată necesară"
+F1_21_mob_Surub_S;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M6×18;Cote nominale, fără elice;0.35;Traversează brațul 6 și intră 11,8 în axul R04
+F1_21_mob_Distantier_S;Distanțier;PROPRIU;C45;R05;"Proiect; de probat";1.95;"Ø15/12,2 L15; împinge numai inelul interior"
+F1_21_mob_NSK_S;Rulment de rolă;COMERCIAL;Oțel + elastomer;NSK 6001DDUCM;Reconstituit: interfețe nominale, nu STEP OEM;5.60;"Ø12/28×8. Intern omis; adâncirea fețelor este ilustrativă. https://www.nsk.com/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6001dducm-apn.html"
+F1_21_mob_rot_Butuc_S;Butuc de rolă;PROPRIU;EN AW-6082;R06S;"Proiect; de probat";7.40;"Ø56 L18; alezaj Ø28×8, fixat; asamblare lipită în R07"
+F1_21_mob_Brat_D;Braț oscilant;PROPRIU;S235JR;R01;"Proiect; de probat";5.80;"Laser 6, pas 143.178, alezaj Ø16 + trecere Ø6,6; talon limitator"
+F1_21_mob_Bucsa_D;Bucșă pivot;PROPRIU;POM-C;R02;"Proiect; de probat";2.30;"Guler 21×1,75; presat OD16, alezat Ø12,1 după montaj"
+F1_21_Pivot_D;Pivot demontabil;PROPRIU;C45;R03;"Proiect; de probat";6.50;"M10×12; umăr Ø12×8; cap Ø16×10 cu hexagon 8. Asigurare filetată necesară"
+F1_21_mob_Surub_D;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M6×18;Cote nominale, fără elice;0.35;Traversează brațul 6 și intră 11,8 în axul R04
+F1_21_mob_Distantier_D;Distanțier;PROPRIU;C45;R05;"Proiect; de probat";1.95;"Ø15/12,2 L15; împinge numai inelul interior"
+F1_21_mob_NSK_D;Rulment de rolă;COMERCIAL;Oțel + elastomer;NSK 6001DDUCM;Reconstituit: interfețe nominale, nu STEP OEM;5.60;"Ø12/28×8. Intern omis; adâncirea fețelor este ilustrativă. https://www.nsk.com/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6001dducm-apn.html"
+F1_21_mob_rot_Butuc_D;Butuc de rolă;PROPRIU;EN AW-6082;R06D;"Proiect; de probat";7.40;"Ø56 L18; alezaj Ø28×8,5, flotant axial; asamblare lipită în R07"
+F1_21_mob_Ax;Ax mort;PROPRIU;C45;R04;"Proiect; de probat";14.00;"L379,6. Ø15 L334 între umerii de reazem; 2×Ø12 L22,8 cu M6×15. R racord≤0,3"
+F1_21_mob_rot_Tub;Corp rolă;PROPRIU;EN AW-6082;R07;"Proiect; de probat";9.00;"Tub Ø60×2 L350; verificați ovalitatea înainte de lipire"
+F1_21_mob_rot_Mantaua;Înveliș rolă;PROPRIU;PU non-marcant;R08;"Proiect; de probat";13.00;"Strat 1 legat de R07, Ø62 finit, L350, muchii R0,65; duritate după încercări"
+F1_22_mob_Brat_S;Braț oscilant;PROPRIU;S235JR;R01;"Proiect; de probat";5.80;"Laser 6, pas 143.178, alezaj Ø16 + trecere Ø6,6; talon limitator"
+F1_22_mob_Bucsa_S;Bucșă pivot;PROPRIU;POM-C;R02;"Proiect; de probat";2.30;"Guler 21×1,75; presat OD16, alezat Ø12,1 după montaj"
+F1_22_Pivot_S;Pivot demontabil;PROPRIU;C45;R03;"Proiect; de probat";6.50;"M10×12; umăr Ø12×8; cap Ø16×10 cu hexagon 8. Asigurare filetată necesară"
+F1_22_mob_Surub_S;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M6×18;Cote nominale, fără elice;0.35;Traversează brațul 6 și intră 11,8 în axul R04
+F1_22_mob_Distantier_S;Distanțier;PROPRIU;C45;R05;"Proiect; de probat";1.95;"Ø15/12,2 L15; împinge numai inelul interior"
+F1_22_mob_NSK_S;Rulment de rolă;COMERCIAL;Oțel + elastomer;NSK 6001DDUCM;Reconstituit: interfețe nominale, nu STEP OEM;5.60;"Ø12/28×8. Intern omis; adâncirea fețelor este ilustrativă. https://www.nsk.com/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6001dducm-apn.html"
+F1_22_mob_rot_Butuc_S;Butuc de rolă;PROPRIU;EN AW-6082;R06S;"Proiect; de probat";7.40;"Ø56 L18; alezaj Ø28×8, fixat; asamblare lipită în R07"
+F1_22_mob_Brat_D;Braț oscilant;PROPRIU;S235JR;R01;"Proiect; de probat";5.80;"Laser 6, pas 143.178, alezaj Ø16 + trecere Ø6,6; talon limitator"
+F1_22_mob_Bucsa_D;Bucșă pivot;PROPRIU;POM-C;R02;"Proiect; de probat";2.30;"Guler 21×1,75; presat OD16, alezat Ø12,1 după montaj"
+F1_22_Pivot_D;Pivot demontabil;PROPRIU;C45;R03;"Proiect; de probat";6.50;"M10×12; umăr Ø12×8; cap Ø16×10 cu hexagon 8. Asigurare filetată necesară"
+F1_22_mob_Surub_D;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M6×18;Cote nominale, fără elice;0.35;Traversează brațul 6 și intră 11,8 în axul R04
+F1_22_mob_Distantier_D;Distanțier;PROPRIU;C45;R05;"Proiect; de probat";1.95;"Ø15/12,2 L15; împinge numai inelul interior"
+F1_22_mob_NSK_D;Rulment de rolă;COMERCIAL;Oțel + elastomer;NSK 6001DDUCM;Reconstituit: interfețe nominale, nu STEP OEM;5.60;"Ø12/28×8. Intern omis; adâncirea fețelor este ilustrativă. https://www.nsk.com/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6001dducm-apn.html"
+F1_22_mob_rot_Butuc_D;Butuc de rolă;PROPRIU;EN AW-6082;R06D;"Proiect; de probat";7.40;"Ø56 L18; alezaj Ø28×8,5, flotant axial; asamblare lipită în R07"
+F1_22_mob_Ax;Ax mort;PROPRIU;C45;R04;"Proiect; de probat";14.00;"L379,6. Ø15 L334 între umerii de reazem; 2×Ø12 L22,8 cu M6×15. R racord≤0,3"
+F1_22_mob_rot_Tub;Corp rolă;PROPRIU;EN AW-6082;R07;"Proiect; de probat";9.00;"Tub Ø60×2 L350; verificați ovalitatea înainte de lipire"
+F1_22_mob_rot_Mantaua;Înveliș rolă;PROPRIU;PU non-marcant;R08;"Proiect; de probat";13.00;"Strat 1 legat de R07, Ø62 finit, L350, muchii R0,65; duritate după încercări"
+F1_Z_Tija;Tijă actuator;COMERCIAL;Oțel;SMC MGPM25-140Z;Tijă Ø10 după catalog;;1/5 ansamblu unic, preț la corp. Capăt intern schematic.
+F1_Z_Ghidaj_0;Tijă ghidaj;COMERCIAL;Oțel;SMC MGPM25-140Z;Reconstituit după desen p.449;;1/5 ansamblu unic, preț la corp. Ø16, interax 64, depășire spate 24.
+F1_Z_Ghidaj_1;Tijă ghidaj;COMERCIAL;Oțel;SMC MGPM25-140Z;Reconstituit după desen p.449;;1/5 ansamblu unic, preț la corp. Ø16, interax 64, depășire spate 24.
+F1_Vertical_M5_0;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M5×45;Cote nominale, fără elice;0.35;Corp la P07: lamaj Ø9,5×5,5, pătrundere 8,5 în M5
+F1_Vertical_M5_1;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M5×45;Cote nominale, fără elice;0.35;Corp la P07: lamaj Ø9,5×5,5, pătrundere 8,5 în M5
+F1_Vertical_M5_2;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M5×45;Cote nominale, fără elice;0.35;Corp la P07: lamaj Ø9,5×5,5, pătrundere 8,5 în M5
+F1_Vertical_M5_3;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M5×45;Cote nominale, fără elice;0.35;Corp la P07: lamaj Ø9,5×5,5, pătrundere 8,5 în M5
+F1_Suport_SMC;Placă de bază actuator;PROPRIU;S235JR;P07;"Proiect; de probat";8.50;"120×180×12; 4×M5 pas 34×120; sudată la P05, rectificare după sudare"
+F1_SMC_Corp;Cilindru ghidat;COMERCIAL;Al + oțel;SMC MGPM25-140Z;"Reconstrucție dimensională de montaj p.432–434,449; nu OEM";186.00;1 ansamblu = 5 solide, preț estimat doar aici. Distanțier 10 pe baza de 150, Rc 1/8, fără senzori. https://ca01.smcworld.com/catalog/en/actuator/MGP-Z-E/6-2-2-p0423-0494-mgp_en/data/6-2-2-p0423-0494-mgp_en.pdf
+F1_Z_M6_0;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M6×40;Cote nominale, fără elice;0.35;"Mâner 30 + M6 traversant 9; ieșire 1 în spațiul de 7"
+F1_Z_M6_1;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M6×40;Cote nominale, fără elice;0.35;"Mâner 30 + M6 traversant 9; ieșire 1 în spațiul de 7"
+F1_Z_M6_2;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M6×40;Cote nominale, fără elice;0.35;"Mâner 30 + M6 traversant 9; ieșire 1 în spațiul de 7"
+F1_Z_M6_3;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M6×40;Cote nominale, fără elice;0.35;"Mâner 30 + M6 traversant 9; ieșire 1 în spațiul de 7"
+F1_Z_Placa;Placă mobilă;COMERCIAL;Oțel;SMC MGPM25-140Z;Reconstituit după desen p.449;;1/5 ansamblu unic. NN M6 străpuns 78×26. Preț la corp.
+F1_Z_Fix_limba_0;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M5×20;Cote nominale, fără elice;0.35;"8+4+8; al doilea obraz este filetat M5"
+F1_Z_Fix_limba_1;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M5×20;Cote nominale, fără elice;0.35;"8+4+8; al doilea obraz este filetat M5"
+F1_Z_Fix_limba_2;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M5×20;Cote nominale, fără elice;0.35;"8+4+8; al doilea obraz este filetat M5"
+F1_Z_Fix_limba_3;Șurub CHC;STANDARD;Oțel 8.8;ISO 4762 M5×20;Cote nominale, fără elice;0.35;"8+4+8; al doilea obraz este filetat M5"
+F1_Z_Suport;Bară de antrenare;PROPRIU;EN AW-6082;L01;"Proiect; de probat";19.00;"320×38/20×30, canal de prindere 4×20; ajustaj la limba măsurată, M5 pe o singură falcă"
+F1_Z_Limba;Limbă de pliere;PROPRIU;EN AW-6082;L02;"Proiect; de probat";14.00;"320×180×4, colțuri R8, nas R1,95 pe ambele fețe, finisare neagresivă; test la agățare"

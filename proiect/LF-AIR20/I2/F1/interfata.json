@@ -1,0 +1,10 @@
+{
+  "conventie":"K36 · poziție în gol. Cadru XYZ mm, +Y aval, +Z sus. ID-uri unice = etichete STEP.",
+  "lama":{"prefix_mobil":"F1_Z_", "id":"F1_Z_Limba", "X":[540,860], "Y":[2808,2812], "Z_varf":[1010,870], "transformare_mm":[0,0,"z-1010"]},
+  "21":{"centru_YZ":[2730,981],"pivot_YZ":[2590,1011],"prefix_osc":"F1_21_mob_","prefix_rot_pe_osc":"F1_21_mob_rot_","R":31,"h_mm":[0,15],"semn_osc_X":1},
+  "22":{"centru_YZ":[2890,981],"pivot_YZ":[3030,1011],"prefix_osc":"F1_22_mob_","prefix_rot_pe_osc":"F1_22_mob_rot_","R":31,"h_mm":[0,15],"semn_osc_X":-1},
+  "lege_osc_X_rad":"semn_osc_X * (asin((-30+h)/hypot(140,30)) - atan2(-30,140))",
+  "rot_rola_absolut_rad_per_mm_Y":0.03225806451612903,
+  "rotatie":"Rola: aplicați întâi rotirea proprie în jurul centrului inițial cu unghi dY_relativ/31 minus osc; apoi rotirea întregului braț în jurul pivotului cu osc. dY_relativ = avansul feței superioare în reper fix minus schimbarea Y a rolei; pentru 21 avans A, pentru 22 avans B−b.",
+  "rost":"Lama rămâne la Y2810. b pozitiv închide spre −Y. Inserție b=0, preprindere pe B între bandă și lamă b≈15−t3 cu limitare efort. NU impuneți b=30−2t3 cu lama jos. După retragere b≈34−t6; măsurați pe ambele laturi și confirmați continuitatea."
+}

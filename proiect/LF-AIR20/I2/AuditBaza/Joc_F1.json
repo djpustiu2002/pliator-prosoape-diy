@@ -1,0 +1,86 @@
+[
+  {
+    "W": 500,
+    "B": -12,
+    "h3_ipoteza": 7.5,
+    "raza_mm": 403.68809,
+    "pas_grade": 0.02,
+    "incert_pas_mm": 0.070457,
+    "minime_3D_mm_grade": {
+      "19": [
+        10.39349,
+        -6.64
+      ],
+      "20": [
+        6.03351,
+        -10.0
+      ],
+      "buzaA": [
+        7.78407,
+        -10.0
+      ],
+      "buzaB": [
+        9.531,
+        -10.0
+      ],
+      "21": [
+        56.14217,
+        -5.94
+      ],
+      "22": [
+        62.09455,
+        -9.02
+      ]
+    },
+    "rezerva_insertie_masurata": -1.46649,
+    "rezerva_insertie_minus_pas": -1.53695,
+    "rost_minim_fara_lama": 20.86485,
+    "lipsa_prindere_la_h6": 5.86485,
+    "sectiune_P01_X677_mm": {
+      "lama20": 6.0335,
+      "rost19_20": 20.8648
+    }
+  },
+  {
+    "W": 700,
+    "B": 0,
+    "h3_ipoteza": 10,
+    "raza_mm": 403.68809,
+    "pas_grade": 0.02,
+    "incert_pas_mm": 0.070457,
+    "minime_3D_mm_grade": {
+      "19": [
+        16.31466,
+        -6.5
+      ],
+      "20": [
+        12.02532,
+        -10.0
+      ],
+      "buzaA": [
+        13.69292,
+        -10.0
+      ],
+      "buzaB": [
+        15.43985,
+        -10.0
+      ],
+      "21": [
+        62.14757,
+        -5.7
+      ],
+      "22": [
+        68.16786,
+        -8.72
+      ]
+    },
+    "rezerva_insertie_masurata": 2.02532,
+    "rezerva_insertie_minus_pas": 1.95486,
+    "rost_minim_fara_lama": 32.81507,
+    "lipsa_prindere_la_h6": 12.81507,
+    "sectiune_P01_X677_mm": {
+      "lama20": 12.0253,
+      "rost19_20": 32.8151
+    }
+  }
+]

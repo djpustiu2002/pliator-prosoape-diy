@@ -1,0 +1,23 @@
+container;membru;octeti;tip;rezultat
+proiect/Ansamblu/R36_Ansamblu_J40.7z.001 + .002;outputs/R36_Ansamblu_J40.json;1787;JSON;"69 linii; dict 8 stare tip unitate solide solide_pe_subansamblu volum_sursa_mm3"
+proiect/Ansamblu/R36_Ansamblu_J40.7z.001 + .002;outputs/R36_Ansamblu_J40.step;792981815;STEP;MSB=0 BREP_V=0 PROD=1 NAUO=0 F=0 mm=1 FACETED=3012 FS=1901676
+proiect/LF-AIR20/ansamblu/Actionari_Q.zip;Actionari_Q.step;5434356;STEP;MSB=167 BREP_V=0 PROD=168 NAUO=167 F=1457 mm=168 FACETED=0 FS=0
+proiect/LF-AIR20/ansamblu/Presoare_scurte.zip;Presoare_scurte.step;12638948;STEP;MSB=214 BREP_V=0 PROD=215 NAUO=214 F=2932 mm=215 FACETED=0 FS=0
+proiect/LF-AIR20/duo/DUO_500_h5.zip;DUO_500_h5.step;6028359;STEP;MSB=196 BREP_V=0 PROD=197 NAUO=196 F=1628 mm=197 FACETED=0 FS=0
+proiect/LF-AIR20/duo/DUO_700_h5.zip;DUO_700_h5.step;6028467;STEP;MSB=196 BREP_V=0 PROD=197 NAUO=196 F=1628 mm=197 FACETED=0 FS=0
+proiect/LF-AIR20/model/LF_500_h5.zip;LF_500_h5.step;8903496;STEP;MSB=266 BREP_V=0 PROD=267 NAUO=266 F=2262 mm=267 FACETED=0 FS=0
+proiect/LF-AIR20/model/LF_700_h5.zip;LF_700_h5.step;8903604;STEP;MSB=266 BREP_V=0 PROD=267 NAUO=266 F=2262 mm=267 FACETED=0 FS=0
+proiect/R37/Modele/R37_H45.7z.001 + .002;outputs/R37_H45.json;1719;JSON;"70 linii; dict 7 stare tip unitate solide solide_pe_subansamblu volum_sursa_mm3"
+proiect/R37/Modele/R37_H45.7z.001 + .002;outputs/R37_H45.step;777432874;STEP;MSB=0 BREP_V=0 PROD=1 NAUO=0 F=0 mm=1 FACETED=2958 FS=1865664
+proiect/R37/Prim_exemplar/A1_studiu.7z.001 + .002;outputs/A1_studiu.json;1487;JSON;"61 linii; dict 7 stare tip unitate solide solide_pe_subansamblu volum_sursa_mm3"
+proiect/R37/Prim_exemplar/A1_studiu.7z.001 + .002;outputs/A1_studiu.step;660679164;STEP;MSB=0 BREP_V=0 PROD=1 NAUO=0 F=0 mm=1 FACETED=2531 FS=1595010
+proiect/R38/R38_LF_500_STEP.zip;R38_LF_500.step;70081570;STEP;MSB=0 BREP_V=0 PROD=1 NAUO=0 F=0 mm=1 FACETED=354 FS=176270
+proiect/R38/R38_LF_500_STEP.zip;R38_LF_500.json;549;JSON;"27 linii; dict 7 stare tip unitate solide solide_pe_subansamblu volum_sursa_mm3"
+proiect/R38/R38_LF_500_STEP.zip;Control_STEP.json;574;JSON;"16 linii; dict 8 fisier sha256 solide fete volum_reconstruit_mm3 volum_sursa_mm3"
+proiect/R39/R39C_LF_500_STEP.zip;R39C_LF_500.step;68864387;STEP;MSB=0 BREP_V=0 PROD=1 NAUO=0 F=0 mm=1 FACETED=344 FS=173330
+proiect/R39/R39C_LF_500_STEP.zip;R39C_LF_500.json;562;JSON;"28 linii; dict 7 stare tip unitate solide solide_pe_subansamblu volum_sursa_mm3"
+proiect/R39/R39C_LF_500_STEP.zip;Control_STEP.json;570;JSON;"16 linii; dict 8 fisier sha256 solide fete volum_reconstruit_mm3 volum_sursa_mm3"
+proiect/LF-AIR20/I1/Modele/C380-I1.glb.xz.001 + C380-I1.glb.xz.002;Integrare/C380-I1.glb;37964780;GLB;noduri=1378 inst=1377 mesh=1377 primitive=1377 tri_def=2286806
+proiect/LF-AIR20/I1/Modele/C380-I1_PARTIAL_LFM700_E50.step.xz;Integrare/C380-I1_PARTIAL_LFM700_E50.step;11665124;STEP;MSB=227 BREP_V=0 PROD=230 NAUO=229 F=3403 mm=230 FACETED=0 FS=0
+proiect/LF-AIR20/I1/Modele/LFM_500.step.xz;LFM/LFM_500.step;9733622;STEP;MSB=141 BREP_V=0 PROD=142 NAUO=141 F=2753 mm=142 FACETED=0 FS=0
+proiect/LF-AIR20/I1/Modele/LFM_700.step.xz;LFM/LFM_700.step;9752160;STEP;MSB=141 BREP_V=0 PROD=142 NAUO=141 F=2753 mm=142 FACETED=0 FS=0

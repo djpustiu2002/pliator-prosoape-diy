@@ -1,0 +1,168 @@
+{
+  "sha256": "3b5786be0b6c50ef87fb08e135207be70ae9b39d09ac4bc8d52fd6838c717249",
+  "unitati": "mm, kg, N, N·m, W, s",
+  "ipoteza": "Static fără prosop. B se deplasează cu tot cu motor și tijă spre -Y. Fără toleranțe ori deformații.",
+  "solide": 261,
+  "translatie_B": 101,
+  "fixe_A": 136,
+  "fixe_ghidaj": 24,
+  "limite": [
+    143.0,
+    45.0,
+    680.0,
+    1139.0,
+    3645.0,
+    950.0
+  ],
+  "buget_eur_fara_oferta": 3297.84,
+  "inspect": {
+    "perechi": 33930,
+    "contacte": 595,
+    "interferente": 0,
+    "izolate": 0,
+    "erori_distanta": 0,
+    "prag_atac": 0.001,
+    "sub_1_1_fara_contact": 33
+  },
+  "reazem_LFM": {
+    "plan_z": 950,
+    "contact_pe_fiecare_mm2": 800,
+    "intervale_X": [
+      [
+        265,
+        285
+      ],
+      [
+        1115,
+        1135
+      ]
+    ],
+    "Y": [
+      330,
+      370
+    ]
+  },
+  "A": {
+    "n": 15,
+    "contacte_tambur_banda": 60,
+    "centre_YZ": [
+      [
+        95,
+        918.5
+      ],
+      [
+        2761.5,
+        918.5
+      ],
+      [
+        2761.5,
+        735
+      ],
+      [
+        95,
+        735
+      ]
+    ],
+    "arc_pe_tambur_grade": 90,
+    "L_neutra": 5893.207948,
+    "garda_motor_fata_spate": 45.0,
+    "garda_motor_sub": 5.0,
+    "joc_bolt": 0.2,
+    "garda_manta_obraz": 4.0,
+    "garda_pat_manta": 6.320588,
+    "garda_contrapat_manta": 4.857676,
+    "rost": 3,
+    "pas": 54,
+    "joc_deget_lateral": 0.75,
+    "muche_pat": 1.15,
+    "reglaj": {
+      "extreme_Y": [
+        -10,
+        10
+      ],
+      "variatie_perimetru_mm": [
+        -20,
+        20
+      ],
+      "solide_deplasate": 25,
+      "perechi_OCC": 25,
+      "interferente_extreme_fara_benzi": 0,
+      "garda_min_pat_manta": 5.063879
+    }
+  },
+  "B": {
+    "n": 9,
+    "contacte_tambur_banda": 36,
+    "centre_YZ": [
+      [
+        2858.5,
+        918.5
+      ],
+      [
+        3595,
+        918.5
+      ],
+      [
+        3595,
+        735
+      ],
+      [
+        2858.5,
+        735
+      ]
+    ],
+    "arc_pe_tambur_grade": 90,
+    "L_neutra": 2033.207948,
+    "garda_motor_fata_spate": 50.0,
+    "garda_motor_sub": 5.0,
+    "joc_bolt": 0.2,
+    "garda_manta_obraz": 4.0,
+    "garda_pat_manta": 6.320588,
+    "garda_contrapat_manta": 4.857676,
+    "rost": 3,
+    "pas": 54,
+    "joc_deget_lateral": 0.75,
+    "muche_pat": 1.15,
+    "reglaj": {
+      "extreme_Y": [
+        -10,
+        10
+      ],
+      "variatie_perimetru_mm": [
+        -20,
+        20
+      ],
+      "solide_deplasate": 25,
+      "perechi_OCC": 25,
+      "interferente_extreme_fara_benzi": 0,
+      "garda_min_pat_manta": 5.063879
+    }
+  },
+  "cursa_B": {
+    "interval": [
+      0,
+      24
+    ],
+    "sens": "-Y",
+    "perechi_mobil_fix": 16160,
+    "dupa_filtru": 39,
+    "volum_comun_max_mm3": 0.0,
+    "metoda": "Anvelopă continuă: prisme conservatoare pe fixe extinse cu 24; cilindri pe bare și cursă tijă. Contacte geometrice permise.",
+    "fanta_F1": [
+      34,
+      10
+    ],
+    "axe_fanta": [
+      2810,
+      2798
+    ],
+    "pozitii_masurate_fanta": 25,
+    "contacte_opritoare_per_capat": 4,
+    "rezerve_piston": [
+      3,
+      5
+    ],
+    "distanta_grupuri_A_B_min": 10.0,
+    "distanta_cota_retur_baza": 3.0
+  }
+}
