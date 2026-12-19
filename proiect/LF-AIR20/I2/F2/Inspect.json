@@ -1,0 +1,237 @@
+{
+  "sha256_C_step": "e06a472c3d4d017a04b1eb5a1797b3b39ab4af19eab88b481f8f127f9ae0c7fd",
+  "inspect_interference": {
+    "solide": 226,
+    "contacte": 359,
+    "interferențe": 0,
+    "suspecți_izolați": 0,
+    "distanțe_eșuate": 0,
+    "jocuri_sub_1_mm": [
+      [
+        "C_Nas_6204_D",
+        "C_Nas_Capac_D",
+        0.5
+      ],
+      [
+        "C_Motor_6204_D",
+        "C_Motor_Capac_D",
+        0.5
+      ],
+      [
+        "C_Motor_rot_Iesire",
+        "C_Motor_REZERVA",
+        0.49999999999990546
+      ],
+      [
+        "C_31_mob_Brat_S",
+        "C_31_Piedestal_S",
+        0.25
+      ],
+      [
+        "C_31_mob_Brat_S",
+        "C_31_Pivot_S",
+        0.25
+      ],
+      [
+        "C_31_mob_Brat_S",
+        "C_Obraz_S",
+        0.25
+      ],
+      [
+        "C_31_mob_Brat_D",
+        "C_31_Piedestal_D",
+        0.25
+      ],
+      [
+        "C_31_mob_Brat_D",
+        "C_31_Pivot_D",
+        0.25
+      ],
+      [
+        "C_31_mob_Brat_D",
+        "C_Obraz_D",
+        0.25
+      ],
+      [
+        "C_31_mob_Bucsa_S",
+        "C_31_Piedestal_S",
+        0.25
+      ],
+      [
+        "C_31_mob_Bucsa_S",
+        "C_31_Pivot_S",
+        0.04999999999970888
+      ],
+      [
+        "C_31_mob_Bucsa_D",
+        "C_31_Piedestal_D",
+        0.25
+      ],
+      [
+        "C_31_mob_Bucsa_D",
+        "C_31_Pivot_D",
+        0.04999999999982002
+      ],
+      [
+        "C_31_mob_6001_D",
+        "C_31_mob_Dist_D",
+        0.5
+      ],
+      [
+        "C_31_mob_Ax",
+        "C_31_mob_Dist_S",
+        0.049999999999619946
+      ],
+      [
+        "C_32_mob_Brat_S",
+        "C_32_Piedestal_S",
+        0.25
+      ],
+      [
+        "C_32_mob_Brat_S",
+        "C_32_Pivot_S",
+        0.25
+      ],
+      [
+        "C_32_mob_Brat_S",
+        "C_Obraz_S",
+        0.25
+      ],
+      [
+        "C_32_mob_Brat_D",
+        "C_32_Piedestal_D",
+        0.25
+      ],
+      [
+        "C_32_mob_Brat_D",
+        "C_32_Pivot_D",
+        0.25
+      ],
+      [
+        "C_32_mob_Brat_D",
+        "C_Obraz_D",
+        0.25
+      ],
+      [
+        "C_32_mob_Bucsa_S",
+        "C_32_Piedestal_S",
+        0.25
+      ],
+      [
+        "C_32_mob_Bucsa_S",
+        "C_32_Pivot_S",
+        0.04999999999970888
+      ],
+      [
+        "C_32_mob_Bucsa_D",
+        "C_32_Piedestal_D",
+        0.25
+      ],
+      [
+        "C_32_mob_Bucsa_D",
+        "C_32_Pivot_D",
+        0.04999999999982002
+      ],
+      [
+        "C_32_mob_6001_D",
+        "C_32_mob_Dist_D",
+        0.5
+      ],
+      [
+        "C_32_mob_Ax",
+        "C_32_mob_Dist_S",
+        0.049999999999619946
+      ],
+      [
+        "C_Retur1_6001_D",
+        "C_Retur1_Dist_D",
+        0.5
+      ],
+      [
+        "C_Retur1_Ax",
+        "C_Retur1_Dist_S",
+        0.049999999999813444
+      ],
+      [
+        "C_Retur2_6001_D",
+        "C_Retur2_Dist_D",
+        0.5
+      ],
+      [
+        "C_Retur2_Ax",
+        "C_Retur2_Dist_S",
+        0.049999999999745214
+      ]
+    ]
+  },
+  "inspect_stroke": [
+    {
+      "passed": true,
+      "translationMm": [
+        0.0,
+        -6.0,
+        0.0
+      ],
+      "travelMm": 6.0,
+      "minClearanceMm": 1.5,
+      "precision": "standard",
+      "device": "cpu",
+      "moving": [
+        "C_Nas_rot_Manta",
+        "C_Nas_rot_Butuc_S",
+        "C_Nas_rot_Butuc_D",
+        "C_Nas_rot_Arbore",
+        "C_Nas_rot_Piulita_S",
+        "C_Nas_rot_Piulita_D",
+        "C_Nas_6204_S",
+        "C_Nas_6204_D"
+      ],
+      "against": [
+        "C_Pat",
+        "C_Nervura_S",
+        "C_Nervura_D",
+        "C_PE_coada_Console_S",
+        "C_PE_coada_Console_D",
+        "C_PE_degajare_Console_S",
+        "C_PE_degajare_Console_D",
+        "C_Obraz_S",
+        "C_Obraz_D"
+      ],
+      "findings": []
+    },
+    {
+      "passed": true,
+      "translationMm": [
+        0.0,
+        18.0,
+        0.0
+      ],
+      "travelMm": 18.0,
+      "minClearanceMm": 1.5,
+      "precision": "standard",
+      "device": "cpu",
+      "moving": [
+        "C_Nas_rot_Manta",
+        "C_Nas_rot_Butuc_S",
+        "C_Nas_rot_Butuc_D",
+        "C_Nas_rot_Arbore",
+        "C_Nas_rot_Piulita_S",
+        "C_Nas_rot_Piulita_D",
+        "C_Nas_6204_S",
+        "C_Nas_6204_D"
+      ],
+      "against": [
+        "C_Pat",
+        "C_Nervura_S",
+        "C_Nervura_D",
+        "C_PE_coada_Console_S",
+        "C_PE_coada_Console_D",
+        "C_PE_degajare_Console_S",
+        "C_PE_degajare_Console_D",
+        "C_Obraz_S",
+        "C_Obraz_D"
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -65,12 +65,12 @@ O oprire de la 600 cu aceleași condiții cere **144 mm**; 900 cu 2500 și 40 ms
 |---|---:|---:|---:|---:|
 | A ×13 | 5893,21 / 5875,58 | 8,81 / 10 | 1691 / 1193 | 187 / 280 / 640 |
 | B ×9 | 2033,21 / 2027,13 | 3,04 / 10 | 1170 / 826 | 130 / 194 / 443 |
-| C ×1 | 6803,21 / 6782,86 | **10,17 / 6** | 1122 / 792 | 247 / 366 / 793 |
+| C ×1 | 6803,21 / 6782,86 | **10,17 / 18 la montaj** | 1122 / 792 | 247 / 366 / 793 |
 | A15 | 5893,21 / 5875,58 | 8,81 / 10 | 1951 / 1377 | 216 / 323 / 739 |
 
 `L = 2(Y + H) + 2πR`; `L₀=L/(1+ε/100)`; retragere `(L−L₀)/2`. Acestea nu sunt lungimi de debitare. `[T_static, T_relaxat] = [8,5; 6,0] × lățime totală în mm × ε exprimat în procente`, deci 130,05 N static și 91,8 N relaxat **pe fiecare fâșie de 51** la 0,30%, nu 20 N din [scenariul separat Transport](../Transport/README.md). `F_cap=2T_relaxat tanh(μα/2)` cu α=π/2 pentru A/B și π pentru C. Pentru A doar 9 fâșii efective la μ0,10 oferă 129,5 N, sub 155,2 N greu-rapid; B are 129,5 vs 132,1 N. La μ de pornire pe pat 0,35 și nouă fâșii efective, coeficientul minim tambur A/B urcă la 0,148/0,127 fără marjă. [Tensionare](Tensionare.csv) · [Pornire](Pornire.csv)
 
-**Oprire la montaj C.** Cota nominală oferă numai 6 mm retragere. Pe toată plaja de 12 mm ar încăpea matematic 10,17 mm numai schimbând lungimea liberă și mutând punctul de funcționare cu aproximativ 4,2 mm spre extensie sau mai mult; rămân sub 1,83 mm în total pentru joc de instalare, toleranțe și întindere ulterioară. Nu țineți acest compromis drept soluție de service. Reproiectați cursa sau cereți altă construcție de bandă și repetați garda la pat, nas și senzori. La 0,5%, necesarul A/B/C devine 14,66/5,06/16,92 mm. Schimbul individual A/B presupune îmbinare pe utilaj și un lot împerecheat la lungime; șuruburile comune nu compensează diferențele individuale. [Nas C](../F2/interfata.json) · [Capete A/B](../Transport/control.json) · [Service](../Transport/README.md)
+**Cursa C actualizată.** [Caseta C din K36](../F2/README.md) păstrează ±6 mm în lucru și admite +18 mm la montaj. La 0,30%, rezerva teoretică este 18 − 10,17 = 7,83 mm; la 0,50%, 18 − 16,92 = 1,08 mm. Aceasta nu include toleranța benzii, accesul pentru îmbinare sau deformațiile. Pentru A, necesarul la 0,50% depășește ±10 mm de la nominal: nu se comandă banda fără confirmarea pretensionării, a sculei și a lungimii libere. La 0,5%, necesarul A/B/C devine 14,66/5,06/16,92 mm. Schimbul individual A/B presupune îmbinare pe utilaj și un lot împerecheat la lungime; șuruburile comune nu compensează diferențele individuale. [Nas C](../F2/interfata.json) · [Capete A/B](../Transport/control.json) · [Service](../Transport/README.md)
 
 ### Reazeme și încovoiere
 
