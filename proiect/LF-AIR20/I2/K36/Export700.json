@@ -1,0 +1,94 @@
+{
+  "format": 700,
+  "step": "ATF-01_C380-I2_W700.step",
+  "sha256": "db8bece69a7aced9922287a8ec0479e8c1ce499a18a8c9177d98dc7595980486",
+  "solide": 791,
+  "limite": [
+    143.0,
+    20.0,
+    0.0,
+    1250.0,
+    3670.0,
+    1427.5
+  ],
+  "module": {
+    "Cadru": {
+      "sursa": "Cadru.step",
+      "sha256": "73a946d35e0cbf54e74dea1399c8d369852c482d9c0c5472b26514bb3b9d628f",
+      "solide": 29,
+      "limite": [
+        200.0,
+        20.0,
+        0.0,
+        1200.0,
+        3670.0,
+        680.0
+      ]
+    },
+    "AB": {
+      "sursa": "AB.step",
+      "sha256": "929a27003cd00c4ee4ec810e3cab8372d6e9350ba4b9f7365b0321bcaacfc037",
+      "solide": 266,
+      "limite": [
+        143.0,
+        45.0,
+        680.0,
+        1139.0,
+        3645.0,
+        950.0
+      ]
+    },
+    "DUO": {
+      "sursa": "DUO.step",
+      "sha256": "a5c4517394f7f82b04a694370c8b457016bdb75a6336bc7b3a4b65c095377cf2",
+      "solide": 16,
+      "limite": [
+        205.0,
+        515.0,
+        830.0,
+        1195.0,
+        2095.0,
+        949.0
+      ]
+    },
+    "LF": {
+      "sursa": "LF700.step",
+      "sha256": "47926b6d02ec2116f3c62e125b8e9abaaef40610ff4610f2e8132e1a7b853ab9",
+      "solide": 177,
+      "limite": [
+        265.0,
+        227.0,
+        950.0,
+        1135.0,
+        2020.0,
+        1262.0
+      ]
+    },
+    "F1": {
+      "sursa": "F1.step",
+      "sha256": "d5ede5d7ad2bb742c78f95ac171d8843ea8dade515be03a2883ba9fde1379e81",
+      "solide": 77,
+      "limite": [
+        220.0,
+        2542.5,
+        680.0,
+        1180.0,
+        3077.5,
+        1427.5
+      ]
+    },
+    "C": {
+      "sursa": "C.step",
+      "sha256": "e06a472c3d4d017a04b1eb5a1797b3b39ab4af19eab88b481f8f127f9ae0c7fd",
+      "solide": 226,
+      "limite": [
+        347.0,
+        25.0,
+        400.0,
+        1250.0,
+        3473.0,
+        674.0
+      ]
+    }
+  }
+}

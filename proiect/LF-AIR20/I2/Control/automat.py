@@ -269,6 +269,7 @@ class PLC:
             return self.trip("CADRU_INVALID")
 
     def setup_tick(self, s):
+        need(all(s.get(k) is False for k in IDLE_FALSE) and s["jet"] is None, "X_TRASEU_OCUPAT")
         for k in ("gol", "oprit", "sus", "B_deschis", "fara_jet", "traversare"):
             need(s.get(k) is True, "REGLAJ_" + k.upper())
         t, name, u, brake, torque = self.xnext
@@ -297,7 +298,7 @@ class PLC:
             self.request = {"X": self.xnext[1]}
 
     def beam(self, name, signal, x, begin, end, slack=7):
-        """Rising + falling, în ordine, în ferestre pe encoder, cu scadențe chiar la nivel inert."""
+        """Front și coadă, în ordine, în ferestre pe encoder, cu scadențe chiar la nivel inert."""
         need(type(signal) is bool, "TIP_" + name)
         n = self.edges.get(name, 0)
         if signal and n == 0:
@@ -338,10 +339,10 @@ class PLC:
             abs(s["z"] - q["z"]) < 1 and s["sus"] == (s["z"] >= 1009.9) and s["jos"] == (s["z"] <= 870.1),
             "LAMA",
         )
-        need(-1e-6 <= s["b"] <= 24 and abs(s["b"] - s["b_d"]) <= 0.45, "B_BIAIS")
+        need(-1e-6 <= s["b"] <= 24 and abs(s["b"] - s["b_d"]) <= 0.45, "B_INCLINARE")
         need(-1e-6 <= s["force"] <= 1.0, "SUPRASARCINA_B")
-        need(abs(s["b"] - q["b"]) <= 1.5, "B_CURSĂ")
-        need(s["z"] >= 950 or s["b"] <= 15 - self.lot.t3 + 0.5, "B_LAMA")
+        need(abs(s["b"] - q["b"]) <= 1.5, "B_CURSA")
+        need(s["z"] >= 950 or s["b"] <= 15 - self.lot.t3 - self.lot.seam + 0.5, "B_LAMA")
         need(s["tractiune"] is True, "ALUNECARE")
         need(s["jet"] in (None, "S", "D", "J40"), "JET_NEVALID")
         if dt >= 0.03 - 1e-8 or last:
@@ -350,6 +351,10 @@ class PLC:
             need(all(abs(s["v" + x]) <= 1 for x in "ABC"), "LF_IN_MISCARE")
         if s["jet"] == "J40":
             need(self.width == 700 and name in ("JET", "PRELUARE"), "J40_INTERZIS")
+        # Numai ramura precedentă poate să mai prezinte presiune reziduală în tranziție.
+        if s["jet"] in ("S", "D"):
+            anterior = self.model["phases"][len(self.history) - 1]["jet"] if self.history else None
+            need(s["jet"] in (anterior, f["jet"]), "PRESIUNE_JET")
         W, L = self.width, self.lot.length
         E = self.lot.screen()
         y31, y32 = rollers(E["final"], E["g_F1"])
@@ -357,7 +362,7 @@ class PLC:
         pack = L / 2 if W == 500 else L / 4
         A = s["A"]
         draw = A - (F1 + L / 2 - Y0)
-        d = take_up(self.lot.t3)
+        d = take_up(self.lot.t3 + self.lot.seam)
         p = draw * (80 / d) if draw < d else draw + 80 - d
         # Măsurarea și ferestrele de poziție sunt independente de butonul de rețetă.
         e0 = self.edges.get("intrare", 0)

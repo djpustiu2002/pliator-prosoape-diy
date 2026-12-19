@@ -209,7 +209,7 @@ def plan(lot, near=0, speeds=Speeds()):
     f.begin("APROPIERE", "F1")
     f.axis({"z": -1}, 60, 300, 2000)
     f.begin("INSERTIE", "F1")
-    k = take_up(lot.t3) / 80
+    k = take_up(lot.t3 + lot.seam) / 80
     f.axis({"z": -1, "A": k, "B": -k, "p": 1}, 80, 240, 1200)
     f.begin("PREPRINDERE", "F1")
     f.axis({"b": 1}, E["b_pre"], 60, 600)

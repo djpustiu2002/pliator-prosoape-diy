@@ -83,6 +83,11 @@ def upper():
             if i>=len(LANES):continue
             q=P(LANES[i]-(700+54*(i-7)),0,0)*q
             note+=f' K36: centrul X{LANES[i]}.'
+        if n in ('A_S_Obraz','A_D_Obraz'):
+            # Fereastră 1060…1300 extinsă direct la 1340 pentru trecerea Y1305 Ø17.
+            lo=277 if n=='A_S_Obraz' else 1111
+            q=q.cut(rd(box(lo,lo+12,1240,1340,765,892),X,18)).clean()
+            note+=' Fereastră 1060…1340 R18. Trecere racord DUO fără contact.'
         if n=='A_Pat':
             for x in XS:q-=rd(box(x-12,x+12,513,2097,944,951),Z,3)
             edges=[e for e in q.edges() if e.length>1500 and abs(e.center().Z-948.5)<.01 and abs(e.center().X-700)<300]
@@ -100,8 +105,8 @@ def upper():
             code='L758×34 H9,5';note='Trei grupe 3/7/3. Joc nominal 0,75 pe cant. Monitorizați deriva.'
         put(n,q,fam,mat,code,cost,note,COL,typ,stat);PART[n].color=orig
     for x in (340,453,542,700,858,947,1060):
-        q=box(x-15,x+15,131,2733,916,946)-box(x-13,x+13,130,2734,918,944)
-        put(f'A_NervPat_{x}',q,'Nervură longitudinală','Al','RHS 30×30×2 L2602',17,'Între 14 traverse și fața de alunecare, lipire structurală de calificat.',AL)
+        q=box(x-15,x+15,140,2726,916,946)-box(x-13,x+13,139,2727,918,944)
+        put(f'A_NervPat_{x}',q,'Nervură longitudinală','Al','RHS 30×30×2 L2586',17,'Între 14 traverse și fața de alunecare, lipire structurală de calificat.',AL)
     write('AB')
 
 def duo():
